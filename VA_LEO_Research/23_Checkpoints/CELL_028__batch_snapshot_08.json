@@ -1,0 +1,75 @@
+{
+  "payload": {
+    "batch_id": "snapshot_08",
+    "cell_id": "CELL_028",
+    "completed_utc": "2026-12-16T09:58:51.713248+00:00",
+    "config_sha256": "51b8380b899a1bc94dd441299946152dc4fc1ad39ffcadb5f4b351930c5afefc",
+    "details": {},
+    "elapsed_seconds": null,
+    "fingerprint": "a46f63390a4f18a2dd3d158731e172aa4cc9a87979a1655c579aa48d402723a8",
+    "inputs": {
+      "00_Master_Plan/VA_LEO_Master_Plan_v1.0.json": "54c3cdb1182db8463f1ff77776939704def2d691929d2552c06a29988d45299b",
+      "01_Configuration/cell_05_resource_policy.json": "2a41508059586342efb4c387516fe5e594448a41b333899d1a7d3128b84931cc",
+      "01_Configuration/cell_06_master_configuration.json": "51b8380b899a1bc94dd441299946152dc4fc1ad39ffcadb5f4b351930c5afefc",
+      "02_Environment/cell_03_dependencies.json": "9ff7bba31c6ef07dd438fd5ea9eb2eff7999bad181b63b39d86280f8c024d09f",
+      "02_Environment/cell_03_requirements_verified.txt": "6005cb95cb03cadcb27b9d1f07ca82e63d708a45f7edd7965e7f7ea6a0666b23",
+      "02_Environment/cell_04_environment.json": "453fc2764cdda9e934158e20bfa3c6f35c72395522176ed24a74f8a6f804d92a",
+      "02_Environment/cell_04_installed_distributions.txt": "365d0e71752e122645de18e474d4b7e711f0246ab7d90697d30bb4bcdc108ae9",
+      "02_Environment/cell_04_sha256.json": "d679df6ae047946f94698b31ec672c4ba1cbed15cfdafb653b78a194dddb33d9",
+      "02_Environment/cell_05_resource_validation.json": "f87a1e8049270b4b5dbe5a1d68bfed9143b509c0560928637140ba9337a9e6d0",
+      "02_Environment/cell_05_sha256.json": "4c04dbdb3180dbf427d032db2fe70e39c1efca1c4d3c2001ed80758278f230dd",
+      "06_Processed_Data/cell_24_validated_integration_cohorts.parquet": "22526b94211c2d4b5cf3bda659f074278fd0134cbae7a5e8a9695945d55d8dcf",
+      "06_Processed_Data/cell_25_snapshot_08_geometry.parquet": "32b7edd429036e7908f8b8898d1ba94888c545cd9517ae716db4cacc3c733cbe",
+      "06_Processed_Data/cell_27_group_candidate_membership.parquet": "85a61b9a0c57b1bf164b05639e1c121958a07ea4967dbb20cd80ef122d45eb36",
+      "06_Processed_Data/cell_27_snapshot_08_candidate_universe.parquet": "81aff10876bf7af7514ee0647750020cf9010d4ce14f3fc9f2ae463344c9cce7",
+      "06_Processed_Data/cell_27_snapshot_08_membership.parquet": "2c5c83a5d6a8a23ffeab067b46c6a3fc990db85b2ae44dd6d188da7c4f11660e",
+      "22_Validation/cell_02_directory_validation.json": "267ab807e5019130db4df2aa8ed62fb47c168dce23e5eda496f2e73a14e06309",
+      "22_Validation/cell_06_configuration_validation.json": "728cc98295f562059228a84ca1996f4419ba59538b8fc41b3f2ea2c5e6739122",
+      "22_Validation/cell_06_sha256.json": "84d9fd27f3e74da8bfe742d2ba0e9f94071b8d1f5cbabe24db9d16b09ed5422e",
+      "23_Checkpoints/va_leo_recovery_v1.py": "c78233a718f5ed5adc46044734daa66cdfabf67bfe1a48394f56c37070c5cda8"
+    },
+    "module_sha256": "c78233a718f5ed5adc46044734daa66cdfabf67bfe1a48394f56c37070c5cda8",
+    "outputs": {
+      "06_Processed_Data/cell_28_snapshot_08_group_visibility.parquet": "3905822d208d3b054e9f2ecd900d7e5a8ae80b5a19f0d8dbd46ba25ddc75c852",
+      "06_Processed_Data/cell_28_snapshot_08_visible_candidates.parquet": "9fdc1f5d471d7b986c8b628fa03e605c5dfc5ac1d212f2883a0c6fc8d6b1de2c",
+      "22_Validation/cell_28_snapshot_08_audit.json": "edecfa38b41193d7a402c0a5186b0cb172b912e01b051bb42ff6112a565c783f"
+    },
+    "parameters": {
+      "age_hours": [
+        24,
+        48,
+        72
+      ],
+      "block_size": 64,
+      "compression": "zstd",
+      "eligibility": "Cell 27 snapshot-specific catalog/lifecycle eligibility plus epoch <= measurement and 72h freshness inclusive; collection-screened collection <= snapshot; supplementary histories excluded",
+      "geometry": "SGP4 WGS72 TEME, GMST82 using built-in Skyfield UT1, WGS84 observer 0 km assumed; no terrain/RF/refraction or operational availability",
+      "nonvisible_storage": "Only counts and observed-label audit for below-horizon candidates; full orbit universe retained in Cell 27 for deterministic recomputation.",
+      "purpose": "geometric_visibility",
+      "raw_immutable": true,
+      "recall_denominator": "All past-only GPS single-label groups, including missing observed TLE and below-horizon; conditional on membership separately; ambiguous and no GPS explicitly excluded from label metric, not candidate generation.",
+      "revision": "1.0",
+      "scope": "All primary candidate objects from Cell 27 at every past-only GPS-eligible timestamp group, including ambiguous or missing observed label; no top-K, no temporal subsampling; primary and broad universes verified identical",
+      "snapshot_utc": "2025-08-07T18:00:00Z",
+      "threshold_deg": [
+        0,
+        10,
+        20,
+        25,
+        30,
+        40
+      ],
+      "threshold_policy": "All >=0 degrees saved at full float64 precision; 10/20/25/30/40 degrees are sensitivity thresholds, not service rules. No final model cutoff frozen here.",
+      "tracks": [
+        "retrospective",
+        "collection_screen"
+      ]
+    },
+    "project": "VA-LEO",
+    "required_batch_records": {},
+    "schema_version": "1.0",
+    "status": "PASS",
+    "warnings": []
+  },
+  "payload_sha256": "5d6d1808ba741e75e2be5262fb47451c22d9f0136913dff143e22b94e666eea3"
+}

@@ -1,0 +1,104 @@
+{
+  "tcp": {
+    "cadence_strata": {
+      "(0,0.25]s": {
+        "jump_edges": 0,
+        "movement_comparable_edges": 0,
+        "repeated_position_edges": 0,
+        "speed_comparable_edges": 0,
+        "speed_disagreement_edges": 0
+      },
+      "(0.25,0.5]s": {
+        "jump_edges": 32460,
+        "movement_comparable_edges": 131381,
+        "repeated_position_edges": 65541,
+        "speed_comparable_edges": 66271,
+        "speed_disagreement_edges": 42100
+      },
+      "(0.5,1]s": {
+        "jump_edges": 1162,
+        "movement_comparable_edges": 5201,
+        "repeated_position_edges": 2786,
+        "speed_comparable_edges": 2634,
+        "speed_disagreement_edges": 1716
+      },
+      "(1,2]s": {
+        "jump_edges": 0,
+        "movement_comparable_edges": 0,
+        "repeated_position_edges": 0,
+        "speed_comparable_edges": 0,
+        "speed_disagreement_edges": 0
+      },
+      "(2,5]s": {
+        "jump_edges": 0,
+        "movement_comparable_edges": 0,
+        "repeated_position_edges": 0,
+        "speed_comparable_edges": 0,
+        "speed_disagreement_edges": 0
+      },
+      "(5,10]s": {
+        "jump_edges": 0,
+        "movement_comparable_edges": 0,
+        "repeated_position_edges": 0,
+        "speed_comparable_edges": 0,
+        "speed_disagreement_edges": 0
+      }
+    },
+    "interpretation": "Sampling-interval-stratified diagnostics; not error ground truth or threshold optimization.",
+    "jump_edges": 33622,
+    "points": 137150,
+    "speed_comparable_edges": 68905,
+    "speed_disagreement_edges": 43816
+  },
+  "vm": {
+    "cadence_strata": {
+      "(0,0.25]s": {
+        "jump_edges": 25912,
+        "movement_comparable_edges": 162074,
+        "repeated_position_edges": 129945,
+        "speed_comparable_edges": 84045,
+        "speed_disagreement_edges": 58877
+      },
+      "(0.25,0.5]s": {
+        "jump_edges": 519,
+        "movement_comparable_edges": 1388,
+        "repeated_position_edges": 660,
+        "speed_comparable_edges": 560,
+        "speed_disagreement_edges": 377
+      },
+      "(0.5,1]s": {
+        "jump_edges": 10,
+        "movement_comparable_edges": 259,
+        "repeated_position_edges": 58,
+        "speed_comparable_edges": 198,
+        "speed_disagreement_edges": 80
+      },
+      "(1,2]s": {
+        "jump_edges": 0,
+        "movement_comparable_edges": 121,
+        "repeated_position_edges": 0,
+        "speed_comparable_edges": 88,
+        "speed_disagreement_edges": 13
+      },
+      "(2,5]s": {
+        "jump_edges": 0,
+        "movement_comparable_edges": 26,
+        "repeated_position_edges": 0,
+        "speed_comparable_edges": 22,
+        "speed_disagreement_edges": 1
+      },
+      "(5,10]s": {
+        "jump_edges": 0,
+        "movement_comparable_edges": 6,
+        "repeated_position_edges": 0,
+        "speed_comparable_edges": 6,
+        "speed_disagreement_edges": 0
+      }
+    },
+    "interpretation": "Sampling-interval-stratified diagnostics; not error ground truth or threshold optimization.",
+    "jump_edges": 26441,
+    "points": 165009,
+    "speed_comparable_edges": 84919,
+    "speed_disagreement_edges": 59348
+  }
+}

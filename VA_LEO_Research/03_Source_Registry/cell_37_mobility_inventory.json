@@ -1,0 +1,65 @@
+{
+  "artifacts": {
+    "directional_coverage": {
+      "bytes": 15910,
+      "path": "06_Processed_Data/cell_37_directional_coverage.parquet",
+      "readback": "PASS",
+      "rows": 8,
+      "sha256": "5caf94581972e4ca3e68c1793c18bbc668abf5855e34f0bffbc778f9bb5fb506"
+    },
+    "directional_transition_strata": {
+      "bytes": 19779,
+      "path": "06_Processed_Data/cell_37_directional_transition_strata.parquet",
+      "readback": "PASS",
+      "rows": 96,
+      "sha256": "223647374e219d4b1861bfcddad1652d44548ffce5d59ad04f940ada4f49f415"
+    },
+    "gps_selection_audit": {
+      "bytes": 8887,
+      "path": "06_Processed_Data/cell_37_gps_selection_audit.parquet",
+      "readback": "PASS",
+      "rows": 6,
+      "sha256": "18cb37361796cf4eee20d8b81dae0740661cd72fd806ca1d061cc1224416dd28"
+    },
+    "mobility_descriptive_statistics": {
+      "bytes": 11177,
+      "path": "06_Processed_Data/cell_37_mobility_descriptive_statistics.parquet",
+      "readback": "PASS",
+      "rows": 30,
+      "sha256": "eb179a2406733cb46e8f5a13733afd2e6b2bd7564c8d47f5ace787aca8452a15"
+    },
+    "mobility_relationships": {
+      "bytes": 12354,
+      "path": "06_Processed_Data/cell_37_mobility_relationships.parquet",
+      "readback": "PASS",
+      "rows": 210,
+      "sha256": "a3ca253ffce3b01a7d62e59ecc23b812163d08b93eb47ad29d62e528c996ae1a"
+    },
+    "mobility_transition_groups": {
+      "bytes": 2652795,
+      "path": "06_Processed_Data/cell_37_mobility_transition_groups.parquet",
+      "readback": "PASS",
+      "rows": 96394,
+      "sha256": "ae4a34e75417697191af429feaa11b948e80141217a540376e6a498e99f195bf"
+    },
+    "mobility_transition_strata": {
+      "bytes": 24188,
+      "path": "06_Processed_Data/cell_37_mobility_transition_strata.parquet",
+      "readback": "PASS",
+      "rows": 209,
+      "sha256": "b29c7585a34951143898c69789f9582dceb928a2e3d4bf9bff37a7e6f6cedfac"
+    },
+    "run_mobility_summary": {
+      "bytes": 95367,
+      "path": "06_Processed_Data/cell_37_run_mobility_summary.parquet",
+      "readback": "PASS",
+      "rows": 2327,
+      "sha256": "ec7179c668a7fba8a287345dbc3e2fc91eb15cbc79c6e29f90e3efca66d11fd5"
+    }
+  },
+  "cell_id": "CELL_037",
+  "join_key": "group_id; directional metrics also orbit_track",
+  "plan_version": "1.0",
+  "project": "VA-LEO",
+  "scope": "Evaluation only; future outcome fields and retrospective strict flags prohibited as predictors. No operational handover or causal claim."
+}

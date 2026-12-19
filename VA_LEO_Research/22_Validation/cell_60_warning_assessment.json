@@ -1,0 +1,15 @@
+{
+  "W16-LICENSE": "OPEN — figure generation cannot establish dataset, repository, TLE or redistribution permissions.",
+  "W20-TRAJECTORY": "OPEN_PARTIALLY_AUDITED — GPS cohort findings are descriptive; coordinate perturbation and trajectory truth remain unresolved.",
+  "W41-HOLDOUT": "DOCUMENTED_LIMITATION — TEST is not pristine prospective confirmation because exploratory Cells 33–40 preceded split freeze.",
+  "W46-NEGATIVE-SAMPLING": "OPEN — no alternative tree-model negative-sampling refits are performed.",
+  "W48-COMPACT-SEARCH": "DOCUMENTED_LIMITATION — preserve the limited training-only hyperparameter search scope.",
+  "W49-TARGET-PROXY": "DOCUMENTED_LIMITATION — same-timestamp observed-association proxy, not operator decision ground truth.",
+  "W51-REPLAY-PROXY": "DOCUMENTED_LIMITATION — transition labels are observed association proxies, not confirmed operator handovers.",
+  "W57-SHAP": "DOCUMENTED_LIMITATION — approximate SHAP on small deterministic sample; normalized within model in Figure 8.",
+  "W58-PDP": "DOCUMENTED_LIMITATION — strong elevation/slant-range correlation and low joint-support cells; low-support interaction cells are masked.",
+  "W60-FIGURE-SCOPE": "DOCUMENTED_LIMITATION — figures summarize existing results; no new inferential tests or full-population reanalysis.",
+  "cell_id": "CELL_060",
+  "no_warning_silently_closed": true,
+  "status": "WARNING"
+}

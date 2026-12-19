@@ -1,0 +1,30 @@
+{
+  "angular_rate": "Instantaneous norm of LOS cross Earth-fixed satellite velocity / squared range, deg/s; GMST82 rotation with constant sidereal derivative, zero-height WGS84 stationary observer; origin selected TLE unchanged; float32 sidecar, source ordinal; sampled centered 1s finite-difference reference from same TLE; reference tolerance 0.002 deg/s + 1% reference",
+  "baseline_names": {
+    "B01": "Random visible satellite",
+    "B02": "Maximum elevation",
+    "B03": "Minimum slant range",
+    "B04": "Maximum predicted remaining visibility",
+    "B05": "Minimum angular rate",
+    "B06": "Previous-satellite persistence",
+    "B07": "Conventional geometry-only weighted scoring"
+  },
+  "cell_id": "CELL_043",
+  "metrics": "Top1/3/5, MRR, NDCG (single positive, full rank), group pooled and equal run, conditional and unconditional; uncovered and empty sets zero unconditional credit",
+  "plan_version": "1.0",
+  "preprocessing": "None fitted; no test tuning; fixed rules before scoring; no counterfactual QoS",
+  "primary_seed": 42,
+  "recovery": "Per-snapshot immutable lineage checkpoints; complete candidate audit; no reduced coverage",
+  "revision": "1.0",
+  "rules": {
+    "B01": "Seed42 deterministic SHA256 group salt and splitmix64 candidate ordering; uniform random expected metric separately",
+    "B02": "Descending elevation",
+    "B03": "Ascending slant range",
+    "B04": "Descending decoded threshold-specific dwell, censored=900s lower bound, missing last; all missing fallback maximum elevation",
+    "B05": "Ascending fixed-observer angular rate, missing last, all missing fallback elevation",
+    "B06": "Earlier observed same-run satellite match first, otherwise elevation; teacher-forced only; sequential simulated history must be supplied separately",
+    "B07": "Equal weights 0.5 normalized elevation and 0.5 normalized inverse range within eligible set, constant utility=0"
+  },
+  "scope": "Primary chronological TRAIN and VALIDATION; 0 and 25 degrees, 72h max TLE age, both tracks; full eligible denominators; no test scoring; alternative protocols deferred",
+  "ties": "NORAD ascending except B06 uses elevation before NORAD; identity only tie/history/randomization key, never numeric learned predictor"
+}

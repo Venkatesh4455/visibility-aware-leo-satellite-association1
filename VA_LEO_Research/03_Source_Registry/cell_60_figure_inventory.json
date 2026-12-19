@@ -1,0 +1,483 @@
+{
+  "cell_id": "CELL_060",
+  "created_utc": "2026-12-17T19:41:48.707803+00:00",
+  "figure_count": 12,
+  "figure_formats": [
+    "pdf",
+    "png",
+    "svg"
+  ],
+  "figure_manifest": [
+    {
+      "caption": "Conditional Top-1, Top-5 and MRR for the frozen ranking methods. Candidate coverage is reported separately in Figure 2.",
+      "figure_id": "fig01_heldout_ranking_performance",
+      "formats": {
+        "pdf": {
+          "bytes": 19816,
+          "path": "06_Processed_Data/cell_60_figures/fig01_heldout_ranking_performance.pdf"
+        },
+        "png": {
+          "bytes": 331114,
+          "path": "06_Processed_Data/cell_60_figures/fig01_heldout_ranking_performance.png"
+        },
+        "svg": {
+          "bytes": 71077,
+          "path": "06_Processed_Data/cell_60_figures/fig01_heldout_ranking_performance.svg"
+        }
+      },
+      "limitation": "TEST is a frozen held-out diagnostic, not pristine prospective confirmation.",
+      "source_artifacts": [
+        "Cell 59 ranker_error_metrics (reconciled to Cell 49)"
+      ],
+      "title": "Held-out ranking performance"
+    },
+    {
+      "caption": "Each bar sums to all evaluation-eligible groups: candidate-coverage misses, covered Top-1 hits, covered ranks 2–5, and covered ranks beyond 5.",
+      "figure_id": "fig02_p01_free_error_decomposition",
+      "formats": {
+        "pdf": {
+          "bytes": 15789,
+          "path": "06_Processed_Data/cell_60_figures/fig02_p01_free_error_decomposition.pdf"
+        },
+        "png": {
+          "bytes": 135533,
+          "path": "06_Processed_Data/cell_60_figures/fig02_p01_free_error_decomposition.png"
+        },
+        "svg": {
+          "bytes": 14236,
+          "path": "06_Processed_Data/cell_60_figures/fig02_p01_free_error_decomposition.svg"
+        }
+      },
+      "limitation": "Coverage failures and ranking failures are distinct. The ranking segments are not denominated only by covered groups.",
+      "source_artifacts": [
+        "Cell 59 ranker_error_metrics"
+      ],
+      "title": "P01_FREE error decomposition"
+    },
+    {
+      "caption": "Point estimates show P01_FREE minus comparator; horizontal bars show the existing paired run-cluster 95% intervals. Stars mark global BH q < 0.05.",
+      "figure_id": "fig03_paired_statistical_comparisons",
+      "formats": {
+        "pdf": {
+          "bytes": 22105,
+          "path": "06_Processed_Data/cell_60_figures/fig03_paired_statistical_comparisons.pdf"
+        },
+        "png": {
+          "bytes": 204260,
+          "path": "06_Processed_Data/cell_60_figures/fig03_paired_statistical_comparisons.png"
+        },
+        "svg": {
+          "bytes": 37186,
+          "path": "06_Processed_Data/cell_60_figures/fig03_paired_statistical_comparisons.svg"
+        }
+      },
+      "limitation": "No new tests are run. A confidence interval excluding zero is not substituted for the multiplicity-adjusted q-value decision.",
+      "source_artifacts": [
+        "Cell 56 existing_statistical_comparisons (reused Cell 50 inference)"
+      ],
+      "title": "Paired statistical comparisons"
+    },
+    {
+      "caption": "Positive values indicate that removing a feature group reduced MRR. Intervals are run-cluster bootstrap intervals transformed from ablated-minus-full deltas.",
+      "figure_id": "fig04_feature_group_ablation",
+      "formats": {
+        "pdf": {
+          "bytes": 21641,
+          "path": "06_Processed_Data/cell_60_figures/fig04_feature_group_ablation.pdf"
+        },
+        "png": {
+          "bytes": 296566,
+          "path": "06_Processed_Data/cell_60_figures/fig04_feature_group_ablation.png"
+        },
+        "svg": {
+          "bytes": 35381,
+          "path": "06_Processed_Data/cell_60_figures/fig04_feature_group_ablation.svg"
+        }
+      },
+      "limitation": "Predictive reliance is not causal importance. Cell 52 did not perform P01_FREE component ablation; P01_FREE is intentionally not plotted here.",
+      "source_artifacts": [
+        "Cell 52 feature_group_ablation_summary"
+      ],
+      "title": "Feature-group ablation"
+    },
+    {
+      "caption": "Conditional MRR across elevation-threshold, TLE-age and visibility-horizon scenarios. Eligible-group counts are annotated.",
+      "figure_id": "fig05_sensitivity_analysis",
+      "formats": {
+        "pdf": {
+          "bytes": 19968,
+          "path": "06_Processed_Data/cell_60_figures/fig05_sensitivity_analysis.pdf"
+        },
+        "png": {
+          "bytes": 344572,
+          "path": "06_Processed_Data/cell_60_figures/fig05_sensitivity_analysis.png"
+        },
+        "svg": {
+          "bytes": 37156,
+          "path": "06_Processed_Data/cell_60_figures/fig05_sensitivity_analysis.svg"
+        }
+      },
+      "limitation": "One-factor-at-a-time diagnostics; scenario estimands differ by family. The visibility horizon clips the dwell feature and is not validation of future orbital prediction accuracy.",
+      "source_artifacts": [
+        "Cell 53 sensitivity_summary"
+      ],
+      "title": "Sensitivity analysis"
+    },
+    {
+      "caption": "Temporal, geographical, PoP and unseen-satellite subgroup conditional MRR with eligible-group support. Low-support spatial/PoP strata are excluded from the first three panels.",
+      "figure_id": "fig06_generalization_subgroups",
+      "formats": {
+        "pdf": {
+          "bytes": 18287,
+          "path": "06_Processed_Data/cell_60_figures/fig06_generalization_subgroups.pdf"
+        },
+        "png": {
+          "bytes": 256357,
+          "path": "06_Processed_Data/cell_60_figures/fig06_generalization_subgroups.png"
+        },
+        "svg": {
+          "bytes": 27085,
+          "path": "06_Processed_Data/cell_60_figures/fig06_generalization_subgroups.svg"
+        }
+      },
+      "limitation": "These are diagnostics under the primary frozen model, not independent leave-one-domain-out fits. Primary TEST geography and PoP are not separately isolated from temporal holdout.",
+      "source_artifacts": [
+        "Cell 54 generalization_summary"
+      ],
+      "title": "Generalization subgroup diagnostics"
+    },
+    {
+      "caption": "Median and P95 times from the Cell 56 scoring microbenchmark, alongside process RSS snapshots from its memory report.",
+      "figure_id": "fig07_runtime_memory_profile",
+      "formats": {
+        "pdf": {
+          "bytes": 17683,
+          "path": "06_Processed_Data/cell_60_figures/fig07_runtime_memory_profile.pdf"
+        },
+        "png": {
+          "bytes": 189038,
+          "path": "06_Processed_Data/cell_60_figures/fig07_runtime_memory_profile.png"
+        },
+        "svg": {
+          "bytes": 20047,
+          "path": "06_Processed_Data/cell_60_figures/fig07_runtime_memory_profile.svg"
+        }
+      },
+      "limitation": "Runtime sample covers 18,156 candidate rows in 48 groups. RSS is process-level and not isolated per-model memory allocation.",
+      "source_artifacts": [
+        "Cell 56 runtime_benchmark",
+        "Cell 56 computational_validation.json"
+      ],
+      "title": "Runtime and memory profile"
+    },
+    {
+      "caption": "Mean absolute SHAP values normalized by each model’s maximum feature attribution to compare within-model feature ordering, not raw cross-model magnitudes.",
+      "figure_id": "fig08_shap_global_importance",
+      "formats": {
+        "pdf": {
+          "bytes": 21214,
+          "path": "06_Processed_Data/cell_60_figures/fig08_shap_global_importance.pdf"
+        },
+        "png": {
+          "bytes": 282461,
+          "path": "06_Processed_Data/cell_60_figures/fig08_shap_global_importance.png"
+        },
+        "svg": {
+          "bytes": 22036,
+          "path": "06_Processed_Data/cell_60_figures/fig08_shap_global_importance.svg"
+        }
+      },
+      "limitation": "Exploratory SHAP estimates use a small deterministic sample and an approximate 16-path interventional estimator; not a full-population attribution analysis.",
+      "source_artifacts": [
+        "Cell 57 shap_importance_summary"
+      ],
+      "title": "Global SHAP importance"
+    },
+    {
+      "caption": "One-way centered PDP curves for elevation, slant range, dwell and TLE age across the four frozen predictive models.",
+      "figure_id": "fig09_partial_dependence_profiles",
+      "formats": {
+        "pdf": {
+          "bytes": 30256,
+          "path": "06_Processed_Data/cell_60_figures/fig09_partial_dependence_profiles.pdf"
+        },
+        "png": {
+          "bytes": 843655,
+          "path": "06_Processed_Data/cell_60_figures/fig09_partial_dependence_profiles.png"
+        },
+        "svg": {
+          "bytes": 178606,
+          "path": "06_Processed_Data/cell_60_figures/fig09_partial_dependence_profiles.svg"
+        }
+      },
+      "limitation": "Sample-level model-behaviour diagnostics. Strong elevation–slant-range correlation and marginal PDP extrapolation constrain interpretation; not causal or isolated physical effects.",
+      "source_artifacts": [
+        "Cell 58 pdp_1d"
+      ],
+      "title": "Partial dependence profiles"
+    },
+    {
+      "caption": "Interaction contrast = PD(a,b) − PD(a) − PD(b) + baseline. Grid cells with fewer than five observed candidates are masked.",
+      "figure_id": "fig10_interaction_surfaces",
+      "formats": {
+        "pdf": {
+          "bytes": 55486,
+          "path": "06_Processed_Data/cell_60_figures/fig10_interaction_surfaces.pdf"
+        },
+        "png": {
+          "bytes": 543882,
+          "path": "06_Processed_Data/cell_60_figures/fig10_interaction_surfaces.png"
+        },
+        "svg": {
+          "bytes": 281993,
+          "path": "06_Processed_Data/cell_60_figures/fig10_interaction_surfaces.svg"
+        }
+      },
+      "limitation": "Strong feature correlation and sparse joint support restrict interpretation. Surface magnitudes cannot be compared across models with different score scales.",
+      "source_artifacts": [
+        "Cell 58 pdp_2d_interactions"
+      ],
+      "title": "Two-way interaction surfaces"
+    },
+    {
+      "caption": "Confusion counts and transition precision, recall, F1 and agreement under the conditional-covered replay scope.",
+      "figure_id": "fig11_transition_error_diagnostics",
+      "formats": {
+        "pdf": {
+          "bytes": 18206,
+          "path": "06_Processed_Data/cell_60_figures/fig11_transition_error_diagnostics.pdf"
+        },
+        "png": {
+          "bytes": 221502,
+          "path": "06_Processed_Data/cell_60_figures/fig11_transition_error_diagnostics.png"
+        },
+        "svg": {
+          "bytes": 24040,
+          "path": "06_Processed_Data/cell_60_figures/fig11_transition_error_diagnostics.svg"
+        }
+      },
+      "limitation": "Observed transitions are association proxies, not verified operator handovers. High agreement is dominated by non-transition edges and must not be read as high event-detection accuracy.",
+      "source_artifacts": [
+        "Cell 59 transition_error_summary (Cell 51 replay lineage)"
+      ],
+      "title": "Sequential transition error diagnostics"
+    },
+    {
+      "caption": "Conditional Top-1 and Top-5 ranking rates by strict-retrospective and past-only non-strict GPS cohort; eligible group support is annotated.",
+      "figure_id": "fig12_gps_cohort_failure_profiles",
+      "formats": {
+        "pdf": {
+          "bytes": 17130,
+          "path": "06_Processed_Data/cell_60_figures/fig12_gps_cohort_failure_profiles.pdf"
+        },
+        "png": {
+          "bytes": 142666,
+          "path": "06_Processed_Data/cell_60_figures/fig12_gps_cohort_failure_profiles.png"
+        },
+        "svg": {
+          "bytes": 18024,
+          "path": "06_Processed_Data/cell_60_figures/fig12_gps_cohort_failure_profiles.svg"
+        }
+      },
+      "limitation": "Subgroup differences are descriptive and not causal; GPS coordinate perturbation and trajectory ground-truth validation remain open.",
+      "source_artifacts": [
+        "Cell 59 failure_profiles",
+        "Cell 55 R5 GPS-cohort audit"
+      ],
+      "title": "GPS cohort failure profiles"
+    }
+  ],
+  "full_pinned_environment_verified": false,
+  "input_artifacts": [
+    "06_Processed_Data/cell_52_feature_group_ablation_summary.parquet",
+    "06_Processed_Data/cell_53_sensitivity_summary.parquet",
+    "06_Processed_Data/cell_54_generalization_summary.parquet",
+    "06_Processed_Data/cell_56_existing_statistical_comparisons.parquet",
+    "06_Processed_Data/cell_56_runtime_benchmark.parquet",
+    "06_Processed_Data/cell_57_shap_importance_summary.parquet",
+    "06_Processed_Data/cell_58_pdp_1d.parquet",
+    "06_Processed_Data/cell_58_pdp_2d_interactions.parquet",
+    "06_Processed_Data/cell_59_failure_profiles.parquet",
+    "06_Processed_Data/cell_59_ranker_error_metrics.parquet",
+    "06_Processed_Data/cell_59_transition_error_summary.parquet",
+    "22_Validation/cell_56_computational_validation.json"
+  ],
+  "models_refit": false,
+  "outputs": {
+    "06_Processed_Data/cell_60_figures/fig01_heldout_ranking_performance.pdf": {
+      "bytes": 19816,
+      "sha256": "f75a4527a2ee88cf9a8b4806c4a89da15841313c07e96ff5c89d9278fd8cffc5"
+    },
+    "06_Processed_Data/cell_60_figures/fig01_heldout_ranking_performance.png": {
+      "bytes": 331114,
+      "sha256": "b2e7b6dcdbc33be7fc06fadc43df8f5cf1882f36e9b78d7f8a573bf46eaade31"
+    },
+    "06_Processed_Data/cell_60_figures/fig01_heldout_ranking_performance.svg": {
+      "bytes": 71077,
+      "sha256": "0cab302309f8ec1cf9ac3b4316a959a93d1bd33bf5637b3ecb043209aa9db717"
+    },
+    "06_Processed_Data/cell_60_figures/fig02_p01_free_error_decomposition.pdf": {
+      "bytes": 15789,
+      "sha256": "58b6b91f38cfcdfd11cc11cf035a8e8d24afdc47100b57c3824f8119bb0a26ce"
+    },
+    "06_Processed_Data/cell_60_figures/fig02_p01_free_error_decomposition.png": {
+      "bytes": 135533,
+      "sha256": "7980e973cc034a249f6908131722d367cbb2b71e68716636e6af10a913cff267"
+    },
+    "06_Processed_Data/cell_60_figures/fig02_p01_free_error_decomposition.svg": {
+      "bytes": 14236,
+      "sha256": "77974ca6338b260c9270d7170795cc86beee731b04ce2c67eaa4bd08555f4cf5"
+    },
+    "06_Processed_Data/cell_60_figures/fig03_paired_statistical_comparisons.pdf": {
+      "bytes": 22105,
+      "sha256": "63e5a183124682f0eebef8000fc46a9bc381a1dfc1af251976fc14409d4601c8"
+    },
+    "06_Processed_Data/cell_60_figures/fig03_paired_statistical_comparisons.png": {
+      "bytes": 204260,
+      "sha256": "1d1c46b6b26f7d723dc5049b4cf6d6eccb1ebf002dc12d9adf30894f03ec6e87"
+    },
+    "06_Processed_Data/cell_60_figures/fig03_paired_statistical_comparisons.svg": {
+      "bytes": 37186,
+      "sha256": "506d334b8dd45374608e9c75765136e9dbe96b0fbe5fe3fee23de1728cee380d"
+    },
+    "06_Processed_Data/cell_60_figures/fig04_feature_group_ablation.pdf": {
+      "bytes": 21641,
+      "sha256": "47a039b4735321f4e30f05fbc08de1214220174b7926ee6271a85499e3f36189"
+    },
+    "06_Processed_Data/cell_60_figures/fig04_feature_group_ablation.png": {
+      "bytes": 296566,
+      "sha256": "d36d288c18d128fa5a1f3fbc957886deddc15c7177937c9f88970742caaa1ae0"
+    },
+    "06_Processed_Data/cell_60_figures/fig04_feature_group_ablation.svg": {
+      "bytes": 35381,
+      "sha256": "961710ab9e1432fed3bde0b8b74f9897ce4b008526c76abb096ebcb3409486fd"
+    },
+    "06_Processed_Data/cell_60_figures/fig05_sensitivity_analysis.pdf": {
+      "bytes": 19968,
+      "sha256": "576f78d87775a50f6caee8b5b2e8209ed391eecf11ec0db0bf155471216c2e44"
+    },
+    "06_Processed_Data/cell_60_figures/fig05_sensitivity_analysis.png": {
+      "bytes": 344572,
+      "sha256": "1c49c5d83a3e7597539172a1573bb56ae361e0977f4a6e8387e2b53080bc4797"
+    },
+    "06_Processed_Data/cell_60_figures/fig05_sensitivity_analysis.svg": {
+      "bytes": 37156,
+      "sha256": "cb9dc1f630a7bfba416415de94c3406519556796fa437dd0fc87e10539c0eb0d"
+    },
+    "06_Processed_Data/cell_60_figures/fig06_generalization_subgroups.pdf": {
+      "bytes": 18287,
+      "sha256": "4ac0fb4db17294ab003df054b03e875ecbbabeb588874b81ce3ff68f886a6ac6"
+    },
+    "06_Processed_Data/cell_60_figures/fig06_generalization_subgroups.png": {
+      "bytes": 256357,
+      "sha256": "2cd15d7a6066b22cac0774ed0138c6e6198539c1398b381a5cf86d97f69549f3"
+    },
+    "06_Processed_Data/cell_60_figures/fig06_generalization_subgroups.svg": {
+      "bytes": 27085,
+      "sha256": "eebfc6d6f472cbc778e7d1e15a47c3838c0e2821201a9e3c2c3e5f327422095a"
+    },
+    "06_Processed_Data/cell_60_figures/fig07_runtime_memory_profile.pdf": {
+      "bytes": 17683,
+      "sha256": "5e8d1d2956fdd4cc89bee7c15301849324bfa652b14144f17f39e9857dd1d0a9"
+    },
+    "06_Processed_Data/cell_60_figures/fig07_runtime_memory_profile.png": {
+      "bytes": 189038,
+      "sha256": "5053c1c6d4eed784ac93220833a37855d2ef86e6da3403684b753ccf4d91457b"
+    },
+    "06_Processed_Data/cell_60_figures/fig07_runtime_memory_profile.svg": {
+      "bytes": 20047,
+      "sha256": "05b27a49a4318ccf1f62044131ac2eca6ceb61d7fda0edeb897cd9559dbd8a9a"
+    },
+    "06_Processed_Data/cell_60_figures/fig08_shap_global_importance.pdf": {
+      "bytes": 21214,
+      "sha256": "45d3b5ea303931b2c1c23febbc50bffc6f48a6620497763438c52c8f4750a59b"
+    },
+    "06_Processed_Data/cell_60_figures/fig08_shap_global_importance.png": {
+      "bytes": 282461,
+      "sha256": "a75f1e7f68b69aafc06561f16d9eaada402c982e3f0a15c0174d869d592965d8"
+    },
+    "06_Processed_Data/cell_60_figures/fig08_shap_global_importance.svg": {
+      "bytes": 22036,
+      "sha256": "4ee582092ae54c825c1b11fffd1f24bfb6af0e836e1a5bd98fd3254e824ce9d8"
+    },
+    "06_Processed_Data/cell_60_figures/fig09_partial_dependence_profiles.pdf": {
+      "bytes": 30256,
+      "sha256": "88fe953958ab2d3866703ef80e37a26c493028286b2f3aacb3a7257b93f5d153"
+    },
+    "06_Processed_Data/cell_60_figures/fig09_partial_dependence_profiles.png": {
+      "bytes": 843655,
+      "sha256": "0f558be5ba585101c38d1ae5402ea4eebe3a84c5a9d5f9992aea94281369daba"
+    },
+    "06_Processed_Data/cell_60_figures/fig09_partial_dependence_profiles.svg": {
+      "bytes": 178606,
+      "sha256": "8f402a04733e7a3d2043b778a3c90c36e9ab25d1e89c00132f2aec892faa98d3"
+    },
+    "06_Processed_Data/cell_60_figures/fig10_interaction_surfaces.pdf": {
+      "bytes": 55486,
+      "sha256": "48dcd0b67b81536e01144062e6634143bc3e1ee62c3b673f970df3f17993f0c6"
+    },
+    "06_Processed_Data/cell_60_figures/fig10_interaction_surfaces.png": {
+      "bytes": 543882,
+      "sha256": "f6adf3172774ebddca87bc0d401b157d14dec9307ebe817c897be6fa4eac8a05"
+    },
+    "06_Processed_Data/cell_60_figures/fig10_interaction_surfaces.svg": {
+      "bytes": 281993,
+      "sha256": "26db5e4159ff7c0e1bc6fd64adb745f72d268f33fcea4d3bd633af43611c9fa2"
+    },
+    "06_Processed_Data/cell_60_figures/fig11_transition_error_diagnostics.pdf": {
+      "bytes": 18206,
+      "sha256": "a588bd1bedd5d220982434a592a001bca79e419bcafc901398aa8c5625bffd23"
+    },
+    "06_Processed_Data/cell_60_figures/fig11_transition_error_diagnostics.png": {
+      "bytes": 221502,
+      "sha256": "4c21b36946e0a89e9cddf7e5a020104164638ed685b48212838b94e365fed217"
+    },
+    "06_Processed_Data/cell_60_figures/fig11_transition_error_diagnostics.svg": {
+      "bytes": 24040,
+      "sha256": "25824358ce6c5cc325de1363758b2dc8fa2ba76e3ae5ffa90c1b1d986e188858"
+    },
+    "06_Processed_Data/cell_60_figures/fig12_gps_cohort_failure_profiles.pdf": {
+      "bytes": 17130,
+      "sha256": "845c1c0c626ca3acf9023de43ef9bcdd425a483fe5397ccd01899bb83279170c"
+    },
+    "06_Processed_Data/cell_60_figures/fig12_gps_cohort_failure_profiles.png": {
+      "bytes": 142666,
+      "sha256": "16c4c9b78fb82c74a37a693f5570c2b3f71eaabb20227512ef0b37421de55f73"
+    },
+    "06_Processed_Data/cell_60_figures/fig12_gps_cohort_failure_profiles.svg": {
+      "bytes": 18024,
+      "sha256": "7466ba5c186247ce3a642671b2e7f2dc6c2c7148e97a385d63ee597fdada8798"
+    }
+  },
+  "plan_version": "1.1",
+  "predictions_rescored": false,
+  "project": "VA-LEO",
+  "roadmap_task": "Generate publication-quality figures",
+  "source_checkpoints": [
+    "CELL_011",
+    "CELL_022",
+    "CELL_037",
+    "CELL_041",
+    "CELL_042",
+    "CELL_043",
+    "CELL_044",
+    "CELL_045",
+    "CELL_046",
+    "CELL_047",
+    "CELL_049",
+    "CELL_050",
+    "CELL_051",
+    "CELL_052",
+    "CELL_053",
+    "CELL_054",
+    "CELL_055",
+    "CELL_056",
+    "CELL_057",
+    "CELL_058",
+    "CELL_059",
+    "CELL_048_R1",
+    "CELL_055_R5"
+  ],
+  "splits_modified": false,
+  "test_used_for_model_selection": false
+}

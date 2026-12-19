@@ -1,0 +1,21 @@
+{
+  "byte_limit": 50000000,
+  "cell60_figure_files": 36,
+  "cell61_table_folder_files": 35,
+  "cell64_verified_envelope": true,
+  "checkpoint_files": 444,
+  "environment_pins": 21,
+  "full_dataset": false,
+  "full_environment_retested": false,
+  "high_priority_omissions": [],
+  "included_drive_files": 1437,
+  "issues": [],
+  "omitted_drive_files": 469,
+  "original_environment_files": 7,
+  "project": "VA-LEO",
+  "project_files_matching_recorded_hashes": 1429,
+  "purpose": "private analysis review",
+  "skipped_paths_for_privacy_or_temporary_files": 1,
+  "verified_base_envelopes_cells_02_to_63": 62,
+  "verified_batch_envelopes": 381
+}

@@ -1,0 +1,98 @@
+{
+  "previous_cell_15_warnings_assessed": 5,
+  "warnings": [
+    {
+      "evidence": {
+        "retro_conflicts": 121,
+        "screen_conflicts": 33
+      },
+      "follow_up_cells": [
+        26,
+        53,
+        55
+      ],
+      "id": "W15-01",
+      "issue": "Equal-epoch conflicting orbital elements",
+      "status": "ADDRESSED_BY_EXCLUSION"
+    },
+    {
+      "evidence": {
+        "recovered_ids": 59,
+        "valid_rows": 7270
+      },
+      "follow_up_cells": [
+        27,
+        32,
+        55
+      ],
+      "id": "W15-02",
+      "issue": "59 observed IDs missing from bulk snapshots",
+      "restriction": "Do not augment candidate sets conditional on observed labels.",
+      "status": "SUPPLEMENTARY_RECOVERY_ONLY"
+    },
+    {
+      "evidence": {
+        "exceptions": 400089,
+        "screened_observations": 27375
+      },
+      "follow_up_cells": [
+        32,
+        41,
+        53
+      ],
+      "id": "W15-03",
+      "issue": "Collection time after requested epoch",
+      "status": "SCREENED_NOT_PROOF_OF_PUBLICATION"
+    },
+    {
+      "evidence": {
+        "collection_screen_uncovered": 70859,
+        "retrospective_uncovered": 1846
+      },
+      "follow_up_cells": [
+        24,
+        32,
+        49,
+        53,
+        55
+      ],
+      "id": "W15-04",
+      "issue": "Incomplete observation-level coverage",
+      "status": "OPEN_SCIENTIFIC_LIMITATION"
+    },
+    {
+      "follow_up_cells": [
+        23,
+        24,
+        27,
+        32,
+        63,
+        64
+      ],
+      "id": "W15-05",
+      "issue": "Historical candidate eligibility, scientific joins and licensing",
+      "restriction": "No operational availability or real-time performance claims; raw redistribution blocked pending upstream terms review.",
+      "status": "PARTIALLY_ADDRESSED"
+    },
+    {
+      "follow_up_cells": [
+        23,
+        24,
+        38
+      ],
+      "id": "W13-VM",
+      "issue": "VM and association tables share no run IDs",
+      "restriction": "Do not join solely by shared day or assume co-measurement; analyze separately if valid linkage cannot be established.",
+      "status": "OPEN_JOIN_VALIDATION"
+    },
+    {
+      "follow_up_cells": [
+        63,
+        64
+      ],
+      "id": "W16-LICENSE",
+      "issue": "Third-party and upstream redistribution scope",
+      "status": "OPEN_PUBLIC_RELEASE_RESTRICTION"
+    }
+  ]
+}

@@ -1,0 +1,269 @@
+{
+  "counts": {
+    "rows": 98234
+  },
+  "coverage_by_max_age_hours": {
+    "collection_screen": {
+      "24": 27375,
+      "336": 27375,
+      "48": 27375,
+      "72": 27375
+    },
+    "retrospective": {
+      "24": 96388,
+      "336": 96388,
+      "48": 96388,
+      "72": 96388
+    }
+  },
+  "missing_retrospective_selection_rows_by_id": {
+    "44717": 21,
+    "44973": 26,
+    "45062": 22,
+    "45532": 2,
+    "45780": 71,
+    "45784": 88,
+    "46052": 41,
+    "46131": 3,
+    "46159": 2,
+    "46542": 56,
+    "46556": 22,
+    "46566": 21,
+    "46579": 4,
+    "46582": 44,
+    "46588": 3,
+    "46685": 23,
+    "46696": 8,
+    "46714": 26,
+    "47133": 22,
+    "47728": 49,
+    "47745": 4,
+    "47767": 129,
+    "47862": 23,
+    "47882": 21,
+    "48465": 22,
+    "48475": 36,
+    "48556": 46,
+    "48562": 14,
+    "48566": 44,
+    "48571": 21,
+    "48572": 11,
+    "48593": 16,
+    "48597": 23,
+    "48604": 13,
+    "48880": 9,
+    "50843": 24,
+    "52616": 71,
+    "53201": 3,
+    "53407": 47,
+    "53475": 19,
+    "53505": 19,
+    "53506": 12,
+    "53630": 19,
+    "53649": 22,
+    "55487": 117,
+    "55656": 33,
+    "57078": 2,
+    "57440": 7,
+    "57471": 26,
+    "57502": 84,
+    "58412": 81,
+    "59257": 86,
+    "59524": 26,
+    "59528": 19,
+    "59532": 37,
+    "59538": 23,
+    "60025": 23,
+    "61915": 58,
+    "62204": 2
+  },
+  "per_snapshot": {
+    "2025-08-04T12:00:00Z": {
+      "retrospective_24": 1855,
+      "retrospective_336": 1855,
+      "retrospective_48": 1855,
+      "retrospective_72": 1855,
+      "rows": 1855
+    },
+    "2025-08-04T18:00:00Z": {
+      "retrospective_24": 8016,
+      "retrospective_336": 8016,
+      "retrospective_48": 8016,
+      "retrospective_72": 8016,
+      "rows": 8220
+    },
+    "2025-08-05T12:00:00Z": {
+      "retrospective_24": 3002,
+      "retrospective_336": 3002,
+      "retrospective_48": 3002,
+      "retrospective_72": 3002,
+      "rows": 3040
+    },
+    "2025-08-05T18:00:00Z": {
+      "collection_screen_24": 2699,
+      "collection_screen_336": 2699,
+      "collection_screen_48": 2699,
+      "collection_screen_72": 2699,
+      "retrospective_24": 7855,
+      "retrospective_336": 7855,
+      "retrospective_48": 7855,
+      "retrospective_72": 7855,
+      "rows": 7973
+    },
+    "2025-08-06T12:00:00Z": {
+      "retrospective_24": 6787,
+      "retrospective_336": 6787,
+      "retrospective_48": 6787,
+      "retrospective_72": 6787,
+      "rows": 6874
+    },
+    "2025-08-06T18:00:00Z": {
+      "collection_screen_24": 3398,
+      "collection_screen_336": 3398,
+      "collection_screen_48": 3398,
+      "collection_screen_72": 3398,
+      "retrospective_24": 4217,
+      "retrospective_336": 4217,
+      "retrospective_48": 4217,
+      "retrospective_72": 4217,
+      "rows": 4275
+    },
+    "2025-08-07T12:00:00Z": {
+      "retrospective_24": 2459,
+      "retrospective_336": 2459,
+      "retrospective_48": 2459,
+      "retrospective_72": 2459,
+      "rows": 2509
+    },
+    "2025-08-07T18:00:00Z": {
+      "collection_screen_24": 5879,
+      "collection_screen_336": 5879,
+      "collection_screen_48": 5879,
+      "collection_screen_72": 5879,
+      "retrospective_24": 8307,
+      "retrospective_336": 8307,
+      "retrospective_48": 8307,
+      "retrospective_72": 8307,
+      "rows": 8545
+    },
+    "2025-08-08T00:00:00Z": {
+      "retrospective_24": 200,
+      "retrospective_336": 200,
+      "retrospective_48": 200,
+      "retrospective_72": 200,
+      "rows": 202
+    },
+    "2025-08-08T12:00:00Z": {
+      "retrospective_24": 1379,
+      "retrospective_336": 1379,
+      "retrospective_48": 1379,
+      "retrospective_72": 1379,
+      "rows": 1428
+    },
+    "2025-08-08T18:00:00Z": {
+      "collection_screen_24": 2988,
+      "collection_screen_336": 2988,
+      "collection_screen_48": 2988,
+      "collection_screen_72": 2988,
+      "retrospective_24": 8625,
+      "retrospective_336": 8625,
+      "retrospective_48": 8625,
+      "retrospective_72": 8625,
+      "rows": 8708
+    },
+    "2025-08-09T00:00:00Z": {
+      "retrospective_24": 192,
+      "retrospective_336": 192,
+      "retrospective_48": 192,
+      "retrospective_72": 192,
+      "rows": 192
+    },
+    "2025-08-09T12:00:00Z": {
+      "retrospective_24": 4191,
+      "retrospective_336": 4191,
+      "retrospective_48": 4191,
+      "retrospective_72": 4191,
+      "rows": 4287
+    },
+    "2025-08-09T18:00:00Z": {
+      "collection_screen_24": 3578,
+      "collection_screen_336": 3578,
+      "collection_screen_48": 3578,
+      "collection_screen_72": 3578,
+      "retrospective_24": 8597,
+      "retrospective_336": 8597,
+      "retrospective_48": 8597,
+      "retrospective_72": 8597,
+      "rows": 8769
+    },
+    "2025-08-10T00:00:00Z": {
+      "retrospective_24": 635,
+      "retrospective_336": 635,
+      "retrospective_48": 635,
+      "retrospective_72": 635,
+      "rows": 635
+    },
+    "2025-08-10T12:00:00Z": {
+      "retrospective_24": 4192,
+      "retrospective_336": 4192,
+      "retrospective_48": 4192,
+      "retrospective_72": 4192,
+      "rows": 4287
+    },
+    "2025-08-10T18:00:00Z": {
+      "collection_screen_24": 3233,
+      "collection_screen_336": 3233,
+      "collection_screen_48": 3233,
+      "collection_screen_72": 3233,
+      "retrospective_24": 8234,
+      "retrospective_336": 8234,
+      "retrospective_48": 8234,
+      "retrospective_72": 8234,
+      "rows": 8438
+    },
+    "2025-08-11T00:00:00Z": {
+      "retrospective_24": 2736,
+      "retrospective_336": 2736,
+      "retrospective_48": 2736,
+      "retrospective_72": 2736,
+      "rows": 2736
+    },
+    "2025-08-11T12:00:00Z": {
+      "retrospective_24": 2348,
+      "retrospective_336": 2348,
+      "retrospective_48": 2348,
+      "retrospective_72": 2348,
+      "rows": 2411
+    },
+    "2025-08-11T18:00:00Z": {
+      "collection_screen_24": 3458,
+      "collection_screen_336": 3458,
+      "collection_screen_48": 3458,
+      "collection_screen_72": 3458,
+      "retrospective_24": 7081,
+      "retrospective_336": 7081,
+      "retrospective_48": 7081,
+      "retrospective_72": 7081,
+      "rows": 7266
+    },
+    "2025-08-12T00:00:00Z": {
+      "retrospective_24": 928,
+      "retrospective_336": 928,
+      "retrospective_48": 928,
+      "retrospective_72": 928,
+      "rows": 928
+    },
+    "2025-08-12T18:00:00Z": {
+      "collection_screen_24": 2142,
+      "collection_screen_336": 2142,
+      "collection_screen_48": 2142,
+      "collection_screen_72": 2142,
+      "retrospective_24": 4552,
+      "retrospective_336": 4552,
+      "retrospective_48": 4552,
+      "retrospective_72": 4552,
+      "rows": 4656
+    }
+  },
+  "scope": "Observed association rows; snapshot selections only; supplementary histories excluded to avoid label-selected candidate bias. Age evaluated at observation. Collection-screen is conservative snapshot cutoff proxy, not proof of actual publication availability. No geometry or network joins."
+}

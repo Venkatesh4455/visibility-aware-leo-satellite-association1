@@ -1,0 +1,161 @@
+{
+  "exact_equality": "schema-bound canonical scalar values; null distinct from NaN, all NaNs grouped; signed floating zero retained; no string normalization",
+  "tables": {
+    "august_pop": {
+      "candidate_key": [
+        "utc_ts"
+      ],
+      "metrics": {
+        "complete_key_extra_rows": 0,
+        "conflicting_complete_key_groups": 0,
+        "distinct_complete_keys": 9087,
+        "distinct_full_rows": 9087,
+        "distinct_full_rows_in_conflicting_key_groups": 0,
+        "exact_duplicate_extra_rows": 0,
+        "exact_duplicate_groups": 0,
+        "incomplete_key_rows": 0,
+        "repeated_complete_key_groups": 0,
+        "rows": 9087,
+        "rows_in_conflicting_key_groups": 0
+      },
+      "scientific_join_status": "NOT_VALIDATED",
+      "unique_and_complete": true
+    },
+    "gateway": {
+      "candidate_key": [
+        "run_id",
+        "ping_session_id",
+        "icmp_seq",
+        "utc_ts"
+      ],
+      "metrics": {
+        "complete_key_extra_rows": 0,
+        "conflicting_complete_key_groups": 0,
+        "distinct_complete_keys": 13114287,
+        "distinct_full_rows": 13114287,
+        "distinct_full_rows_in_conflicting_key_groups": 0,
+        "exact_duplicate_extra_rows": 0,
+        "exact_duplicate_groups": 0,
+        "incomplete_key_rows": 0,
+        "repeated_complete_key_groups": 0,
+        "rows": 13114287,
+        "rows_in_conflicting_key_groups": 0
+      },
+      "scientific_join_status": "NOT_VALIDATED",
+      "unique_and_complete": true
+    },
+    "july_pop": {
+      "candidate_key": [
+        "utc_ts"
+      ],
+      "metrics": {
+        "complete_key_extra_rows": 0,
+        "conflicting_complete_key_groups": 0,
+        "distinct_complete_keys": 379,
+        "distinct_full_rows": 379,
+        "distinct_full_rows_in_conflicting_key_groups": 0,
+        "exact_duplicate_extra_rows": 0,
+        "exact_duplicate_groups": 0,
+        "incomplete_key_rows": 0,
+        "repeated_complete_key_groups": 0,
+        "rows": 379,
+        "rows_in_conflicting_key_groups": 0
+      },
+      "scientific_join_status": "NOT_VALIDATED",
+      "unique_and_complete": true
+    },
+    "metadata": {
+      "candidate_key": [
+        "satellite_name"
+      ],
+      "metrics": {
+        "complete_key_extra_rows": 0,
+        "conflicting_complete_key_groups": 0,
+        "distinct_complete_keys": 4858,
+        "distinct_full_rows": 4858,
+        "distinct_full_rows_in_conflicting_key_groups": 0,
+        "exact_duplicate_extra_rows": 0,
+        "exact_duplicate_groups": 0,
+        "incomplete_key_rows": 0,
+        "repeated_complete_key_groups": 0,
+        "rows": 4858,
+        "rows_in_conflicting_key_groups": 0
+      },
+      "scientific_join_status": "NOT_VALIDATED",
+      "unique_and_complete": true
+    },
+    "satellite": {
+      "candidate_key": [
+        "run_id",
+        "utc_ts"
+      ],
+      "metrics": {
+        "complete_key_extra_rows": 1840,
+        "conflicting_complete_key_groups": 1559,
+        "distinct_complete_keys": 96394,
+        "distinct_full_rows": 98234,
+        "distinct_full_rows_in_conflicting_key_groups": 3399,
+        "exact_duplicate_extra_rows": 0,
+        "exact_duplicate_groups": 0,
+        "incomplete_key_rows": 0,
+        "repeated_complete_key_groups": 1559,
+        "rows": 98234,
+        "rows_in_conflicting_key_groups": 3399
+      },
+      "scientific_join_status": "NOT_VALIDATED",
+      "unique_and_complete": false
+    },
+    "tcp": {
+      "candidate_key": [
+        "run_id",
+        "utc_ts"
+      ],
+      "metrics": {
+        "complete_key_extra_rows": 0,
+        "conflicting_complete_key_groups": 0,
+        "distinct_complete_keys": 137150,
+        "distinct_full_rows": 137150,
+        "distinct_full_rows_in_conflicting_key_groups": 0,
+        "exact_duplicate_extra_rows": 0,
+        "exact_duplicate_groups": 0,
+        "incomplete_key_rows": 0,
+        "repeated_complete_key_groups": 0,
+        "rows": 137150,
+        "rows_in_conflicting_key_groups": 0
+      },
+      "scientific_join_status": "NOT_VALIDATED",
+      "unique_and_complete": true
+    },
+    "vm": {
+      "candidate_key": [
+        "run_id",
+        "utc_ts"
+      ],
+      "metrics": {
+        "complete_key_extra_rows": 60,
+        "conflicting_complete_key_groups": 60,
+        "distinct_complete_keys": 165009,
+        "distinct_full_rows": 165069,
+        "distinct_full_rows_in_conflicting_key_groups": 120,
+        "exact_duplicate_extra_rows": 0,
+        "exact_duplicate_groups": 0,
+        "incomplete_key_rows": 0,
+        "repeated_complete_key_groups": 60,
+        "rows": 165069,
+        "rows_in_conflicting_key_groups": 120
+      },
+      "scientific_join_status": "NOT_VALIDATED",
+      "unique_and_complete": false
+    }
+  },
+  "totals": {
+    "complete_key_extra_rows": 1900,
+    "conflicting_complete_key_groups": 1619,
+    "exact_duplicate_extra_rows": 0,
+    "exact_duplicate_groups": 0,
+    "incomplete_key_rows": 0,
+    "numeric_parse_failures": 0,
+    "rows_in_conflicting_key_groups": 3519,
+    "rows_with_unusable_critical": 86333
+  }
+}

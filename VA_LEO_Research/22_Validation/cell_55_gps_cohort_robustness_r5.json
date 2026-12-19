@@ -1,0 +1,111 @@
+{
+  "W46_negative_sampling_refits": "NOT_PERFORMED; W46 remains open.",
+  "base_cell_55_checkpoint": "VERIFIED",
+  "base_cell_55_checkpoint_sha256": "113ec5960924fbfbad43721656f97ef0020b159da7a67f3a08578af483ef6ac4",
+  "cell_id": "CELL_055_R5_GPS_COHORT_COMPANION",
+  "cohort_definitions": {
+    "NO_ELIGIBLE_GPS": "No eligible past-only GPS observation for that association group.",
+    "PAST_ONLY_NON_STRICT": "Past-only GPS match that does not satisfy the strict retrospective criterion.",
+    "STRICT_RETROSPECTIVE": "Past-only GPS match satisfying the strict retrospective GPS criterion."
+  },
+  "cohort_source": "Cell 37 cell_37_mobility_transition_groups.parquet / gps_cohort",
+  "execution_seconds": 126.07,
+  "gps_coordinate_perturbation": "NOT_RUN; raw-coordinate perturbation is not performed by this companion.",
+  "groups_joined": 37961,
+  "label_uncertainty": "The original +/-1 rank envelope is a deterministic sensitivity envelope, not empirical operator-label validation.",
+  "minimal_environment_preflight": {
+    "full_pinned_environment_verified": false,
+    "git_lfs_package_index_refresh": "BYPASSED_FOR_THIS_LOCAL_ARTIFACT_AUDIT",
+    "modules": {
+      "numpy": "2.4.6",
+      "pandas": "2.2.3",
+      "pyarrow": "23.0.1"
+    },
+    "reason": "Full environment repair previously failed during Git LFS package-index refresh; this companion requires only local tabular libraries.",
+    "restore_environment_called": false,
+    "status": "MINIMAL_AUDIT_READY"
+  },
+  "models_refit": false,
+  "outputs": {
+    "06_Processed_Data/cell_55_gps_cohort_robustness_r5.parquet": "1316e761d528cbde5d22c6246ce944d446a1869317c71e71d6ca5f9c8f76c643"
+  },
+  "prior_artifacts_modified": false,
+  "prior_cell55_gps_flag_issue": {
+    "column_used": "gps_past_only",
+    "consequence": "The original STRICT_GPS_FLAG and NON_STRICT_GPS_FLAG rows are not valid strict-versus-non-strict subgroup comparisons.",
+    "handling": "Original Cell 55 artifacts remain immutable. This supplementary cohort table is the corrected subgroup result for interpretation.",
+    "issue": "gps_past_only represents past-only GPS availability; it does not distinguish strict-retrospective GPS from past-only non-strict GPS."
+  },
+  "project": "VA-LEO",
+  "rankers": [
+    "conditional_logit",
+    "logistic_ranker",
+    "random_forest",
+    "xgboost",
+    "rrf_consensus",
+    "P01_FREE",
+    "B02_MAX_ELEVATION",
+    "B03_MIN_SLANT_RANGE",
+    "B04_MAX_REMAINING_VISIBILITY"
+  ],
+  "split_cohort_counts": [
+    {
+      "candidate_coverage": 0.9818468231940589,
+      "covered_groups": 13089,
+      "eligible_groups": 13331,
+      "gps_cohort": "ALL_ELIGIBLE",
+      "split": "TEST"
+    },
+    {
+      "candidate_coverage": 0.987263604785797,
+      "covered_groups": 7674,
+      "eligible_groups": 7773,
+      "gps_cohort": "STRICT_RETROSPECTIVE_GPS",
+      "split": "TEST"
+    },
+    {
+      "candidate_coverage": 0.9742713206189276,
+      "covered_groups": 5415,
+      "eligible_groups": 5558,
+      "gps_cohort": "PAST_ONLY_NON_STRICT_GPS",
+      "split": "TEST"
+    },
+    {
+      "candidate_coverage": null,
+      "covered_groups": 0,
+      "eligible_groups": 0,
+      "gps_cohort": "NO_ELIGIBLE_GPS",
+      "split": "TEST"
+    },
+    {
+      "candidate_coverage": 0.9781972265023112,
+      "covered_groups": 12697,
+      "eligible_groups": 12980,
+      "gps_cohort": "ALL_ELIGIBLE",
+      "split": "VALIDATION"
+    },
+    {
+      "candidate_coverage": 0.978957670663078,
+      "covered_groups": 8002,
+      "eligible_groups": 8174,
+      "gps_cohort": "STRICT_RETROSPECTIVE_GPS",
+      "split": "VALIDATION"
+    },
+    {
+      "candidate_coverage": 0.9769038701622972,
+      "covered_groups": 4695,
+      "eligible_groups": 4806,
+      "gps_cohort": "PAST_ONLY_NON_STRICT_GPS",
+      "split": "VALIDATION"
+    },
+    {
+      "candidate_coverage": null,
+      "covered_groups": 0,
+      "eligible_groups": 0,
+      "gps_cohort": "NO_ELIGIBLE_GPS",
+      "split": "VALIDATION"
+    }
+  ],
+  "splits_modified": false,
+  "status": "WARNING"
+}

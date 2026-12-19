@@ -1,0 +1,31 @@
+{
+  "payload": {
+    "batch_id": null,
+    "cell_id": "CELL_005",
+    "completed_utc": "2026-12-16T06:15:35.818586+00:00",
+    "config_sha256": "51b8380b899a1bc94dd441299946152dc4fc1ad39ffcadb5f4b351930c5afefc",
+    "details": {
+      "historical_registration": true,
+      "warning_resolution_evidence": null
+    },
+    "elapsed_seconds": null,
+    "fingerprint": "56b44b967cdcced3d513a802a5161b2a1e675ad1c5bcbc0c3aa61f919a3cb1b3",
+    "inputs": {},
+    "module_sha256": "c78233a718f5ed5adc46044734daa66cdfabf67bfe1a48394f56c37070c5cda8",
+    "outputs": {
+      "01_Configuration/cell_05_resource_policy.json": "2a41508059586342efb4c387516fe5e594448a41b333899d1a7d3128b84931cc",
+      "02_Environment/cell_05_resource_validation.json": "f87a1e8049270b4b5dbe5a1d68bfed9143b509c0560928637140ba9337a9e6d0",
+      "02_Environment/cell_05_sha256.json": "4c04dbdb3180dbf427d032db2fe70e39c1efca1c4d3c2001ed80758278f230dd"
+    },
+    "parameters": {
+      "original_status": "PASS",
+      "source": "historical saved evidence"
+    },
+    "project": "VA-LEO",
+    "required_batch_records": {},
+    "schema_version": "1.0",
+    "status": "PASS",
+    "warnings": []
+  },
+  "payload_sha256": "d0491ab0c824f4cb7db873fd842826e9282be5c823219b1e4ddc337c6d7a47ff"
+}

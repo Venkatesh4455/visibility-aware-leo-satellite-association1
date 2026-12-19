@@ -1,0 +1,40 @@
+{
+  "daily_counts": {
+    "2025-07-19": 112,
+    "2025-07-20": 81,
+    "2025-07-21": 108,
+    "2025-07-22": 78
+  },
+  "duration_seconds": 281776.813,
+  "end_utc": "2025-07-22T20:23:31.995000+00:00",
+  "estimated_satellite_name_counts": {},
+  "invalid_nonnull_timestamp_rows": 0,
+  "kind": "july_pop",
+  "missing_timestamp_rows": 0,
+  "outside_campaign_month_rows": 0,
+  "rows": 379,
+  "run_id_missing_rows": null,
+  "run_session_missing_rows": null,
+  "runs": {},
+  "satellite_name_missing_rows": null,
+  "six_hour_counts": {
+    "2025-07-19T12:00:00Z": 45,
+    "2025-07-19T18:00:00Z": 67,
+    "2025-07-20T12:00:00Z": 18,
+    "2025-07-20T18:00:00Z": 63,
+    "2025-07-21T12:00:00Z": 37,
+    "2025-07-21T18:00:00Z": 71,
+    "2025-07-22T00:00:00Z": 9,
+    "2025-07-22T12:00:00Z": 41,
+    "2025-07-22T18:00:00Z": 28
+  },
+  "source_path": "datasets/lax_mia_trip_202507/measurements/starlink_pop_codes.parquet",
+  "source_sha256": "684a1ba7ed701daa54ae2416442f7430c9f6b8ecc782775b7277f5c8f35c2160",
+  "start_utc": "2025-07-19T14:07:15.182000+00:00",
+  "timestamp_mode": "ms",
+  "unique_run_ids": null,
+  "unique_run_session_pairs": null,
+  "valid_time_missing_name_rows": null,
+  "valid_time_satellite_name_counts": {},
+  "valid_timestamp_rows": 379
+}

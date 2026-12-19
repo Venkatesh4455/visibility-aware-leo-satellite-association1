@@ -1,0 +1,90 @@
+{
+  "candidate_artifact": {
+    "bytes": 2891574,
+    "path": "06_Processed_Data/cell_27_snapshot_10_candidate_universe.parquet",
+    "readback": "PASS",
+    "rows": 40504,
+    "sha256": "63fba573e715beca8ab1d508323e8389e07fcf8cb22d4c349e3019f621cc9a4c"
+  },
+  "identity_status_by_track": {
+    "collection_screen": {
+      "CATALOG_SUPPORTED_STARLINK_PAYLOAD": 367,
+      "NO_NUMBERED_STARLINK_IDENTITY_EVIDENCE": 12654
+    },
+    "retrospective": {
+      "AFTER_METADATA_DESCENT_INTERVAL": 2,
+      "CATALOG_SUPPORTED_STARLINK_PAYLOAD": 7904,
+      "NO_NUMBERED_STARLINK_IDENTITY_EVIDENCE": 19577
+    }
+  },
+  "membership": {
+    "collection_screen": {
+      "broad_count_min_median_max": [
+        367,
+        367.0,
+        367
+      ],
+      "broad_members": 0,
+      "groups": 1352,
+      "network_geometry_groups": 0,
+      "network_geometry_primary_members": 0,
+      "observed_membership_status": {
+        "AMBIGUOUS_LABEL": 52,
+        "NO_SELECTED_TLE": 1300
+      },
+      "past_gps_geometry_groups": 0,
+      "past_gps_geometry_primary_members": 0,
+      "primary_count_min_median_max": [
+        367,
+        367.0,
+        367
+      ],
+      "primary_members": 0,
+      "selected_fresh_observed": 0,
+      "single_label_groups": 1300,
+      "source_rows": 1428,
+      "zero_primary_groups": 0
+    },
+    "retrospective": {
+      "broad_count_min_median_max": [
+        7904,
+        7904.0,
+        7904
+      ],
+      "broad_members": 1255,
+      "groups": 1352,
+      "network_geometry_groups": 1230,
+      "network_geometry_primary_members": 1230,
+      "observed_membership_status": {
+        "AMBIGUOUS_LABEL": 52,
+        "NO_SELECTED_TLE": 45,
+        "PRIMARY_CANDIDATE_MEMBER": 1255
+      },
+      "past_gps_geometry_groups": 1237,
+      "past_gps_geometry_primary_members": 1237,
+      "primary_count_min_median_max": [
+        7904,
+        7904.0,
+        7904
+      ],
+      "primary_members": 1255,
+      "selected_fresh_observed": 1255,
+      "single_label_groups": 1300,
+      "source_rows": 1428,
+      "zero_primary_groups": 0
+    }
+  },
+  "membership_artifact": {
+    "bytes": 24010,
+    "path": "06_Processed_Data/cell_27_snapshot_10_membership.parquet",
+    "readback": "PASS",
+    "rows": 2704,
+    "sha256": "055e9dd609b984df806d04808a67b4950d615354975ce48ff51797125973f91e"
+  },
+  "raw_rows": 27525,
+  "selected_by_track": {
+    "collection_screen": 13021,
+    "retrospective": 27483
+  },
+  "snapshot_utc": "2025-08-08T12:00:00Z"
+}

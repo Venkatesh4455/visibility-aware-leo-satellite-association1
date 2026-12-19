@@ -1,0 +1,86 @@
+{
+  "artifacts": {
+    "baseline_comparisons": {
+      "bytes": 8948,
+      "path": "06_Processed_Data/cell_44_baseline_comparisons.parquet",
+      "readback": "PASS",
+      "rows": 112,
+      "sha256": "6ce3ca1ed04add6363e0747e94ecdcfbc1cb55a343dceed5e84267efbd2db029"
+    },
+    "baseline_rank_audit": {
+      "bytes": 6671,
+      "path": "06_Processed_Data/cell_44_baseline_rank_audit.parquet",
+      "readback": "PASS",
+      "rows": 136,
+      "sha256": "09fb72313d86e9323263c94a4d9813452e9bf240ee97371de2e1763941fec475"
+    },
+    "development_ranks": {
+      "bytes": 1699736,
+      "path": "06_Processed_Data/cell_44_development_ranks.parquet",
+      "readback": "PASS",
+      "rows": 440464,
+      "sha256": "7a60e96bbb9e440e873ece16395010ca1c3311993b9bb3229e12ec9efc161365"
+    },
+    "proposed_metrics": {
+      "bytes": 23956,
+      "path": "06_Processed_Data/cell_44_proposed_metrics.parquet",
+      "readback": "PASS",
+      "rows": 16,
+      "sha256": "3315c5cabe6506f2d51dbcd7354487d5a49447406b4c49380060f5b096436057"
+    },
+    "proposed_run_summary": {
+      "bytes": 66044,
+      "path": "06_Processed_Data/cell_44_proposed_run_summary.parquet",
+      "readback": "PASS",
+      "rows": 3272,
+      "sha256": "a23f7bd37c96cfa29b652a029635c6a05a98cd4a5456a4fda77c8665145342b4"
+    },
+    "snapshot_audit": {
+      "bytes": 4398,
+      "path": "06_Processed_Data/cell_44_snapshot_audit.parquet",
+      "readback": "PASS",
+      "rows": 22,
+      "sha256": "44a5de357ae43620514ea8119978ac5f035a7e341b4d59b5e3ef7a5cd9c52bbb"
+    },
+    "weight_grid": {
+      "bytes": 8255,
+      "path": "06_Processed_Data/cell_44_weight_grid.parquet",
+      "readback": "PASS",
+      "rows": 24,
+      "sha256": "b4012a6ce59419180deaf46d4746402287bf3dea75a3350233535535bcda8baa"
+    }
+  },
+  "cell_id": "CELL_044",
+  "plan_version": "1.0",
+  "policy_path": "01_Configuration/cell_44_proposed_policy.json",
+  "project": "VA-LEO",
+  "scorer": {
+    "path": "06_Processed_Data/cell_44_proposed_scorer.py",
+    "sha256": "3292176799a1fe450231c782aa04d82bcbf448433e9b8e49b8f3ae669b8eb58c"
+  },
+  "selected_variants": {
+    "P01_FREE": {
+      "grid_id": "P01_G02_H0",
+      "history": false,
+      "weights": [
+        0.55,
+        0.15,
+        0.15,
+        0.15,
+        0.0
+      ]
+    },
+    "P01_HISTORY": {
+      "grid_id": "P01_G02_H2",
+      "history": true,
+      "weights": [
+        0.275,
+        0.075,
+        0.075,
+        0.075,
+        0.5
+      ]
+    }
+  },
+  "test_scored": false
+}

@@ -1,0 +1,81 @@
+{
+  "cell48_actions": {
+    "W16-LICENSE": "RETAINED_OPEN; private workspace only.",
+    "W20-TRAJECTORY": "RETAINED_OPEN; past-only feature contract maintained; Cell 55 strict-subset audit required.",
+    "W46-NEGATIVE-SAMPLING": "PARTIALLY_MITIGATED; full-candidate internal tune fold used, but final fitting remains sampled; Cell 55 sensitivity and Cells 49–50 complete held-out candidate scoring required.",
+    "W47-CROSS-MODEL-STABILITY": "RETAINED_AS_LIMITATION; Cell 51 temporal replay remains required.",
+    "W47-IN-SAMPLE-RANKING": "RETAINED_AS_LIMITATION; not treated as generalization evidence."
+  },
+  "cell_id": "CELL_048",
+  "created_utc": "2026-12-17T14:08:11.123447+00:00",
+  "no_upstream_warning_silently_closed": true,
+  "previous_active_ids": [
+    "W16-LICENSE",
+    "W20-TRAJECTORY",
+    "W46-NEGATIVE-SAMPLING"
+  ],
+  "project": "VA-LEO",
+  "remaining_active_ids": [
+    "W16-LICENSE",
+    "W20-TRAJECTORY",
+    "W46-NEGATIVE-SAMPLING"
+  ],
+  "warning_dispositions": {
+    "W16-LICENSE": {
+      "follow_up": "Verify dataset and source redistribution permissions before Cell 64.",
+      "mitigation": "Keep research artifacts in the private Google Drive workspace; public redistribution remains restricted pending source permission review.",
+      "status": "OPEN_NOT_CLOSED_BY_CELL48"
+    },
+    "W20-TRAJECTORY": {
+      "follow_up": "Strict-subset mobility robustness remains required in Cell 55.",
+      "mitigation": "Only Cell 45-approved past-derived mobility features are retained; no recorded/causal speed, future data or teacher-forced history is added.",
+      "status": "OPEN_NOT_CLOSED_BY_CELL48"
+    },
+    "W41-HOLDOUT": {
+      "detail": "Cells 33–40 included pre-split full-period descriptive/inferential exposure; later run-disjoint evaluation is not untouched prospective confirmation.",
+      "status": "DOCUMENTED_LIMITATION_RETAINED"
+    },
+    "W42-HOLDOUT-SCOPE": {
+      "detail": "Known-metadata holdout and purge scope do not establish independence across every date, region or satellite identity.",
+      "status": "DOCUMENTED_LIMITATION_RETAINED"
+    },
+    "W43-ANGULAR": {
+      "detail": "Cell 43 angular-rate product is not introduced as a predictor.",
+      "status": "DOCUMENTED_LIMITATION_RETAINED"
+    },
+    "W44-SCORE": {
+      "detail": "Cell 44 heuristic score/rank outputs and teacher-forced history are not used as labels or predictors.",
+      "status": "DOCUMENTED_LIMITATION_RETAINED"
+    },
+    "W45-HOLDOUT-IO": {
+      "detail": "The Cell 41 virtual reader reads snapshot-level mixed-split source artifacts before filtering explicit TRAIN group IDs; only explicit TRAIN yielded groups enter this cell.",
+      "status": "DOCUMENTED_IMPLEMENTATION_LIMITATION_RETAINED"
+    },
+    "W46-NEGATIVE-SAMPLING": {
+      "detail": "Final tree models are fitted on the same deterministic 1-positive plus up-to-48-negative sample per covered TRAIN group. Hyperparameter selection uses complete candidate sets in an internal run-disjoint TRAIN tuning partition.",
+      "follow_up": "Cell 55 must test negative-sampling sensitivity; Cells 49–50 must use complete eligible candidate sets for official held-out ranking evaluation.",
+      "status": "PARTIALLY_MITIGATED_NOT_CLOSED"
+    },
+    "W47-CROSS-MODEL-STABILITY": {
+      "detail": "Cell 47 measures same-timestamp cross-model rank agreement, not temporal association persistence. Temporal replay remains reserved for Cell 51.",
+      "status": "DOCUMENTED_SCOPE_LIMITATION_RETAINED"
+    },
+    "W47-IN-SAMPLE-RANKING": {
+      "detail": "Cell 47 metrics remain in-sample diagnostics from the pre-tuned Cell 46 models; they are not used as independent evidence or as the Cell 48 tuning criterion.",
+      "status": "DOCUMENTED_LIMITATION_RETAINED"
+    },
+    "W48-COMPACT-SEARCH": {
+      "detail": "A compact two-configuration search per tree family is computationally prespecified, not an exhaustive search. Selected models are frozen to prevent repeated tuning against later evaluation results.",
+      "status": "DOCUMENTED_LIMITATION"
+    },
+    "W48-INTERNAL-TRAIN-TUNING": {
+      "detail": "A single run-disjoint tuning partition is drawn entirely from the official TRAIN split. Its metrics select hyperparameters only and are not an independent generalization estimate; the selected models are subsequently refitted on all covered TRAIN groups.",
+      "status": "DOCUMENTED_LIMITATION"
+    },
+    "W48-PREPROCESSING": {
+      "detail": "Internal tuning preprocessing is now fitted only on full candidate rows belonging to the run-disjoint internal-fit groups; the same medians are applied unchanged to the internal tune groups. Final model refit uses a separate median imputer fitted on all covered TRAIN candidate rows.",
+      "evidence": "06_Processed_Data/cell_48_r1_preprocessing.json",
+      "status": "RESOLVED_IN_CELL48_R1"
+    }
+  }
+}

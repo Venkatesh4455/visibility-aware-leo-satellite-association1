@@ -1,0 +1,35 @@
+{
+  "W16-LICENSE": {
+    "reason": "Prediction error analysis cannot establish dataset, repository, TLE, or redistribution permissions.",
+    "status": "OPEN_NOT_CLOSED"
+  },
+  "W20-TRAJECTORY": {
+    "reason": "GPS cohort stratification is reused; no new coordinate perturbation or trajectory ground-truth validation is performed.",
+    "status": "OPEN_PARTIALLY_AUDITED"
+  },
+  "W41-HOLDOUT": {
+    "reason": "Exploratory Cells 33–40 inspected the full data before split freeze; TEST is not pristine prospective confirmation.",
+    "status": "DOCUMENTED_LIMITATION_RETAINED"
+  },
+  "W46-NEGATIVE-SAMPLING": {
+    "reason": "This cell diagnoses held-out errors but does not refit tree models under alternative negative-sampling caps.",
+    "status": "OPEN_NOT_CLOSED"
+  },
+  "W49-TARGET-PROXY": {
+    "reason": "Prediction target is SAME_TIMESTAMP_OBSERVED_ASSOCIATION_PROXY, not operator decision ground truth.",
+    "status": "DOCUMENTED_LIMITATION_RETAINED"
+  },
+  "W51-REPLAY-PROXY": {
+    "reason": "Sequential transition labels are reconstructed observed association proxies, not verified operator handovers.",
+    "status": "DOCUMENTED_LIMITATION_RETAINED"
+  },
+  "W57-SAMPLE-SCOPE": {
+    "reason": "SHAP/PDP sample is exploratory and is not used as the error analysis population.",
+    "status": "DOCUMENTED_LIMITATION_RETAINED"
+  },
+  "W59-DESCRIPTIVE-ERRORS": {
+    "reason": "Error decomposition is descriptive; no new inferential tests or confidence intervals are produced.",
+    "status": "DOCUMENTED_METHOD_LIMITATION"
+  },
+  "cell_id": "CELL_059"
+}

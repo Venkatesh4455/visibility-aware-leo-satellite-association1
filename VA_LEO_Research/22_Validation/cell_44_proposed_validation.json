@@ -1,0 +1,86 @@
+{
+  "alternate_holdout_scoring": "DEFERRED",
+  "baseline_comparison_rows": 112,
+  "baseline_rank_mismatches": 0,
+  "candidate_inventory_rows": 33878676,
+  "cell_id": "CELL_044",
+  "completed_utc": "2026-12-16T14:49:12.159729+00:00",
+  "conventional_baselines_implemented": 7,
+  "counterfactual_qos": "NOT_MEASURED",
+  "development_rank_rows": 440464,
+  "execution_seconds": 620.27,
+  "final_model_freeze": "PENDING_CELL_48",
+  "historical_checkpoints": 42,
+  "historical_snapshots": 22,
+  "independent_B04_B05_rank_rows": 440464,
+  "live_storage": {
+    "account_free_bytes": 3585463386,
+    "additional_headroom_bytes": 1942742057,
+    "files": 1566,
+    "mount_free_bytes": 3585462272,
+    "project_bytes": 2557257943,
+    "quota_basis": "account API refresh (<=90s) less charged writes; live mount and project cap",
+    "quota_charged_bytes_before_write": 0,
+    "quota_snapshot_age_seconds": 0.492,
+    "requested_bytes": 0,
+    "same_account_identity_independently_verified": false
+  },
+  "ml_models_fitted": 0,
+  "model_split": "FROZEN",
+  "operator_ground_truth": "NOT_ESTABLISHED",
+  "plan_version": "1.0",
+  "project": "VA-LEO",
+  "proposed_development_variants": 2,
+  "proposed_metrics_rows": 16,
+  "quota_api_evidence": {
+    "api_calls": 4,
+    "bulk_fallback": "NONE",
+    "cache_hits": 7,
+    "policy": "live mount every bulk write; bounded account quota age; charged writes deducted; final forced API refresh",
+    "retries": 0,
+    "successful_refreshes": 4,
+    "transient_failures": [],
+    "ttl_seconds": 90.0
+  },
+  "run_summary_rows": 3272,
+  "scheduled_checks": "PASS",
+  "selected_variants": {
+    "P01_FREE": {
+      "grid_id": "P01_G02_H0",
+      "history": false,
+      "weights": [
+        0.55,
+        0.15,
+        0.15,
+        0.15,
+        0.0
+      ]
+    },
+    "P01_HISTORY": {
+      "grid_id": "P01_G02_H2",
+      "history": true,
+      "weights": [
+        0.275,
+        0.075,
+        0.075,
+        0.075,
+        0.5
+      ]
+    }
+  },
+  "status": "WARNING",
+  "test_scored": false,
+  "training_covered_groups": 41320,
+  "training_grid_snapshot_count": 14,
+  "training_weight_search_groups": 42078,
+  "warning_counts": {
+    "documented_scientific_limitations": 15,
+    "execution_errors": 0,
+    "execution_warnings": 0,
+    "historical_closed": 7,
+    "new": 1,
+    "new_documented_limitations": 1,
+    "remaining_active": 2
+  },
+  "weight_grid_configurations": 24
+}

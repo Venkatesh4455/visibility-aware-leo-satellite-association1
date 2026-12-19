@@ -1,0 +1,75 @@
+{
+  "alpha": 0.05,
+  "choice": "Conditional on reconstructed observed hit and eligible alternatives. Equal-run paired mean contrast; exact uniform-choice null score (observed minus all-choice mean), not calibrated probability or actual operator preference.",
+  "controls": "H3: elevation, range, dwell, recorded speed quadratic and log interval quadratic. H4: recorded speed quadratic and log interval quadratic. H6: elevation, range, dwell and recorded speed quadratic. Transition QoS: label change, log interval quadratic; baseline-level sensitivity.",
+  "deferred": {
+    "H5": "Held-out multi-feature baseline comparison",
+    "H7": "Held-out temporal/geographical evaluation",
+    "H8": "Sequential simulation"
+  },
+  "dependence": "Runs are clustering units, cross-run independence not established; adjacent runs and same-day effects may remain. Nine dates too few for routine asymptotic day cluster inference. Cell 40 additional date/block sensitivity.",
+  "diagnostics": "Within design rank/condition/VIF, cluster count, residual scale, fitted LPM outside [0,1], within R2, maximum cluster share; sensitivity failures explicit.",
+  "direction": "two-sided",
+  "families": {
+    "choice": [
+      "H1_choice_elevation",
+      "H2_choice_range"
+    ],
+    "network": [
+      "H6_tcp",
+      "H6_gateway"
+    ],
+    "stability": [
+      "H3_stability",
+      "H4_mobility"
+    ]
+  },
+  "interval": "Next gap is evaluation-time exposure control, not a deployable predictor. Gateway window overlap is potential, not actual shared ping count.",
+  "multiplicity": "Cell 40: BH within primary families; sensitivity and exploratory families reported separately. No rejection decisions in Cell 39.",
+  "primary_tests": [
+    "H1_choice_elevation",
+    "H2_choice_range",
+    "H3_stability",
+    "H4_mobility",
+    "H6_tcp",
+    "H6_gateway"
+  ],
+  "purpose": "formal statistical tests and adjusted regression",
+  "regression": "OLS with run fixed effects by exact within transformation; CR1 cluster sandwich, G-1 denominator df; F joint Wald. Binary next-transition uses linear probability model (percentage-point interpretation). Complete cases; >=30 runs, >=100 rows, full rank; no automatic feature deletion.",
+  "revision": "1.0",
+  "scales": {
+    "candidate_100": [
+      "candidate_count",
+      100,
+      0
+    ],
+    "derived_10mps": [
+      "causal_speed_mps",
+      10,
+      20
+    ],
+    "dwell_60s": [
+      "observed_dwell_s",
+      60,
+      0
+    ],
+    "elevation_10deg": [
+      "observed_elevation_deg",
+      10,
+      0
+    ],
+    "range_100km": [
+      "observed_slant_range_km",
+      100,
+      0
+    ],
+    "speed_10mps": [
+      "recorded_speed_mps",
+      10,
+      20
+    ]
+  },
+  "scope": "Retrospective 0deg, 72h primary. 25deg, screened and strict cohorts sensitivities; strict uses future-aware audit only. No operator ground truth, causal claims, held-out model fitting or counterfactual QoS.",
+  "seed": 42,
+  "timing": "Hypothesis statements frozen Cell 06; exact estimands and model specifications fixed here after descriptive Cells 33–38, before fitting Cell 39. Analysis-informed, not prospectively preregistered."
+}

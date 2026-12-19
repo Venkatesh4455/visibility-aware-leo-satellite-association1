@@ -1,0 +1,33 @@
+{
+  "ablation_interpretation": "Grouped within-choice-set permutation measures predictive reliance of frozen models. It is not a leave-group-out retraining experiment, causal feature effect, or proof of transportable importance.",
+  "cell_id": "CELL_052",
+  "dispositions": {
+    "W16-LICENSE": {
+      "assessment": "This analytical cell does not establish source licensing or redistribution permissions. Retain the licensing warning until documentary permissions are verified.",
+      "status": "ACTIVE_NOT_RESOLVABLE_BY_FEATURE_ABLATION"
+    },
+    "W20-TRAJECTORY": {
+      "assessment": "The frozen predictor set excludes raw recorded_speed_mps and causal_speed_mps; its three mobility inputs are the Cell 46-declared past-only derived features. Mobility-group ablation and feature missingness are reported. This does not resolve GPS speed disagreement or establish complete trajectory validity; strict-cohort robustness remains required.",
+      "status": "PARTIALLY_ASSESSED_NOT_CLOSED"
+    },
+    "W46-NEGATIVE-SAMPLING": {
+      "assessment": "Feature-group permutation evaluates the already-frozen tree models and cannot test the effect of training negative-sample size. Original cap=48, seed and sampling rate are recorded. Do not close W46; perform dedicated sampling sensitivity in Cell 55.",
+      "status": "ACTIVE_SAMPLING_SENSITIVITY_PENDING_CELL_55"
+    },
+    "W50-PANDAS-DTYPE": {
+      "assessment": "This cell converts nullable Boolean inputs explicitly through Pandas BooleanDtype before filling; the historical Cell 50 warning remains in its original output.",
+      "status": "MITIGATED_IN_CELL_51_AND_RETAINED"
+    }
+  },
+  "previous_active_ids": [
+    "W16-LICENSE",
+    "W20-TRAJECTORY",
+    "W46-NEGATIVE-SAMPLING"
+  ],
+  "remaining_active_ids": [
+    "W16-LICENSE",
+    "W20-TRAJECTORY",
+    "W46-NEGATIVE-SAMPLING"
+  ],
+  "test_split_policy": "TEST results are reported as frozen diagnostics only; no model or feature group is selected using TEST."
+}

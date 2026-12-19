@@ -1,0 +1,53 @@
+{
+  "commit": "9a50f2fa7620b27c629b721bdde25924a17b5ba1",
+  "concurrent_timestamp_availability_unproven": true,
+  "gateway_window": "closed [t-1000,t], same run; overlapping membership allowed; finite nonnegative RTT mean",
+  "gps_policy": "No satellite coordinates substituted for vehicle coordinates; no skipping ineligible latest GPS points.",
+  "inherited_scientific_policy": {
+    "candidate_policy": "Only independently enumerated historical Starlink candidates after Cell 27 status checks; exclude label-conditioned supplementary histories from primary candidate ranking. Geometric visibility does not establish service availability.",
+    "data_leakage_policy": "No future observations in predictive inputs, and separate retrospective reconstruction from prospective claims.",
+    "exclusion_policy": "Never impute orbital identities or force conflicts; report eligible denominator and all-observation coverage; assess selection bias by date/run/region when joined.",
+    "frozen_configuration_unchanged": true,
+    "join_policy": "Use verified run/session and time matching; report exclusions and coverage; no forced VM join. Satellite latitude/longitude in source are satellite position, not vehicle GPS.",
+    "label_policy": "Estimated serving satellite; not operator ground truth.",
+    "limits": {
+      "max_cpu_workers": 2,
+      "max_drive_bytes": 4500000000,
+      "minimum_free_reserve_bytes": 1220000000
+    },
+    "main_track": "retrospective; held-out observation agreement, not real-time prediction or operational validation",
+    "performance_policy": "Observed network performance associations only; alternative QoS not observed, replay is simulated.",
+    "plan_version": "1.0",
+    "project": "VA-LEO",
+    "publication_policy": "Private research backup only for raw and third-party material; provide source links, commit, acquisition queries, hashes, attributed aggregate results and original analysis code. Do not release raw or row-level derived third-party material until rights and privacy review complete. This audit is not legal clearance.",
+    "sensitivity_track": "collection timestamp <= snapshot cutoff; does not prove contemporaneous availability",
+    "status": "ACQUISITION_PHASE_ELIGIBILITY_ADDENDUM",
+    "tle_age_hours": [
+      24,
+      48,
+      72,
+      336
+    ]
+  },
+  "no_imputation": true,
+  "no_operator_ground_truth": true,
+  "pop_context_ms": 30000,
+  "pop_context_radius_m": 1000,
+  "pop_policy": "Source codes preserved in original tables; candidate corroboration only, no imputation; July separate.",
+  "primary_features": "Only *_primary TCP/GPS values and 1s gateway aggregates eligible for later review; same timestamp is not proof of real-time availability. Strict retrospective GPS, native annotations, future segment information, candidate VM and PoP corroboration and target-derived fields are not predictive features. No predictive feature approval in this cell.",
+  "primary_ms": 1000,
+  "purpose": "run_local_backward_synchronization_and_independent_VM_diagnostics",
+  "revision": "1.0",
+  "source_group_link": "Cell 22 association_row_quality group_id; original 98,234 rows remain unchanged. No row selection among simultaneous labels.",
+  "tcp": "latest same-run sample at or before group time; no fallback to older good GPS point",
+  "temporal_scope": "As-of TCP/GPS and gateway windows never use future timestamps; no interpolation; window reuse and run clustering must be addressed in inference.",
+  "tolerances_ms": [
+    500,
+    1000,
+    2000
+  ],
+  "vm_QoS_join": false,
+  "vm_diagnostic_ms": 1000,
+  "vm_diagnostic_radius_m": 100,
+  "vm_policy": "Diagnostic alignment only; no VM QoS transferred."
+}

@@ -1,0 +1,75 @@
+{
+  "W16_assessment": "Not resolvable by this modelling cell; private-use and redistribution restrictions retained.",
+  "W20_assessment": "Past-only predictors retained; strict-subset robustness remains Cell 55.",
+  "W46_assessment": "Partially mitigated by complete held-out candidate-set scoring; remains open until Cell 55 sampling sensitivity.",
+  "active_warnings": [
+    {
+      "action": "Keep the research workspace private; assess source licenses and redistribution permissions before external release.",
+      "id": "W16-LICENSE",
+      "status": "OPEN"
+    },
+    {
+      "action": "Retain only past-derived mobility inputs; complete strict-subset mobility robustness audit in Cell 55.",
+      "id": "W20-TRAJECTORY",
+      "status": "OPEN"
+    },
+    {
+      "action": "Cell 49 scores complete held-out candidate sets, but final tree models were fitted with one positive plus up to 48 sampled negatives; Cell 55 must test sampling sensitivity.",
+      "id": "W46-NEGATIVE-SAMPLING",
+      "status": "OPEN_PARTIALLY_MITIGATED"
+    }
+  ],
+  "cell_id": "CELL_049",
+  "documented_limitations": [
+    {
+      "detail": "Cells 33–40 used full-period descriptive/inferential information before Cell 42 split freezing; this evaluation is not untouched prospective confirmation.",
+      "id": "W41-HOLDOUT",
+      "status": "DOCUMENTED_LIMITATION_RETAINED"
+    },
+    {
+      "detail": "Known metadata and purge rules do not establish independence across every date, region, PoP or satellite identity.",
+      "id": "W42-HOLDOUT-SCOPE",
+      "status": "DOCUMENTED_LIMITATION_RETAINED"
+    },
+    {
+      "detail": "Cell 43 reconstructed angular rate is used only for the fixed P01_FREE comparator, not as a predictor; its observer/orbital assumptions remain.",
+      "id": "W43-ANGULAR",
+      "status": "DOCUMENTED_LIMITATION_RETAINED"
+    },
+    {
+      "detail": "P01_FREE is a fixed heuristic comparator; P01_HISTORY and teacher-forced history are excluded.",
+      "id": "W44-SCORE",
+      "status": "DOCUMENTED_LIMITATION_RETAINED"
+    },
+    {
+      "detail": "The virtual reader opens snapshot-level mixed-split source artifacts and filters explicit held-out group IDs before yielding; only VALIDATION/TEST groups are scored.",
+      "id": "W45-HOLDOUT-IO",
+      "status": "DOCUMENTED_IMPLEMENTATION_LIMITATION_RETAINED"
+    },
+    {
+      "detail": "Cell 47 metrics are in-sample diagnostics and are not used as evidence of held-out generalization.",
+      "id": "W47-IN-SAMPLE-RANKING",
+      "status": "DOCUMENTED_LIMITATION_RETAINED"
+    },
+    {
+      "detail": "Cross-model rank agreement is not temporal association persistence; sequential replay remains Cell 51.",
+      "id": "W47-CROSS-MODEL-STABILITY",
+      "status": "DOCUMENTED_SCOPE_LIMITATION_RETAINED"
+    },
+    {
+      "detail": "Cell 48 selected from a compact two-configuration search per tree family, not an exhaustive global search.",
+      "id": "W48-COMPACT-SEARCH",
+      "status": "DOCUMENTED_LIMITATION_RETAINED"
+    },
+    {
+      "detail": "TEST metrics are reported as a frozen split diagnostic, not confirmatory prospective evidence, because of W41 pre-split analytical exposure. No test-driven model selection is permitted.",
+      "id": "W49-TEST-INTERPRETATION",
+      "status": "DOCUMENTED_LIMITATION"
+    },
+    {
+      "detail": "Scores are used for ranking; RF/XGBoost probabilities and logistic ranker scores are not asserted to be calibrated probabilities.",
+      "id": "W49-PROBABILITY-CALIBRATION",
+      "status": "DOCUMENTED_LIMITATION"
+    }
+  ]
+}

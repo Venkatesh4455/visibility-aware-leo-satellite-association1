@@ -1,0 +1,84 @@
+{
+  "payload": {
+    "batch_id": "snapshot_15",
+    "cell_id": "CELL_031",
+    "completed_utc": "2026-12-16T10:56:17.975920+00:00",
+    "config_sha256": "51b8380b899a1bc94dd441299946152dc4fc1ad39ffcadb5f4b351930c5afefc",
+    "details": {},
+    "elapsed_seconds": null,
+    "fingerprint": "311b825d6cf1ea07bafde3ffce3ad6759df380f2fd78df3b6a5a9eadecaa111d",
+    "inputs": {
+      "00_Master_Plan/VA_LEO_Master_Plan_v1.0.json": "54c3cdb1182db8463f1ff77776939704def2d691929d2552c06a29988d45299b",
+      "01_Configuration/cell_05_resource_policy.json": "2a41508059586342efb4c387516fe5e594448a41b333899d1a7d3128b84931cc",
+      "01_Configuration/cell_06_master_configuration.json": "51b8380b899a1bc94dd441299946152dc4fc1ad39ffcadb5f4b351930c5afefc",
+      "02_Environment/cell_03_dependencies.json": "9ff7bba31c6ef07dd438fd5ea9eb2eff7999bad181b63b39d86280f8c024d09f",
+      "02_Environment/cell_03_requirements_verified.txt": "6005cb95cb03cadcb27b9d1f07ca82e63d708a45f7edd7965e7f7ea6a0666b23",
+      "02_Environment/cell_04_environment.json": "453fc2764cdda9e934158e20bfa3c6f35c72395522176ed24a74f8a6f804d92a",
+      "02_Environment/cell_04_installed_distributions.txt": "365d0e71752e122645de18e474d4b7e711f0246ab7d90697d30bb4bcdc108ae9",
+      "02_Environment/cell_04_sha256.json": "d679df6ae047946f94698b31ec672c4ba1cbed15cfdafb653b78a194dddb33d9",
+      "02_Environment/cell_05_resource_validation.json": "f87a1e8049270b4b5dbe5a1d68bfed9143b509c0560928637140ba9337a9e6d0",
+      "02_Environment/cell_05_sha256.json": "4c04dbdb3180dbf427d032db2fe70e39c1efca1c4d3c2001ed80758278f230dd",
+      "06_Processed_Data/cell_20_tcp_trajectory_points.parquet": "dffadc9268ed9b887382a3cdbad39014197667e4c608baab5975ec4136affe3b",
+      "06_Processed_Data/cell_23_synchronized_groups.parquet": "35ef762a5a1e9ab3aa7a41a813c836420783c81f9ac69f2faef172ee6b2ab5ab",
+      "06_Processed_Data/cell_24_validated_integration_cohorts.parquet": "22526b94211c2d4b5cf3bda659f074278fd0134cbae7a5e8a9695945d55d8dcf",
+      "06_Processed_Data/cell_28_group_visibility.parquet": "72e164fdc144999fa7235dced2fe6b707cd64e3fc32e3dc8e40d5cafb0ab3052",
+      "06_Processed_Data/cell_28_snapshot_15_group_visibility.parquet": "24cdaf01e38f13cf4cddb05fa209b37f2c9fe144526e76eeb26aae565de3d5ac",
+      "06_Processed_Data/cell_28_snapshot_15_visible_candidates.parquet": "5999440b026dbaeb87ee3262db0e072c42bf38f600a189016100c4ab7a4d9da4",
+      "06_Processed_Data/cell_29_snapshot_15_candidate_ranks.parquet": "1264c26824a5eaa219daf62dca467167f42c2a7e831a49cbf247bc922dd64c2e",
+      "06_Processed_Data/cell_30_snapshot_15_candidate_dwell.parquet": "21fa35af397df0f8dc1e79ea053e21ad68ec0400c8e4b4ed1855ef6b0dc21395",
+      "22_Validation/cell_02_directory_validation.json": "267ab807e5019130db4df2aa8ed62fb47c168dce23e5eda496f2e73a14e06309",
+      "22_Validation/cell_06_configuration_validation.json": "728cc98295f562059228a84ca1996f4419ba59538b8fc41b3f2ea2c5e6739122",
+      "22_Validation/cell_06_sha256.json": "84d9fd27f3e74da8bfe742d2ba0e9f94071b8d1f5cbabe24db9d16b09ed5422e",
+      "22_Validation/cell_30_dwell_feature_validation.json": "ace2e90836e4af657978129ea908ced11d2861b752dbc715e48d0d60403aa9fa",
+      "23_Checkpoints/va_leo_recovery_v1.py": "c78233a718f5ed5adc46044734daa66cdfabf67bfe1a48394f56c37070c5cda8"
+    },
+    "module_sha256": "c78233a718f5ed5adc46044734daa66cdfabf67bfe1a48394f56c37070c5cda8",
+    "outputs": {
+      "06_Processed_Data/cell_31_snapshot_15_mobility_density.parquet": "3900675cc530b865c1ecab09860a8f6aaf28881d5ebe6c72233584f8269eba13",
+      "22_Validation/cell_31_snapshot_15_audit.json": "d85d2c56cc016a3b60036428b9158d7ae87feafd12c24a95a4040b661d110e61"
+    },
+    "parameters": {
+      "ages": [
+        24,
+        48,
+        72
+      ],
+      "candidate_recipe": {
+        "heading_alignment_cos": "cos(radians(relative_azimuth_deg))",
+        "heading_alignment_sin": "sin(radians(relative_azimuth_deg))",
+        "observer_range_rate_proxy_mps": "-causal_speed_mps * cos(radians(elevation_deg)) * cos(radians(relative_azimuth_deg)); observer motion component only, not total range rate",
+        "relative_azimuth_deg": "(azimuth_deg - heading_deg + 180) % 360 - 180"
+      },
+      "candidate_recipe_materialization": "On-demand by group_id and orbit_track joining group mobility to original Cell 28 candidate geometry; candidate_recipe in this notebook implements recipe; no candidate-level duplicate file. Group aggregates persisted.",
+      "candidate_scope": "All Cell 28 horizon-visible candidate rows, both tracks, <=72h TLE age. No observed-label-conditioned candidate selection.",
+      "compression": "zstd",
+      "density": "Visible candidate count divided by cap solid angle 2*pi*(1-sin(elevation threshold)); angular candidate density, not geographical or operational beam density. No-GPS groups missing, eligible zero groups zero.",
+      "directional_group_features": "Fraction within +/-45 degrees heading, circular alignment, observer range-rate proxy mean; missing if no defined heading or no candidates; azimuth resultant length independent of heading.",
+      "displacement_sensitivity": "Audit-only local tangent-plane perturbation: shift observer horizontal position 60 s * causal speed along causal heading with current satellite position frozen; compute elevation change and 25 degree exit count; not predicted future visibility, not operational, not a model predictor.",
+      "future_information": "No future measured GPS, TLE updates, serving labels, network outcomes, future handovers or strict GPS flags in predictor construction. Retrospective TLE availability not historically proven.",
+      "gps_match": "Latest same-run TCP point <= group timestamp and <=1000 ms old; no backward search for an alternative when latest point fails QC. Same Cell 24 coordinates.",
+      "heading": "Initial great-circle bearing from immediately preceding same-run eligible GPS point to matched point; edge must satisfy Cell 20 past-only QC, <=10 s, <=65 m/s; displacement >=1 m and derived speed >0.5 m/s. Otherwise missing; heading is a motion proxy, not instrument-measured orientation.",
+      "mobility_class": "UNCLASSIFIED if causal speed missing; STATIONARY_PROXY if <=0.5 m/s; MOBILE_PROXY otherwise.",
+      "purpose": "mobility_and_candidate_density_features",
+      "raw_immutable": true,
+      "revision": "1.0",
+      "snapshot_utc": "2025-08-10T00:00:00Z",
+      "speed": "Independent past-only haversine speed; recorded speed separate; no filling from future observations; neither is validated ground truth.",
+      "strict_policy": "Strict retrospective flags use future jump endpoint information and are excluded from predictors; used only for stratified audit.",
+      "thresholds": [
+        0,
+        10,
+        20,
+        25,
+        30,
+        40
+      ]
+    },
+    "project": "VA-LEO",
+    "required_batch_records": {},
+    "schema_version": "1.0",
+    "status": "PASS",
+    "warnings": []
+  },
+  "payload_sha256": "44e4fe43a1687122df4e9aa0d553281758b3f20fc6465344bc9bddf9c645b9be"
+}

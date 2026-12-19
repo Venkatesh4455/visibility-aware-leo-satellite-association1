@@ -1,0 +1,57 @@
+{
+  "b04_candidate_rows_audited": 10114552,
+  "b04_positive_rank_reconciliation_rows": 25786,
+  "cell_id": "CELL_051",
+  "created_utc": "2026-12-17T15:26:56.028606+00:00",
+  "models_refit": false,
+  "outputs": {
+    "06_Processed_Data/cell_51_b04_full_candidate_dwell_audit.parquet": {
+      "path": "06_Processed_Data/cell_51_b04_full_candidate_dwell_audit.parquet"
+    },
+    "06_Processed_Data/cell_51_b04_rank_reconciliation.parquet": {
+      "path": "06_Processed_Data/cell_51_b04_rank_reconciliation.parquet"
+    },
+    "06_Processed_Data/cell_51_replay_scope_counts.parquet": {
+      "path": "06_Processed_Data/cell_51_replay_scope_counts.parquet"
+    },
+    "06_Processed_Data/cell_51_sequential_replay_edges.parquet": {
+      "path": "06_Processed_Data/cell_51_sequential_replay_edges.parquet"
+    },
+    "06_Processed_Data/cell_51_sequential_replay_run_metrics.parquet": {
+      "path": "06_Processed_Data/cell_51_sequential_replay_run_metrics.parquet"
+    },
+    "06_Processed_Data/cell_51_sequential_replay_summary.parquet": {
+      "path": "06_Processed_Data/cell_51_sequential_replay_summary.parquet"
+    }
+  },
+  "plan_version": "1.0",
+  "project": "VA-LEO",
+  "rankers": [
+    "conditional_logit",
+    "logistic_ranker",
+    "random_forest",
+    "xgboost",
+    "rrf_consensus",
+    "P01_FREE",
+    "B02_MAX_ELEVATION",
+    "B03_MIN_SLANT_RANGE",
+    "B04_MAX_REMAINING_VISIBILITY"
+  ],
+  "replay_edge_rows": 18037,
+  "source_artifacts": [
+    "06_Processed_Data/cell_22_timestamp_groups.parquet",
+    "06_Processed_Data/cell_37_mobility_transition_groups.parquet",
+    "06_Processed_Data/cell_49_holdout_group_predictions.parquet",
+    "06_Processed_Data/cell_42_group_split_manifest.parquet"
+  ],
+  "source_checkpoints": [
+    "CELL_022",
+    "CELL_037",
+    "CELL_041",
+    "CELL_042",
+    "CELL_049",
+    "CELL_050",
+    "CELL_048_R1"
+  ],
+  "test_scored_for_selection": false
+}

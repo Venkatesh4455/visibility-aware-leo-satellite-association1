@@ -1,0 +1,37 @@
+{
+  "cell43_angular_rate_used": false,
+  "cell_id": "CELL_046",
+  "excluded_mobility_fields": [
+    "recorded_speed_mps",
+    "causal_speed_mps",
+    "heading_missing",
+    "causal_speed_missing",
+    "recorded_speed_missing"
+  ],
+  "features": [
+    "elevation_deg",
+    "slant_range_km",
+    "dwell0_seconds",
+    "heading_alignment_cos",
+    "heading_alignment_sin",
+    "observer_range_rate_proxy_mps",
+    "tle_age_hours"
+  ],
+  "imputation_medians": {
+    "dwell0_seconds": 318.0,
+    "elevation_deg": 9.600749015808105,
+    "heading_alignment_cos": 0.011951334774494171,
+    "heading_alignment_sin": 0.039364948868751526,
+    "observer_range_rate_proxy_mps": -0.2387881577014923,
+    "slant_range_km": 1728.2384033203125,
+    "tle_age_hours": 7.194433689117432
+  },
+  "imputation_source": "cell_45_preprocessing.json / TRAIN-only medians",
+  "past_only_mobility_features_used": [
+    "heading_alignment_cos",
+    "heading_alignment_sin",
+    "observer_range_rate_proxy_mps"
+  ],
+  "scaling": "not applied; tree-based models operate on native units",
+  "teacher_forced_history_features_used": false
+}

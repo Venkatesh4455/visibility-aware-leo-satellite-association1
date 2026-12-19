@@ -1,0 +1,15 @@
+{
+  "mitigated_or_not_reopened": {
+    "W50-PANDAS-DTYPE": "Nullable Boolean conversion is used for all Boolean eligibility/coverage operations in this cell."
+  },
+  "new_or_retained_limitations": {
+    "W42-HOLDOUT-SCOPE": "Alternative Cell 42 geographical/PoP protocols require separate training-only fitting; primary frozen predictions are not transferred.",
+    "W54-DOMAIN-SUBGROUP": "Primary test geographic/PoP strata are subgroup transfer diagnostics, not independent leave-one-domain-out model evaluations.",
+    "W54-MULTIPLE-STRATA": "Many small subgroups are descriptive; no significance claims or multiple-testing inference are produced."
+  },
+  "remaining_active": {
+    "W16-LICENSE": "OPEN — licence/private-use and redistribution permissions require documentary verification.",
+    "W20-TRAJECTORY": "OPEN — strict-GPS subgroup metadata is available, but trajectory truth and observer reconstruction remain unverified.",
+    "W46-NEGATIVE-SAMPLING": "OPEN — tree-model training used sampled negatives; dedicated sampling sensitivity remains assigned to Cell 55."
+  }
+}

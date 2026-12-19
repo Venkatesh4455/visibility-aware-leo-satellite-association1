@@ -1,0 +1,78 @@
+{
+  "collection_screen": {
+    "displacement_proxy": {
+      "initial25_directional_rows": 288266,
+      "initial25_to_below25_rows": 397,
+      "max_abs_elevation_delta_deg": 0.7425039309557917,
+      "mean_abs_elevation_delta_deg": 0.022902307415702233,
+      "mean_signed_elevation_delta_deg": 0.0002885010692564325,
+      "rows": 1731405,
+      "sum_abs_elevation_delta_deg": 39653.16957108393,
+      "sum_signed_delta_deg": 499.51219381593353
+    },
+    "gps": {
+      "candidate_rows": 7196108,
+      "directional_rows": 1731405,
+      "groups": 70298,
+      "heading_groups": 19544,
+      "visible25_rows": 1203898,
+      "zero_visible_0deg": 6519
+    },
+    "groups": 96394,
+    "no_gps_groups": 26096,
+    "past_only_not_strict": {
+      "candidate_rows": 2990710,
+      "directional_rows": 0,
+      "groups": 23825,
+      "heading_groups": 0,
+      "visible25_rows": 503720,
+      "zero_visible_0deg": 723
+    },
+    "strict_retrospective": {
+      "candidate_rows": 4205398,
+      "directional_rows": 1731405,
+      "groups": 46473,
+      "heading_groups": 19544,
+      "visible25_rows": 700178,
+      "zero_visible_0deg": 5796
+    }
+  },
+  "retrospective": {
+    "displacement_proxy": {
+      "initial25_directional_rows": 1210301,
+      "initial25_to_below25_rows": 1475,
+      "max_abs_elevation_delta_deg": 0.868043051619523,
+      "mean_abs_elevation_delta_deg": 0.021962112276085795,
+      "mean_signed_elevation_delta_deg": 4.2131016939241175e-05,
+      "rows": 7433087,
+      "sum_abs_elevation_delta_deg": 163246.29125191373,
+      "sum_signed_delta_deg": 313.16351430785335
+    },
+    "gps": {
+      "candidate_rows": 26682568,
+      "directional_rows": 7433087,
+      "groups": 70298,
+      "heading_groups": 19544,
+      "visible25_rows": 4327002,
+      "zero_visible_0deg": 0
+    },
+    "groups": 96394,
+    "no_gps_groups": 26096,
+    "past_only_not_strict": {
+      "candidate_rows": 9017913,
+      "directional_rows": 0,
+      "groups": 23825,
+      "heading_groups": 0,
+      "visible25_rows": 1449264,
+      "zero_visible_0deg": 0
+    },
+    "strict_retrospective": {
+      "candidate_rows": 17664655,
+      "directional_rows": 7433087,
+      "groups": 46473,
+      "heading_groups": 19544,
+      "visible25_rows": 2877738,
+      "zero_visible_0deg": 0
+    }
+  }
+}

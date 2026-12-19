@@ -1,0 +1,47 @@
+{
+  "candidate_rows_scanned": 9807983,
+  "cell_id": "CELL_052",
+  "covered_choice_sets": 25786,
+  "created_utc": "2026-12-17T15:55:32.814479+00:00",
+  "missingness_rows": 14,
+  "models_refit": false,
+  "outputs": {
+    "06_Processed_Data/cell_52_feature_group_ablation_run_metrics.parquet": {
+      "path": "06_Processed_Data/cell_52_feature_group_ablation_run_metrics.parquet"
+    },
+    "06_Processed_Data/cell_52_feature_group_ablation_summary.parquet": {
+      "path": "06_Processed_Data/cell_52_feature_group_ablation_summary.parquet"
+    },
+    "06_Processed_Data/cell_52_feature_missingness.parquet": {
+      "path": "06_Processed_Data/cell_52_feature_missingness.parquet"
+    },
+    "06_Processed_Data/cell_52_permutation_audit.parquet": {
+      "path": "06_Processed_Data/cell_52_permutation_audit.parquet"
+    }
+  },
+  "plan_version": "1.0",
+  "project": "VA-LEO",
+  "reader_source": {
+    "path": "06_Processed_Data/cell_41_virtual_dataset.py",
+    "sha256": "878e0dc2ed248cfafbc6ce76a94d6ae87631ce35fce939dce88ccace452233df"
+  },
+  "run_metric_rows": 4240,
+  "source_checkpoints": [
+    "CELL_041",
+    "CELL_042",
+    "CELL_043",
+    "CELL_044",
+    "CELL_045",
+    "CELL_046",
+    "CELL_047",
+    "CELL_048",
+    "CELL_049",
+    "CELL_050",
+    "CELL_051",
+    "CELL_048_R1"
+  ],
+  "source_model_revision": "CELL_048_R1",
+  "source_prediction_artifact": "06_Processed_Data/cell_49_holdout_group_predictions.parquet",
+  "summary_rows": 40,
+  "test_scored_for_selection": false
+}

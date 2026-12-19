@@ -1,0 +1,393 @@
+{
+  "cell_id": "CELL_057",
+  "created_utc": "2026-12-17T19:08:54.331766+00:00",
+  "input_artifacts": [
+    "03_Source_Registry/cell_41_modelling_inventory.json",
+    "03_Source_Registry/cell_56_benchmark_inventory.json",
+    "06_Processed_Data/cell_28_snapshot_14_visible_candidates.parquet",
+    "06_Processed_Data/cell_28_snapshot_20_visible_candidates.parquet",
+    "06_Processed_Data/cell_29_snapshot_14_candidate_ranks.parquet",
+    "06_Processed_Data/cell_29_snapshot_20_candidate_ranks.parquet",
+    "06_Processed_Data/cell_30_snapshot_14_candidate_dwell.parquet",
+    "06_Processed_Data/cell_30_snapshot_20_candidate_dwell.parquet",
+    "06_Processed_Data/cell_41_feature_context.parquet",
+    "06_Processed_Data/cell_41_target_groups.parquet",
+    "06_Processed_Data/cell_41_virtual_dataset.py",
+    "06_Processed_Data/cell_45_conditional_logit_model.json",
+    "06_Processed_Data/cell_45_logistic_ranker_model.json",
+    "06_Processed_Data/cell_45_preprocessing.json",
+    "06_Processed_Data/cell_48_r1_frozen_model_manifest.json",
+    "06_Processed_Data/cell_48_r1_frozen_models/random_forest.joblib",
+    "06_Processed_Data/cell_48_r1_frozen_models/xgboost_gradient_boosted.json"
+  ],
+  "models_refit": false,
+  "outputs": {
+    "06_Processed_Data/cell_57_baseline_group_metrics.parquet": {
+      "rows": 184
+    },
+    "06_Processed_Data/cell_57_local_accuracy_checks.parquet": {
+      "rows": 8
+    },
+    "06_Processed_Data/cell_57_permutation_importance_detail.parquet": {
+      "rows": 280
+    },
+    "06_Processed_Data/cell_57_permutation_importance_summary.parquet": {
+      "rows": 56
+    },
+    "06_Processed_Data/cell_57_shap_importance_summary.parquet": {
+      "rows": 56
+    },
+    "06_Processed_Data/cell_57_shap_values.parquet": {
+      "rows": 16128
+    }
+  },
+  "plan_version": "1.0",
+  "project": "VA-LEO",
+  "sample": [
+    {
+      "candidate_count": 348,
+      "group_id": "1754772932732|1754773053387",
+      "sample_snapshot": "2025-08-09T18:00:00Z",
+      "split": "VALIDATION",
+      "target_status": "KNOWN_ONE_POSITIVE"
+    },
+    {
+      "candidate_count": 359,
+      "group_id": "1754773296435|1754773381741",
+      "sample_snapshot": "2025-08-09T18:00:00Z",
+      "split": "VALIDATION",
+      "target_status": "KNOWN_ONE_POSITIVE"
+    },
+    {
+      "candidate_count": 362,
+      "group_id": "1754782158395|1754782277597",
+      "sample_snapshot": "2025-08-09T18:00:00Z",
+      "split": "VALIDATION",
+      "target_status": "KNOWN_ONE_POSITIVE"
+    },
+    {
+      "candidate_count": 366,
+      "group_id": "1754782863462|1754782894228",
+      "sample_snapshot": "2025-08-09T18:00:00Z",
+      "split": "VALIDATION",
+      "target_status": "KNOWN_ONE_POSITIVE"
+    },
+    {
+      "candidate_count": 369,
+      "group_id": "1754767612592|1754767718233",
+      "sample_snapshot": "2025-08-09T18:00:00Z",
+      "split": "VALIDATION",
+      "target_status": "KNOWN_ONE_POSITIVE"
+    },
+    {
+      "candidate_count": 371,
+      "group_id": "1754769767040|1754769853590",
+      "sample_snapshot": "2025-08-09T18:00:00Z",
+      "split": "VALIDATION",
+      "target_status": "KNOWN_ONE_POSITIVE"
+    },
+    {
+      "candidate_count": 372,
+      "group_id": "1754775603279|1754775717749",
+      "sample_snapshot": "2025-08-09T18:00:00Z",
+      "split": "VALIDATION",
+      "target_status": "KNOWN_ONE_POSITIVE"
+    },
+    {
+      "candidate_count": 373,
+      "group_id": "1754776308262|1754776323549",
+      "sample_snapshot": "2025-08-09T18:00:00Z",
+      "split": "VALIDATION",
+      "target_status": "KNOWN_ONE_POSITIVE"
+    },
+    {
+      "candidate_count": 374,
+      "group_id": "1754774394081|1754774507807",
+      "sample_snapshot": "2025-08-09T18:00:00Z",
+      "split": "VALIDATION",
+      "target_status": "KNOWN_ONE_POSITIVE"
+    },
+    {
+      "candidate_count": 374,
+      "group_id": "1754782863462|1754782963784",
+      "sample_snapshot": "2025-08-09T18:00:00Z",
+      "split": "VALIDATION",
+      "target_status": "KNOWN_ONE_POSITIVE"
+    },
+    {
+      "candidate_count": 375,
+      "group_id": "1754777719186|1754777818903",
+      "sample_snapshot": "2025-08-09T18:00:00Z",
+      "split": "VALIDATION",
+      "target_status": "KNOWN_ONE_POSITIVE"
+    },
+    {
+      "candidate_count": 376,
+      "group_id": "1754773689097|1754773794807",
+      "sample_snapshot": "2025-08-09T18:00:00Z",
+      "split": "VALIDATION",
+      "target_status": "KNOWN_ONE_POSITIVE"
+    },
+    {
+      "candidate_count": 377,
+      "group_id": "1754765131132|1754765209265",
+      "sample_snapshot": "2025-08-09T18:00:00Z",
+      "split": "VALIDATION",
+      "target_status": "KNOWN_ONE_POSITIVE"
+    },
+    {
+      "candidate_count": 378,
+      "group_id": "1754765131132|1754765197287",
+      "sample_snapshot": "2025-08-09T18:00:00Z",
+      "split": "VALIDATION",
+      "target_status": "KNOWN_ONE_POSITIVE"
+    },
+    {
+      "candidate_count": 378,
+      "group_id": "1754782510948|1754782604200",
+      "sample_snapshot": "2025-08-09T18:00:00Z",
+      "split": "VALIDATION",
+      "target_status": "KNOWN_ONE_POSITIVE"
+    },
+    {
+      "candidate_count": 380,
+      "group_id": "1754772227656|1754772299270",
+      "sample_snapshot": "2025-08-09T18:00:00Z",
+      "split": "VALIDATION",
+      "target_status": "KNOWN_ONE_POSITIVE"
+    },
+    {
+      "candidate_count": 381,
+      "group_id": "1754778071715|1754778170967",
+      "sample_snapshot": "2025-08-09T18:00:00Z",
+      "split": "VALIDATION",
+      "target_status": "KNOWN_ONE_POSITIVE"
+    },
+    {
+      "candidate_count": 383,
+      "group_id": "1754772227656|1754772279820",
+      "sample_snapshot": "2025-08-09T18:00:00Z",
+      "split": "VALIDATION",
+      "target_status": "KNOWN_ONE_POSITIVE"
+    },
+    {
+      "candidate_count": 384,
+      "group_id": "1754781805882|1754781828654",
+      "sample_snapshot": "2025-08-09T18:00:00Z",
+      "split": "VALIDATION",
+      "target_status": "KNOWN_ONE_POSITIVE"
+    },
+    {
+      "candidate_count": 386,
+      "group_id": "1754769062011|1754769070733",
+      "sample_snapshot": "2025-08-09T18:00:00Z",
+      "split": "VALIDATION",
+      "target_status": "KNOWN_ONE_POSITIVE"
+    },
+    {
+      "candidate_count": 388,
+      "group_id": "1754764778656|1754764865264",
+      "sample_snapshot": "2025-08-09T18:00:00Z",
+      "split": "VALIDATION",
+      "target_status": "KNOWN_ONE_POSITIVE"
+    },
+    {
+      "candidate_count": 391,
+      "group_id": "1754765811977|1754765925209",
+      "sample_snapshot": "2025-08-09T18:00:00Z",
+      "split": "VALIDATION",
+      "target_status": "KNOWN_ONE_POSITIVE"
+    },
+    {
+      "candidate_count": 397,
+      "group_id": "1754766164435|1754766240536",
+      "sample_snapshot": "2025-08-09T18:00:00Z",
+      "split": "VALIDATION",
+      "target_status": "KNOWN_ONE_POSITIVE"
+    },
+    {
+      "candidate_count": 409,
+      "group_id": "1754766516904|1754766617731",
+      "sample_snapshot": "2025-08-09T18:00:00Z",
+      "split": "VALIDATION",
+      "target_status": "KNOWN_ONE_POSITIVE"
+    },
+    {
+      "candidate_count": 352,
+      "group_id": "1754953269435|1754953270446",
+      "sample_snapshot": "2025-08-11T18:00:00Z",
+      "split": "TEST",
+      "target_status": "KNOWN_ONE_POSITIVE"
+    },
+    {
+      "candidate_count": 360,
+      "group_id": "1754954021621|1754954113422",
+      "sample_snapshot": "2025-08-11T18:00:00Z",
+      "split": "TEST",
+      "target_status": "KNOWN_ONE_POSITIVE"
+    },
+    {
+      "candidate_count": 364,
+      "group_id": "1754955168276|1754955206381",
+      "sample_snapshot": "2025-08-11T18:00:00Z",
+      "split": "TEST",
+      "target_status": "KNOWN_ONE_POSITIVE"
+    },
+    {
+      "candidate_count": 367,
+      "group_id": "1754945713532|1754945724032",
+      "sample_snapshot": "2025-08-11T18:00:00Z",
+      "split": "TEST",
+      "target_status": "UNKNOWN_NOT_EVALUABLE"
+    },
+    {
+      "candidate_count": 368,
+      "group_id": "1754955168276|1754955286029",
+      "sample_snapshot": "2025-08-11T18:00:00Z",
+      "split": "TEST",
+      "target_status": "KNOWN_ONE_POSITIVE"
+    },
+    {
+      "candidate_count": 370,
+      "group_id": "1754951300406|1754951351923",
+      "sample_snapshot": "2025-08-11T18:00:00Z",
+      "split": "TEST",
+      "target_status": "KNOWN_ONE_POSITIVE"
+    },
+    {
+      "candidate_count": 372,
+      "group_id": "1754942736371|1754942837310",
+      "sample_snapshot": "2025-08-11T18:00:00Z",
+      "split": "TEST",
+      "target_status": "KNOWN_ONE_POSITIVE"
+    },
+    {
+      "candidate_count": 373,
+      "group_id": "1754953668981|1754953689975",
+      "sample_snapshot": "2025-08-11T18:00:00Z",
+      "split": "TEST",
+      "target_status": "KNOWN_ONE_POSITIVE"
+    },
+    {
+      "candidate_count": 375,
+      "group_id": "1754944879901|1754944957813",
+      "sample_snapshot": "2025-08-11T18:00:00Z",
+      "split": "TEST",
+      "target_status": "KNOWN_ONE_POSITIVE"
+    },
+    {
+      "candidate_count": 376,
+      "group_id": "1754952211740|1754952329939",
+      "sample_snapshot": "2025-08-11T18:00:00Z",
+      "split": "TEST",
+      "target_status": "KNOWN_ONE_POSITIVE"
+    },
+    {
+      "candidate_count": 377,
+      "group_id": "1754955873315|1754955917380",
+      "sample_snapshot": "2025-08-11T18:00:00Z",
+      "split": "TEST",
+      "target_status": "KNOWN_ONE_POSITIVE"
+    },
+    {
+      "candidate_count": 378,
+      "group_id": "1754953668981|1754953756971",
+      "sample_snapshot": "2025-08-11T18:00:00Z",
+      "split": "TEST",
+      "target_status": "KNOWN_ONE_POSITIVE"
+    },
+    {
+      "candidate_count": 379,
+      "group_id": "1754956225875|1754956274458",
+      "sample_snapshot": "2025-08-11T18:00:00Z",
+      "split": "TEST",
+      "target_status": "KNOWN_ONE_POSITIVE"
+    },
+    {
+      "candidate_count": 381,
+      "group_id": "1754939310354|1754939375303",
+      "sample_snapshot": "2025-08-11T18:00:00Z",
+      "split": "TEST",
+      "target_status": "KNOWN_ONE_POSITIVE"
+    },
+    {
+      "candidate_count": 382,
+      "group_id": "1754943441370|1754943526483",
+      "sample_snapshot": "2025-08-11T18:00:00Z",
+      "split": "TEST",
+      "target_status": "KNOWN_ONE_POSITIVE"
+    },
+    {
+      "candidate_count": 383,
+      "group_id": "1754956225875|1754956298731",
+      "sample_snapshot": "2025-08-11T18:00:00Z",
+      "split": "TEST",
+      "target_status": "KNOWN_ONE_POSITIVE"
+    },
+    {
+      "candidate_count": 385,
+      "group_id": "1754943441370|1754943519174",
+      "sample_snapshot": "2025-08-11T18:00:00Z",
+      "split": "TEST",
+      "target_status": "UNKNOWN_NOT_EVALUABLE"
+    },
+    {
+      "candidate_count": 387,
+      "group_id": "1754947895483|1754947941130",
+      "sample_snapshot": "2025-08-11T18:00:00Z",
+      "split": "TEST",
+      "target_status": "KNOWN_ONE_POSITIVE"
+    },
+    {
+      "candidate_count": 389,
+      "group_id": "1754950594234|1754950665748",
+      "sample_snapshot": "2025-08-11T18:00:00Z",
+      "split": "TEST",
+      "target_status": "KNOWN_ONE_POSITIVE"
+    },
+    {
+      "candidate_count": 392,
+      "group_id": "1754935432306|1754935503915",
+      "sample_snapshot": "2025-08-11T18:00:00Z",
+      "split": "TEST",
+      "target_status": "KNOWN_ONE_POSITIVE"
+    },
+    {
+      "candidate_count": 393,
+      "group_id": "1754940501636|1754940561222",
+      "sample_snapshot": "2025-08-11T18:00:00Z",
+      "split": "TEST",
+      "target_status": "KNOWN_ONE_POSITIVE"
+    },
+    {
+      "candidate_count": 395,
+      "group_id": "1754940015505|1754940097046",
+      "sample_snapshot": "2025-08-11T18:00:00Z",
+      "split": "TEST",
+      "target_status": "KNOWN_ONE_POSITIVE"
+    },
+    {
+      "candidate_count": 398,
+      "group_id": "1754935784859|1754935798639",
+      "sample_snapshot": "2025-08-11T18:00:00Z",
+      "split": "TEST",
+      "target_status": "KNOWN_ONE_POSITIVE"
+    },
+    {
+      "candidate_count": 409,
+      "group_id": "1754944174754|1754944251044",
+      "sample_snapshot": "2025-08-11T18:00:00Z",
+      "split": "TEST",
+      "target_status": "KNOWN_ONE_POSITIVE"
+    }
+  ],
+  "source_checkpoints": [
+    "CELL_041",
+    "CELL_042",
+    "CELL_045",
+    "CELL_048_R1",
+    "CELL_049",
+    "CELL_056"
+  ],
+  "test_used_for_model_selection": false
+}

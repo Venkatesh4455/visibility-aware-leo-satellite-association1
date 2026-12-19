@@ -1,0 +1,84 @@
+{
+  "candidate_rows": 18156,
+  "causal_claim": false,
+  "cell_id": "CELL_057",
+  "completed_utc": "2026-12-17T19:08:54.331766+00:00",
+  "execution_seconds": 60.07,
+  "features": [
+    "elevation_deg",
+    "slant_range_km",
+    "dwell0_seconds",
+    "heading_alignment_cos",
+    "heading_alignment_sin",
+    "observer_range_rate_proxy_mps",
+    "tle_age_hours"
+  ],
+  "full_pinned_environment_verified": false,
+  "hyperparameter_search": false,
+  "local_accuracy_max_abs_residual": 3.552713678800501e-15,
+  "model_refit": false,
+  "models_explained": [
+    "conditional_logit",
+    "logistic_ranker",
+    "random_forest",
+    "xgboost"
+  ],
+  "new_p_values_generated": false,
+  "operator_ground_truth": "NOT_ESTABLISHED",
+  "permutation_detail_rows": 280,
+  "permutation_metric_groups": 46,
+  "permutation_repeats": 5,
+  "permutation_scope": "within-choice-set, one candidate feature at a time; MRR/NDCG@5 calculated only on target-known groups with exactly one observed-proxy positive",
+  "permutation_summary_rows": 56,
+  "plan_version": "1.0",
+  "project": "VA-LEO",
+  "revision": "R1_NULLABLE_TARGET_FIX",
+  "sample_groups": 48,
+  "scheduled_task": "Calculate SHAP values and permutation feature importance",
+  "shap_method": "Monte Carlo interventional Shapley value estimator; 16 random feature permutations per row; empirical split-specific held-out candidate background",
+  "shap_package_required": false,
+  "shap_rows": 16128,
+  "shap_summary_rows": 56,
+  "source_model_revision": "CELL_048_R1",
+  "source_sample_cell": "CELL_056",
+  "split_change": false,
+  "status": "WARNING",
+  "target_known_groups_by_split": {
+    "TEST": 22,
+    "VALIDATION": 24
+  },
+  "target_type": "SAME_TIMESTAMP_OBSERVED_ASSOCIATION_PROXY",
+  "target_unknown_groups_by_split": {
+    "TEST": 2,
+    "VALIDATION": 0
+  },
+  "test_groups": 24,
+  "test_used_for_model_selection": false,
+  "validation_groups": 24,
+  "warning_disposition": {
+    "W16-LICENSE": {
+      "reason": "Explainability does not establish licensing, redistribution or third-party data permissions.",
+      "status": "OPEN_NOT_CLOSED"
+    },
+    "W20-TRAJECTORY": {
+      "reason": "SHAP/permutation analysis does not replace GPS coordinate perturbation or external trajectory validation.",
+      "status": "OPEN_PARTIALLY_AUDITED"
+    },
+    "W46-NEGATIVE-SAMPLING": {
+      "reason": "No alternate-negative-sampling model refits or TRAIN-only sensitivity experiment were performed.",
+      "status": "OPEN_NOT_CLOSED"
+    },
+    "W48-COMPACT-SEARCH": {
+      "reason": "Cell 48 R1 used compact rather than exhaustive hyperparameter search.",
+      "status": "DOCUMENTED_LIMITATION_RETAINED"
+    },
+    "W57-SAMPLE_SCOPE": {
+      "reason": "Explainability is based on the deterministic 48-group Cell 56 benchmark sample, not the entire held-out candidate population.",
+      "status": "DOCUMENTED_LIMITATION_RETAINED"
+    },
+    "W57-SHAP-APPROXIMATION": {
+      "reason": "SHAP values are Monte Carlo interventional estimates with 16 paths and 64 empirical held-out background rows per split; not exact TreeSHAP or causal effects.",
+      "status": "DOCUMENTED_METHOD_LIMITATION"
+    }
+  }
+}

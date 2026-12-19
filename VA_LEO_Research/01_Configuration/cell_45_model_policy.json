@@ -1,0 +1,215 @@
+{
+  "cell_id": "CELL_045",
+  "conditional_model": {
+    "candidate_rows": 15671917,
+    "causal_claim": false,
+    "cell_id": "CELL_045",
+    "choice_sets": 41320,
+    "coefficients_standardized": [
+      0.5776873677524877,
+      -2.4080912290722574,
+      1.0015052497107975,
+      0.08889416679485493,
+      -0.12206852804642258,
+      0.12473795418401977,
+      -0.2625241489808432
+    ],
+    "covariance_diagnostics": {
+      "cluster_covariance_available": true,
+      "finite_sample_correction": 1.0034136812084502,
+      "information_condition_number": 58.522795200974706,
+      "information_rank": 7,
+      "parameter_count": 7,
+      "run_clusters": 307
+    },
+    "covered_choice_sets_excluded_from_conditional_fit_due_to_singleton_alternatives": 0,
+    "features": [
+      "elevation_deg",
+      "slant_range_km",
+      "dwell0_seconds",
+      "heading_alignment_cos",
+      "heading_alignment_sin",
+      "observer_range_rate_proxy_mps",
+      "tle_age_hours"
+    ],
+    "inference": "run-cluster sandwich standard errors; normal-reference Wald p-values and 95% intervals",
+    "intercept": null,
+    "label_semantics": "same-timestamp observed association proxy; operator ground truth not established",
+    "likelihood": "sum_g [beta*x_positive_g - logsumexp(X_g*beta)]",
+    "model": "conditional_logistic_regression",
+    "optimizer": {
+      "function_evaluations": 20,
+      "iterations": 18,
+      "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+      "method": "L-BFGS-B",
+      "negative_log_likelihood": 150861.50251597536,
+      "status": 0,
+      "success": true
+    },
+    "project": "VA-LEO",
+    "run_cluster_robust_covariance": true,
+    "standardization": "training candidate-row mean and standard deviation; median imputation fitted on TRAIN only",
+    "training_scope": "primary_chronological / TRAIN / retrospective / elevation >= 0 deg / TLE age <= 72 hours"
+  },
+  "feature_contract_sha256": "3c3215c5efd238785af0f234e42cd80c7ab51b7ce975e571b4d92af99cebdbd3",
+  "feature_contract_source": "01_Configuration/cell_41_modelling_policy.json",
+  "logistic_ranker": {
+    "candidate_rows": 15671917,
+    "causal_claim": false,
+    "cell_id": "CELL_045",
+    "choice_sets": 41320,
+    "coefficients_standardized": [
+      0.8528215124762003,
+      -2.754371137737682,
+      0.6852764459603585,
+      0.1563574803395814,
+      -0.10434906867257251,
+      0.11321546925868951,
+      -0.2642532574707975
+    ],
+    "covariance_diagnostics": {
+      "cluster_covariance_available": true,
+      "finite_sample_correction": 1.0034379698819884,
+      "information_condition_number": 408.4290682158547,
+      "information_rank": 8,
+      "parameter_count": 8,
+      "run_clusters": 307
+    },
+    "covered_choice_sets_excluded_due_to_singleton_alternatives": 0,
+    "features": [
+      "elevation_deg",
+      "slant_range_km",
+      "dwell0_seconds",
+      "heading_alignment_cos",
+      "heading_alignment_sin",
+      "observer_range_rate_proxy_mps",
+      "tle_age_hours"
+    ],
+    "intended_use": "candidate scoring/ranking only; within-choice-set score differences are relevant, not the global binary probability level",
+    "intercept": -5.005967818622582,
+    "label_semantics": "same-timestamp observed association proxy; operator ground truth not established",
+    "model": "group_balanced_binary_logistic_candidate_ranker",
+    "optimizer": {
+      "function_evaluations": 33,
+      "iterations": 29,
+      "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+      "method": "L-BFGS-B",
+      "status": 0,
+      "success": true,
+      "weighted_negative_log_likelihood": 8701.981050758983
+    },
+    "probabilities_calibrated": false,
+    "project": "VA-LEO",
+    "run_cluster_robust_covariance": true,
+    "sample_weighting": "per choice set: total weight 1.0; positive 0.5; all negatives collectively 0.5",
+    "training_scope": "primary_chronological / TRAIN / retrospective / elevation >= 0 deg / TLE age <= 72 hours"
+  },
+  "plan_version": "1.0",
+  "preprocessing": {
+    "active_features": [
+      "elevation_deg",
+      "slant_range_km",
+      "dwell0_seconds",
+      "heading_alignment_cos",
+      "heading_alignment_sin",
+      "observer_range_rate_proxy_mps",
+      "tle_age_hours"
+    ],
+    "cell_id": "CELL_045",
+    "excluded_constant_after_preprocessing": [
+      "dwell0_censored",
+      "dwell0_missing"
+    ],
+    "excluded_low_within_set_support": [
+      {
+        "feature": "dwell0_censored",
+        "varying_choice_sets": 0
+      },
+      {
+        "feature": "dwell0_missing",
+        "varying_choice_sets": 0
+      }
+    ],
+    "imputation_medians_train_only": {
+      "dwell0_seconds": 318.0,
+      "elevation_deg": 9.600749015808105,
+      "heading_alignment_cos": 0.011951334774494171,
+      "heading_alignment_sin": 0.039364948868751526,
+      "observer_range_rate_proxy_mps": -0.2387881577014923,
+      "slant_range_km": 1728.2384033203125,
+      "tle_age_hours": 7.194433689117432
+    },
+    "original_features": [
+      "elevation_deg",
+      "slant_range_km",
+      "dwell0_seconds",
+      "dwell0_censored",
+      "dwell0_missing",
+      "heading_alignment_cos",
+      "heading_alignment_sin",
+      "observer_range_rate_proxy_mps",
+      "tle_age_hours"
+    ],
+    "project": "VA-LEO",
+    "standardization_mean_train_only": {
+      "dwell0_seconds": 328.2544425803174,
+      "elevation_deg": 14.065462661148748,
+      "heading_alignment_cos": 0.009532046284187473,
+      "heading_alignment_sin": 0.03259063606377337,
+      "observer_range_rate_proxy_mps": -0.2608572654729628,
+      "slant_range_km": 1697.6957723725657,
+      "tle_age_hours": 8.03754554711001
+    },
+    "standardization_scale_train_only": {
+      "dwell0_seconds": 199.89167534116888,
+      "elevation_deg": 14.334307454378553,
+      "heading_alignment_cos": 0.3926728223357863,
+      "heading_alignment_sin": 0.3827902917200043,
+      "observer_range_rate_proxy_mps": 18.64266050916677,
+      "slant_range_km": 580.2928772815541,
+      "tle_age_hours": 4.741074558712742
+    },
+    "standardization_scope": "all modelled candidate rows within covered TRAIN choice sets; no VALIDATION/TEST access",
+    "within_choice_set_variable_group_counts": {
+      "dwell0_censored": 0,
+      "dwell0_missing": 0,
+      "dwell0_seconds": 41320,
+      "elevation_deg": 41320,
+      "heading_alignment_cos": 12406,
+      "heading_alignment_sin": 12406,
+      "observer_range_rate_proxy_mps": 12406,
+      "slant_range_km": 41320,
+      "tle_age_hours": 41320
+    }
+  },
+  "primary_protocol": {
+    "conditional_maxiter": 160,
+    "groups_per_optimization_batch": 256,
+    "include_history": false,
+    "logistic_maxiter": 160,
+    "logistic_weighting": "per choice set: total weight 1.0; positive 0.5; all negatives collectively 0.5",
+    "max_tle_age_hours": 72,
+    "minimum_within_choice_set_support_groups": 25,
+    "orbit_track": "retrospective",
+    "protocol": "primary_chronological",
+    "split": "TRAIN",
+    "threshold_deg": 0
+  },
+  "restrictions": [
+    "Only Cell 42 primary_chronological TRAIN groups were fitted.",
+    "Covered choice sets only; no-hit/coverage-miss groups are not converted into all-negative candidate sets.",
+    "No candidate subsampling was used.",
+    "Singleton candidate sets were excluded because they contain no within-set comparison or negative alternative; their count is reported.",
+    "A feature enters the primary fit only if it varies within at least 25 non-singleton TRAIN choice sets; this predictor-only support screen is fixed before model fitting and fully reported.",
+    "No Cell 44 heuristic score, proposed rank, baseline rank or teacher-forced history feature was used.",
+    "Only TRAIN group IDs are passed to the Cell 41 iterator and only yielded TRAIN choice sets enter the model matrix. The upstream iterator materializes mixed-split snapshot Parquet artifacts before filtering by group ID; this is physical source-file access, not use of non-TRAIN rows in fitting or preprocessing.",
+    "Cell 43 angular-rate product was not substituted for the Cell 41 observer range-rate proxy.",
+    "Coefficients describe associations with the observed association proxy, not operator-confirmed decisions or causal effects.",
+    "The group-balanced binary logistic scorer is a ranking score, not a calibrated selection-probability model.",
+    "Run-cluster robust standard errors account for within-run clustering; wider temporal/geographic dependence may remain."
+  ],
+  "split_manifest_sha256": "123783774f059af2c3eac412ae1e1ee003d6f5b227c6877cc905545a448819a3",
+  "split_manifest_source": "06_Processed_Data/cell_42_group_split_manifest.parquet",
+  "virtual_reader_sha256": "878e0dc2ed248cfafbc6ce76a94d6ae87631ce35fce939dce88ccace452233df",
+  "virtual_reader_source": "06_Processed_Data/cell_41_virtual_dataset.py"
+}

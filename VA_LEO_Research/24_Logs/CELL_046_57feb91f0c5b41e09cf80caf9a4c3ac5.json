@@ -1,0 +1,12 @@
+{
+  "cell_id": "CELL_046",
+  "details": {
+    "checkpoint_sha256": "010f2de132c946f46eb9d3a982cfee9b6fa346720b3708d966f369a74b303936",
+    "random_forest_trees": 120,
+    "sampled_training_rows": 2024680,
+    "xgboost_boosting_rounds": 140
+  },
+  "event": "nonlinear_candidate_models_fitted",
+  "project": "VA-LEO",
+  "utc": "2026-12-17T11:34:22.133320+00:00"
+}

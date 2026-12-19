@@ -1,0 +1,10 @@
+{
+  "cell_id": "CELL_025",
+  "details": {
+    "checkpoint_sha256": "7a7f98c09ae1416fdf1cdf9612cbd0bfa0873e44ac3c2428f7c3aef0d5a88e3d",
+    "status": "WARNING"
+  },
+  "event": "observed_orbit_geometry_completed",
+  "project": "VA-LEO",
+  "utc": "2026-12-16T09:21:10.728628+00:00"
+}

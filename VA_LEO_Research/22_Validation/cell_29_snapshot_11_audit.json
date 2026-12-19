@@ -1,0 +1,242 @@
+{
+  "group_artifact": {
+    "bytes": 1188006,
+    "path": "06_Processed_Data/cell_29_snapshot_11_group_features.parquet",
+    "readback": "PASS",
+    "rows": 17238,
+    "sha256": "cef213a6ebbe1d29ad6a0619e34ebf1f7146fee7e34fbb7f404eaa068ad7de16"
+  },
+  "groups": 17238,
+  "rank_artifact": {
+    "bytes": 18021498,
+    "path": "06_Processed_Data/cell_29_snapshot_11_candidate_ranks.parquet",
+    "readback": "PASS",
+    "rows": 2868106,
+    "sha256": "b138db25128b5296395217f818ec97e2c30602029139695254a70084ab5247e5"
+  },
+  "rank_reference_groups": 14,
+  "rows": 2868106,
+  "snapshot_utc": "2025-08-08T18:00:00Z",
+  "source_candidate_artifact": {
+    "bytes": 78700505,
+    "path": "06_Processed_Data/cell_28_snapshot_11_visible_candidates.parquet",
+    "readback": "PASS",
+    "rows": 2868106,
+    "sha256": "10af7361527eda7e4a6c08e6b3ffbc821ead7adc226aa1b9100c6ea70295a1b8"
+  },
+  "source_group_artifact": {
+    "bytes": 471993,
+    "path": "06_Processed_Data/cell_28_snapshot_11_group_visibility.parquet",
+    "readback": "PASS",
+    "rows": 17238,
+    "sha256": "47ecf57333391638438a37addfa5eae36ca93aa573d3242ad8642a06cf1a53e3"
+  },
+  "summary": {
+    "collection_screen": {
+      "denominator": 5580,
+      "gps_groups": 5630,
+      "groups": 8619,
+      "member_denominator_72h": 1977,
+      "thresholds": {
+        "visible_el0_age24": {
+          "hits": 1977,
+          "rows": 770323,
+          "zero_groups": 0
+        },
+        "visible_el0_age48": {
+          "hits": 1977,
+          "rows": 781950,
+          "zero_groups": 0
+        },
+        "visible_el0_age72": {
+          "hits": 1977,
+          "rows": 781950,
+          "zero_groups": 0
+        },
+        "visible_el10_age24": {
+          "hits": 1977,
+          "rows": 391812,
+          "zero_groups": 0
+        },
+        "visible_el10_age48": {
+          "hits": 1977,
+          "rows": 397288,
+          "zero_groups": 0
+        },
+        "visible_el10_age72": {
+          "hits": 1977,
+          "rows": 397288,
+          "zero_groups": 0
+        },
+        "visible_el20_age24": {
+          "hits": 1977,
+          "rows": 178075,
+          "zero_groups": 0
+        },
+        "visible_el20_age48": {
+          "hits": 1977,
+          "rows": 180869,
+          "zero_groups": 0
+        },
+        "visible_el20_age72": {
+          "hits": 1977,
+          "rows": 180869,
+          "zero_groups": 0
+        },
+        "visible_el25_age24": {
+          "hits": 1976,
+          "rows": 127431,
+          "zero_groups": 0
+        },
+        "visible_el25_age48": {
+          "hits": 1976,
+          "rows": 129365,
+          "zero_groups": 0
+        },
+        "visible_el25_age72": {
+          "hits": 1976,
+          "rows": 129365,
+          "zero_groups": 0
+        },
+        "visible_el30_age24": {
+          "hits": 1941,
+          "rows": 93669,
+          "zero_groups": 0
+        },
+        "visible_el30_age48": {
+          "hits": 1941,
+          "rows": 94956,
+          "zero_groups": 0
+        },
+        "visible_el30_age72": {
+          "hits": 1941,
+          "rows": 94956,
+          "zero_groups": 0
+        },
+        "visible_el40_age24": {
+          "hits": 1777,
+          "rows": 54585,
+          "zero_groups": 0
+        },
+        "visible_el40_age48": {
+          "hits": 1777,
+          "rows": 55290,
+          "zero_groups": 0
+        },
+        "visible_el40_age72": {
+          "hits": 1777,
+          "rows": 55290,
+          "zero_groups": 0
+        }
+      },
+      "visible_rows": 781950
+    },
+    "retrospective": {
+      "denominator": 5580,
+      "gps_groups": 5630,
+      "groups": 8619,
+      "member_denominator_72h": 5541,
+      "thresholds": {
+        "visible_el0_age24": {
+          "hits": 5541,
+          "rows": 2074048,
+          "zero_groups": 0
+        },
+        "visible_el0_age48": {
+          "hits": 5541,
+          "rows": 2086156,
+          "zero_groups": 0
+        },
+        "visible_el0_age72": {
+          "hits": 5541,
+          "rows": 2086156,
+          "zero_groups": 0
+        },
+        "visible_el10_age24": {
+          "hits": 5541,
+          "rows": 1020782,
+          "zero_groups": 0
+        },
+        "visible_el10_age48": {
+          "hits": 5541,
+          "rows": 1026519,
+          "zero_groups": 0
+        },
+        "visible_el10_age72": {
+          "hits": 5541,
+          "rows": 1026519,
+          "zero_groups": 0
+        },
+        "visible_el20_age24": {
+          "hits": 5541,
+          "rows": 480471,
+          "zero_groups": 0
+        },
+        "visible_el20_age48": {
+          "hits": 5541,
+          "rows": 483271,
+          "zero_groups": 0
+        },
+        "visible_el20_age72": {
+          "hits": 5541,
+          "rows": 483271,
+          "zero_groups": 0
+        },
+        "visible_el25_age24": {
+          "hits": 5539,
+          "rows": 339323,
+          "zero_groups": 0
+        },
+        "visible_el25_age48": {
+          "hits": 5539,
+          "rows": 341257,
+          "zero_groups": 0
+        },
+        "visible_el25_age72": {
+          "hits": 5539,
+          "rows": 341257,
+          "zero_groups": 0
+        },
+        "visible_el30_age24": {
+          "hits": 5424,
+          "rows": 246726,
+          "zero_groups": 0
+        },
+        "visible_el30_age48": {
+          "hits": 5424,
+          "rows": 248013,
+          "zero_groups": 0
+        },
+        "visible_el30_age72": {
+          "hits": 5424,
+          "rows": 248013,
+          "zero_groups": 0
+        },
+        "visible_el40_age24": {
+          "hits": 4906,
+          "rows": 137648,
+          "zero_groups": 0
+        },
+        "visible_el40_age48": {
+          "hits": 4906,
+          "rows": 138353,
+          "zero_groups": 0
+        },
+        "visible_el40_age72": {
+          "hits": 4906,
+          "rows": 138353,
+          "zero_groups": 0
+        }
+      },
+      "visible_rows": 2086156
+    }
+  },
+  "undefined_azimuth_rows": 0,
+  "universe_artifact": {
+    "bytes": 2916486,
+    "path": "06_Processed_Data/cell_27_snapshot_11_candidate_universe.parquet",
+    "readback": "PASS",
+    "rows": 37579,
+    "sha256": "5b9a99fcb026bfa2b192eca9c94d70167f2af8c9e2f66852caffff9b4b1b1d56"
+  }
+}

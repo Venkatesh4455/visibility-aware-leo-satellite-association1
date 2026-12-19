@@ -1,0 +1,65 @@
+{
+  "causal_claim": false,
+  "cell_id": "CELL_047",
+  "choice_set_scope": "Complete candidate sets for all covered primary chronological TRAIN groups; no candidate negative subsampling during this scoring pass.",
+  "configuration": {
+    "additional_comparators": [
+      "B02_MAX_ELEVATION",
+      "B03_MIN_SLANT_RANGE",
+      "B04_MAX_REMAINING_VISIBILITY"
+    ],
+    "include_history": false,
+    "max_tle_age_hours": 72,
+    "orbit_track": "retrospective",
+    "prediction_batch_groups": 256,
+    "protocol": "primary_chronological",
+    "rankers_in_fusion": [
+      "conditional_logit",
+      "logistic_ranker",
+      "random_forest",
+      "xgboost"
+    ],
+    "ranking_tie_break": "descending_score_then_ascending_NORAD_ID",
+    "rrf_constant": 60,
+    "split": "TRAIN",
+    "threshold_deg": 0,
+    "top_k_saved_per_ranker": 5
+  },
+  "coverage_misses": "758 GPS single-label TRAIN groups outside the reconstructed candidate universe remain zero for unconditional metrics; never converted into all-negative choice sets.",
+  "created_utc": "2026-12-17T12:06:32.351520+00:00",
+  "final_model_freeze": "PENDING_CELL_048",
+  "hyperparameter_search": false,
+  "metrics_scope": "IN_SAMPLE_TRAIN_DEVELOPMENT_DIAGNOSTIC_NOT_GENERALIZATION",
+  "operator_ground_truth": "NOT_ESTABLISHED",
+  "parent_checkpoints": [
+    "23_Checkpoints/CELL_045.json",
+    "23_Checkpoints/CELL_046.json"
+  ],
+  "plan_version": "1.0",
+  "preprocessing": "Reuse Cell 45 TRAIN-only median imputation; statistical model standardization uses Cell 45 TRAIN-only means/scales; tree models use native units.",
+  "probabilities_calibrated": false,
+  "prohibited_inputs": [
+    "current observed satellite identity",
+    "teacher-forced history",
+    "future transition labels",
+    "next observation gap",
+    "future GPS/orbit data",
+    "measured QoS outcomes",
+    "Cell 44 heuristic scores/ranks"
+  ],
+  "project": "VA-LEO",
+  "rank_fusion": "Reciprocal Rank Fusion (RRF), constant=60, equal contribution from four component rankers.",
+  "ranking_tie_break": "descending_score_then_ascending_NORAD_ID",
+  "score_handling": "Use within-choice-set deterministic ordinal ranks because raw model scores are on incompatible and uncalibrated scales.",
+  "source_model_artifacts": {
+    "conditional_logit": "06_Processed_Data/cell_45_conditional_logit_model.json",
+    "logistic_ranker": "06_Processed_Data/cell_45_logistic_ranker_model.json",
+    "random_forest": "06_Processed_Data/cell_46_models/random_forest.joblib",
+    "xgboost": "06_Processed_Data/cell_46_models/xgboost_gradient_boosted.json"
+  },
+  "stability_scope": "same-timestamp cross-model ranking agreement only; temporal stability is evaluated by Cell 51 replay.",
+  "target_type": "SAME_TIMESTAMP_OBSERVED_ASSOCIATION_PROXY",
+  "test_scored": false,
+  "training_scope": "TRAIN_ONLY",
+  "validation_scored": false
+}

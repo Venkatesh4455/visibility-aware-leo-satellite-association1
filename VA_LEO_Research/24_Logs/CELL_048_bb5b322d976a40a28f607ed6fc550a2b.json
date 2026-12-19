@@ -1,0 +1,17 @@
+{
+  "cell_id": "CELL_048",
+  "details": {
+    "checkpoint_sha256": "9b21af9b808d1eeae5c0a3dec7a4521d40b20ec448bf22ba0d1f6f66dafa2f37",
+    "fit_groups": 33080,
+    "frozen_tree_models": [
+      "random_forest",
+      "xgboost"
+    ],
+    "rf_configuration": "rf_regularized",
+    "tune_groups": 8240,
+    "xgboost_configuration": "xgb_regularized"
+  },
+  "event": "training_only_hyperparameter_optimization_and_model_freeze_completed",
+  "project": "VA-LEO",
+  "utc": "2026-12-17T13:16:56.201017+00:00"
+}

@@ -1,0 +1,89 @@
+﻿metric,value
+carried_forward_limitations.W41-HOLDOUT.detail,Cells 33–40 included full-period descriptive/inferential exposure before the split freeze; later TEST evaluation is not untouched prospective confirmation.
+carried_forward_limitations.W41-HOLDOUT.status,DOCUMENTED_LIMITATION_RETAINED
+carried_forward_limitations.W42-HOLDOUT-SCOPE.detail,"Chronological/run-disjoint primary split does not establish independence across every date, region or satellite identity."
+carried_forward_limitations.W42-HOLDOUT-SCOPE.status,DOCUMENTED_LIMITATION_RETAINED
+carried_forward_limitations.W48-COMPACT-SEARCH.detail,"The frozen tree-model selection used a compact two-configuration search per family, not an exhaustive hyperparameter search. Cell 56 does not retune frozen models."
+carried_forward_limitations.W48-COMPACT-SEARCH.status,DOCUMENTED_LIMITATION_RETAINED
+carried_forward_limitations.W49-PROBABILITY-CALIBRATION.detail,Ranking scores are used for ordering; they have not been established as calibrated probabilities.
+carried_forward_limitations.W49-PROBABILITY-CALIBRATION.status,DOCUMENTED_LIMITATION_RETAINED
+carried_forward_limitations.W50-CLUSTER-INFERENCE.detail,Cell 50 run-cluster bootstrap/sign-flip inference remains conditional on the run-cluster sampling design; Cell 56 reuses it without generating new p-values.
+carried_forward_limitations.W50-CLUSTER-INFERENCE.status,DOCUMENTED_METHOD_LIMITATION
+carried_forward_limitations.W51-REPLAY-PROXY.detail,"Sequential replay uses reconstructed same-run association transitions, not confirmed operator handovers or a complete operational handover controller."
+carried_forward_limitations.W51-REPLAY-PROXY.status,DOCUMENTED_LIMITATION_RETAINED
+carried_forward_limitations.W54-DOMAIN-SUBGROUP.detail,Geographic/PoP subgroup diagnostics are not independent leave-one-domain-out model fits; geography and PoP effects cannot be isolated in the primary TEST cohort.
+carried_forward_limitations.W54-DOMAIN-SUBGROUP.status,DOCUMENTED_LIMITATION_RETAINED
+carried_forward_limitations.W54-MULTIPLE-STRATA.detail,Small subgroup summaries are descriptive; no subgroup confidence intervals or multiple-testing-adjusted significance claims are generated in Cell 56.
+carried_forward_limitations.W54-MULTIPLE-STRATA.status,DOCUMENTED_LIMITATION_RETAINED
+causal_claim,False
+cell41_feature_reconstruction_seconds,6.165110945999913
+cell_id,CELL_056
+completed_utc,2026-12-17T18:52:36.353526+00:00
+execution_seconds,148.46
+heldout_benchmark_candidate_rows,18156
+heldout_benchmark_sample_groups,48
+heldout_metric_source,Cell 49 full candidate-set summary; not recomputed.
+hyperparameter_search,False
+memory_report.combined_feature_matrix_bytes,1525104
+memory_report.frozen_tree_model_artifact_bytes,5317032
+memory_report.interpretation,RSS snapshots and process-wide high-water mark; not isolated per-model peak allocation. Matrix bytes are exact array sizes.
+memory_report.process_peak_rss_since_runtime_start_mb,995.96875
+memory_report.raw_feature_matrix_bytes,508368
+memory_report.rss_after_benchmark_mb,813.1015625
+memory_report.rss_before_model_load_mb,336.12109375
+memory_report.standardized_feature_matrix_bytes,1016736
+memory_report.system_ram_available_after_benchmark_mb,9778.609375
+memory_report.system_ram_total_mb,12975.51953125
+model_load_seconds.conditional_logit,
+model_load_seconds.logistic_ranker,
+model_load_seconds.random_forest,0.8736808640001072
+model_load_seconds.xgboost,0.06167107200008104
+model_refit,False
+new_p_values_generated,False
+one_snapshot_per_split,True
+operator_ground_truth,NOT_ESTABLISHED
+plan_version,1.0
+project,VA-LEO
+runtime_benchmark_rows,"[{""artifact_bytes"": null, ""benchmark_scope"": ""deterministic_small_heldout_sample_not_full_load_test"", ""candidate_rows"": 18156, ""candidate_rows_per_second"": 98248879.9747453, ""choice_sets"": 48, ""mean_milliseconds_per_choice_set"": 0.0038499166616171956, ""median_seconds"": 0.0001847959997576254, ""milliseconds_per_1000_candidates"": 0.010178233077639645, ""min_seconds"": 0.0001704579999568523, ""model"": ""conditional_logit"", ""p95_seconds"": 0.00023307039991777854, ""repeats"": 9, ""stage"": ""candidate_score_inference"", ""warmup_excluded"": true}, {""artifact_bytes"": null, ""benchmark_scope"": ""deterministic_small_heldout_sample_not_full_load_test"", ""candidate_rows"": 18156, ""candidate_rows_per_second"": 90781361.72881319, ""choice_sets"": 48, ""mean_milliseconds_per_choice_set"": 0.004166604166281711, ""median_seconds"": 0.0001999969999815221, ""milliseconds_per_1000_candidates"": 0.011015476976290047, ""min_seconds"": 0.00018945500005429494, ""model"": ""logistic_ranker"", ""p95_seconds"": 0.00026092260022778644, ""repeats"": 9, ""stage"": ""candidate_score_inference"", ""warmup_excluded"": true}, {""artifact_bytes"": null, ""benchmark_scope"": ""deterministic_small_heldout_sample_not_full_load_test"", ""candidate_rows"": 18156, ""candidate_rows_per_second"": 77668.6499594407, ""choice_sets"": 48, ""mean_milliseconds_per_choice_set"": 4.870047312493853, ""median_seconds"": 0.23376227099970492, ""milliseconds_per_1000_candidates"": 12.875207699917654, ""min_seconds"": 0.226465941999777, ""model"": ""random_forest"", ""p95_seconds"": 0.2435746898000616, ""repeats"": 9, ""stage"": ""candidate_score_inference"", ""warmup_excluded"": true}, {""artifact_bytes"": null, ""benchmark_scope"": ""deterministic_small_heldout_sample_not_full_load_test"", ""candidate_rows"": 18156, ""candidate_rows_per_second"": 178542.8876563795, ""choice_sets"": 48, ""mean_milliseconds_per_choice_set"": 2.118538604169847, ""median_seconds"": 0.10168985300015265, ""milliseconds_per_1000_candidates"": 5.600895186172761, ""min_seconds"": 0.0884428360000129, ""model"": ""xgboost"", ""p95_seconds"": 0.10516073939979834, ""repeats"": 9, ""stage"": ""candidate_score_inference"", ""warmup_excluded"": true}, {""artifact_bytes"": null, ""benchmark_scope"": ""deterministic_small_heldout_sample_not_full_load_test"", ""candidate_rows"": 18156, ""candidate_rows_per_second"": 946842.0372358032, ""choice_sets"": 48, ""mean_milliseconds_per_choice_set"": 0.39948585416027527, ""median_seconds"": 0.019175320999693213, ""milliseconds_per_1000_candidates"": 1.056142377158692, ""min_seconds"": 0.014739962000021478, ""model"": ""four_models_plus_rrf"", ""p95_seconds"": 0.02638135620027242, ""repeats"": 9, ""stage"": ""within_choice_set_ranking_plus_rrf"", ""warmup_excluded"": false}, {""artifact_bytes"": 5072726.0, ""benchmark_scope"": ""deterministic_small_heldout_sample_not_full_load_test"", ""candidate_rows"": 0, ""candidate_rows_per_second"": null, ""choice_sets"": 0, ""mean_milliseconds_per_choice_set"": null, ""median_seconds"": 0.8736808640001072, ""milliseconds_per_1000_candidates"": null, ""min_seconds"": 0.8736808640001072, ""model"": ""random_forest"", ""p95_seconds"": 0.8736808640001072, ""repeats"": 1, ""stage"": ""model_deserialization"", ""warmup_excluded"": null}, {""artifact_bytes"": 244306.0, ""benchmark_scope"": ""deterministic_small_heldout_sample_not_full_load_test"", ""candidate_rows"": 0, ""candidate_rows_per_second"": null, ""choice_sets"": 0, ""mean_milliseconds_per_choice_set"": null, ""median_seconds"": 0.06167107200008104, ""milliseconds_per_1000_candidates"": null, ""min_seconds"": 0.06167107200008104, ""model"": ""xgboost"", ""p95_seconds"": 0.06167107200008104, ""repeats"": 1, ""stage"": ""model_deserialization"", ""warmup_excluded"": null}, {""artifact_bytes"": 1765.0, ""benchmark_scope"": ""deterministic_small_heldout_sample_not_full_load_test"", ""candidate_rows"": 0, ""candidate_rows_per_second"": null, ""choice_sets"": 0, ""mean_milliseconds_per_choice_set"": null, ""median_seconds"": null, ""milliseconds_per_1000_candidates"": null, ""min_seconds"": null, ""model"": ""conditional_logit"", ""p95_seconds"": null, ""repeats"": 1, ""stage"": ""model_deserialization"", ""warmup_excluded"": null}, {""artifact_bytes"": 1776.0, ""benchmark_scope"": ""deterministic_small_heldout_sample_not_full_load_test"", ""candidate_rows"": 0, ""candidate_rows_per_second"": null, ""choice_sets"": 0, ""mean_milliseconds_per_choice_set"": null, ""median_seconds"": null, ""milliseconds_per_1000_candidates"": null, ""min_seconds"": null, ""model"": ""logistic_ranker"", ""p95_seconds"": null, ""repeats"": 1, ""stage"": ""model_deserialization"", ""warmup_excluded"": null}]"
+scheduled_checks,PASS
+source_model_revision,CELL_048_R1
+split_change,False
+statistical_inference_source,Cell 50 paired run-cluster bootstrap/sign-flip and global BH results; not recomputed.
+status,WARNING
+system_report.benchmark_device,CPU inference; no GPU execution asserted
+system_report.cpu_logical_count,2
+system_report.full_pinned_environment_verified,False
+system_report.numpy,2.4.6
+system_report.pandas,2.2.3
+system_report.platform,Linux-6.6.159+-x86_64-with-glibc2.39
+system_report.pyarrow,23.0.1
+system_report.python,3.13.18
+system_report.scikit_learn,1.6.1
+system_report.xgboost,3.4.1
+target_type,SAME_TIMESTAMP_OBSERVED_ASSOCIATION_PROXY
+test_not_pristine_confirmatory,True
+test_sample_groups,24
+test_used_for_model_selection,False
+top1_reconciliation.exact_match_rate,1.0
+top1_reconciliation.rows,240
+top1_reconciliation.status,PASS
+validation_sample_groups,24
+warning_disposition.W16-LICENSE.cell56_action,Verified existing pinned license-evidence record; no legal scope/third-party rights determination is possible from a computational benchmark.
+warning_disposition.W16-LICENSE.evidence_status,DOCUMENTED_PENDING_SCOPE_AUDIT
+warning_disposition.W16-LICENSE.redistribution_authorized_by_existing_evidence,False
+warning_disposition.W16-LICENSE.required_follow_up,"Review dataset, code, measurement files and third-party catalog terms before any external redistribution or public release."
+warning_disposition.W16-LICENSE.status,OPEN_NOT_CLOSED
+warning_disposition.W20-TRAJECTORY.cell55_r5_corrected_gps_cohort_audit,VERIFIED
+warning_disposition.W20-TRAJECTORY.cell56_action,"Carried forward corrected Cell 55 R5 GPS cohorts; direction differs between validation and test, so no consistent strict-GPS performance advantage is claimed."
+warning_disposition.W20-TRAJECTORY.coordinate_perturbation,NOT_RUN
+warning_disposition.W20-TRAJECTORY.required_follow_up,Do not claim trajectory validity or GPS error robustness until raw-coordinate perturbation and independent trajectory validation are completed.
+warning_disposition.W20-TRAJECTORY.status,OPEN_PARTIALLY_AUDITED
+warning_disposition.W20-TRAJECTORY.strict_gps_mrr_advantage_test,True
+warning_disposition.W20-TRAJECTORY.strict_gps_mrr_advantage_validation,False
+warning_disposition.W20-TRAJECTORY.trajectory_ground_truth,NOT_ESTABLISHED
+warning_disposition.W46-NEGATIVE-SAMPLING.alternative_refits,NOT_PERFORMED
+warning_disposition.W46-NEGATIVE-SAMPLING.cell56_action,Benchmarked only the already frozen Cell 48 R1 models; no alternate-sampling models were fitted or substituted.
+warning_disposition.W46-NEGATIVE-SAMPLING.original_max_negative_sample_per_choice_set,48
+warning_disposition.W46-NEGATIVE-SAMPLING.original_sampling_method,stable group-specific simple random sampling without replacement; all observed positive candidates retained
+warning_disposition.W46-NEGATIVE-SAMPLING.required_follow_up,A separately prespecified TRAIN-only sampling-sensitivity experiment is still required; it must not replace the frozen primary models or use validation/test for model selection.
+warning_disposition.W46-NEGATIVE-SAMPLING.status,OPEN_NOT_CLOSED

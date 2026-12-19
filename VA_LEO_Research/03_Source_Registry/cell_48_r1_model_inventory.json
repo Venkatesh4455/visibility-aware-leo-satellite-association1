@@ -1,0 +1,84 @@
+{
+  "artifacts": {
+    "cell_48_r1_hyperparameter_tuning_metrics": {
+      "bytes": 12133,
+      "path": "06_Processed_Data/cell_48_r1_hyperparameter_tuning_metrics.parquet",
+      "readback": "PASS",
+      "rows": 4,
+      "sha256": "35d36c592ef84a4498a097088e4cca6efb3d5ae551ff0f5df9d9cb73bf6534bd"
+    },
+    "cell_48_r1_internal_tuning_choice_sets": {
+      "bytes": 62300,
+      "path": "06_Processed_Data/cell_48_r1_internal_tuning_choice_sets.parquet",
+      "readback": "PASS",
+      "rows": 8240,
+      "sha256": "12efb8b8241102ae32e216c7ca58c5521ee028ebd2e647afc85dd61f0fd31b5c"
+    },
+    "cell_48_r1_tuning_group_assignment": {
+      "bytes": 274879,
+      "path": "06_Processed_Data/cell_48_r1_tuning_group_assignment.parquet",
+      "readback": "PASS",
+      "rows": 41320,
+      "sha256": "5690d41d346b8e0fa66e058689b55ef8376b8af32d83a2e6b668467e7a13b99d"
+    },
+    "random_forest": {
+      "bytes": 5072726,
+      "path": "06_Processed_Data/cell_48_r1_frozen_models/random_forest.joblib",
+      "readback": "PASS",
+      "sha256": "5368f97d15409f6aa54b692607164308f5cade1fda015babc105d2da26f9c7a0"
+    },
+    "xgboost_gradient_boosted": {
+      "bytes": 244306,
+      "path": "06_Processed_Data/cell_48_r1_frozen_models/xgboost_gradient_boosted.json",
+      "readback": "PASS",
+      "sha256": "9c3a57adf00164662fd49eae751077220851306dfb45c9f01705c6eaf743d6ed"
+    }
+  },
+  "cell_id": "CELL_048",
+  "created_utc": "2026-12-17T14:08:11.123447+00:00",
+  "features": [
+    "elevation_deg",
+    "slant_range_km",
+    "dwell0_seconds",
+    "heading_alignment_cos",
+    "heading_alignment_sin",
+    "observer_range_rate_proxy_mps",
+    "tle_age_hours"
+  ],
+  "freeze_status": "FROZEN_FOR_CELLS_49_64_R1",
+  "models": {
+    "conditional_logit": {
+      "path": "06_Processed_Data/cell_45_conditional_logit_model.json",
+      "sha256": "ac43102eaf6e1ab6c2d99fc5ececa776fbceb793d441308c588659f2b6785d16",
+      "source": "CELL_045_PRE_SPECIFIED_REFERENCE_MODEL"
+    },
+    "logistic_ranker": {
+      "path": "06_Processed_Data/cell_45_logistic_ranker_model.json",
+      "sha256": "47487fc9733725c8384547fe09bf66d12ac561b7e74b52bbe29863cd63579be7",
+      "source": "CELL_045_PRE_SPECIFIED_REFERENCE_MODEL"
+    },
+    "random_forest": {
+      "bytes": 5072726,
+      "path": "06_Processed_Data/cell_48_r1_frozen_models/random_forest.joblib",
+      "readback": "PASS",
+      "sha256": "5368f97d15409f6aa54b692607164308f5cade1fda015babc105d2da26f9c7a0"
+    },
+    "rrf_consensus": {
+      "constant": 60,
+      "equal_contribution": true,
+      "method": "RRF"
+    },
+    "xgboost": {
+      "bytes": 244306,
+      "path": "06_Processed_Data/cell_48_r1_frozen_models/xgboost_gradient_boosted.json",
+      "readback": "PASS",
+      "sha256": "9c3a57adf00164662fd49eae751077220851306dfb45c9f01705c6eaf743d6ed"
+    }
+  },
+  "plan_version": "1.0",
+  "project": "VA-LEO",
+  "representation": "FROZEN_TRAIN_ONLY_MODEL_BUNDLE_R1",
+  "revision": "R1_PREPROCESSING_CORRECTION",
+  "test_scored": false,
+  "validation_scored": false
+}

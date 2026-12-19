@@ -1,0 +1,38 @@
+{
+  "batches": 1,
+  "candidate_key": [
+    "utc_ts"
+  ],
+  "columns": 4,
+  "drive_relative_path": "04_Raw_Primary_Data/datasets/cross_us_trip_202508/measurements/starlink_pop_codes.parquet",
+  "key_status": "PROPOSED_NOT_UNIQUENESS_VALIDATED",
+  "peak_batch_bytes": 330540,
+  "read_only": true,
+  "row_groups": 1,
+  "rows": 9087,
+  "schema": [
+    {
+      "arrow_type": "string",
+      "name": "pop_code",
+      "nullable": true
+    },
+    {
+      "arrow_type": "double",
+      "name": "lat",
+      "nullable": true
+    },
+    {
+      "arrow_type": "double",
+      "name": "lon",
+      "nullable": true
+    },
+    {
+      "arrow_type": "int64",
+      "name": "utc_ts",
+      "nullable": true
+    }
+  ],
+  "source_path": "datasets/cross_us_trip_202508/measurements/starlink_pop_codes.parquet",
+  "source_sha256": "7b4f9277fcbca95b92872feaab3b03775ef7e992e5d4e81ca4dd63f4f0043957",
+  "table": "august_pop"
+}

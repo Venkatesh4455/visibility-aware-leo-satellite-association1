@@ -1,0 +1,10 @@
+{
+  "01_Configuration/cell_49_evaluation_policy.json": "0af0c07823c081767b978d3cfbe8f78dc84ae52ff47c33b57062725b4654ab22",
+  "03_Source_Registry/cell_49_evaluation_inventory.json": "1aac3018a9f8cb510bc352f71f395630aaf0bbff41e370df696e661e6a2b4080",
+  "06_Processed_Data/cell_49_holdout_group_predictions.parquet": "665489c712e398568019acc07731afd7f60f3c9370c820c49cde5d921b5a7085",
+  "06_Processed_Data/cell_49_holdout_performance_summary.parquet": "8d669666b53df339ed31801f2ee7a611bf21dc070c2f4f16f7c82f0c14360c13",
+  "06_Processed_Data/cell_49_holdout_top5_candidates.parquet": "d5de504397d1383b1e8752dddaf1daa81028dfa28016435333adf3d1379b4cc7",
+  "06_Processed_Data/cell_49_split_coverage.parquet": "3457e7db0ffd1f7c4b90f30e2d7a74c24ee479e9e244153497db37d1e0ccb279",
+  "22_Validation/cell_49_model_validation.json": "0597a78cf7cfb5699b9a97ac321f83ad37d36483bd30b8389e16a01fecf77e89",
+  "22_Validation/cell_49_warning_assessment.json": "17db7aa63a14c5f5422a195f9cb0f3f05ac4572e2e057e38f2357c3d9edd72a9"
+}

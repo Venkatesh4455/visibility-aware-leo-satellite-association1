@@ -1,0 +1,38 @@
+{
+  "batches": 1,
+  "candidate_key": [
+    "utc_ts"
+  ],
+  "columns": 4,
+  "drive_relative_path": "04_Raw_Primary_Data/datasets/lax_mia_trip_202507/measurements/starlink_pop_codes.parquet",
+  "key_status": "PROPOSED_NOT_UNIQUENESS_VALIDATED",
+  "peak_batch_bytes": 13788,
+  "read_only": true,
+  "row_groups": 1,
+  "rows": 379,
+  "schema": [
+    {
+      "arrow_type": "string",
+      "name": "pop_code",
+      "nullable": true
+    },
+    {
+      "arrow_type": "double",
+      "name": "lat",
+      "nullable": true
+    },
+    {
+      "arrow_type": "double",
+      "name": "lon",
+      "nullable": true
+    },
+    {
+      "arrow_type": "int64",
+      "name": "utc_ts",
+      "nullable": true
+    }
+  ],
+  "source_path": "datasets/lax_mia_trip_202507/measurements/starlink_pop_codes.parquet",
+  "source_sha256": "684a1ba7ed701daa54ae2416442f7430c9f6b8ecc782775b7277f5c8f35c2160",
+  "table": "july_pop"
+}

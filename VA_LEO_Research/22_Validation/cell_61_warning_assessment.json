@@ -1,0 +1,15 @@
+{
+  "W16-LICENSE": "OPEN — table export does not establish dataset, orbital-data or redistribution permissions.",
+  "W20-TRAJECTORY": "OPEN_PARTIALLY_AUDITED — no new GPS coordinate perturbation or external trajectory validation.",
+  "W41-HOLDOUT": "DOCUMENTED_LIMITATION — TEST is not pristine prospective confirmation because Cells 33-40 preceded split freeze.",
+  "W46-NEGATIVE-SAMPLING": "OPEN — no alternative negative-sampling model refits in Cell 61.",
+  "W48-COMPACT-SEARCH": "DOCUMENTED_LIMITATION — compact training-only search scope is retained.",
+  "W49-TARGET-PROXY": "DOCUMENTED_LIMITATION — target is same-timestamp observed association proxy, not operator decision ground truth.",
+  "W51-TRANSITION-PROXY": "DOCUMENTED_LIMITATION — transition labels are observed association proxies, not verified operator handovers.",
+  "W57-SHAP": "DOCUMENTED_LIMITATION — approximate SHAP on small deterministic sample; scale-specific interpretation required.",
+  "W58-PDP": "DOCUMENTED_LIMITATION — elevation/slant-range correlation and low-support interaction cells constrain interpretation.",
+  "W61-TABLE-SCOPE": "DOCUMENTED_LIMITATION — tables reproduce existing outputs; no new inferential tests or full-population reanalysis.",
+  "cell_id": "CELL_061",
+  "no_warning_silently_closed": true,
+  "status": "WARNING"
+}

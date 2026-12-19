@@ -1,0 +1,78 @@
+{
+  "bin_edges": {
+    "candidate_count": [
+      0.0,
+      1.0,
+      10.0,
+      25.0,
+      50.0,
+      100.0,
+      200.0,
+      300.0,
+      400.0,
+      500.0,
+      "+infinity"
+    ],
+    "observed_dwell_s": [
+      0.0,
+      30.0,
+      60.0,
+      120.0,
+      180.0,
+      240.0,
+      300.0,
+      450.0,
+      600.0,
+      901.0
+    ],
+    "observed_elevation_deg": [
+      0.0,
+      10.0,
+      20.0,
+      25.0,
+      30.0,
+      40.0,
+      50.0,
+      60.0,
+      70.0,
+      80.0,
+      91.0
+    ],
+    "observed_elevation_rank_threshold": [
+      1.0,
+      2.0,
+      6.0,
+      11.0,
+      21.0,
+      51.0,
+      101.0,
+      "+infinity"
+    ],
+    "observed_slant_range_km": [
+      0.0,
+      400.0,
+      500.0,
+      600.0,
+      800.0,
+      1000.0,
+      1500.0,
+      2500.0,
+      "+infinity"
+    ]
+  },
+  "bin_interval": "Left closed, right open; no bin optimization; missing includes structural ineligibility.",
+  "bins": "Fixed descriptive bins, not optimized. Missing categories retained.",
+  "dwell": "Stationary-observer geometric forecast, not actual remaining connection time.",
+  "edge_origin": "Features at t, outcome at immediately following same-run singleton timestamp if gap <=10s. No bridging ambiguity/gaps.",
+  "gap_ms": 10000,
+  "inference": "Descriptive Pearson/Spearman only, no p-values. Run-balanced means/rates; repeated groups and overlapping tracks not independent.",
+  "max_tle_age_h": 72,
+  "predictor_restriction": "All Cell 36 artifacts evaluation-only; next-edge outcomes, segment end, censoring and remaining observed span prohibited in predictors.",
+  "purpose": "visibility_and_estimated_association_stability",
+  "revision": "1.0",
+  "segment_scope": "Observed spans, including zero-span segments; no actual operator dwell claim. Start features from first observation only; left/right censor flags retained.",
+  "thresholds_deg": [
+    0,
+    25
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "comparisons": "Separate tracks and thresholds. Only GPS single-label groups with observed candidate in threshold set and at least one other candidate enter paired comparisons. All other groups retained for accounting.",
+  "dwell": "Stationary observer geometric forecast only. Special codes never numeric durations.",
+  "elevation_thresholds_deg": [
+    0,
+    25
+  ],
+  "inference": "No p-values, model tuning, causal or counterfactual QoS claims.",
+  "max_tle_age_h": 72,
+  "purpose": "observed_serving_proxy_vs_same_timestamp_alternatives",
+  "revision": "1.0",
+  "scope": "Descriptive evaluation only; observed label is an estimated association proxy, not operator truth.",
+  "tie_break": "lowest NORAD ID after metric; exact numeric ties"
+}

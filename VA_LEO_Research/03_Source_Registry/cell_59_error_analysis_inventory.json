@@ -1,0 +1,80 @@
+{
+  "cell49_metric_reconciliation_rows": 18,
+  "cell_id": "CELL_059",
+  "covered_groups": 25786,
+  "created_utc": "2026-12-17T19:31:16.237315+00:00",
+  "eligible_groups": 26311,
+  "gps_r5_crosscheck_rows": 72,
+  "models_refit": false,
+  "outputs": {
+    "06_Processed_Data/cell_59_cell49_metric_reconciliation.parquet": {
+      "rows": 18
+    },
+    "06_Processed_Data/cell_59_failure_profiles.parquet": {
+      "rows": 54
+    },
+    "06_Processed_Data/cell_59_gps_r5_crosscheck.parquet": {
+      "rows": 72
+    },
+    "06_Processed_Data/cell_59_prediction_error_cases.parquet": {
+      "rows": 236799
+    },
+    "06_Processed_Data/cell_59_prediction_error_summary.parquet": {
+      "rows": 108
+    },
+    "06_Processed_Data/cell_59_ranker_error_metrics.parquet": {
+      "rows": 18
+    },
+    "06_Processed_Data/cell_59_run_error_concentration.parquet": {
+      "rows": 1908
+    },
+    "06_Processed_Data/cell_59_top5_failure_candidate_detail.parquet": {
+      "rows": 577770
+    },
+    "06_Processed_Data/cell_59_transition_error_cases.parquet": {
+      "rows": 18710
+    },
+    "06_Processed_Data/cell_59_transition_error_summary.parquet": {
+      "rows": 36
+    }
+  },
+  "plan_version": "1.1",
+  "prediction_error_case_rows": 236799,
+  "predictions_rescored": false,
+  "project": "VA-LEO",
+  "rankers": [
+    "conditional_logit",
+    "logistic_ranker",
+    "random_forest",
+    "xgboost",
+    "rrf_consensus",
+    "P01_FREE",
+    "B02_MAX_ELEVATION",
+    "B03_MIN_SLANT_RANGE",
+    "B04_MAX_REMAINING_VISIBILITY"
+  ],
+  "source_artifacts": [
+    "06_Processed_Data/cell_49_holdout_group_predictions.parquet",
+    "06_Processed_Data/cell_49_holdout_top5_candidates.parquet",
+    "06_Processed_Data/cell_49_holdout_performance_summary.parquet",
+    "06_Processed_Data/cell_22_timestamp_groups.parquet",
+    "06_Processed_Data/cell_37_mobility_transition_groups.parquet",
+    "06_Processed_Data/cell_51_sequential_replay_edges.parquet",
+    "06_Processed_Data/cell_55_gps_cohort_robustness_r5.parquet"
+  ],
+  "source_checkpoints": [
+    "CELL_022",
+    "CELL_037",
+    "CELL_041",
+    "CELL_042",
+    "CELL_048_R1",
+    "CELL_049",
+    "CELL_051",
+    "CELL_055_R5",
+    "CELL_057",
+    "CELL_058"
+  ],
+  "test_used_for_model_selection": false,
+  "top5_failure_candidate_rows": 577770,
+  "transition_error_case_rows": 18710
+}

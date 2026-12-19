@@ -1,0 +1,146 @@
+{
+  "cell_id": "CELL_025",
+  "completed_utc": "2026-12-16T09:20:55.529628+00:00",
+  "execution_seconds": 255.33,
+  "failures": {
+    "collection_screen": {
+      "geometry": 0,
+      "orbit": 0
+    },
+    "retrospective": {
+      "geometry": 0,
+      "orbit": 0
+    }
+  },
+  "full_candidate_constellation": "PENDING",
+  "groups": 96394,
+  "historical_snapshots": 22,
+  "live_storage": {
+    "account_free_bytes": 5483407099,
+    "additional_headroom_bytes": 3840161380,
+    "files": 658,
+    "mount_free_bytes": 5485891584,
+    "project_bytes": 659838620,
+    "quota_basis": "account API refresh (<=90s) less charged writes; live mount and project cap",
+    "quota_charged_bytes_before_write": 0,
+    "quota_snapshot_age_seconds": 0.288,
+    "requested_bytes": 5000000,
+    "same_account_identity_independently_verified": false
+  },
+  "operational_eligibility": "NOT_ESTABLISHED",
+  "plan_version": "1.0",
+  "project": "VA-LEO",
+  "quota_api_evidence": {
+    "api_calls": 3,
+    "bulk_fallback": "NONE",
+    "cache_hits": 21,
+    "policy": "live mount every bulk write; bounded account quota age; charged writes deducted; final forced API refresh",
+    "retries": 0,
+    "successful_refreshes": 3,
+    "transient_failures": [],
+    "ttl_seconds": 90.0
+  },
+  "reference_checks": 32,
+  "reference_maximum_differences": {
+    "elevation_difference_deg": 6.079444290207903e-07,
+    "fixed_difference_km": 7.936077520698892e-06,
+    "range_difference_km": 4.370610668047448e-06
+  },
+  "reused_batches": 0,
+  "scheduled_checks": "PASS",
+  "source_range_audit": "diagnostic only; Cell 26 comparison pending",
+  "source_rows": 98234,
+  "status": "WARNING",
+  "track_counts": {
+    "collection_screen": {
+      "above_horizon": 18408,
+      "altitude_outside_provisional_0_2000km": 0,
+      "azimuth_undefined": 0,
+      "elevation_deg_min_max": [
+        20.016780756476354,
+        89.83423560278425
+      ],
+      "geometry_candidates": 18408,
+      "geometry_computed": 18408,
+      "geometry_status": {
+        "AMBIGUOUS_LABEL": 1465,
+        "GEOMETRY_COMPUTED": 18408,
+        "NO_ELIGIBLE_GPS": 8184,
+        "NO_VALID_ORBIT": 68337
+      },
+      "groups": 96394,
+      "height_km_min_max": [
+        357.72418833882057,
+        581.0123157945736
+      ],
+      "max_height_sensitivity_elevation_deg": 0.06903805173844546,
+      "max_height_sensitivity_range_km": 0.9999958074445203,
+      "network_geometry_computed": 18031,
+      "orbit_status": {
+        "AMBIGUOUS_LABEL": 1465,
+        "NO_SELECTED_TLE": 68337,
+        "PROPAGATED": 26592
+      },
+      "propagated": 26592,
+      "selected_72h": 26592,
+      "sgp4_codes": {
+        "0": 26592
+      },
+      "slant_range_km_min_max": [
+        390.28849130219425,
+        1345.3596681186625
+      ],
+      "strict_geometry_computed": 10659
+    },
+    "retrospective": {
+      "above_horizon": 67846,
+      "altitude_outside_provisional_0_2000km": 0,
+      "azimuth_undefined": 0,
+      "elevation_deg_min_max": [
+        -33.58128837082585,
+        89.9388334265533
+      ],
+      "geometry_candidates": 67870,
+      "geometry_computed": 67870,
+      "geometry_status": {
+        "AMBIGUOUS_LABEL": 1465,
+        "GEOMETRY_COMPUTED": 67870,
+        "NO_ELIGIBLE_GPS": 25276,
+        "NO_VALID_ORBIT": 1783
+      },
+      "groups": 96394,
+      "height_km_min_max": [
+        265.60600175043965,
+        582.3384634359381
+      ],
+      "max_height_sensitivity_elevation_deg": 0.11024337949582019,
+      "max_height_sensitivity_range_km": 0.999999428917647,
+      "network_geometry_computed": 66906,
+      "orbit_status": {
+        "AMBIGUOUS_LABEL": 1465,
+        "NO_SELECTED_TLE": 1783,
+        "PROPAGATED": 93146
+      },
+      "propagated": 93146,
+      "selected_72h": 93146,
+      "sgp4_codes": {
+        "0": 93146
+      },
+      "slant_range_km_min_max": [
+        337.21509063561325,
+        7800.890341171375
+      ],
+      "strict_geometry_computed": 44792
+    }
+  },
+  "track_rows": 192788,
+  "warning_counts": {
+    "documented_scientific_limitations": 4,
+    "execution_errors": 0,
+    "execution_warnings": 0,
+    "historical_closed": 5,
+    "new": 1,
+    "previous_active": 7,
+    "remaining_active": 7
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "artifact": {
+    "bytes": 3115527,
+    "path": "06_Processed_Data/cell_35_snapshot_20_paired_comparisons.parquet",
+    "readback": "PASS",
+    "rows": 28728,
+    "sha256": "6a6b61916ba17a0a16849a064eed59d68f9f0d0fa31d73dc0f9caac69486e878"
+  },
+  "candidate_rows": 2491298,
+  "checks": "PASS",
+  "comparison_rows": 28728,
+  "group_track_rows": 14364,
+  "snapshot_utc": "2025-08-11T18:00:00Z",
+  "source_artifacts": {
+    "06_Processed_Data/cell_28_snapshot_20_group_visibility.parquet": "13566db6205b57d88568c70b98859697f8fdee23cc59a5a79962e6673bf8d3ea",
+    "06_Processed_Data/cell_28_snapshot_20_visible_candidates.parquet": "931c62aca3345112016814435133516e0d74c3915386b6fd5e0ce8be7354e22c",
+    "06_Processed_Data/cell_29_snapshot_20_candidate_ranks.parquet": "6c6f894e3359cf6905dd66bd3dc7955f18e8ed7fc4633166ee0e435ebbd0b14a",
+    "06_Processed_Data/cell_30_snapshot_20_candidate_dwell.parquet": "649680ff2d6a2f28007773b7dc252bd84ed4b7c6c52ac4d88ef8fe0ac11b471f"
+  }
+}

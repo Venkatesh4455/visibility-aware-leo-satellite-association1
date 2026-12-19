@@ -1,0 +1,21 @@
+{
+  "project": "VA-LEO",
+  "cell_id": "CELL_062",
+  "status": "WARNING",
+  "roadmap_task": "Evaluate research hypotheses and consolidate scientific findings",
+  "research_title": "Visibility-Aware Satellite Association for Mobile LEO Networks: An Empirical Study Using Real-World Satellite and Vehicular Measurements",
+  "frozen_hypothesis_register_status": "NOT_FOUND_IN_CELL06_JSON_OUTPUTS",
+  "cell06_json_artifacts_inspected": 4,
+  "frozen_hypothesis_entries_found": 0,
+  "evidence_propositions": 11,
+  "source_artifacts_hash_verified": 26,
+  "models_refit": false,
+  "predictions_rescored": false,
+  "new_statistical_tests": false,
+  "splits_modified": false,
+  "test_used_for_model_selection": false,
+  "operator_ground_truth": "NOT_ESTABLISHED",
+  "causal_claims": false,
+  "full_pinned_environment_verified": false,
+  "created_utc": "2026-12-17T20:05:20.708951+00:00"
+}

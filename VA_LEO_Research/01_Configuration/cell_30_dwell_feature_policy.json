@@ -1,0 +1,35 @@
+{
+  "approximation": "Linear interpolation of fixed coordinates between exact SGP4 grid points, first sampled downward threshold crossing interpolated in elevation and rounded to nearest second; may miss short excursions; not exact physical dwell",
+  "compression": "zstd",
+  "encoding": {
+    "0_to_900": "predicted crossing in seconds, rounded",
+    "65533": "initial elevation below threshold (not eligible)",
+    "65534": "no sampled crossing through 900s (right-censored lower bound)",
+    "65535": "invalid propagation or geometry before crossing (missing prediction)"
+  },
+  "ephemeris_grid_s": 15,
+  "forbidden": [
+    "future measured vehicle coordinates",
+    "future measured network performance",
+    "observed label or handover outcomes",
+    "future TLE updates"
+  ],
+  "forecast_step_s": 15,
+  "frame": "SGP4 WGS72, GMST82 with builtin UT1, WGS84 observer, no refraction/obstruction",
+  "group_features": "Counts plus uncensored-only mean; zero counts on no GPS groups are absence of forecast, not no physical visibility; explicit gps flag",
+  "horizon_s": 900,
+  "observer": "Current past-only screened GPS frozen at prediction timestamp, zero ellipsoidal height; no future GPS or realized handovers",
+  "orbital": "Same selected TLE as candidate at prediction origin, no future TLE substitution; 72h freshness evaluated at prediction origin only; future propagation is forecast, not future observation",
+  "purpose": "predicted_remaining_geometric_visibility",
+  "rank_join": "Cell 29 rank sidecars remain unchanged and aligned to same source",
+  "raw_immutable": true,
+  "reference": "Up to 15 deterministic source rows per track per snapshot, independent exact SGP4 at 1s offsets; diagnostics and warning if status mismatch or crossing difference > 15s or initial interpolation delta > 0.1 degree. Reference sample not full exact validation.",
+  "revision": "1.1",
+  "scope": "Every Cell 28 visible candidate row on both tracks, no truncation; no observed-label selection",
+  "sidecar_join": "Explicit zero-based source_row_ordinal, exact source SHA-256; no filtering/reordering before join",
+  "thresholds_deg": [
+    0,
+    25
+  ],
+  "timestamp_parsing": "Strict scalar timezone-aware ISO timestamps converted to UTC integer nanoseconds; mixed fractional precision supported; missing, malformed and naive timestamps rejected"
+}

@@ -1,0 +1,57 @@
+{
+  "cell62_outputs_overwritten": false,
+  "cell_id": "CELL_063",
+  "full_pinned_environment_verified": false,
+  "mode": "READ_ONLY_AUDIT_PLUS_NEW_CELL63_OUTPUTS",
+  "no_hyperparameter_tuning": true,
+  "no_model_fit_or_refit": true,
+  "no_new_inferential_tests_or_p_values": true,
+  "no_prediction_rescoring": true,
+  "no_split_changes": true,
+  "original_hypothesis_scope": "Zero explicit hypothesis entries in the four Cell 06 JSON artifacts inspected by Cell 62; do not generalize beyond that search scope.",
+  "parent_cells_required": [
+    6,
+    8,
+    11,
+    16,
+    22,
+    24,
+    32,
+    37,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62
+  ],
+  "required_batch_checkpoints": [
+    {
+      "batch": "preprocess_r1",
+      "cell": 48
+    },
+    {
+      "batch": "gps_cohort_r5",
+      "cell": 55
+    }
+  ],
+  "research_title": "Visibility-Aware Satellite Association for Mobile LEO Networks: An Empirical Study Using Real-World Satellite and Vehicular Measurements",
+  "roadmap_task": "Perform final reproducibility, integrity and claim-to-evidence audit"
+}

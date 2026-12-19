@@ -1,0 +1,12 @@
+{
+  "cell_id": "CELL_012",
+  "details": {
+    "checkpoint_sha256": "1723371edf48d6d1b376051b7a9fda17caee10272e2769a5d6cbbae65ba6493a",
+    "files": 8,
+    "parquet_rows_sum": 13529064,
+    "status": "PASS"
+  },
+  "event": "primary_integrity_verified",
+  "project": "VA-LEO",
+  "utc": "2026-12-16T06:36:39.567205+00:00"
+}

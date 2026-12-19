@@ -1,0 +1,250 @@
+{
+  "commit": "9a50f2fa7620b27c629b721bdde25924a17b5ba1",
+  "geometry_key": [
+    "group_id",
+    "orbit_track"
+  ],
+  "group_count": 96394,
+  "parts": [
+    {
+      "bytes": 357387,
+      "path": "06_Processed_Data/cell_25_snapshot_01_geometry.parquet",
+      "readback": "PASS",
+      "rows": 3678,
+      "sha256": "803ef87592b0fcd524799fae42ee87b1ac18e602d03bebac30ac0d24a6839b1d"
+    },
+    {
+      "bytes": 1438780,
+      "path": "06_Processed_Data/cell_25_snapshot_02_geometry.parquet",
+      "readback": "PASS",
+      "rows": 15702,
+      "sha256": "c52862180f082641edd527d958a8e59b4226287c178963754aa23e78cc352614"
+    },
+    {
+      "bytes": 548885,
+      "path": "06_Processed_Data/cell_25_snapshot_03_geometry.parquet",
+      "readback": "PASS",
+      "rows": 5962,
+      "sha256": "40bdf697ffc4aabcb9f4cb810e3add907d5f1feef4b4792a02d0b52e28a7a8f6"
+    },
+    {
+      "bytes": 1487834,
+      "path": "06_Processed_Data/cell_25_snapshot_04_geometry.parquet",
+      "readback": "PASS",
+      "rows": 15496,
+      "sha256": "cc60accb44e49868a12bc0c1ee775a896d7335eb0d3d987bd9ae1d2cefe537d9"
+    },
+    {
+      "bytes": 1191338,
+      "path": "06_Processed_Data/cell_25_snapshot_05_geometry.parquet",
+      "readback": "PASS",
+      "rows": 13490,
+      "sha256": "88683ff5ecb185cb3ebab3ea3225dcc6ebd7ce7723a10dac684a57f52cb34e44"
+    },
+    {
+      "bytes": 802600,
+      "path": "06_Processed_Data/cell_25_snapshot_06_geometry.parquet",
+      "readback": "PASS",
+      "rows": 8234,
+      "sha256": "755c8c1a50a58c12db7db7f164ab78aa7e017e85cb2c779e1895515550fa3c2a"
+    },
+    {
+      "bytes": 450655,
+      "path": "06_Processed_Data/cell_25_snapshot_07_geometry.parquet",
+      "readback": "PASS",
+      "rows": 4862,
+      "sha256": "606488dc28da19e09900de369d374aaaccdedc8aaf829aa5e302296175bdb247"
+    },
+    {
+      "bytes": 1677483,
+      "path": "06_Processed_Data/cell_25_snapshot_08_geometry.parquet",
+      "readback": "PASS",
+      "rows": 16838,
+      "sha256": "32b7edd429036e7908f8b8898d1ba94888c545cd9517ae716db4cacc3c733cbe"
+    },
+    {
+      "bytes": 57683,
+      "path": "06_Processed_Data/cell_25_snapshot_09_geometry.parquet",
+      "readback": "PASS",
+      "rows": 360,
+      "sha256": "ef2a6116d2c8815e632f903eb2c760ed67396e005644888eac71761900bc000b"
+    },
+    {
+      "bytes": 260615,
+      "path": "06_Processed_Data/cell_25_snapshot_10_geometry.parquet",
+      "readback": "PASS",
+      "rows": 2704,
+      "sha256": "68cc70449e5dce24312fe48d3cfc87a2241e5cd28074bec4fb9ef1e0de923d97"
+    },
+    {
+      "bytes": 1704975,
+      "path": "06_Processed_Data/cell_25_snapshot_11_geometry.parquet",
+      "readback": "PASS",
+      "rows": 17238,
+      "sha256": "110c60b8c328ac85605b1cd4eeca41ee54d24746a34c6aa56bd77da201974e74"
+    },
+    {
+      "bytes": 61117,
+      "path": "06_Processed_Data/cell_25_snapshot_12_geometry.parquet",
+      "readback": "PASS",
+      "rows": 384,
+      "sha256": "8870dc7c1778d9b8d67dd6b22dc6bd59359b29007acc7438c8bab57521cad9cf"
+    },
+    {
+      "bytes": 732821,
+      "path": "06_Processed_Data/cell_25_snapshot_13_geometry.parquet",
+      "readback": "PASS",
+      "rows": 8514,
+      "sha256": "20d314bb483211aa3c6d79d1b5e06e5fb693ceb7343d41cbc543840aaadd5ab2"
+    },
+    {
+      "bytes": 1710252,
+      "path": "06_Processed_Data/cell_25_snapshot_14_geometry.parquet",
+      "readback": "PASS",
+      "rows": 17452,
+      "sha256": "9057d03d47f039bf02b53e31e70a4db2ba9fc270e5e7f8730cafcc8a1320b3b3"
+    },
+    {
+      "bytes": 143270,
+      "path": "06_Processed_Data/cell_25_snapshot_15_geometry.parquet",
+      "readback": "PASS",
+      "rows": 1262,
+      "sha256": "10c2696be3f18218f2d16b62fa594a8dd1781e090827cfa9ce158956003ff2e4"
+    },
+    {
+      "bytes": 727460,
+      "path": "06_Processed_Data/cell_25_snapshot_16_geometry.parquet",
+      "readback": "PASS",
+      "rows": 8304,
+      "sha256": "3b50a1d73699d41d72f59a6b335aa02d1e2c093eb80f9b6312401cd559a4b203"
+    },
+    {
+      "bytes": 1620092,
+      "path": "06_Processed_Data/cell_25_snapshot_17_geometry.parquet",
+      "readback": "PASS",
+      "rows": 16756,
+      "sha256": "b7282cfb7d252ffd787b1f29072df4116408f17cfa4c6f0d2ccf4cbf0d5020ad"
+    },
+    {
+      "bytes": 499598,
+      "path": "06_Processed_Data/cell_25_snapshot_18_geometry.parquet",
+      "readback": "PASS",
+      "rows": 5450,
+      "sha256": "d72e6d22af9f61ba3843589750076b99c528d53b7b6e53e3320d55eb7620062a"
+    },
+    {
+      "bytes": 435206,
+      "path": "06_Processed_Data/cell_25_snapshot_19_geometry.parquet",
+      "readback": "PASS",
+      "rows": 4714,
+      "sha256": "58ce061513415a2e168ed57e1adf0727d3de876cc6e9c7356425b560e36f9d9f"
+    },
+    {
+      "bytes": 1338576,
+      "path": "06_Processed_Data/cell_25_snapshot_20_geometry.parquet",
+      "readback": "PASS",
+      "rows": 14364,
+      "sha256": "f5d91fc64f4229e340e81fc5a80c935171eaf386efd6bf80a5cf15b39407ca4c"
+    },
+    {
+      "bytes": 184569,
+      "path": "06_Processed_Data/cell_25_snapshot_21_geometry.parquet",
+      "readback": "PASS",
+      "rows": 1800,
+      "sha256": "ca5f70f35068e06fbc4b4e03da9be96f65ccf0027dc19e20ac21c57508e2a09b"
+    },
+    {
+      "bytes": 886047,
+      "path": "06_Processed_Data/cell_25_snapshot_22_geometry.parquet",
+      "readback": "PASS",
+      "rows": 9224,
+      "sha256": "559b0be67e6a90c4e62c51b3d68bef42efda01d0286bf334425c39aa9419f79f"
+    }
+  ],
+  "scope": "observed singleton labels only; not a constellation candidate inventory",
+  "source_cohort": "06_Processed_Data/cell_24_validated_integration_cohorts.parquet",
+  "source_orbital_manifest": "03_Source_Registry/cell_15_validated_orbital_manifest.json",
+  "track_counts": {
+    "collection_screen": {
+      "above_horizon": 18408,
+      "altitude_outside_provisional_0_2000km": 0,
+      "azimuth_undefined": 0,
+      "elevation_deg_min_max": [
+        20.016780756476354,
+        89.83423560278425
+      ],
+      "geometry_candidates": 18408,
+      "geometry_computed": 18408,
+      "geometry_status": {
+        "AMBIGUOUS_LABEL": 1465,
+        "GEOMETRY_COMPUTED": 18408,
+        "NO_ELIGIBLE_GPS": 8184,
+        "NO_VALID_ORBIT": 68337
+      },
+      "groups": 96394,
+      "height_km_min_max": [
+        357.72418833882057,
+        581.0123157945736
+      ],
+      "max_height_sensitivity_elevation_deg": 0.06903805173844546,
+      "max_height_sensitivity_range_km": 0.9999958074445203,
+      "network_geometry_computed": 18031,
+      "orbit_status": {
+        "AMBIGUOUS_LABEL": 1465,
+        "NO_SELECTED_TLE": 68337,
+        "PROPAGATED": 26592
+      },
+      "propagated": 26592,
+      "selected_72h": 26592,
+      "sgp4_codes": {
+        "0": 26592
+      },
+      "slant_range_km_min_max": [
+        390.28849130219425,
+        1345.3596681186625
+      ],
+      "strict_geometry_computed": 10659
+    },
+    "retrospective": {
+      "above_horizon": 67846,
+      "altitude_outside_provisional_0_2000km": 0,
+      "azimuth_undefined": 0,
+      "elevation_deg_min_max": [
+        -33.58128837082585,
+        89.9388334265533
+      ],
+      "geometry_candidates": 67870,
+      "geometry_computed": 67870,
+      "geometry_status": {
+        "AMBIGUOUS_LABEL": 1465,
+        "GEOMETRY_COMPUTED": 67870,
+        "NO_ELIGIBLE_GPS": 25276,
+        "NO_VALID_ORBIT": 1783
+      },
+      "groups": 96394,
+      "height_km_min_max": [
+        265.60600175043965,
+        582.3384634359381
+      ],
+      "max_height_sensitivity_elevation_deg": 0.11024337949582019,
+      "max_height_sensitivity_range_km": 0.999999428917647,
+      "network_geometry_computed": 66906,
+      "orbit_status": {
+        "AMBIGUOUS_LABEL": 1465,
+        "NO_SELECTED_TLE": 1783,
+        "PROPAGATED": 93146
+      },
+      "propagated": 93146,
+      "selected_72h": 93146,
+      "sgp4_codes": {
+        "0": 93146
+      },
+      "slant_range_km_min_max": [
+        337.21509063561325,
+        7800.890341171375
+      ],
+      "strict_geometry_computed": 44792
+    }
+  },
+  "track_rows": 192788
+}

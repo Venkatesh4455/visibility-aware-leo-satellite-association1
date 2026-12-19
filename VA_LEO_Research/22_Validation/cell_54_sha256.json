@@ -1,0 +1,14 @@
+{
+  "01_Configuration/cell_54_generalization_policy.json": "62eb6e37d51ac9cb4da0532c651fa4ff76e2a9305e51e5a75519a3708229119d",
+  "03_Source_Registry/cell_54_generalization_inventory.json": "d6e6ca9f495c4769c1e85e5d169b95ac706bfb5e8c40e7dea086eda0642d70b6",
+  "06_Processed_Data/cell_54_domain_protocol_audit.parquet": "b1405ea1b5c8db87011dcc0c0c7a48a39e954ddc4ab518fe8ff873b3325c14a6",
+  "06_Processed_Data/cell_54_domain_status_generalization.parquet": "7ce5fd0de33f0421d26a098774c17bdb05603de272205d2ddef89727d48c1d7b",
+  "06_Processed_Data/cell_54_generalization_summary.parquet": "82fa6a1a1b270c00b3d29a9e83b7890d8367016aa4b1a273646a5d370d4230e7",
+  "06_Processed_Data/cell_54_geographical_generalization.parquet": "6e0879b35da09df14adaf38de1b93307e5cd5dbbc6cc505898e7bd22e8d590aa",
+  "06_Processed_Data/cell_54_pop_generalization.parquet": "742989d0455258ef0551e77190e78bb4352f618ea805b9fe54ec91ff0e980970",
+  "06_Processed_Data/cell_54_temporal_generalization.parquet": "543e62aebdfd4747a6a84def44c6a9abb66f88f288c58fbe1ddfb4cdd8c1a6b6",
+  "06_Processed_Data/cell_54_unseen_satellite_generalization.parquet": "a556d4b6d642474255fe395fa607bb5b9646f3fd649b470b98bf81d1318a502c",
+  "06_Processed_Data/cell_54_unseen_satellite_group_audit.parquet": "2db12131cbccad2f16d1da6164ef8e5029fc38ff15c7916595571ba4329b3756",
+  "22_Validation/cell_54_generalization_validation.json": "d4995bce665ca437cabbb6813ef7dc2defc515a142f160be5f0a1b6b9db4e404",
+  "22_Validation/cell_54_warning_assessment.json": "536bcdb68e53822bf994b31f0c8a7d1fc20d34ce1d63a3c07aae15b9f19c4695"
+}

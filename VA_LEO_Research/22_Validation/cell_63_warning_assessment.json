@@ -1,0 +1,18 @@
+{
+  "FULL_PINNED_ENVIRONMENT": "NOT_VERIFIED — environment restoration was not run.",
+  "W16-LICENSE": "OPEN — licensing and redistribution rights still require documentary review.",
+  "W20-TRAJECTORY": "OPEN_PARTIALLY_AUDITED — independent trajectory truth validation and coordinate perturbation remain outstanding.",
+  "W41-HOLDOUT": "DOCUMENTED_LIMITATION — Test is not pristine prospective confirmation.",
+  "W46-NEGATIVE-SAMPLING": "OPEN — alternative negative-sampling sensitivity/refits remain outstanding.",
+  "W48-COMPACT-SEARCH": "DOCUMENTED_LIMITATION — compact training-only search retained.",
+  "W49-TARGET-PROXY": "DOCUMENTED_LIMITATION — same-timestamp observed association proxy, not operator-selected satellite ground truth.",
+  "W51-TRANSITION-PROXY": "DOCUMENTED_LIMITATION — observed association transitions, not verified operator handovers.",
+  "W54-DOMAIN-GENERALIZATION": "DOCUMENTED_LIMITATION — subgroup diagnostics are not independent leave-one-geography/PoP-out model fits.",
+  "W57-SHAP": "DOCUMENTED_LIMITATION — approximate SHAP and small deterministic sample; score scales differ.",
+  "W58-PDP": "DOCUMENTED_LIMITATION — strong feature correlation and low-support interaction cells.",
+  "W62-HYPOTHESIS-REGISTER": "NOT_FOUND_IN_CELL06_JSON_OUTPUTS — zero explicit entries in the four Cell 06 JSON artifacts inspected by Cell 62; do not generalize beyond that scope.",
+  "W62-REPORTING": "CORRECTION_ADDENDUM_CREATED — RP05 wording, RP06 excerpt completeness and RP10 stage separation documented separately.",
+  "cell_id": "CELL_063",
+  "no_warning_silently_closed": true,
+  "status": "WARNING"
+}

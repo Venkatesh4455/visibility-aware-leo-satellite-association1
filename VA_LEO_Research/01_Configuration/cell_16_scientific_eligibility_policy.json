@@ -1,0 +1,26 @@
+{
+  "candidate_policy": "Only independently enumerated historical Starlink candidates after Cell 27 status checks; exclude label-conditioned supplementary histories from primary candidate ranking. Geometric visibility does not establish service availability.",
+  "data_leakage_policy": "No future observations in predictive inputs, and separate retrospective reconstruction from prospective claims.",
+  "exclusion_policy": "Never impute orbital identities or force conflicts; report eligible denominator and all-observation coverage; assess selection bias by date/run/region when joined.",
+  "frozen_configuration_unchanged": true,
+  "join_policy": "Use verified run/session and time matching; report exclusions and coverage; no forced VM join. Satellite latitude/longitude in source are satellite position, not vehicle GPS.",
+  "label_policy": "Estimated serving satellite; not operator ground truth.",
+  "limits": {
+    "max_cpu_workers": 2,
+    "max_drive_bytes": 4500000000,
+    "minimum_free_reserve_bytes": 1220000000
+  },
+  "main_track": "retrospective; held-out observation agreement, not real-time prediction or operational validation",
+  "performance_policy": "Observed network performance associations only; alternative QoS not observed, replay is simulated.",
+  "plan_version": "1.0",
+  "project": "VA-LEO",
+  "publication_policy": "Private research backup only for raw and third-party material; provide source links, commit, acquisition queries, hashes, attributed aggregate results and original analysis code. Do not release raw or row-level derived third-party material until rights and privacy review complete. This audit is not legal clearance.",
+  "sensitivity_track": "collection timestamp <= snapshot cutoff; does not prove contemporaneous availability",
+  "status": "ACQUISITION_PHASE_ELIGIBILITY_ADDENDUM",
+  "tle_age_hours": [
+    24,
+    48,
+    72,
+    336
+  ]
+}

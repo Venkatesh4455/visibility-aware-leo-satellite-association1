@@ -1,0 +1,260 @@
+{
+  "checks": [
+    {
+      "azimuth_difference_deg": 1.0415909059702244e-06,
+      "elevation_difference_deg": 4.46379360141691e-08,
+      "fixed_reference_difference_km": 5.585732130729101e-06,
+      "group_id": "1754326213166|1754326213910",
+      "mode": "retrospective",
+      "range_difference_km": 2.4587973257439444e-07
+    },
+    {
+      "azimuth_difference_deg": 5.822839170832594e-07,
+      "elevation_difference_deg": 6.079444290207903e-07,
+      "fixed_reference_difference_km": 3.7049282390186164e-06,
+      "group_id": "1754338866955|1754338919927",
+      "mode": "retrospective",
+      "range_difference_km": 4.4600625415114337e-07
+    },
+    {
+      "azimuth_difference_deg": 1.3161582046450349e-07,
+      "elevation_difference_deg": 2.5488685650998377e-07,
+      "fixed_reference_difference_km": 5.1000181278600075e-06,
+      "group_id": "1754415458441|1754415552667",
+      "mode": "retrospective",
+      "range_difference_km": 3.401520984880335e-06
+    },
+    {
+      "azimuth_difference_deg": 7.143987943436514e-07,
+      "elevation_difference_deg": 2.819676154786066e-07,
+      "fixed_reference_difference_km": 5.418594609602477e-06,
+      "group_id": "1754429616391|1754429712573",
+      "mode": "retrospective",
+      "range_difference_km": 1.7766127484719618e-06
+    },
+    {
+      "azimuth_difference_deg": 2.2384608655556804e-07,
+      "elevation_difference_deg": 1.2215171096841004e-07,
+      "fixed_reference_difference_km": 4.132306282374419e-06,
+      "group_id": "1754433798132|1754433897143",
+      "mode": "collection_screen",
+      "range_difference_km": 2.2364814640241093e-06
+    },
+    {
+      "azimuth_difference_deg": 9.700362397779827e-07,
+      "elevation_difference_deg": 4.039272454292586e-07,
+      "fixed_reference_difference_km": 7.936077520698892e-06,
+      "group_id": "1754494524709|1754494543266",
+      "mode": "retrospective",
+      "range_difference_km": 2.6584104944049614e-06
+    },
+    {
+      "azimuth_difference_deg": 3.010573550454865e-07,
+      "elevation_difference_deg": 5.162535359204412e-07,
+      "fixed_reference_difference_km": 7.600274409687596e-06,
+      "group_id": "1754514731906|1754514762793",
+      "mode": "retrospective",
+      "range_difference_km": 4.041805141241639e-06
+    },
+    {
+      "azimuth_difference_deg": 3.010573550454865e-07,
+      "elevation_difference_deg": 5.162535359204412e-07,
+      "fixed_reference_difference_km": 7.600274409687596e-06,
+      "group_id": "1754514731906|1754514762793",
+      "mode": "collection_screen",
+      "range_difference_km": 4.041805141241639e-06
+    },
+    {
+      "azimuth_difference_deg": 1.771403788097814e-07,
+      "elevation_difference_deg": 1.1273226618868648e-07,
+      "fixed_reference_difference_km": 1.747770204927475e-06,
+      "group_id": "1754587424588|1754587513783",
+      "mode": "retrospective",
+      "range_difference_km": 6.789217650293722e-07
+    },
+    {
+      "fixed_reference_difference_km": 4.852317822185846e-06,
+      "group_id": "1754605228615|1754605316712",
+      "mode": "retrospective"
+    },
+    {
+      "azimuth_difference_deg": 1.9048209765060165e-07,
+      "elevation_difference_deg": 1.3788444164219982e-08,
+      "fixed_reference_difference_km": 1.623903114990395e-06,
+      "group_id": "1754594875005|1754594885777",
+      "mode": "retrospective",
+      "range_difference_km": 1.3664839570992626e-07
+    },
+    {
+      "fixed_reference_difference_km": 4.852317822185846e-06,
+      "group_id": "1754605228615|1754605316712",
+      "mode": "collection_screen"
+    },
+    {
+      "azimuth_difference_deg": 1.9048209765060165e-07,
+      "elevation_difference_deg": 1.3788444164219982e-08,
+      "fixed_reference_difference_km": 1.623903114990395e-06,
+      "group_id": "1754594875005|1754594885777",
+      "mode": "collection_screen",
+      "range_difference_km": 1.3664839570992626e-07
+    },
+    {
+      "azimuth_difference_deg": 6.5364815782231744e-09,
+      "elevation_difference_deg": 9.222381436302385e-08,
+      "fixed_reference_difference_km": 1.8121687766018167e-06,
+      "group_id": "1754611379763|1754611461760",
+      "mode": "retrospective",
+      "range_difference_km": 1.2652286613956676e-06
+    },
+    {
+      "azimuth_difference_deg": 4.177502432867186e-08,
+      "elevation_difference_deg": 5.87701265430951e-09,
+      "fixed_reference_difference_km": 4.5454656467669466e-07,
+      "group_id": "1754673256598|1754673311930",
+      "mode": "retrospective",
+      "range_difference_km": 7.915639343991643e-08
+    },
+    {
+      "azimuth_difference_deg": 4.90741740577505e-08,
+      "elevation_difference_deg": 1.1169470326422015e-07,
+      "fixed_reference_difference_km": 1.3483247862522297e-06,
+      "group_id": "1754696238022|1754696263043",
+      "mode": "retrospective",
+      "range_difference_km": 5.668860012519872e-07
+    },
+    {
+      "azimuth_difference_deg": 4.90741740577505e-08,
+      "elevation_difference_deg": 1.1169470326422015e-07,
+      "fixed_reference_difference_km": 1.3483247862522297e-06,
+      "group_id": "1754696238022|1754696263043",
+      "mode": "collection_screen",
+      "range_difference_km": 5.668860012519872e-07
+    },
+    {
+      "azimuth_difference_deg": 3.1659382671023195e-07,
+      "elevation_difference_deg": 2.71567003551354e-07,
+      "fixed_reference_difference_km": 4.265809125821174e-06,
+      "group_id": "1754697696335|1754697697270",
+      "mode": "retrospective",
+      "range_difference_km": 2.312769311174634e-06
+    },
+    {
+      "azimuth_difference_deg": 9.134183187597955e-08,
+      "elevation_difference_deg": 2.4506917384314875e-08,
+      "fixed_reference_difference_km": 1.1938949176068074e-06,
+      "group_id": "1754753416306|1754753488332",
+      "mode": "retrospective",
+      "range_difference_km": 3.8660073187202215e-07
+    },
+    {
+      "azimuth_difference_deg": 4.888256341928354e-07,
+      "elevation_difference_deg": 1.9280902563423297e-07,
+      "fixed_reference_difference_km": 6.236913455621667e-06,
+      "group_id": "1754767260097|1754767364283",
+      "mode": "retrospective",
+      "range_difference_km": 2.527877654756594e-06
+    },
+    {
+      "azimuth_difference_deg": 4.888256341928354e-07,
+      "elevation_difference_deg": 1.9280902563423297e-07,
+      "fixed_reference_difference_km": 6.236913455621667e-06,
+      "group_id": "1754767260097|1754767364283",
+      "mode": "collection_screen",
+      "range_difference_km": 2.527877654756594e-06
+    },
+    {
+      "azimuth_difference_deg": 1.1869428817590233e-07,
+      "elevation_difference_deg": 4.0672768619742783e-07,
+      "fixed_reference_difference_km": 4.9979683938630625e-06,
+      "group_id": "1754786700452|1754786728958",
+      "mode": "retrospective",
+      "range_difference_km": 3.460137293131993e-06
+    },
+    {
+      "azimuth_difference_deg": 9.864794492386864e-07,
+      "elevation_difference_deg": 2.846400093403645e-07,
+      "fixed_reference_difference_km": 6.550239212165704e-06,
+      "group_id": "1754844975456|1754845048823",
+      "mode": "retrospective",
+      "range_difference_km": 1.6554155308767804e-06
+    },
+    {
+      "azimuth_difference_deg": 1.536272407065553e-07,
+      "elevation_difference_deg": 4.398645501169085e-07,
+      "fixed_reference_difference_km": 7.17302395204113e-06,
+      "group_id": "1754868097880|1754868132800",
+      "mode": "retrospective",
+      "range_difference_km": 4.370610668047448e-06
+    },
+    {
+      "azimuth_difference_deg": 1.536272407065553e-07,
+      "elevation_difference_deg": 4.398645501169085e-07,
+      "fixed_reference_difference_km": 7.17302395204113e-06,
+      "group_id": "1754868097880|1754868132800",
+      "mode": "collection_screen",
+      "range_difference_km": 4.370610668047448e-06
+    },
+    {
+      "azimuth_difference_deg": 2.3496303924730455e-07,
+      "elevation_difference_deg": 2.432282641962047e-07,
+      "fixed_reference_difference_km": 3.118375360348471e-06,
+      "group_id": "1754875767431|1754875768650",
+      "mode": "retrospective",
+      "range_difference_km": 1.2384978163026972e-06
+    },
+    {
+      "azimuth_difference_deg": 2.460256212089007e-07,
+      "elevation_difference_deg": 1.0428124141981243e-08,
+      "fixed_reference_difference_km": 2.5753956984676768e-06,
+      "group_id": "1754931295021|1754931342153",
+      "mode": "retrospective",
+      "range_difference_km": 1.389973931509303e-07
+    },
+    {
+      "azimuth_difference_deg": 1.0339499567635357e-07,
+      "elevation_difference_deg": 1.3699167311642668e-07,
+      "fixed_reference_difference_km": 2.1071071937340877e-06,
+      "group_id": "1754955168276|1754955170418",
+      "mode": "retrospective",
+      "range_difference_km": 1.111617052629299e-06
+    },
+    {
+      "azimuth_difference_deg": 1.0339499567635357e-07,
+      "elevation_difference_deg": 1.3699167311642668e-07,
+      "fixed_reference_difference_km": 2.1071071937340877e-06,
+      "group_id": "1754955168276|1754955170418",
+      "mode": "collection_screen",
+      "range_difference_km": 1.111617052629299e-06
+    },
+    {
+      "azimuth_difference_deg": 3.808348196798761e-07,
+      "elevation_difference_deg": 8.489887903806448e-08,
+      "fixed_reference_difference_km": 2.404959152783061e-06,
+      "group_id": "1754965524819|1754965617940",
+      "mode": "retrospective",
+      "range_difference_km": 5.366525783756515e-07
+    },
+    {
+      "azimuth_difference_deg": 6.974477742005547e-07,
+      "elevation_difference_deg": 3.6263708125261473e-07,
+      "fixed_reference_difference_km": 7.681782789257286e-06,
+      "group_id": "1755031539848|1755031541787",
+      "mode": "retrospective",
+      "range_difference_km": 3.2069197004602756e-06
+    },
+    {
+      "azimuth_difference_deg": 6.974477742005547e-07,
+      "elevation_difference_deg": 3.6263708125261473e-07,
+      "fixed_reference_difference_km": 7.681782789257286e-06,
+      "group_id": "1755031539848|1755031541787",
+      "mode": "collection_screen",
+      "range_difference_km": 3.2069197004602756e-06
+    }
+  ],
+  "maxima": {
+    "elevation_difference_deg": 6.079444290207903e-07,
+    "fixed_difference_km": 7.936077520698892e-06,
+    "range_difference_km": 4.370610668047448e-06
+  },
+  "reference": "Skyfield; shared SGP4 engine, independent coordinate path, not independent orbit truth"
+}

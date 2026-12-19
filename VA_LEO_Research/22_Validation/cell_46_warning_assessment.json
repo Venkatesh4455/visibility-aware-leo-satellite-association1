@@ -1,0 +1,51 @@
+{
+  "cell_id": "CELL_046",
+  "no_upstream_warning_silently_closed": true,
+  "previous_active_ids": [
+    "W16-LICENSE",
+    "W20-TRAJECTORY"
+  ],
+  "project": "VA-LEO",
+  "remaining_active_ids": [
+    "W16-LICENSE",
+    "W20-TRAJECTORY",
+    "W46-NEGATIVE-SAMPLING"
+  ],
+  "warning_dispositions": {
+    "W16-LICENSE": {
+      "follow_up": "Verify release/redistribution permissions before Cell 64.",
+      "mitigation": "Write outputs only to the private Google Drive research workspace; no public redistribution.",
+      "status": "OPEN_NOT_CLOSED_BY_CELL46"
+    },
+    "W20-TRAJECTORY": {
+      "follow_up": "Strict-subset mobility robustness audit remains required in Cell 55.",
+      "mitigation": "Reuse only Cell 45 accepted past-derived heading alignment and observer range-rate predictors; exclude recorded/causal speed, future inputs and teacher-forced history.",
+      "status": "OPEN_NOT_CLOSED_BY_CELL46"
+    },
+    "W41-HOLDOUT": {
+      "detail": "Cells 33–40 included pre-split full-period descriptive/inferential exposure; later run-disjoint evaluation is not untouched prospective confirmation.",
+      "status": "DOCUMENTED_LIMITATION_RETAINED"
+    },
+    "W42-HOLDOUT-SCOPE": {
+      "detail": "Known-metadata holdout and purge scope do not establish independence across every date, region or satellite identity.",
+      "status": "DOCUMENTED_LIMITATION_RETAINED"
+    },
+    "W43-ANGULAR": {
+      "detail": "Cell 43 angular-rate product is not used as a predictor in this cell.",
+      "status": "DOCUMENTED_LIMITATION_RETAINED"
+    },
+    "W44-SCORE": {
+      "detail": "Cell 44 heuristic ranks/scores and teacher-forced history are not used as labels or predictors.",
+      "status": "DOCUMENTED_LIMITATION_RETAINED"
+    },
+    "W45-HOLDOUT-IO": {
+      "detail": "Cell 41 virtual reader reads snapshot-level artifacts before filtering explicit TRAIN group IDs; only yielded TRAIN choice sets enter this model matrix.",
+      "status": "DOCUMENTED_IMPLEMENTATION_LIMITATION_RETAINED"
+    },
+    "W46-NEGATIVE-SAMPLING": {
+      "detail": "For fitting only, at most 48 negatives per covered choice set were sampled without replacement; every positive and every covered group was retained with group-total weight 1.",
+      "required_follow_up": "Cells 49–50 must score the complete eligible candidate sets; assess sampling sensitivity/robustness by Cell 55 if conclusions depend on it.",
+      "status": "OPEN_FOR_FULL_CANDIDATE_EVALUATION"
+    }
+  }
+}

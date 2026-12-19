@@ -1,0 +1,15 @@
+{
+  "01_Configuration/cell_44_proposed_policy.json": "a2e4bd88c0e55bd29e13b1719ebb4c4e17228a21b980816e6248d0af00f3946f",
+  "03_Source_Registry/cell_44_proposed_inventory.json": "e5bea1b5ec8cbeef2b75b0a24e2c8d535d844ade5362e8dc8e66064643b70c4e",
+  "06_Processed_Data/cell_44_baseline_comparisons.parquet": "6ce3ca1ed04add6363e0747e94ecdcfbc1cb55a343dceed5e84267efbd2db029",
+  "06_Processed_Data/cell_44_baseline_rank_audit.parquet": "09fb72313d86e9323263c94a4d9813452e9bf240ee97371de2e1763941fec475",
+  "06_Processed_Data/cell_44_development_ranks.parquet": "7a60e96bbb9e440e873ece16395010ca1c3311993b9bb3229e12ec9efc161365",
+  "06_Processed_Data/cell_44_proposed_metrics.parquet": "3315c5cabe6506f2d51dbcd7354487d5a49447406b4c49380060f5b096436057",
+  "06_Processed_Data/cell_44_proposed_run_summary.parquet": "a23f7bd37c96cfa29b652a029635c6a05a98cd4a5456a4fda77c8665145342b4",
+  "06_Processed_Data/cell_44_proposed_scorer.py": "3292176799a1fe450231c782aa04d82bcbf448433e9b8e49b8f3ae669b8eb58c",
+  "06_Processed_Data/cell_44_snapshot_audit.parquet": "44a5de357ae43620514ea8119978ac5f035a7e341b4d59b5e3ef7a5cd9c52bbb",
+  "06_Processed_Data/cell_44_weight_grid.parquet": "b4012a6ce59419180deaf46d4746402287bf3dea75a3350233535535bcda8baa",
+  "22_Validation/cell_44_proposed_summary.json": "a62c3fd65ac145209b600475a309402899d57d29eac3a66227ce947676669ade",
+  "22_Validation/cell_44_proposed_validation.json": "420f1e76f5d704dc6dafa7adcf5b9e06d7db8481c03dc9fa94fc99003c9fcd18",
+  "22_Validation/cell_44_warning_assessment.json": "4f4951e2ff9640c5fdbec15b2c61b3288de875aa52a12ad6de293479fdf94b5e"
+}

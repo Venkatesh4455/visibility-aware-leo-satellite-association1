@@ -1,0 +1,37 @@
+{
+  "artifacts": {
+    "groups": {
+      "bytes": 14914072,
+      "path": "06_Processed_Data/cell_26_observed_geometry_group_validation.parquet",
+      "readback": "PASS",
+      "rows": 192788,
+      "sha256": "2632e640cc034130630f688bfb2a9ccfec7c6752c43dfb5f5148a7b8a9a7fd9e"
+    },
+    "horizon": {
+      "bytes": 21340,
+      "path": "22_Validation/cell_26_horizon_inconsistencies.parquet",
+      "readback": "PASS",
+      "rows": 24,
+      "sha256": "3ae7828d1e1b06ed548854588c27185cbf010c8f05a66b8e0123474e1e53aaf9"
+    },
+    "rows": {
+      "bytes": 20836227,
+      "path": "06_Processed_Data/cell_26_observed_geometry_row_comparison.parquet",
+      "readback": "PASS",
+      "rows": 196468,
+      "sha256": "4b4ecebb2d8a1b7617252887a1661ab9c39696ea79b87bec8a042a98106b7211"
+    }
+  },
+  "commit": "9a50f2fa7620b27c629b721bdde25924a17b5ba1",
+  "group_key": [
+    "group_id",
+    "orbit_track"
+  ],
+  "row_key": [
+    "source_row_index",
+    "orbit_track"
+  ],
+  "scope": "Observed-label diagnostics only",
+  "source_geometry": "03_Source_Registry/cell_25_orbital_geometry_inventory.json",
+  "source_lineage": "06_Processed_Data/cell_22_association_row_quality.parquet"
+}

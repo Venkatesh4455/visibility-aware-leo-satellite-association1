@@ -1,0 +1,58 @@
+{
+  "artifacts": {
+    "conditional_logit_coefficients": {
+      "bytes": 8149,
+      "path": "06_Processed_Data/cell_45_conditional_logit_coefficients.parquet",
+      "readback": "PASS",
+      "rows": 7,
+      "sha256": "10801466e6b263dac5e03371c71dce3d10e8943b037efca753a6300d1b24d215"
+    },
+    "logistic_ranker_coefficients": {
+      "bytes": 8266,
+      "path": "06_Processed_Data/cell_45_logistic_ranker_coefficients.parquet",
+      "readback": "PASS",
+      "rows": 8,
+      "sha256": "9b6bcca0cd97fc433cd16f4186b7bc5085f87fffa43e4b46b73e537baa8cb810"
+    },
+    "training_choice_set_audit": {
+      "bytes": 280729,
+      "path": "06_Processed_Data/cell_45_training_choice_set_audit.parquet",
+      "readback": "PASS",
+      "rows": 41320,
+      "sha256": "b4c3c9ffa0c59be8eb4d414d4767fc2c20f7f43cdf1c5c43189cd1346a92bd75"
+    }
+  },
+  "cell_id": "CELL_045",
+  "completed_utc": "2026-12-17T10:45:29.855261+00:00",
+  "feature_count": 7,
+  "model_files": [
+    "06_Processed_Data/cell_45_conditional_logit_model.json",
+    "06_Processed_Data/cell_45_logistic_ranker_model.json",
+    "06_Processed_Data/cell_45_preprocessing.json"
+  ],
+  "models_converged": {
+    "conditional_logit": true,
+    "logistic_ranker": true
+  },
+  "parent_inventories": {
+    "cell41": "03_Source_Registry/cell_41_modelling_inventory.json",
+    "cell42": "03_Source_Registry/cell_42_split_inventory.json",
+    "cell43": "03_Source_Registry/cell_43_baseline_inventory.json",
+    "cell44": "03_Source_Registry/cell_44_proposed_inventory.json"
+  },
+  "plan_version": "1.0",
+  "project": "VA-LEO",
+  "representation": "VIRTUAL_CHOICE_SET_TRAINING_WITH_DISK_BACKED_FEATURE_MATRIX",
+  "source_scope": {
+    "candidate_rows_reconstructed": 15671917,
+    "covered_choice_sets": 41320,
+    "max_tle_age_hours": 72,
+    "orbit_track": "retrospective",
+    "protocol": "primary_chronological",
+    "split": "TRAIN",
+    "threshold_deg": 0,
+    "train_group_count": 57483
+  },
+  "test_scored": false,
+  "validation_scored": false
+}

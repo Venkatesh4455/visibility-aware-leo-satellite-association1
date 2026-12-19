@@ -1,0 +1,348 @@
+{
+  "commit": "9a50f2fa7620b27c629b721bdde25924a17b5ba1",
+  "identity_policy": "source_sha256 + source_row_index",
+  "tables": {
+    "august_pop": {
+      "coordinate_invalid_rows": 0,
+      "coordinate_pairs": 8473,
+      "coordinate_valid_rows": 9087,
+      "no_scientific_join": true,
+      "normalized_path": "06_Processed_Data/cell_19_august_pop_normalized.parquet",
+      "normalized_sha256": "1d2966650f05c10f98e780a9823c2b17044c642d5f19a894f84d03bb925c1cf8",
+      "raw_modified": false,
+      "reason": "No run ID; separate sparse PoP context; no cross-session movement or vehicle-position substitution.",
+      "rows": 9087,
+      "source_order_decreases": 0,
+      "source_sha256": "7b4f9277fcbca95b92872feaab3b03775ef7e992e5d4e81ca4dd63f4f0043957",
+      "table": "august_pop",
+      "trajectory_constructed": false,
+      "unique_timestamps": 9087
+    },
+    "july_pop": {
+      "coordinate_invalid_rows": 0,
+      "coordinate_pairs": 331,
+      "coordinate_valid_rows": 379,
+      "no_scientific_join": true,
+      "normalized_path": "06_Processed_Data/cell_19_july_pop_normalized.parquet",
+      "normalized_sha256": "8fe6c28e995ffea2508e987fbe2a77be4a21800eb26ae4570431bc707c579f94",
+      "raw_modified": false,
+      "reason": "No run ID; separate sparse PoP context; no cross-session movement or vehicle-position substitution.",
+      "rows": 379,
+      "source_order_decreases": 0,
+      "source_sha256": "684a1ba7ed701daa54ae2416442f7430c9f6b8ecc782775b7277f5c8f35c2160",
+      "table": "july_pop",
+      "trajectory_constructed": false,
+      "unique_timestamps": 379
+    },
+    "tcp": {
+      "coordinate_invalid_rows": 0,
+      "delta_t_s": {
+        "max": 0.504,
+        "median": 0.5,
+        "min": 0.496,
+        "n": 136582,
+        "p25": 0.5,
+        "p75": 0.5,
+        "p95": 0.5,
+        "p99": 0.501
+      },
+      "displacement_m": {
+        "max": 494.53259886393386,
+        "median": 0.0,
+        "min": 0.0,
+        "n": 136582,
+        "p25": 0.0,
+        "p75": 32.33516566809931,
+        "p95": 38.05118538859774,
+        "p99": 40.18636901593825
+      },
+      "gps_motion_states": {
+        "mobile_proxy": 31365,
+        "stationary_proxy": 37540,
+        "unclassified": 68245
+      },
+      "jump_edges": 33622,
+      "jump_endpoint_groups": 67236,
+      "long_gap_edges": 0,
+      "no_scientific_join": true,
+      "normalized_path": "06_Processed_Data/cell_19_tcp_normalized.parquet",
+      "normalized_sha256": "f5e5e8f9c064b71e5349813b8d95097482e4eea4bede7253c7b4e761dca2922b",
+      "past_only_edges": 69482,
+      "past_only_points": 103528,
+      "past_only_rows": 103528,
+      "position_conflict_groups": 0,
+      "position_conflict_rows": 0,
+      "raw_implied_speed_mps": {
+        "max": 989.0651977278677,
+        "median": 0.0,
+        "min": 0.0,
+        "n": 136582,
+        "p25": 0.0,
+        "p75": 64.67169404384215,
+        "p95": 76.10404262290437,
+        "p99": 80.36794942803984
+      },
+      "raw_modified": false,
+      "recorded_motion_states": {
+        "mobile_proxy": 126886,
+        "stationary_proxy": 10264
+      },
+      "recorded_speed_high_rows": 0,
+      "recorded_speed_mps": {
+        "max": 44.64507400355201,
+        "median": 32.36105364159359,
+        "min": 0.0010000016576,
+        "n": 137150,
+        "p25": 21.2360352007936,
+        "p75": 35.8170593702592,
+        "p95": 38.422063688307205,
+        "p99": 41.01706798977921
+      },
+      "recorded_speed_negative_rows": 0,
+      "recorded_speed_nonfinite_rows": 0,
+      "repeated_position_edges": 68327,
+      "repeated_timestamp_groups": 0,
+      "repeated_timestamp_rows": 0,
+      "row_quality": {
+        "bytes": 9536801,
+        "path": "06_Processed_Data/cell_20_tcp_row_quality.parquet",
+        "readback": "PASS",
+        "rows": 137150,
+        "sha256": "9416c5db1e4419516043a902958d56c5224e3edddce7edc89ede8c4d56757e3e"
+      },
+      "rows": 137150,
+      "run_report": "22_Validation/cell_20_tcp_run_quality.json.gz",
+      "runs": 568,
+      "segments": 1009,
+      "sensitivity": {
+        "gap_10s_speed_45mps": {
+          "comparable_edges": 136582,
+          "jump_edges": 50593
+        },
+        "gap_10s_speed_65mps": {
+          "comparable_edges": 136582,
+          "jump_edges": 33622
+        },
+        "gap_10s_speed_85mps": {
+          "comparable_edges": 136582,
+          "jump_edges": 304
+        },
+        "gap_30s_speed_45mps": {
+          "comparable_edges": 136582,
+          "jump_edges": 50593
+        },
+        "gap_30s_speed_65mps": {
+          "comparable_edges": 136582,
+          "jump_edges": 33622
+        },
+        "gap_30s_speed_85mps": {
+          "comparable_edges": 136582,
+          "jump_edges": 304
+        },
+        "gap_5s_speed_45mps": {
+          "comparable_edges": 136582,
+          "jump_edges": 50593
+        },
+        "gap_5s_speed_65mps": {
+          "comparable_edges": 136582,
+          "jump_edges": 33622
+        },
+        "gap_5s_speed_85mps": {
+          "comparable_edges": 136582,
+          "jump_edges": 304
+        }
+      },
+      "source_order_decreases": 0,
+      "source_sha256": "14d57044db39b949d3a29f10fe884672af4284acc71ba4320f9cb6954af42353",
+      "speed_abs_difference_mps": {
+        "max": 42.44681252208613,
+        "median": 21.538035701388804,
+        "min": 2.9237687394670364e-05,
+        "n": 68905,
+        "p25": 4.416007319961601,
+        "p75": 29.399048731782404,
+        "p95": 31.909189696477522,
+        "p99": 32.43775995271424
+      },
+      "speed_disagreement_edges": 43816,
+      "strict_edges": 68905,
+      "strict_retrospective_points": 69914,
+      "strict_retrospective_rows": 69914,
+      "strict_speed_mps": {
+        "max": 64.99975082169922,
+        "median": 0.04922731148391822,
+        "min": 0.0,
+        "n": 68905,
+        "p25": 0.0,
+        "p75": 43.90678627513581,
+        "p95": 62.85047756679885,
+        "p99": 64.55609420131337
+      },
+      "table": "tcp",
+      "timestamp_groups": 137150,
+      "trajectory_points": {
+        "bytes": 9446137,
+        "path": "06_Processed_Data/cell_20_tcp_trajectory_points.parquet",
+        "readback": "PASS",
+        "rows": 137150,
+        "sha256": "dffadc9268ed9b887382a3cdbad39014197667e4c608baab5975ec4136affe3b"
+      },
+      "unambiguous_position_groups": 137150
+    },
+    "vm": {
+      "coordinate_invalid_rows": 0,
+      "delta_t_s": {
+        "max": 18.995,
+        "median": 0.2,
+        "min": 0.001,
+        "n": 163880,
+        "p25": 0.196,
+        "p75": 0.205,
+        "p95": 0.217,
+        "p99": 0.256
+      },
+      "displacement_m": {
+        "max": 365.703423810858,
+        "median": 0.0,
+        "min": 0.0,
+        "n": 163880,
+        "p25": 0.0,
+        "p75": 0.0,
+        "p95": 35.82684927336746,
+        "p99": 38.43900274553878
+      },
+      "gps_motion_states": {
+        "mobile_proxy": 5939,
+        "stationary_proxy": 78980,
+        "unclassified": 80090
+      },
+      "jump_edges": 26441,
+      "jump_endpoint_groups": 52882,
+      "long_gap_edges": 6,
+      "no_scientific_join": true,
+      "normalized_path": "06_Processed_Data/cell_19_vm_normalized.parquet",
+      "normalized_sha256": "52dae4d90c868a04c4c8229416e401874b7a40818fc405f3c90767adbffef3aa",
+      "past_only_edges": 111179,
+      "past_only_points": 138568,
+      "past_only_rows": 138622,
+      "position_conflict_groups": 0,
+      "position_conflict_rows": 0,
+      "raw_implied_speed_mps": {
+        "max": 1322.5335900900145,
+        "median": 0.0,
+        "min": 0.0,
+        "n": 163880,
+        "p25": 0.0,
+        "p75": 0.0,
+        "p95": 177.68057608371183,
+        "p99": 195.69125828523897
+      },
+      "raw_modified": false,
+      "recorded_motion_states": {
+        "mobile_proxy": 152909,
+        "stationary_proxy": 12100
+      },
+      "recorded_speed_high_rows": 0,
+      "recorded_speed_mps": {
+        "max": 44.611073947193596,
+        "median": 32.526053915097606,
+        "min": 0.0,
+        "n": 165069,
+        "p25": 22.310036981056,
+        "p75": 35.8360594017536,
+        "p95": 38.436063711513604,
+        "p99": 41.286068435673606
+      },
+      "recorded_speed_negative_rows": 0,
+      "recorded_speed_nonfinite_rows": 0,
+      "repeated_position_edges": 130663,
+      "repeated_timestamp_groups": 60,
+      "repeated_timestamp_rows": 120,
+      "row_quality": {
+        "bytes": 5973253,
+        "path": "06_Processed_Data/cell_20_vm_row_quality.parquet",
+        "readback": "PASS",
+        "rows": 165069,
+        "sha256": "6773ebae6c1d3aecbaf40537d2442042cfb1b9c4c09631bb9d89f95aff5f6dca"
+      },
+      "rows": 165069,
+      "run_report": "22_Validation/cell_20_vm_run_quality.json.gz",
+      "runs": 1129,
+      "segments": 27208,
+      "sensitivity": {
+        "gap_10s_speed_45mps": {
+          "comparable_edges": 163874,
+          "jump_edges": 27636
+        },
+        "gap_10s_speed_65mps": {
+          "comparable_edges": 163874,
+          "jump_edges": 26441
+        },
+        "gap_10s_speed_85mps": {
+          "comparable_edges": 163874,
+          "jump_edges": 25440
+        },
+        "gap_30s_speed_45mps": {
+          "comparable_edges": 163880,
+          "jump_edges": 27636
+        },
+        "gap_30s_speed_65mps": {
+          "comparable_edges": 163880,
+          "jump_edges": 26441
+        },
+        "gap_30s_speed_85mps": {
+          "comparable_edges": 163880,
+          "jump_edges": 25440
+        },
+        "gap_5s_speed_45mps": {
+          "comparable_edges": 163868,
+          "jump_edges": 27636
+        },
+        "gap_5s_speed_65mps": {
+          "comparable_edges": 163868,
+          "jump_edges": 26441
+        },
+        "gap_5s_speed_85mps": {
+          "comparable_edges": 163868,
+          "jump_edges": 25440
+        }
+      },
+      "source_order_decreases": 0,
+      "source_sha256": "71c6f1604654b50b552bf1f8c9f0d873a724ff31e7a26a9961955add2846a3db",
+      "speed_abs_difference_mps": {
+        "max": 55.091917203134116,
+        "median": 29.414048756646405,
+        "min": 0.0,
+        "n": 84919,
+        "p25": 6.8460113479296005,
+        "p75": 35.213058369068804,
+        "p95": 38.415063676704,
+        "p99": 42.465360526698205
+      },
+      "speed_disagreement_edges": 59348,
+      "strict_edges": 84919,
+      "strict_retrospective_points": 112127,
+      "strict_retrospective_rows": 112177,
+      "strict_speed_mps": {
+        "max": 64.99619881961397,
+        "median": 0.0,
+        "min": 0.0,
+        "n": 84919,
+        "p25": 0.0,
+        "p75": 0.0,
+        "p95": 3.800442355517834,
+        "p99": 49.97984510318454
+      },
+      "table": "vm",
+      "timestamp_groups": 165009,
+      "trajectory_points": {
+        "bytes": 5230268,
+        "path": "06_Processed_Data/cell_20_vm_trajectory_points.parquet",
+        "readback": "PASS",
+        "rows": 165009,
+        "sha256": "d9d7ffde6313a2a2458e68c6978cc57184625a6f9c50eb8edb8dd44e92898c96"
+      },
+      "unambiguous_position_groups": 165009
+    }
+  }
+}

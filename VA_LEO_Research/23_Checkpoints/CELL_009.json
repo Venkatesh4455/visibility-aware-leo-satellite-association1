@@ -1,0 +1,49 @@
+{
+  "payload": {
+    "batch_id": null,
+    "cell_id": "CELL_009",
+    "completed_utc": "2026-12-16T06:22:24.319373+00:00",
+    "config_sha256": "51b8380b899a1bc94dd441299946152dc4fc1ad39ffcadb5f4b351930c5afefc",
+    "details": {},
+    "elapsed_seconds": 71.86,
+    "fingerprint": "c166ea13b72d8be0a73b95e1d93713a4fdcfb4d97f327fa151f6dc1eb5772590",
+    "inputs": {
+      "00_Master_Plan/VA_LEO_Master_Plan_v1.0.json": "54c3cdb1182db8463f1ff77776939704def2d691929d2552c06a29988d45299b",
+      "01_Configuration/cell_05_resource_policy.json": "2a41508059586342efb4c387516fe5e594448a41b333899d1a7d3128b84931cc",
+      "01_Configuration/cell_06_master_configuration.json": "51b8380b899a1bc94dd441299946152dc4fc1ad39ffcadb5f4b351930c5afefc",
+      "02_Environment/cell_03_dependencies.json": "9ff7bba31c6ef07dd438fd5ea9eb2eff7999bad181b63b39d86280f8c024d09f",
+      "02_Environment/cell_03_requirements_verified.txt": "6005cb95cb03cadcb27b9d1f07ca82e63d708a45f7edd7965e7f7ea6a0666b23",
+      "02_Environment/cell_04_environment.json": "453fc2764cdda9e934158e20bfa3c6f35c72395522176ed24a74f8a6f804d92a",
+      "02_Environment/cell_04_installed_distributions.txt": "365d0e71752e122645de18e474d4b7e711f0246ab7d90697d30bb4bcdc108ae9",
+      "02_Environment/cell_04_sha256.json": "d679df6ae047946f94698b31ec672c4ba1cbed15cfdafb653b78a194dddb33d9",
+      "02_Environment/cell_05_resource_validation.json": "f87a1e8049270b4b5dbe5a1d68bfed9143b509c0560928637140ba9337a9e6d0",
+      "02_Environment/cell_05_sha256.json": "4c04dbdb3180dbf427d032db2fe70e39c1efca1c4d3c2001ed80758278f230dd",
+      "22_Validation/cell_02_directory_validation.json": "267ab807e5019130db4df2aa8ed62fb47c168dce23e5eda496f2e73a14e06309",
+      "22_Validation/cell_06_configuration_validation.json": "728cc98295f562059228a84ca1996f4419ba59538b8fc41b3f2ea2c5e6739122",
+      "22_Validation/cell_06_sha256.json": "84d9fd27f3e74da8bfe742d2ba0e9f94071b8d1f5cbabe24db9d16b09ed5422e",
+      "22_Validation/cell_08_recovery_validation.json": "0c7e46375e3fca31e0014f238f9f0522680a70fad2045b14bcdf76be1dface14",
+      "22_Validation/cell_08_sha256.json": "bf33e335360b5b18aa7fc9d4dc62eb37c0b382ca8d0f7b8a1ee9222f6688c70c",
+      "22_Validation/phase_01_validation.json": "2d4d0fe91e920f5d660e130ad9fe7fa7c4795b2e2bf808b38de57e7a87b64eef",
+      "23_Checkpoints/CELL_008.json": "031d93a4149251f7d21f517a59007677fcd75cf956596a171cd8740104bda4ff",
+      "23_Checkpoints/va_leo_recovery_v1.py": "c78233a718f5ed5adc46044734daa66cdfabf67bfe1a48394f56c37070c5cda8"
+    },
+    "module_sha256": "c78233a718f5ed5adc46044734daa66cdfabf67bfe1a48394f56c37070c5cda8",
+    "outputs": {
+      "03_Source_Registry/cell_09_source_registry.json": "bfaabe49c6d431dcc13313320be4f7da08db7ba380874920159e493f7bf7a32f",
+      "22_Validation/cell_09_sha256.json": "fd14fa79dc2295b61da9576df5891c163a7aa8f06b9c55692f564bc599d98600",
+      "22_Validation/cell_09_source_validation.json": "0644c011c7f99d37b172e89c640e2e6706409d409cd87737a4a014bf63c41e7a"
+    },
+    "parameters": {
+      "probe_epoch_jd": 2460888.5,
+      "probe_page_size": 1,
+      "purpose": "official_source_configuration",
+      "registry_schema": "1.0"
+    },
+    "project": "VA-LEO",
+    "required_batch_records": {},
+    "schema_version": "1.0",
+    "status": "PASS",
+    "warnings": []
+  },
+  "payload_sha256": "0a0fd9e295bf74b54fc90014953a3e06e0f9c1adb73c94bb68ef5d68adcb4455"
+}

@@ -1,0 +1,17 @@
+{
+  "coverage": {
+    "1000": 94022,
+    "2000": 94215,
+    "500": 93700
+  },
+  "maximum_absolute_mean_difference_ms": 1.1638690011750441e-11,
+  "mean_compare_atol_ms": 1e-07,
+  "mean_compare_rtol": 1e-09,
+  "memberships_1000ms": 9153573,
+  "negative_rtt": 0,
+  "nonfinite_rtt": 0,
+  "session_boundary_interval_nulls": 1536,
+  "session_boundary_recheck": "PASS",
+  "source_rows": 13114287,
+  "source_runs": 1131
+}

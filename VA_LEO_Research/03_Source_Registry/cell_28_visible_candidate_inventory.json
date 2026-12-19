@@ -1,0 +1,406 @@
+{
+  "candidate_key": [
+    "group_id",
+    "orbit_track",
+    "norad_id"
+  ],
+  "cell_id": "CELL_028",
+  "eligible_pair_attempts": 676919493,
+  "group_key": [
+    "group_id",
+    "orbit_track"
+  ],
+  "group_visibility_artifact": {
+    "bytes": 5239525,
+    "path": "06_Processed_Data/cell_28_group_visibility.parquet",
+    "readback": "PASS",
+    "rows": 192788,
+    "sha256": "72e164fdc144999fa7235dced2fe6b707cd64e3fc32e3dc8e40d5cafb0ab3052"
+  },
+  "parts": [
+    {
+      "candidate_artifact": {
+        "bytes": 16480948,
+        "path": "06_Processed_Data/cell_28_snapshot_01_visible_candidates.parquet",
+        "readback": "PASS",
+        "rows": 642222,
+        "sha256": "31d82b36253617b9dde4013b872f342f58f730b8d41061ea40de848a741d734f"
+      },
+      "group_artifact": {
+        "bytes": 120270,
+        "path": "06_Processed_Data/cell_28_snapshot_01_group_visibility.parquet",
+        "readback": "PASS",
+        "rows": 3678,
+        "sha256": "2a44af1d08225aad0b99dc5941d1b5943e6a51f0c4202325de34ab6254515fea"
+      },
+      "snapshot_utc": "2025-08-04T12:00:00Z"
+    },
+    {
+      "candidate_artifact": {
+        "bytes": 72468954,
+        "path": "06_Processed_Data/cell_28_snapshot_02_visible_candidates.parquet",
+        "readback": "PASS",
+        "rows": 2592129,
+        "sha256": "eaadfde742bc9621218f11637361828b4268d7848d6f6b66b0bccf2e748202d5"
+      },
+      "group_artifact": {
+        "bytes": 390453,
+        "path": "06_Processed_Data/cell_28_snapshot_02_group_visibility.parquet",
+        "readback": "PASS",
+        "rows": 15702,
+        "sha256": "79f331099ec512a3d393c288b5341fd488b709cde62edebe9de91ce448da3fc9"
+      },
+      "snapshot_utc": "2025-08-04T18:00:00Z"
+    },
+    {
+      "candidate_artifact": {
+        "bytes": 23752989,
+        "path": "06_Processed_Data/cell_28_snapshot_03_visible_candidates.parquet",
+        "readback": "PASS",
+        "rows": 904847,
+        "sha256": "e7967b2dcdac5e9c8bd8e5c5c3c25297dcbbf3bf893650ee7b663cf95e74f0be"
+      },
+      "group_artifact": {
+        "bytes": 166932,
+        "path": "06_Processed_Data/cell_28_snapshot_03_group_visibility.parquet",
+        "readback": "PASS",
+        "rows": 5962,
+        "sha256": "8afe61a81d58f62cdea1cae5bc1781943911282d94569a17a3e19d874c51824f"
+      },
+      "snapshot_utc": "2025-08-05T12:00:00Z"
+    },
+    {
+      "candidate_artifact": {
+        "bytes": 82501819,
+        "path": "06_Processed_Data/cell_28_snapshot_04_visible_candidates.parquet",
+        "readback": "PASS",
+        "rows": 3041902,
+        "sha256": "e5e16013887a8b21e16c35f3a299161924178b14d5be26e6e853b44d12ac3ec7"
+      },
+      "group_artifact": {
+        "bytes": 424684,
+        "path": "06_Processed_Data/cell_28_snapshot_04_group_visibility.parquet",
+        "readback": "PASS",
+        "rows": 15496,
+        "sha256": "6c243003dd5e6c894fb6812e9fb16d147b863e4842a6ebb382d6648d4a0dadf1"
+      },
+      "snapshot_utc": "2025-08-05T18:00:00Z"
+    },
+    {
+      "candidate_artifact": {
+        "bytes": 51490798,
+        "path": "06_Processed_Data/cell_28_snapshot_05_visible_candidates.parquet",
+        "readback": "PASS",
+        "rows": 2028933,
+        "sha256": "97da7eb910d691e4202cfc9d4bf03b739613c13a3f8e7b0b0a731c23379f14ba"
+      },
+      "group_artifact": {
+        "bytes": 326840,
+        "path": "06_Processed_Data/cell_28_snapshot_05_group_visibility.parquet",
+        "readback": "PASS",
+        "rows": 13490,
+        "sha256": "414fa0a3a9ee3193cd80bbe4857eb350f36100d85cc0702606df4812f87ab4f3"
+      },
+      "snapshot_utc": "2025-08-06T12:00:00Z"
+    },
+    {
+      "candidate_artifact": {
+        "bytes": 58236749,
+        "path": "06_Processed_Data/cell_28_snapshot_06_visible_candidates.parquet",
+        "readback": "PASS",
+        "rows": 2282118,
+        "sha256": "530842351afb8af3323a990ba9b4b6706fcfea3fd35982746285f3a0c3a0c177"
+      },
+      "group_artifact": {
+        "bytes": 254337,
+        "path": "06_Processed_Data/cell_28_snapshot_06_group_visibility.parquet",
+        "readback": "PASS",
+        "rows": 8234,
+        "sha256": "8baa55db7b4e27cd45baeab3ca1607bd9a1f50495a334d4ff529fc9c3536fb79"
+      },
+      "snapshot_utc": "2025-08-06T18:00:00Z"
+    },
+    {
+      "candidate_artifact": {
+        "bytes": 19999622,
+        "path": "06_Processed_Data/cell_28_snapshot_07_visible_candidates.parquet",
+        "readback": "PASS",
+        "rows": 779321,
+        "sha256": "766605d92aa567842a3e0c62e7844f3356fc7c30c20b25e5a05557a56315a6fc"
+      },
+      "group_artifact": {
+        "bytes": 144027,
+        "path": "06_Processed_Data/cell_28_snapshot_07_group_visibility.parquet",
+        "readback": "PASS",
+        "rows": 4862,
+        "sha256": "f449414c935e0dfed512241beddcd7016105df8ca82a57648685627a15c00a86"
+      },
+      "snapshot_utc": "2025-08-07T12:00:00Z"
+    },
+    {
+      "candidate_artifact": {
+        "bytes": 83903177,
+        "path": "06_Processed_Data/cell_28_snapshot_08_visible_candidates.parquet",
+        "readback": "PASS",
+        "rows": 3186809,
+        "sha256": "9fdc1f5d471d7b986c8b628fa03e605c5dfc5ac1d212f2883a0c6fc8d6b1de2c"
+      },
+      "group_artifact": {
+        "bytes": 469676,
+        "path": "06_Processed_Data/cell_28_snapshot_08_group_visibility.parquet",
+        "readback": "PASS",
+        "rows": 16838,
+        "sha256": "3905822d208d3b054e9f2ecd900d7e5a8ae80b5a19f0d8dbd46ba25ddc75c852"
+      },
+      "snapshot_utc": "2025-08-07T18:00:00Z"
+    },
+    {
+      "candidate_artifact": {
+        "bytes": 1822260,
+        "path": "06_Processed_Data/cell_28_snapshot_09_visible_candidates.parquet",
+        "readback": "PASS",
+        "rows": 63167,
+        "sha256": "2cfd5a6d3c01ef9871632227107246a3670e44f60ce84bc605f89cfbeba41c80"
+      },
+      "group_artifact": {
+        "bytes": 41516,
+        "path": "06_Processed_Data/cell_28_snapshot_09_group_visibility.parquet",
+        "readback": "PASS",
+        "rows": 360,
+        "sha256": "28a172f9c342bb8bbd7fbd40311858cb6aad1229f56ffdb67a3772ff05ca7080"
+      },
+      "snapshot_utc": "2025-08-08T00:00:00Z"
+    },
+    {
+      "candidate_artifact": {
+        "bytes": 13483443,
+        "path": "06_Processed_Data/cell_28_snapshot_10_visible_candidates.parquet",
+        "readback": "PASS",
+        "rows": 521810,
+        "sha256": "ff398471149aac889747e91909150dfab522ae0709afe7dc11eff94af50355e9"
+      },
+      "group_artifact": {
+        "bytes": 96439,
+        "path": "06_Processed_Data/cell_28_snapshot_10_group_visibility.parquet",
+        "readback": "PASS",
+        "rows": 2704,
+        "sha256": "9f33edee965e79ec91d000946802421c732da202d38f9fb10fa6f5cd263204ff"
+      },
+      "snapshot_utc": "2025-08-08T12:00:00Z"
+    },
+    {
+      "candidate_artifact": {
+        "bytes": 78700505,
+        "path": "06_Processed_Data/cell_28_snapshot_11_visible_candidates.parquet",
+        "readback": "PASS",
+        "rows": 2868106,
+        "sha256": "10af7361527eda7e4a6c08e6b3ffbc821ead7adc226aa1b9100c6ea70295a1b8"
+      },
+      "group_artifact": {
+        "bytes": 471993,
+        "path": "06_Processed_Data/cell_28_snapshot_11_group_visibility.parquet",
+        "readback": "PASS",
+        "rows": 17238,
+        "sha256": "47ecf57333391638438a37addfa5eae36ca93aa573d3242ad8642a06cf1a53e3"
+      },
+      "snapshot_utc": "2025-08-08T18:00:00Z"
+    },
+    {
+      "candidate_artifact": {
+        "bytes": 2173630,
+        "path": "06_Processed_Data/cell_28_snapshot_12_visible_candidates.parquet",
+        "readback": "PASS",
+        "rows": 74103,
+        "sha256": "0556369af81af99e8fcf8a2730133d5c01d196289568f42b06e90db47b14cddc"
+      },
+      "group_artifact": {
+        "bytes": 41758,
+        "path": "06_Processed_Data/cell_28_snapshot_12_group_visibility.parquet",
+        "readback": "PASS",
+        "rows": 384,
+        "sha256": "4b5c93d906da44590cda78174c793b1ec41f12a54567afaaacf2d0991f91c3cf"
+      },
+      "snapshot_utc": "2025-08-09T00:00:00Z"
+    },
+    {
+      "candidate_artifact": {
+        "bytes": 27800588,
+        "path": "06_Processed_Data/cell_28_snapshot_13_visible_candidates.parquet",
+        "readback": "PASS",
+        "rows": 1078146,
+        "sha256": "f42c3fbb0e469388c383ad531e137b0a61645948e55902f479b99bf0eb65adda"
+      },
+      "group_artifact": {
+        "bytes": 203770,
+        "path": "06_Processed_Data/cell_28_snapshot_13_group_visibility.parquet",
+        "readback": "PASS",
+        "rows": 8514,
+        "sha256": "03ccac5cf02da1d4005a5a3ab073e7841edb1e9d9db1130b372a54b486203baf"
+      },
+      "snapshot_utc": "2025-08-09T12:00:00Z"
+    },
+    {
+      "candidate_artifact": {
+        "bytes": 80060571,
+        "path": "06_Processed_Data/cell_28_snapshot_14_visible_candidates.parquet",
+        "readback": "PASS",
+        "rows": 3010059,
+        "sha256": "6c10ae94cc74e3316a036666db50efed04aa6878243ed95bec98713bd87523cf"
+      },
+      "group_artifact": {
+        "bytes": 475287,
+        "path": "06_Processed_Data/cell_28_snapshot_14_group_visibility.parquet",
+        "readback": "PASS",
+        "rows": 17452,
+        "sha256": "8e4bea89a6c8b09abb5e8a405c0d929b184b6aac75bed71dd47e958f0f6545af"
+      },
+      "snapshot_utc": "2025-08-09T18:00:00Z"
+    },
+    {
+      "candidate_artifact": {
+        "bytes": 6620624,
+        "path": "06_Processed_Data/cell_28_snapshot_15_visible_candidates.parquet",
+        "readback": "PASS",
+        "rows": 245993,
+        "sha256": "5999440b026dbaeb87ee3262db0e072c42bf38f600a189016100c4ab7a4d9da4"
+      },
+      "group_artifact": {
+        "bytes": 65503,
+        "path": "06_Processed_Data/cell_28_snapshot_15_group_visibility.parquet",
+        "readback": "PASS",
+        "rows": 1262,
+        "sha256": "24cdaf01e38f13cf4cddb05fa209b37f2c9fe144526e76eeb26aae565de3d5ac"
+      },
+      "snapshot_utc": "2025-08-10T00:00:00Z"
+    },
+    {
+      "candidate_artifact": {
+        "bytes": 34922905,
+        "path": "06_Processed_Data/cell_28_snapshot_16_visible_candidates.parquet",
+        "readback": "PASS",
+        "rows": 1346982,
+        "sha256": "7a2003a03853939c10cfd9bafdb72f6c9f372c1c85fcd2f05299dceb098b023e"
+      },
+      "group_artifact": {
+        "bytes": 208780,
+        "path": "06_Processed_Data/cell_28_snapshot_16_group_visibility.parquet",
+        "readback": "PASS",
+        "rows": 8304,
+        "sha256": "6668ae789f5546f1c2f937429fa5e2984a20c9a8137f47c3da7f296c8450d8dc"
+      },
+      "snapshot_utc": "2025-08-10T12:00:00Z"
+    },
+    {
+      "candidate_artifact": {
+        "bytes": 83495933,
+        "path": "06_Processed_Data/cell_28_snapshot_17_visible_candidates.parquet",
+        "readback": "PASS",
+        "rows": 3090165,
+        "sha256": "ccd585b9374f8bf070c46621d045553d88f80ccffb0aaac8d7335b5c1974a8f5"
+      },
+      "group_artifact": {
+        "bytes": 459829,
+        "path": "06_Processed_Data/cell_28_snapshot_17_group_visibility.parquet",
+        "readback": "PASS",
+        "rows": 16756,
+        "sha256": "ff4ee39aaa9069b072c2c98b9b83c32548933d940781c07cc6f77029effbd37a"
+      },
+      "snapshot_utc": "2025-08-10T18:00:00Z"
+    },
+    {
+      "candidate_artifact": {
+        "bytes": 20033891,
+        "path": "06_Processed_Data/cell_28_snapshot_18_visible_candidates.parquet",
+        "readback": "PASS",
+        "rows": 730825,
+        "sha256": "dda91e46eaba711e69fbb768465ab5c94a9a81dc84010fd517c729941e432c98"
+      },
+      "group_artifact": {
+        "bytes": 154311,
+        "path": "06_Processed_Data/cell_28_snapshot_18_group_visibility.parquet",
+        "readback": "PASS",
+        "rows": 5450,
+        "sha256": "68893ec394ac5a28dcff148ee6e97a74351d28a15556e81f41a72447d0853faa"
+      },
+      "snapshot_utc": "2025-08-11T00:00:00Z"
+    },
+    {
+      "candidate_artifact": {
+        "bytes": 20516550,
+        "path": "06_Processed_Data/cell_28_snapshot_19_visible_candidates.parquet",
+        "readback": "PASS",
+        "rows": 792549,
+        "sha256": "d9b2700058d4344aea3e45555309684068bccfcdffce405ccc81f3ccef525a76"
+      },
+      "group_artifact": {
+        "bytes": 141715,
+        "path": "06_Processed_Data/cell_28_snapshot_19_group_visibility.parquet",
+        "readback": "PASS",
+        "rows": 4714,
+        "sha256": "45c0143625bdc5ac2911e92a8308a744ea777740f83eb2a9bf338e815bc65b5a"
+      },
+      "snapshot_utc": "2025-08-11T12:00:00Z"
+    },
+    {
+      "candidate_artifact": {
+        "bytes": 66586103,
+        "path": "06_Processed_Data/cell_28_snapshot_20_visible_candidates.parquet",
+        "readback": "PASS",
+        "rows": 2491298,
+        "sha256": "931c62aca3345112016814435133516e0d74c3915386b6fd5e0ce8be7354e22c"
+      },
+      "group_artifact": {
+        "bytes": 370239,
+        "path": "06_Processed_Data/cell_28_snapshot_20_group_visibility.parquet",
+        "readback": "PASS",
+        "rows": 14364,
+        "sha256": "13566db6205b57d88568c70b98859697f8fdee23cc59a5a79962e6673bf8d3ea"
+      },
+      "snapshot_utc": "2025-08-11T18:00:00Z"
+    },
+    {
+      "candidate_artifact": {
+        "bytes": 9406016,
+        "path": "06_Processed_Data/cell_28_snapshot_21_visible_candidates.parquet",
+        "readback": "PASS",
+        "rows": 335396,
+        "sha256": "fdc4c1f01cb2556edd3f9d03d08e3311a65c193ef9595f305bc68e48c8a13574"
+      },
+      "group_artifact": {
+        "bytes": 75937,
+        "path": "06_Processed_Data/cell_28_snapshot_21_group_visibility.parquet",
+        "readback": "PASS",
+        "rows": 1800,
+        "sha256": "7c1a7d0f51cd985f0ea6d2177a1ea9dcae9f10feff57f233f7aed0e1ee38eec0"
+      },
+      "snapshot_utc": "2025-08-12T00:00:00Z"
+    },
+    {
+      "candidate_artifact": {
+        "bytes": 49257986,
+        "path": "06_Processed_Data/cell_28_snapshot_22_visible_candidates.parquet",
+        "readback": "PASS",
+        "rows": 1771796,
+        "sha256": "b8092d788f47d5f6a20c7813cc8c336a937db7c0f6f626105d558c53ed268061"
+      },
+      "group_artifact": {
+        "bytes": 261549,
+        "path": "06_Processed_Data/cell_28_snapshot_22_group_visibility.parquet",
+        "readback": "PASS",
+        "rows": 9224,
+        "sha256": "13bc9352cbbd56d63e54ee3ead87aae9f083f67dfbc4886ebd41940e71caf1cc"
+      },
+      "snapshot_utc": "2025-08-12T18:00:00Z"
+    }
+  ],
+  "plan_version": "1.0",
+  "project": "VA-LEO",
+  "scope": "Internal research use only. All valid geometrically above-or-on-horizon candidates retained; no operational assertion.",
+  "universe_join_key": [
+    "snapshot_utc",
+    "orbit_track",
+    "norad_id",
+    "tle_audit_row"
+  ],
+  "visible_rows": 33878676
+}

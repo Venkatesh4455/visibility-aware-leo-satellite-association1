@@ -1,0 +1,411 @@
+{
+  "broad_unique_id_union": {
+    "collection_screen": 7133,
+    "retrospective": 7956
+  },
+  "candidate_key": [
+    "snapshot_utc",
+    "orbit_track",
+    "norad_id"
+  ],
+  "cell_id": "CELL_027",
+  "commit": "9a50f2fa7620b27c629b721bdde25924a17b5ba1",
+  "group_key": [
+    "group_id",
+    "orbit_track"
+  ],
+  "group_membership_artifact": {
+    "bytes": 1635762,
+    "path": "06_Processed_Data/cell_27_group_candidate_membership.parquet",
+    "readback": "PASS",
+    "rows": 192788,
+    "sha256": "85a61b9a0c57b1bf164b05639e1c121958a07ea4967dbb20cd80ef122d45eb36"
+  },
+  "parts": [
+    {
+      "candidate_artifact": {
+        "bytes": 2797255,
+        "path": "06_Processed_Data/cell_27_snapshot_01_candidate_universe.parquet",
+        "readback": "PASS",
+        "rows": 35382,
+        "sha256": "e47bb7ed31d151e0f8129d62dc5850b2f5b9075a084b73d72bde9e6124a7ac9f"
+      },
+      "membership_artifact": {
+        "bytes": 33091,
+        "path": "06_Processed_Data/cell_27_snapshot_01_membership.parquet",
+        "readback": "PASS",
+        "rows": 3678,
+        "sha256": "c843a72e7269ca663b88e55cfec7147b7353ff9015c4f84a93d69e1a4f5265f8"
+      },
+      "snapshot_utc": "2025-08-04T12:00:00Z"
+    },
+    {
+      "candidate_artifact": {
+        "bytes": 2767637,
+        "path": "06_Processed_Data/cell_27_snapshot_02_candidate_universe.parquet",
+        "readback": "PASS",
+        "rows": 29283,
+        "sha256": "7134e38ea0e0ddd76ee6c00e101b4a0972fa25f27f0881003034316645f3300a"
+      },
+      "membership_artifact": {
+        "bytes": 118186,
+        "path": "06_Processed_Data/cell_27_snapshot_02_membership.parquet",
+        "readback": "PASS",
+        "rows": 15702,
+        "sha256": "7526283cf96b593bbb5e8bdcb46118472076ba5e42ab768ca3d6f7aca8a8cab4"
+      },
+      "snapshot_utc": "2025-08-04T18:00:00Z"
+    },
+    {
+      "candidate_artifact": {
+        "bytes": 2844554,
+        "path": "06_Processed_Data/cell_27_snapshot_03_candidate_universe.parquet",
+        "readback": "PASS",
+        "rows": 36466,
+        "sha256": "3c6f18c21355edda060fce3477706ced0274378aa239a15db1827aef58e34a28"
+      },
+      "membership_artifact": {
+        "bytes": 49636,
+        "path": "06_Processed_Data/cell_27_snapshot_03_membership.parquet",
+        "readback": "PASS",
+        "rows": 5962,
+        "sha256": "c4465909106c5fc0460cec8bba2e3dec5878d814d50dfe362d9fb612425c7dab"
+      },
+      "snapshot_utc": "2025-08-05T12:00:00Z"
+    },
+    {
+      "candidate_artifact": {
+        "bytes": 2887992,
+        "path": "06_Processed_Data/cell_27_snapshot_04_candidate_universe.parquet",
+        "readback": "PASS",
+        "rows": 36856,
+        "sha256": "2f66bd57ea7f5a3e9efefafed055d85fd5e4e5fbce6da973298e2e9ba784dc89"
+      },
+      "membership_artifact": {
+        "bytes": 118624,
+        "path": "06_Processed_Data/cell_27_snapshot_04_membership.parquet",
+        "readback": "PASS",
+        "rows": 15496,
+        "sha256": "98ae539bea3d21d675627cb5abe67ecae02116e3aeb335d715134cdaf08be17c"
+      },
+      "snapshot_utc": "2025-08-05T18:00:00Z"
+    },
+    {
+      "candidate_artifact": {
+        "bytes": 2920515,
+        "path": "06_Processed_Data/cell_27_snapshot_05_candidate_universe.parquet",
+        "readback": "PASS",
+        "rows": 43511,
+        "sha256": "58ad4a604e0e356b500c623e4cfc8f71895c3ecabe2cf53399c6cb14062c25fa"
+      },
+      "membership_artifact": {
+        "bytes": 101973,
+        "path": "06_Processed_Data/cell_27_snapshot_05_membership.parquet",
+        "readback": "PASS",
+        "rows": 13490,
+        "sha256": "cb637f50ebb381c5a07dded106880651ebb9fa20dc0f5e58e8f98b7a86de794f"
+      },
+      "snapshot_utc": "2025-08-06T12:00:00Z"
+    },
+    {
+      "candidate_artifact": {
+        "bytes": 2969297,
+        "path": "06_Processed_Data/cell_27_snapshot_06_candidate_universe.parquet",
+        "readback": "PASS",
+        "rows": 43495,
+        "sha256": "03e5fd58774134893f468ffaa196f974d24b08e883a39029e7c453f4ae318658"
+      },
+      "membership_artifact": {
+        "bytes": 67908,
+        "path": "06_Processed_Data/cell_27_snapshot_06_membership.parquet",
+        "readback": "PASS",
+        "rows": 8234,
+        "sha256": "e8e8602bbd6fbeb1c5cf9f16b54f0815ab0f5a5be0b5770cfc17610a480b0102"
+      },
+      "snapshot_utc": "2025-08-06T18:00:00Z"
+    },
+    {
+      "candidate_artifact": {
+        "bytes": 2855209,
+        "path": "06_Processed_Data/cell_27_snapshot_07_candidate_universe.parquet",
+        "readback": "PASS",
+        "rows": 38435,
+        "sha256": "506d83439a7d7e31e08dee8de624b09660ffb25553e0e59f224041c346128d71"
+      },
+      "membership_artifact": {
+        "bytes": 42289,
+        "path": "06_Processed_Data/cell_27_snapshot_07_membership.parquet",
+        "readback": "PASS",
+        "rows": 4862,
+        "sha256": "5c64e52b723258a80e03c4a6dd6f718b38aefc289391a47b7bb435471f08bd0a"
+      },
+      "snapshot_utc": "2025-08-07T12:00:00Z"
+    },
+    {
+      "candidate_artifact": {
+        "bytes": 2855159,
+        "path": "06_Processed_Data/cell_27_snapshot_08_candidate_universe.parquet",
+        "readback": "PASS",
+        "rows": 35015,
+        "sha256": "81aff10876bf7af7514ee0647750020cf9010d4ce14f3fc9f2ae463344c9cce7"
+      },
+      "membership_artifact": {
+        "bytes": 137622,
+        "path": "06_Processed_Data/cell_27_snapshot_08_membership.parquet",
+        "readback": "PASS",
+        "rows": 16838,
+        "sha256": "2c5c83a5d6a8a23ffeab067b46c6a3fc990db85b2ae44dd6d188da7c4f11660e"
+      },
+      "snapshot_utc": "2025-08-07T18:00:00Z"
+    },
+    {
+      "candidate_artifact": {
+        "bytes": 2755092,
+        "path": "06_Processed_Data/cell_27_snapshot_09_candidate_universe.parquet",
+        "readback": "PASS",
+        "rows": 31014,
+        "sha256": "4aeb0df438b22aa32c3feb097e6c1f9456291a0a1b6a7c9aed6648e362356969"
+      },
+      "membership_artifact": {
+        "bytes": 12346,
+        "path": "06_Processed_Data/cell_27_snapshot_09_membership.parquet",
+        "readback": "PASS",
+        "rows": 360,
+        "sha256": "5c658412624418b5de1205a05ed75189cf9f184339b66d22f36cec1ea6334a36"
+      },
+      "snapshot_utc": "2025-08-08T00:00:00Z"
+    },
+    {
+      "candidate_artifact": {
+        "bytes": 2891574,
+        "path": "06_Processed_Data/cell_27_snapshot_10_candidate_universe.parquet",
+        "readback": "PASS",
+        "rows": 40504,
+        "sha256": "63fba573e715beca8ab1d508323e8389e07fcf8cb22d4c349e3019f621cc9a4c"
+      },
+      "membership_artifact": {
+        "bytes": 24010,
+        "path": "06_Processed_Data/cell_27_snapshot_10_membership.parquet",
+        "readback": "PASS",
+        "rows": 2704,
+        "sha256": "055e9dd609b984df806d04808a67b4950d615354975ce48ff51797125973f91e"
+      },
+      "snapshot_utc": "2025-08-08T12:00:00Z"
+    },
+    {
+      "candidate_artifact": {
+        "bytes": 2916486,
+        "path": "06_Processed_Data/cell_27_snapshot_11_candidate_universe.parquet",
+        "readback": "PASS",
+        "rows": 37579,
+        "sha256": "5b9a99fcb026bfa2b192eca9c94d70167f2af8c9e2f66852caffff9b4b1b1d56"
+      },
+      "membership_artifact": {
+        "bytes": 140231,
+        "path": "06_Processed_Data/cell_27_snapshot_11_membership.parquet",
+        "readback": "PASS",
+        "rows": 17238,
+        "sha256": "f3a804681220c7682a6103cfe114a8a81e8111a73c65d1d27ad2a2b9623eb3a2"
+      },
+      "snapshot_utc": "2025-08-08T18:00:00Z"
+    },
+    {
+      "candidate_artifact": {
+        "bytes": 2819069,
+        "path": "06_Processed_Data/cell_27_snapshot_12_candidate_universe.parquet",
+        "readback": "PASS",
+        "rows": 32416,
+        "sha256": "39dcb89ed0e10d66543ae194c8c92575a9b1f879616e6929aae3b1de0ed5a2cf"
+      },
+      "membership_artifact": {
+        "bytes": 12082,
+        "path": "06_Processed_Data/cell_27_snapshot_12_membership.parquet",
+        "readback": "PASS",
+        "rows": 384,
+        "sha256": "39b46d735752032e93cc6191df0b07e1177d6bdbd81d24e254378ad4008c15f0"
+      },
+      "snapshot_utc": "2025-08-09T00:00:00Z"
+    },
+    {
+      "candidate_artifact": {
+        "bytes": 2897139,
+        "path": "06_Processed_Data/cell_27_snapshot_13_candidate_universe.parquet",
+        "readback": "PASS",
+        "rows": 39262,
+        "sha256": "98634ce369df34ca488c8941d42b2b39b96ff69706e244ce7555fd348f426737"
+      },
+      "membership_artifact": {
+        "bytes": 67529,
+        "path": "06_Processed_Data/cell_27_snapshot_13_membership.parquet",
+        "readback": "PASS",
+        "rows": 8514,
+        "sha256": "b0428d474ce67a626b210b134cbb29594c63b2f8159816144811c9d184af032d"
+      },
+      "snapshot_utc": "2025-08-09T12:00:00Z"
+    },
+    {
+      "candidate_artifact": {
+        "bytes": 2935274,
+        "path": "06_Processed_Data/cell_27_snapshot_14_candidate_universe.parquet",
+        "readback": "PASS",
+        "rows": 39588,
+        "sha256": "3793f39c21dc448e03ce977caa34ff9d9f67f3e87a42ba8f06282fee0b64ef53"
+      },
+      "membership_artifact": {
+        "bytes": 143080,
+        "path": "06_Processed_Data/cell_27_snapshot_14_membership.parquet",
+        "readback": "PASS",
+        "rows": 17452,
+        "sha256": "f3e184d8a062ba4ec85b32c9a9fd4f123d0d29f31048513e371222970e9d86db"
+      },
+      "snapshot_utc": "2025-08-09T18:00:00Z"
+    },
+    {
+      "candidate_artifact": {
+        "bytes": 2821832,
+        "path": "06_Processed_Data/cell_27_snapshot_15_candidate_universe.parquet",
+        "readback": "PASS",
+        "rows": 34161,
+        "sha256": "297fbb0dceda875cd22740c91bba4f02b692f155e9cf5e74cb34d8bc39e30baf"
+      },
+      "membership_artifact": {
+        "bytes": 18034,
+        "path": "06_Processed_Data/cell_27_snapshot_15_membership.parquet",
+        "readback": "PASS",
+        "rows": 1262,
+        "sha256": "e2e96f12f31cc09ad9022021bbfc9e90fb35b61977f16f04a4d71644dea59fdd"
+      },
+      "snapshot_utc": "2025-08-10T00:00:00Z"
+    },
+    {
+      "candidate_artifact": {
+        "bytes": 2908575,
+        "path": "06_Processed_Data/cell_27_snapshot_16_candidate_universe.parquet",
+        "readback": "PASS",
+        "rows": 39442,
+        "sha256": "8658051926ef82ee32a3a91a819e941d5362da6806ec575406c96168bc2112a8"
+      },
+      "membership_artifact": {
+        "bytes": 53045,
+        "path": "06_Processed_Data/cell_27_snapshot_16_membership.parquet",
+        "readback": "PASS",
+        "rows": 8304,
+        "sha256": "e359e8fbd148b4bac8396950b96bd268026630f9398bf5476ab191c9c7e6f213"
+      },
+      "snapshot_utc": "2025-08-10T12:00:00Z"
+    },
+    {
+      "candidate_artifact": {
+        "bytes": 2931710,
+        "path": "06_Processed_Data/cell_27_snapshot_17_candidate_universe.parquet",
+        "readback": "PASS",
+        "rows": 38853,
+        "sha256": "7698e11b88360ee6d2289ac5077752748e1027e93eea9f90ba0d325db08a8a34"
+      },
+      "membership_artifact": {
+        "bytes": 133784,
+        "path": "06_Processed_Data/cell_27_snapshot_17_membership.parquet",
+        "readback": "PASS",
+        "rows": 16756,
+        "sha256": "44a3e8045044d38668313e2ff302eb919edb8bf92f33b8ce76a258c5baf27a7e"
+      },
+      "snapshot_utc": "2025-08-10T18:00:00Z"
+    },
+    {
+      "candidate_artifact": {
+        "bytes": 2817418,
+        "path": "06_Processed_Data/cell_27_snapshot_18_candidate_universe.parquet",
+        "readback": "PASS",
+        "rows": 33874,
+        "sha256": "0c1172c95a449b4deee7dcc9160c11a888da0b4d2f6bcfe1c01ec786109a88a1"
+      },
+      "membership_artifact": {
+        "bytes": 45715,
+        "path": "06_Processed_Data/cell_27_snapshot_18_membership.parquet",
+        "readback": "PASS",
+        "rows": 5450,
+        "sha256": "e37046ca021bcba389ba4b03414b50445242c23d46f3b29aefab392177e032ad"
+      },
+      "snapshot_utc": "2025-08-11T00:00:00Z"
+    },
+    {
+      "candidate_artifact": {
+        "bytes": 2815222,
+        "path": "06_Processed_Data/cell_27_snapshot_19_candidate_universe.parquet",
+        "readback": "PASS",
+        "rows": 34767,
+        "sha256": "fff55d2875f4c3370e695bde873fc1fa5c4ed49ba33bacc29644cf229d37181f"
+      },
+      "membership_artifact": {
+        "bytes": 41236,
+        "path": "06_Processed_Data/cell_27_snapshot_19_membership.parquet",
+        "readback": "PASS",
+        "rows": 4714,
+        "sha256": "45974de10643f4bcc836eb6082d2a9405a813b1ba5d30064286dd6d1393b2889"
+      },
+      "snapshot_utc": "2025-08-11T12:00:00Z"
+    },
+    {
+      "candidate_artifact": {
+        "bytes": 2954390,
+        "path": "06_Processed_Data/cell_27_snapshot_20_candidate_universe.parquet",
+        "readback": "PASS",
+        "rows": 40203,
+        "sha256": "f060045917a6f2d5d58ba069b48ebd663fc89d2439e637990756055237e6c418"
+      },
+      "membership_artifact": {
+        "bytes": 109695,
+        "path": "06_Processed_Data/cell_27_snapshot_20_membership.parquet",
+        "readback": "PASS",
+        "rows": 14364,
+        "sha256": "ae39359f93f30d8f1fa961ce9566a01936b6c78eedcd1c3165cf62531682308e"
+      },
+      "snapshot_utc": "2025-08-11T18:00:00Z"
+    },
+    {
+      "candidate_artifact": {
+        "bytes": 2836681,
+        "path": "06_Processed_Data/cell_27_snapshot_21_candidate_universe.parquet",
+        "readback": "PASS",
+        "rows": 33381,
+        "sha256": "eee2ce7e0b250d56972ad88b32ad45d2ea5cf95150ea10f51c1e6147e8455ee2"
+      },
+      "membership_artifact": {
+        "bytes": 19355,
+        "path": "06_Processed_Data/cell_27_snapshot_21_membership.parquet",
+        "readback": "PASS",
+        "rows": 1800,
+        "sha256": "bf77e49b9c335d500ea91d81585d6163ac59563fb4746ee90932f267f046468f"
+      },
+      "snapshot_utc": "2025-08-12T00:00:00Z"
+    },
+    {
+      "candidate_artifact": {
+        "bytes": 2920960,
+        "path": "06_Processed_Data/cell_27_snapshot_22_candidate_universe.parquet",
+        "readback": "PASS",
+        "rows": 36636,
+        "sha256": "1abb54a91142d0ac8ce59ef18e39508f5c82d1c3e1c29feef6dd67b399896545"
+      },
+      "membership_artifact": {
+        "bytes": 73937,
+        "path": "06_Processed_Data/cell_27_snapshot_22_membership.parquet",
+        "readback": "PASS",
+        "rows": 9224,
+        "sha256": "e587ae2262742e291a0fcfa6e6d12fad9e5cca686b8899f5aea45566bc6242d3"
+      },
+      "snapshot_utc": "2025-08-12T18:00:00Z"
+    }
+  ],
+  "plan_version": "1.0",
+  "primary_unique_id_union": {
+    "collection_screen": 7133,
+    "retrospective": 7956
+  },
+  "project": "VA-LEO",
+  "scope": "Internal research use only; all selected rows retained; eligibility requires primary/broad flag and time-specific 72h freshness; no operator availability claim",
+  "selection_totals": {
+    "collection_screen": 205367,
+    "retrospective": 604756
+  }
+}

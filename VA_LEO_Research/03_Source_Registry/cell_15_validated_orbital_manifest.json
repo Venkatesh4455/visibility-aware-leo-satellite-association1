@@ -1,0 +1,1815 @@
+{
+  "candidate_scope": "Name-based provisional candidates; historical active Starlink catalog filtering pending Cell 27. No label-conditioned candidate augmentation.",
+  "cell_id": "CELL_015",
+  "coverage_report": "22_Validation/cell_15_observation_coverage.json",
+  "duplicate_extra_rows": 816,
+  "history_investigation": [
+    {
+      "archive_path": "05_Raw_Orbital_Data/cell_15_history_44717.json.gz",
+      "archive_sha256": "27219b690db0568516b0b2614bc46026635b08038e85bf8207327da703ccf0bf",
+      "http_status": 200,
+      "issues": {
+        "collected_after_cutoff": 5,
+        "older_than_336h": 40
+      },
+      "norad_id": 44717,
+      "raw_response_sha256": "7c041aed658f28d6ef76de8c25733a9c2b1f947693d7bba7d023760a93acb0f9",
+      "raw_rows": 138,
+      "request": {
+        "end_date_jd": "2460900.484213",
+        "id": "44717",
+        "id_type": "catalog",
+        "start_date_jd": "2460878.2015437"
+      },
+      "retrieved_utc": "2026-12-16T07:12:27.445170+00:00",
+      "scope": "supplementary history only; not evidence of per-observation eligibility",
+      "semantic_valid_matching_id_rows": 138
+    },
+    {
+      "archive_path": "05_Raw_Orbital_Data/cell_15_history_44973.json.gz",
+      "archive_sha256": "a223f7f6df3559af1096c7003d8d3255ca4656799f41fb93e87101319e623f14",
+      "http_status": 200,
+      "issues": {
+        "collected_after_cutoff": 5,
+        "older_than_336h": 49
+      },
+      "norad_id": 44973,
+      "raw_response_sha256": "cf9da09bed9460e2d170ee3cba80439e4aa85c8e50e0c6d8a546ccfddae266b2",
+      "raw_rows": 144,
+      "request": {
+        "end_date_jd": "2460900.484213",
+        "id": "44973",
+        "id_type": "catalog",
+        "start_date_jd": "2460878.2015437"
+      },
+      "retrieved_utc": "2026-12-16T07:12:28.876315+00:00",
+      "scope": "supplementary history only; not evidence of per-observation eligibility",
+      "semantic_valid_matching_id_rows": 144
+    },
+    {
+      "archive_path": "05_Raw_Orbital_Data/cell_15_history_45062.json.gz",
+      "archive_sha256": "4bca6ca22202084822558f1c0432590a2c3cc89a508fed4205675d4fec37a148",
+      "http_status": 200,
+      "issues": {
+        "collected_after_cutoff": 3,
+        "older_than_336h": 39
+      },
+      "norad_id": 45062,
+      "raw_response_sha256": "fb8a6f1c42fd989d28b9abc698a7e25a70bd425a6303159b9e4ecf288fe3a392",
+      "raw_rows": 123,
+      "request": {
+        "end_date_jd": "2460900.484213",
+        "id": "45062",
+        "id_type": "catalog",
+        "start_date_jd": "2460878.2015437"
+      },
+      "retrieved_utc": "2026-12-16T07:12:30.792058+00:00",
+      "scope": "supplementary history only; not evidence of per-observation eligibility",
+      "semantic_valid_matching_id_rows": 123
+    },
+    {
+      "archive_path": "05_Raw_Orbital_Data/cell_15_history_45532.json.gz",
+      "archive_sha256": "1cf75553ee2d04e2497c6c463f5feca14b0d8ab54e4f05c12068d8e6bed9e9ab",
+      "http_status": 200,
+      "issues": {
+        "collected_after_cutoff": 3,
+        "older_than_336h": 40
+      },
+      "norad_id": 45532,
+      "raw_response_sha256": "fb4a75881ba4d8575942ffd0718e60d4b3097c0ce3ef6eaaca5a0c93dd565e54",
+      "raw_rows": 115,
+      "request": {
+        "end_date_jd": "2460900.484213",
+        "id": "45532",
+        "id_type": "catalog",
+        "start_date_jd": "2460878.2015437"
+      },
+      "retrieved_utc": "2026-12-16T07:12:32.735786+00:00",
+      "scope": "supplementary history only; not evidence of per-observation eligibility",
+      "semantic_valid_matching_id_rows": 115
+    },
+    {
+      "archive_path": "05_Raw_Orbital_Data/cell_15_history_45780.json.gz",
+      "archive_sha256": "60b7cef783574dedf3bf6a9ae54d05972d7426f01783aa42e9235817fcde9d4a",
+      "http_status": 200,
+      "issues": {
+        "collected_after_cutoff": 5,
+        "older_than_336h": 42
+      },
+      "norad_id": 45780,
+      "raw_response_sha256": "da74d746720e4e39ee6ee9027efb4ae2898e02fb1902735d4472a44bf3d68454",
+      "raw_rows": 119,
+      "request": {
+        "end_date_jd": "2460900.484213",
+        "id": "45780",
+        "id_type": "catalog",
+        "start_date_jd": "2460878.2015437"
+      },
+      "retrieved_utc": "2026-12-16T07:12:34.876012+00:00",
+      "scope": "supplementary history only; not evidence of per-observation eligibility",
+      "semantic_valid_matching_id_rows": 119
+    },
+    {
+      "archive_path": "05_Raw_Orbital_Data/cell_15_history_45784.json.gz",
+      "archive_sha256": "a05da555823d2dd61f77059daf00b668f636eb5d400efdf31bf8bf540ef6785e",
+      "http_status": 200,
+      "issues": {
+        "collected_after_cutoff": 5,
+        "older_than_336h": 46
+      },
+      "norad_id": 45784,
+      "raw_response_sha256": "2b7817135c7ef5b660b3c6cbad712b9dcb96c37089fbc468983b9717ab75ce14",
+      "raw_rows": 135,
+      "request": {
+        "end_date_jd": "2460900.484213",
+        "id": "45784",
+        "id_type": "catalog",
+        "start_date_jd": "2460878.2015437"
+      },
+      "retrieved_utc": "2026-12-16T07:12:36.733900+00:00",
+      "scope": "supplementary history only; not evidence of per-observation eligibility",
+      "semantic_valid_matching_id_rows": 135
+    },
+    {
+      "archive_path": "05_Raw_Orbital_Data/cell_15_history_46052.json.gz",
+      "archive_sha256": "ee7c56dc2badccd653dbf8fd4d6a570873f8cce84f508b4417781d0e1930ae07",
+      "http_status": 200,
+      "issues": {
+        "collected_after_cutoff": 3,
+        "older_than_336h": 42
+      },
+      "norad_id": 46052,
+      "raw_response_sha256": "1cf5611c692fbd3a6c91978211264a94c0fb34d78ab0e9e8b41b365b51b437ff",
+      "raw_rows": 119,
+      "request": {
+        "end_date_jd": "2460900.484213",
+        "id": "46052",
+        "id_type": "catalog",
+        "start_date_jd": "2460878.2015437"
+      },
+      "retrieved_utc": "2026-12-16T07:12:38.834266+00:00",
+      "scope": "supplementary history only; not evidence of per-observation eligibility",
+      "semantic_valid_matching_id_rows": 119
+    },
+    {
+      "archive_path": "05_Raw_Orbital_Data/cell_15_history_46131.json.gz",
+      "archive_sha256": "2cf949edf7182fa6a2e9959bb37041a3aeea5af21dea28f714453a6c599367a6",
+      "http_status": 200,
+      "issues": {
+        "collected_after_cutoff": 2,
+        "older_than_336h": 40
+      },
+      "norad_id": 46131,
+      "raw_response_sha256": "80201631cfae4b211fb540c1497e1c9fbc32c57bb8a5a77388289b7665c0cff9",
+      "raw_rows": 121,
+      "request": {
+        "end_date_jd": "2460900.484213",
+        "id": "46131",
+        "id_type": "catalog",
+        "start_date_jd": "2460878.2015437"
+      },
+      "retrieved_utc": "2026-12-16T07:12:40.815256+00:00",
+      "scope": "supplementary history only; not evidence of per-observation eligibility",
+      "semantic_valid_matching_id_rows": 121
+    },
+    {
+      "archive_path": "05_Raw_Orbital_Data/cell_15_history_46159.json.gz",
+      "archive_sha256": "a75f9e062c4bd4a833ffa2d7e070d2da3e9f31766f2e28fc2fb3b4342c3d5c7f",
+      "http_status": 200,
+      "issues": {
+        "collected_after_cutoff": 3,
+        "older_than_336h": 39
+      },
+      "norad_id": 46159,
+      "raw_response_sha256": "a397a40df036d7bff26e9805420a2299137eb91a5e18e3c6ad0532f1b93f401b",
+      "raw_rows": 114,
+      "request": {
+        "end_date_jd": "2460900.484213",
+        "id": "46159",
+        "id_type": "catalog",
+        "start_date_jd": "2460878.2015437"
+      },
+      "retrieved_utc": "2026-12-16T07:12:42.744870+00:00",
+      "scope": "supplementary history only; not evidence of per-observation eligibility",
+      "semantic_valid_matching_id_rows": 114
+    },
+    {
+      "archive_path": "05_Raw_Orbital_Data/cell_15_history_46542.json.gz",
+      "archive_sha256": "88e1309fe77a5ba051ea1cbce17d71faedf6b74686537f992d3211a60d7d1595",
+      "http_status": 200,
+      "issues": {
+        "collected_after_cutoff": 4,
+        "older_than_336h": 48
+      },
+      "norad_id": 46542,
+      "raw_response_sha256": "a3ff73ac393573bb8ff64e4df99ed15e1cf7b4eca22731a61540b7f6929a9f27",
+      "raw_rows": 125,
+      "request": {
+        "end_date_jd": "2460900.484213",
+        "id": "46542",
+        "id_type": "catalog",
+        "start_date_jd": "2460878.2015437"
+      },
+      "retrieved_utc": "2026-12-16T07:12:44.735870+00:00",
+      "scope": "supplementary history only; not evidence of per-observation eligibility",
+      "semantic_valid_matching_id_rows": 125
+    },
+    {
+      "archive_path": "05_Raw_Orbital_Data/cell_15_history_46556.json.gz",
+      "archive_sha256": "8cad7ccd0d3662706b4b811fc7c7ec62847c151823db6bd2c738ef8ba5d64e57",
+      "http_status": 200,
+      "issues": {
+        "collected_after_cutoff": 6,
+        "older_than_336h": 43
+      },
+      "norad_id": 46556,
+      "raw_response_sha256": "ce811be1f7d6dc62aab8a78ed8b300129dfbecc6869bf61ac337bbec341066b8",
+      "raw_rows": 124,
+      "request": {
+        "end_date_jd": "2460900.484213",
+        "id": "46556",
+        "id_type": "catalog",
+        "start_date_jd": "2460878.2015437"
+      },
+      "retrieved_utc": "2026-12-16T07:12:46.846218+00:00",
+      "scope": "supplementary history only; not evidence of per-observation eligibility",
+      "semantic_valid_matching_id_rows": 124
+    },
+    {
+      "archive_path": "05_Raw_Orbital_Data/cell_15_history_46566.json.gz",
+      "archive_sha256": "357158aa569b07632711ff61829deec3bb0e852e649c9d4064b83dad5cbf45aa",
+      "http_status": 200,
+      "issues": {
+        "collected_after_cutoff": 4,
+        "older_than_336h": 47
+      },
+      "norad_id": 46566,
+      "raw_response_sha256": "65fea0af83535e5012bdc5ee5a7bf6cb1abd9a752b9a74aec10bb0e8ab812abf",
+      "raw_rows": 131,
+      "request": {
+        "end_date_jd": "2460900.484213",
+        "id": "46566",
+        "id_type": "catalog",
+        "start_date_jd": "2460878.2015437"
+      },
+      "retrieved_utc": "2026-12-16T07:12:48.835718+00:00",
+      "scope": "supplementary history only; not evidence of per-observation eligibility",
+      "semantic_valid_matching_id_rows": 131
+    },
+    {
+      "archive_path": "05_Raw_Orbital_Data/cell_15_history_46579.json.gz",
+      "archive_sha256": "74725106dc4aacbfab50fb111bfbbc22d16e103135e931dd89a197cdb139ede3",
+      "http_status": 200,
+      "issues": {
+        "collected_after_cutoff": 4,
+        "older_than_336h": 48
+      },
+      "norad_id": 46579,
+      "raw_response_sha256": "606b88922b6dd370c7ae86c20d2b9ad399039174d0dc79a3134a49b6a3633edd",
+      "raw_rows": 129,
+      "request": {
+        "end_date_jd": "2460900.484213",
+        "id": "46579",
+        "id_type": "catalog",
+        "start_date_jd": "2460878.2015437"
+      },
+      "retrieved_utc": "2026-12-16T07:12:50.742382+00:00",
+      "scope": "supplementary history only; not evidence of per-observation eligibility",
+      "semantic_valid_matching_id_rows": 129
+    },
+    {
+      "archive_path": "05_Raw_Orbital_Data/cell_15_history_46582.json.gz",
+      "archive_sha256": "11beac9b03425c33b0d7ce5baff66721bfb61e73c4b52733c28829e42078e788",
+      "http_status": 200,
+      "issues": {
+        "collected_after_cutoff": 5,
+        "older_than_336h": 45
+      },
+      "norad_id": 46582,
+      "raw_response_sha256": "b8aab7baa62ec1518c7fab0e66dfb3d6532097d3c678125e486fe2d5e583c666",
+      "raw_rows": 122,
+      "request": {
+        "end_date_jd": "2460900.484213",
+        "id": "46582",
+        "id_type": "catalog",
+        "start_date_jd": "2460878.2015437"
+      },
+      "retrieved_utc": "2026-12-16T07:12:52.835183+00:00",
+      "scope": "supplementary history only; not evidence of per-observation eligibility",
+      "semantic_valid_matching_id_rows": 122
+    },
+    {
+      "archive_path": "05_Raw_Orbital_Data/cell_15_history_46588.json.gz",
+      "archive_sha256": "034f86eda77df5f9e83844848cd81ba05abd2f4e065bfc8db21fd3745d425c32",
+      "http_status": 200,
+      "issues": {
+        "collected_after_cutoff": 5,
+        "older_than_336h": 44
+      },
+      "norad_id": 46588,
+      "raw_response_sha256": "6f42f711872f7ec481f644106e8e2ab6003d24971f57100f879bfb786543579f",
+      "raw_rows": 128,
+      "request": {
+        "end_date_jd": "2460900.484213",
+        "id": "46588",
+        "id_type": "catalog",
+        "start_date_jd": "2460878.2015437"
+      },
+      "retrieved_utc": "2026-12-16T07:12:54.747699+00:00",
+      "scope": "supplementary history only; not evidence of per-observation eligibility",
+      "semantic_valid_matching_id_rows": 128
+    },
+    {
+      "archive_path": "05_Raw_Orbital_Data/cell_15_history_46685.json.gz",
+      "archive_sha256": "1e79382305e3096431830eb3bae91d0cb743ba854676fa9eebcddaae2890d3a6",
+      "http_status": 200,
+      "issues": {
+        "collected_after_cutoff": 3,
+        "older_than_336h": 43
+      },
+      "norad_id": 46685,
+      "raw_response_sha256": "af162fac053b5ed1b35fd1a8e79ee3bf6602405b45e65c84ecd74fde949e7cb9",
+      "raw_rows": 119,
+      "request": {
+        "end_date_jd": "2460900.484213",
+        "id": "46685",
+        "id_type": "catalog",
+        "start_date_jd": "2460878.2015437"
+      },
+      "retrieved_utc": "2026-12-16T07:12:56.745558+00:00",
+      "scope": "supplementary history only; not evidence of per-observation eligibility",
+      "semantic_valid_matching_id_rows": 119
+    },
+    {
+      "archive_path": "05_Raw_Orbital_Data/cell_15_history_46696.json.gz",
+      "archive_sha256": "0b6abfbb11e77c898e8560b0d80f0d876d099f7f2b775f75de7c3bb08f4cdeff",
+      "http_status": 200,
+      "issues": {
+        "collected_after_cutoff": 5,
+        "older_than_336h": 45
+      },
+      "norad_id": 46696,
+      "raw_response_sha256": "93dd9ab24e3dc1fce1bdeb751a5bf3d457569d1db6d1b32445c9a7d8db29341b",
+      "raw_rows": 131,
+      "request": {
+        "end_date_jd": "2460900.484213",
+        "id": "46696",
+        "id_type": "catalog",
+        "start_date_jd": "2460878.2015437"
+      },
+      "retrieved_utc": "2026-12-16T07:12:58.846194+00:00",
+      "scope": "supplementary history only; not evidence of per-observation eligibility",
+      "semantic_valid_matching_id_rows": 131
+    },
+    {
+      "archive_path": "05_Raw_Orbital_Data/cell_15_history_46714.json.gz",
+      "archive_sha256": "7825f5591432b08b2a8b82b504be431d449b5b6f37ba999459ab7cb9afee3a32",
+      "http_status": 200,
+      "issues": {
+        "collected_after_cutoff": 3,
+        "older_than_336h": 42
+      },
+      "norad_id": 46714,
+      "raw_response_sha256": "59bf5badcfa3aa14f59997f15994ff2a8d0e47b953639f0fb65c5bcd15ce3273",
+      "raw_rows": 118,
+      "request": {
+        "end_date_jd": "2460900.484213",
+        "id": "46714",
+        "id_type": "catalog",
+        "start_date_jd": "2460878.2015437"
+      },
+      "retrieved_utc": "2026-12-16T07:13:00.738218+00:00",
+      "scope": "supplementary history only; not evidence of per-observation eligibility",
+      "semantic_valid_matching_id_rows": 118
+    },
+    {
+      "archive_path": "05_Raw_Orbital_Data/cell_15_history_47133.json.gz",
+      "archive_sha256": "198461c9000a2024979e70ea3b767350fa9889fc711bfd1eb9d5968dee71cd12",
+      "http_status": 200,
+      "issues": {
+        "collected_after_cutoff": 2,
+        "older_than_336h": 41
+      },
+      "norad_id": 47133,
+      "raw_response_sha256": "0df52b9eade938ed986e255dfbb60802e700f525b9d2049f61a05c798ab74257",
+      "raw_rows": 127,
+      "request": {
+        "end_date_jd": "2460900.484213",
+        "id": "47133",
+        "id_type": "catalog",
+        "start_date_jd": "2460878.2015437"
+      },
+      "retrieved_utc": "2026-12-16T07:13:02.757233+00:00",
+      "scope": "supplementary history only; not evidence of per-observation eligibility",
+      "semantic_valid_matching_id_rows": 127
+    },
+    {
+      "archive_path": "05_Raw_Orbital_Data/cell_15_history_47728.json.gz",
+      "archive_sha256": "715bb6dd75a5226b927ac48a1d4131d0982aa0c5fa23d1bb426d7d1365bfc5e7",
+      "http_status": 200,
+      "issues": {
+        "collected_after_cutoff": 5,
+        "older_than_336h": 43
+      },
+      "norad_id": 47728,
+      "raw_response_sha256": "0d1aa6ee7776615283714c18ac205c2ee4d22bac0380dd0a04472b1f04428a67",
+      "raw_rows": 126,
+      "request": {
+        "end_date_jd": "2460900.484213",
+        "id": "47728",
+        "id_type": "catalog",
+        "start_date_jd": "2460878.2015437"
+      },
+      "retrieved_utc": "2026-12-16T07:13:04.865909+00:00",
+      "scope": "supplementary history only; not evidence of per-observation eligibility",
+      "semantic_valid_matching_id_rows": 126
+    },
+    {
+      "archive_path": "05_Raw_Orbital_Data/cell_15_history_47745.json.gz",
+      "archive_sha256": "76b4e75b1552d217feb817d23085e14beb3602b80ff2c0994c10309138f48c07",
+      "http_status": 200,
+      "issues": {
+        "collected_after_cutoff": 1,
+        "older_than_336h": 42
+      },
+      "norad_id": 47745,
+      "raw_response_sha256": "ebf8269cb335da3826b52e266f2f432cd5706063f171e6a3c3d6cb5112ce5118",
+      "raw_rows": 117,
+      "request": {
+        "end_date_jd": "2460900.484213",
+        "id": "47745",
+        "id_type": "catalog",
+        "start_date_jd": "2460878.2015437"
+      },
+      "retrieved_utc": "2026-12-16T07:13:06.780333+00:00",
+      "scope": "supplementary history only; not evidence of per-observation eligibility",
+      "semantic_valid_matching_id_rows": 117
+    },
+    {
+      "archive_path": "05_Raw_Orbital_Data/cell_15_history_47767.json.gz",
+      "archive_sha256": "457e8bfd6bd09b5ac3586b0993c81a9ce38ea869909e7c1b3e51e52e14aa3456",
+      "http_status": 200,
+      "issues": {
+        "collected_after_cutoff": 1,
+        "older_than_336h": 41
+      },
+      "norad_id": 47767,
+      "raw_response_sha256": "e49a869b3bb83863a1e3dd8f2c57f1d72473f80b8b40a5af1440ed1474a18f88",
+      "raw_rows": 117,
+      "request": {
+        "end_date_jd": "2460900.484213",
+        "id": "47767",
+        "id_type": "catalog",
+        "start_date_jd": "2460878.2015437"
+      },
+      "retrieved_utc": "2026-12-16T07:13:08.741346+00:00",
+      "scope": "supplementary history only; not evidence of per-observation eligibility",
+      "semantic_valid_matching_id_rows": 117
+    },
+    {
+      "archive_path": "05_Raw_Orbital_Data/cell_15_history_47862.json.gz",
+      "archive_sha256": "a90c089e35041b89cf7eb1bd501fe59ed7a8d8e77f90d23a785240f8fdab6ce5",
+      "http_status": 200,
+      "issues": {
+        "collected_after_cutoff": 1,
+        "older_than_336h": 43
+      },
+      "norad_id": 47862,
+      "raw_response_sha256": "f7724ff34cb146dc66cfa513456eb97b0718fd53f1554bd99f6004a1aaf22ae6",
+      "raw_rows": 122,
+      "request": {
+        "end_date_jd": "2460900.484213",
+        "id": "47862",
+        "id_type": "catalog",
+        "start_date_jd": "2460878.2015437"
+      },
+      "retrieved_utc": "2026-12-16T07:13:10.793347+00:00",
+      "scope": "supplementary history only; not evidence of per-observation eligibility",
+      "semantic_valid_matching_id_rows": 122
+    },
+    {
+      "archive_path": "05_Raw_Orbital_Data/cell_15_history_47882.json.gz",
+      "archive_sha256": "2330a3b9bf301b9e983ce9a7bd2d45fcdc35e3fe2345269ae4718eda5905a888",
+      "http_status": 200,
+      "issues": {
+        "collected_after_cutoff": 2,
+        "older_than_336h": 41
+      },
+      "norad_id": 47882,
+      "raw_response_sha256": "d9a75bcc0ac32c75ae901f5b3ff78244493d3d57a572872557335d103361dd58",
+      "raw_rows": 117,
+      "request": {
+        "end_date_jd": "2460900.484213",
+        "id": "47882",
+        "id_type": "catalog",
+        "start_date_jd": "2460878.2015437"
+      },
+      "retrieved_utc": "2026-12-16T07:13:12.736875+00:00",
+      "scope": "supplementary history only; not evidence of per-observation eligibility",
+      "semantic_valid_matching_id_rows": 117
+    },
+    {
+      "archive_path": "05_Raw_Orbital_Data/cell_15_history_48465.json.gz",
+      "archive_sha256": "773fe470f52cc1a4d95b31c9853d113d7e3d91a027b26ebbc703324e60342f45",
+      "http_status": 200,
+      "issues": {
+        "collected_after_cutoff": 3,
+        "older_than_336h": 44
+      },
+      "norad_id": 48465,
+      "raw_response_sha256": "b88a5191a513eed4e12fd9975441bcc39208ecdb5695c7970b2bc8fe93a24e26",
+      "raw_rows": 124,
+      "request": {
+        "end_date_jd": "2460900.484213",
+        "id": "48465",
+        "id_type": "catalog",
+        "start_date_jd": "2460878.2015437"
+      },
+      "retrieved_utc": "2026-12-16T07:13:14.885895+00:00",
+      "scope": "supplementary history only; not evidence of per-observation eligibility",
+      "semantic_valid_matching_id_rows": 124
+    },
+    {
+      "archive_path": "05_Raw_Orbital_Data/cell_15_history_48475.json.gz",
+      "archive_sha256": "a268e154bc5bf1484bbbf5fbe19d33be035e0db56976c020a9d5c5dd90d6fdad",
+      "http_status": 200,
+      "issues": {
+        "collected_after_cutoff": 5,
+        "older_than_336h": 45
+      },
+      "norad_id": 48475,
+      "raw_response_sha256": "3f26551dba65ce00182e61931a89314d6a01b5e2298dae3350d32b712617b6b5",
+      "raw_rows": 125,
+      "request": {
+        "end_date_jd": "2460900.484213",
+        "id": "48475",
+        "id_type": "catalog",
+        "start_date_jd": "2460878.2015437"
+      },
+      "retrieved_utc": "2026-12-16T07:13:16.846231+00:00",
+      "scope": "supplementary history only; not evidence of per-observation eligibility",
+      "semantic_valid_matching_id_rows": 125
+    },
+    {
+      "archive_path": "05_Raw_Orbital_Data/cell_15_history_48556.json.gz",
+      "archive_sha256": "a23b80f066dfc32ba547e8ec0429a9f7826e01de1e2d25ebec8645dd48feb134",
+      "http_status": 200,
+      "issues": {
+        "collected_after_cutoff": 5,
+        "older_than_336h": 43
+      },
+      "norad_id": 48556,
+      "raw_response_sha256": "0850bfe581bbf3c433b981f4dad5fabd61ac87a684ea386fc758a880281454dd",
+      "raw_rows": 122,
+      "request": {
+        "end_date_jd": "2460900.484213",
+        "id": "48556",
+        "id_type": "catalog",
+        "start_date_jd": "2460878.2015437"
+      },
+      "retrieved_utc": "2026-12-16T07:13:18.706938+00:00",
+      "scope": "supplementary history only; not evidence of per-observation eligibility",
+      "semantic_valid_matching_id_rows": 122
+    },
+    {
+      "archive_path": "05_Raw_Orbital_Data/cell_15_history_48562.json.gz",
+      "archive_sha256": "a48345e3e43c97356f9a5ce3ba1b4fc8dc5d3e53795043f277ecd23b0cb30fe1",
+      "http_status": 200,
+      "issues": {
+        "collected_after_cutoff": 3,
+        "older_than_336h": 44
+      },
+      "norad_id": 48562,
+      "raw_response_sha256": "ed858b2f01fdef1ec7cf128f81323cd619b55975b8c8c9463ee28b579e0599d9",
+      "raw_rows": 118,
+      "request": {
+        "end_date_jd": "2460900.484213",
+        "id": "48562",
+        "id_type": "catalog",
+        "start_date_jd": "2460878.2015437"
+      },
+      "retrieved_utc": "2026-12-16T07:13:20.741234+00:00",
+      "scope": "supplementary history only; not evidence of per-observation eligibility",
+      "semantic_valid_matching_id_rows": 118
+    },
+    {
+      "archive_path": "05_Raw_Orbital_Data/cell_15_history_48566.json.gz",
+      "archive_sha256": "ceb806dc25fa4217bb09e896281e059e7bac71d488d8386440eaf05462cfa787",
+      "http_status": 200,
+      "issues": {
+        "collected_after_cutoff": 5,
+        "older_than_336h": 44
+      },
+      "norad_id": 48566,
+      "raw_response_sha256": "7b0287dee05d2b14e37372ce0e19092b0f659de0c712f5294f2caa6f0af3a7f9",
+      "raw_rows": 126,
+      "request": {
+        "end_date_jd": "2460900.484213",
+        "id": "48566",
+        "id_type": "catalog",
+        "start_date_jd": "2460878.2015437"
+      },
+      "retrieved_utc": "2026-12-16T07:13:22.835602+00:00",
+      "scope": "supplementary history only; not evidence of per-observation eligibility",
+      "semantic_valid_matching_id_rows": 126
+    },
+    {
+      "archive_path": "05_Raw_Orbital_Data/cell_15_history_48571.json.gz",
+      "archive_sha256": "1f9d381d52bf43fde26c21807d9c16603c45883710be99b8171c72a444e46403",
+      "http_status": 200,
+      "issues": {
+        "collected_after_cutoff": 5,
+        "older_than_336h": 43
+      },
+      "norad_id": 48571,
+      "raw_response_sha256": "78cd3dbd16d4aee5e9702e810d32dee07b65d7159168f1931a305098477927cb",
+      "raw_rows": 124,
+      "request": {
+        "end_date_jd": "2460900.484213",
+        "id": "48571",
+        "id_type": "catalog",
+        "start_date_jd": "2460878.2015437"
+      },
+      "retrieved_utc": "2026-12-16T07:13:24.749214+00:00",
+      "scope": "supplementary history only; not evidence of per-observation eligibility",
+      "semantic_valid_matching_id_rows": 124
+    },
+    {
+      "archive_path": "05_Raw_Orbital_Data/cell_15_history_48572.json.gz",
+      "archive_sha256": "054cbc6e48457c59d930961aec5f94ddc50ccc7f7735c66a6e8362d4526f3d8b",
+      "http_status": 200,
+      "issues": {
+        "collected_after_cutoff": 4,
+        "older_than_336h": 45
+      },
+      "norad_id": 48572,
+      "raw_response_sha256": "39a909ce1c2761f7d7efe952b40a5f5d5cc634cdce9869fb85716000ca1b18f4",
+      "raw_rows": 126,
+      "request": {
+        "end_date_jd": "2460900.484213",
+        "id": "48572",
+        "id_type": "catalog",
+        "start_date_jd": "2460878.2015437"
+      },
+      "retrieved_utc": "2026-12-16T07:13:26.812478+00:00",
+      "scope": "supplementary history only; not evidence of per-observation eligibility",
+      "semantic_valid_matching_id_rows": 126
+    },
+    {
+      "archive_path": "05_Raw_Orbital_Data/cell_15_history_48593.json.gz",
+      "archive_sha256": "34d05ab04512896996fa2760db81dfb12b44df7b2a951fbd9cb9f001c6025f90",
+      "http_status": 200,
+      "issues": {
+        "collected_after_cutoff": 5,
+        "older_than_336h": 44
+      },
+      "norad_id": 48593,
+      "raw_response_sha256": "12e26b1bdf32a450e1d22722e976c57867a740105cb079aa64d5ab9a390346ad",
+      "raw_rows": 124,
+      "request": {
+        "end_date_jd": "2460900.484213",
+        "id": "48593",
+        "id_type": "catalog",
+        "start_date_jd": "2460878.2015437"
+      },
+      "retrieved_utc": "2026-12-16T07:13:28.710355+00:00",
+      "scope": "supplementary history only; not evidence of per-observation eligibility",
+      "semantic_valid_matching_id_rows": 124
+    },
+    {
+      "archive_path": "05_Raw_Orbital_Data/cell_15_history_48597.json.gz",
+      "archive_sha256": "052ac024423860135bd080c6daf22c5b6e33ef7aa5ae07fc4d1f881a03b0560f",
+      "http_status": 200,
+      "issues": {
+        "collected_after_cutoff": 3,
+        "older_than_336h": 45
+      },
+      "norad_id": 48597,
+      "raw_response_sha256": "fb58570555d16bc4235971150ebc70aefd2e82ed024de83043835292f117c277",
+      "raw_rows": 119,
+      "request": {
+        "end_date_jd": "2460900.484213",
+        "id": "48597",
+        "id_type": "catalog",
+        "start_date_jd": "2460878.2015437"
+      },
+      "retrieved_utc": "2026-12-16T07:13:30.737381+00:00",
+      "scope": "supplementary history only; not evidence of per-observation eligibility",
+      "semantic_valid_matching_id_rows": 119
+    },
+    {
+      "archive_path": "05_Raw_Orbital_Data/cell_15_history_48604.json.gz",
+      "archive_sha256": "19a8f77943e6cbe3b077a3ed42a51c871d30268b1eb12fb099ce6e0314141c47",
+      "http_status": 200,
+      "issues": {
+        "collected_after_cutoff": 5,
+        "older_than_336h": 46
+      },
+      "norad_id": 48604,
+      "raw_response_sha256": "99ecffe16844bb2456deae0bb2d93ece961f1204681a0deb131011c1f1ac28d4",
+      "raw_rows": 124,
+      "request": {
+        "end_date_jd": "2460900.484213",
+        "id": "48604",
+        "id_type": "catalog",
+        "start_date_jd": "2460878.2015437"
+      },
+      "retrieved_utc": "2026-12-16T07:13:32.825476+00:00",
+      "scope": "supplementary history only; not evidence of per-observation eligibility",
+      "semantic_valid_matching_id_rows": 124
+    },
+    {
+      "archive_path": "05_Raw_Orbital_Data/cell_15_history_48880.json.gz",
+      "archive_sha256": "e6977f308304f96bbe311b34b5b2d89296502c634a34d6f83764ec59b9e44202",
+      "http_status": 200,
+      "issues": {
+        "collected_after_cutoff": 3,
+        "older_than_336h": 51
+      },
+      "norad_id": 48880,
+      "raw_response_sha256": "a6de2e114cad8bbcb16b646e6545973f91f16486ebfa69de0fcd2264e95bfd6e",
+      "raw_rows": 144,
+      "request": {
+        "end_date_jd": "2460900.484213",
+        "id": "48880",
+        "id_type": "catalog",
+        "start_date_jd": "2460878.2015437"
+      },
+      "retrieved_utc": "2026-12-16T07:13:34.740665+00:00",
+      "scope": "supplementary history only; not evidence of per-observation eligibility",
+      "semantic_valid_matching_id_rows": 144
+    },
+    {
+      "archive_path": "05_Raw_Orbital_Data/cell_15_history_50843.json.gz",
+      "archive_sha256": "bff3f2dafecf98b652375620a724055c69b311e1ea15bc6a9839e419a4b66607",
+      "http_status": 200,
+      "issues": {
+        "collected_after_cutoff": 3,
+        "older_than_336h": 42
+      },
+      "norad_id": 50843,
+      "raw_response_sha256": "e0ea348571014e9037b590153b7677d96ab10bf3ef33165bd79aeed388bae22e",
+      "raw_rows": 117,
+      "request": {
+        "end_date_jd": "2460900.484213",
+        "id": "50843",
+        "id_type": "catalog",
+        "start_date_jd": "2460878.2015437"
+      },
+      "retrieved_utc": "2026-12-16T07:13:36.752007+00:00",
+      "scope": "supplementary history only; not evidence of per-observation eligibility",
+      "semantic_valid_matching_id_rows": 117
+    },
+    {
+      "archive_path": "05_Raw_Orbital_Data/cell_15_history_52616.json.gz",
+      "archive_sha256": "50ec5afb4b18759418644048ac861a24cfbc235c06833d35497564ec46bfc3a1",
+      "http_status": 200,
+      "issues": {
+        "collected_after_cutoff": 2,
+        "older_than_336h": 42
+      },
+      "norad_id": 52616,
+      "raw_response_sha256": "933b9fd96d00067230c758279354abfae5535bf4915d5dbea6f3631237b40671",
+      "raw_rows": 118,
+      "request": {
+        "end_date_jd": "2460900.484213",
+        "id": "52616",
+        "id_type": "catalog",
+        "start_date_jd": "2460878.2015437"
+      },
+      "retrieved_utc": "2026-12-16T07:13:38.737977+00:00",
+      "scope": "supplementary history only; not evidence of per-observation eligibility",
+      "semantic_valid_matching_id_rows": 118
+    },
+    {
+      "archive_path": "05_Raw_Orbital_Data/cell_15_history_53201.json.gz",
+      "archive_sha256": "90964f3aa9e567cce0fad442e75e1436559be3206b50b03702682ec96cdf8452",
+      "http_status": 200,
+      "issues": {
+        "collected_after_cutoff": 5,
+        "older_than_336h": 44
+      },
+      "norad_id": 53201,
+      "raw_response_sha256": "665e2ba8b4c90d51e22a185842b379bed6f3c3798895fe212e6ddb7355b58aa7",
+      "raw_rows": 124,
+      "request": {
+        "end_date_jd": "2460900.484213",
+        "id": "53201",
+        "id_type": "catalog",
+        "start_date_jd": "2460878.2015437"
+      },
+      "retrieved_utc": "2026-12-16T07:13:40.815063+00:00",
+      "scope": "supplementary history only; not evidence of per-observation eligibility",
+      "semantic_valid_matching_id_rows": 124
+    },
+    {
+      "archive_path": "05_Raw_Orbital_Data/cell_15_history_53407.json.gz",
+      "archive_sha256": "3e6e8d722cdd9a3251480161bec96b91cdb915b8eb1aec624e24af614d17f668",
+      "http_status": 200,
+      "issues": {
+        "collected_after_cutoff": 3,
+        "older_than_336h": 45
+      },
+      "norad_id": 53407,
+      "raw_response_sha256": "e7f616d56ff138cdddfc8a43ddd8318ec6104d44054c9822706f0d4a734f8a2a",
+      "raw_rows": 118,
+      "request": {
+        "end_date_jd": "2460900.484213",
+        "id": "53407",
+        "id_type": "catalog",
+        "start_date_jd": "2460878.2015437"
+      },
+      "retrieved_utc": "2026-12-16T07:13:42.739186+00:00",
+      "scope": "supplementary history only; not evidence of per-observation eligibility",
+      "semantic_valid_matching_id_rows": 118
+    },
+    {
+      "archive_path": "05_Raw_Orbital_Data/cell_15_history_53475.json.gz",
+      "archive_sha256": "f6b21c84fd0e5d0cbc1b6a8c54126bbff0f49449de06eb93bf4b37116cec965e",
+      "http_status": 200,
+      "issues": {
+        "collected_after_cutoff": 3,
+        "older_than_336h": 43
+      },
+      "norad_id": 53475,
+      "raw_response_sha256": "41fdac3eb8b4ebbba31704efe28031bfbe65ddfb129dfa934753d164691b45df",
+      "raw_rows": 125,
+      "request": {
+        "end_date_jd": "2460900.484213",
+        "id": "53475",
+        "id_type": "catalog",
+        "start_date_jd": "2460878.2015437"
+      },
+      "retrieved_utc": "2026-12-16T07:13:44.746008+00:00",
+      "scope": "supplementary history only; not evidence of per-observation eligibility",
+      "semantic_valid_matching_id_rows": 125
+    },
+    {
+      "archive_path": "05_Raw_Orbital_Data/cell_15_history_53505.json.gz",
+      "archive_sha256": "51db52ef234cde07400d05c0b54a03533943f6abe6c3e6c766d59c378c2b8406",
+      "http_status": 200,
+      "issues": {
+        "collected_after_cutoff": 2,
+        "older_than_336h": 44
+      },
+      "norad_id": 53505,
+      "raw_response_sha256": "7c54177c11b3150f30f67dce850574bb3f9d22d3a54139abb53a3760ca08afaa",
+      "raw_rows": 131,
+      "request": {
+        "end_date_jd": "2460900.484213",
+        "id": "53505",
+        "id_type": "catalog",
+        "start_date_jd": "2460878.2015437"
+      },
+      "retrieved_utc": "2026-12-16T07:13:46.749092+00:00",
+      "scope": "supplementary history only; not evidence of per-observation eligibility",
+      "semantic_valid_matching_id_rows": 131
+    },
+    {
+      "archive_path": "05_Raw_Orbital_Data/cell_15_history_53506.json.gz",
+      "archive_sha256": "24fea41bab1d945d1d53bd84a6bd90e332349fa3e0e8bc8bd6899199681d1d92",
+      "http_status": 200,
+      "issues": {
+        "collected_after_cutoff": 3,
+        "older_than_336h": 43
+      },
+      "norad_id": 53506,
+      "raw_response_sha256": "2a9ea6749dcebd45224d7c9f95ea3b59294ed4c3e44e3583b0ae1b77d0237976",
+      "raw_rows": 126,
+      "request": {
+        "end_date_jd": "2460900.484213",
+        "id": "53506",
+        "id_type": "catalog",
+        "start_date_jd": "2460878.2015437"
+      },
+      "retrieved_utc": "2026-12-16T07:13:48.754161+00:00",
+      "scope": "supplementary history only; not evidence of per-observation eligibility",
+      "semantic_valid_matching_id_rows": 126
+    },
+    {
+      "archive_path": "05_Raw_Orbital_Data/cell_15_history_53630.json.gz",
+      "archive_sha256": "81bfc05add38f222b938a7c073f02eea60ddd0121462feb0c11e44d8548900c5",
+      "http_status": 200,
+      "issues": {
+        "collected_after_cutoff": 1,
+        "older_than_336h": 43
+      },
+      "norad_id": 53630,
+      "raw_response_sha256": "642b48d97a153585b8525a22b596a557c48274cb7f76be7b246bf8d514b9d01b",
+      "raw_rows": 116,
+      "request": {
+        "end_date_jd": "2460900.484213",
+        "id": "53630",
+        "id_type": "catalog",
+        "start_date_jd": "2460878.2015437"
+      },
+      "retrieved_utc": "2026-12-16T07:13:50.872608+00:00",
+      "scope": "supplementary history only; not evidence of per-observation eligibility",
+      "semantic_valid_matching_id_rows": 116
+    },
+    {
+      "archive_path": "05_Raw_Orbital_Data/cell_15_history_53649.json.gz",
+      "archive_sha256": "4e8737729541ddf168f8c76f3fafcf2bbd27288cf5b8d246a549aea2a4f185a0",
+      "http_status": 200,
+      "issues": {
+        "collected_after_cutoff": 3,
+        "older_than_336h": 44
+      },
+      "norad_id": 53649,
+      "raw_response_sha256": "cb95d3a3d71022877c79e2f62725de56f4195e0dba0b45fa12533a58afc654c8",
+      "raw_rows": 125,
+      "request": {
+        "end_date_jd": "2460900.484213",
+        "id": "53649",
+        "id_type": "catalog",
+        "start_date_jd": "2460878.2015437"
+      },
+      "retrieved_utc": "2026-12-16T07:13:52.750948+00:00",
+      "scope": "supplementary history only; not evidence of per-observation eligibility",
+      "semantic_valid_matching_id_rows": 125
+    },
+    {
+      "archive_path": "05_Raw_Orbital_Data/cell_15_history_55487.json.gz",
+      "archive_sha256": "5f8af21cf1ef002dbd5fdb72e55a0e67061bd46431944cb67ff3d7a23584f8ea",
+      "http_status": 200,
+      "issues": {
+        "collected_after_cutoff": 3,
+        "older_than_336h": 38
+      },
+      "norad_id": 55487,
+      "raw_response_sha256": "7b7606b45d015acca79a698bcb61ca4bf84bbf0327cddddef2c78aae0fe8b082",
+      "raw_rows": 111,
+      "request": {
+        "end_date_jd": "2460900.484213",
+        "id": "55487",
+        "id_type": "catalog",
+        "start_date_jd": "2460878.2015437"
+      },
+      "retrieved_utc": "2026-12-16T07:13:54.713362+00:00",
+      "scope": "supplementary history only; not evidence of per-observation eligibility",
+      "semantic_valid_matching_id_rows": 111
+    },
+    {
+      "archive_path": "05_Raw_Orbital_Data/cell_15_history_55656.json.gz",
+      "archive_sha256": "0e2ecc74eab41834688f0891098bf7e82673f84e5e1167ef347ff65fed1eb3f4",
+      "http_status": 200,
+      "issues": {
+        "collected_after_cutoff": 5,
+        "older_than_336h": 43
+      },
+      "norad_id": 55656,
+      "raw_response_sha256": "1cc5078f785d5f492d340faa979b478b3ef1f63f9ca88a22c81db83d58e4b27f",
+      "raw_rows": 123,
+      "request": {
+        "end_date_jd": "2460900.484213",
+        "id": "55656",
+        "id_type": "catalog",
+        "start_date_jd": "2460878.2015437"
+      },
+      "retrieved_utc": "2026-12-16T07:13:56.760288+00:00",
+      "scope": "supplementary history only; not evidence of per-observation eligibility",
+      "semantic_valid_matching_id_rows": 123
+    },
+    {
+      "archive_path": "05_Raw_Orbital_Data/cell_15_history_57078.json.gz",
+      "archive_sha256": "5d527e1a6ef56c23f7a9f4c10b4d6e271d9752e1eddf0a4af97a5b4519547ecc",
+      "http_status": 200,
+      "issues": {
+        "collected_after_cutoff": 1,
+        "older_than_336h": 37
+      },
+      "norad_id": 57078,
+      "raw_response_sha256": "cd6536bd858d2d2eb85be844288620ee46353d6f348407d7bfbb37ba3581e653",
+      "raw_rows": 113,
+      "request": {
+        "end_date_jd": "2460900.484213",
+        "id": "57078",
+        "id_type": "catalog",
+        "start_date_jd": "2460878.2015437"
+      },
+      "retrieved_utc": "2026-12-16T07:13:58.844526+00:00",
+      "scope": "supplementary history only; not evidence of per-observation eligibility",
+      "semantic_valid_matching_id_rows": 113
+    },
+    {
+      "archive_path": "05_Raw_Orbital_Data/cell_15_history_57440.json.gz",
+      "archive_sha256": "1432880c3125cce8ba470552c136b2a497947b492cbbd321c5565b5ea8ea2cae",
+      "http_status": 200,
+      "issues": {
+        "collected_after_cutoff": 5,
+        "older_than_336h": 43
+      },
+      "norad_id": 57440,
+      "raw_response_sha256": "f099a1610e3b76af41a3743a31fd07b4b99c7f2f6d656f9e67f447ff8457f97b",
+      "raw_rows": 120,
+      "request": {
+        "end_date_jd": "2460900.484213",
+        "id": "57440",
+        "id_type": "catalog",
+        "start_date_jd": "2460878.2015437"
+      },
+      "retrieved_utc": "2026-12-16T07:14:00.779227+00:00",
+      "scope": "supplementary history only; not evidence of per-observation eligibility",
+      "semantic_valid_matching_id_rows": 120
+    },
+    {
+      "archive_path": "05_Raw_Orbital_Data/cell_15_history_57471.json.gz",
+      "archive_sha256": "d470667a4552ec5e6cbe061f937cd6a4c7cd8ef051b72394234020603854ec42",
+      "http_status": 200,
+      "issues": {
+        "collected_after_cutoff": 3,
+        "older_than_336h": 41
+      },
+      "norad_id": 57471,
+      "raw_response_sha256": "422c14a0790f3ec466e116553e93a2f8b6a80d6df68d4f236a26705f8695445d",
+      "raw_rows": 114,
+      "request": {
+        "end_date_jd": "2460900.484213",
+        "id": "57471",
+        "id_type": "catalog",
+        "start_date_jd": "2460878.2015437"
+      },
+      "retrieved_utc": "2026-12-16T07:14:02.745439+00:00",
+      "scope": "supplementary history only; not evidence of per-observation eligibility",
+      "semantic_valid_matching_id_rows": 114
+    },
+    {
+      "archive_path": "05_Raw_Orbital_Data/cell_15_history_57502.json.gz",
+      "archive_sha256": "b5600af1cca827c69b2cc2894068aa81df80ac7f62d55ec1824e1e45a29d2266",
+      "http_status": 200,
+      "issues": {
+        "collected_after_cutoff": 3,
+        "older_than_336h": 41
+      },
+      "norad_id": 57502,
+      "raw_response_sha256": "8f976f00eb21649eb08728ff7f1fd9465c8291230e2d62a93d1e9f2d38ce3385",
+      "raw_rows": 121,
+      "request": {
+        "end_date_jd": "2460900.484213",
+        "id": "57502",
+        "id_type": "catalog",
+        "start_date_jd": "2460878.2015437"
+      },
+      "retrieved_utc": "2026-12-16T07:14:04.761550+00:00",
+      "scope": "supplementary history only; not evidence of per-observation eligibility",
+      "semantic_valid_matching_id_rows": 121
+    },
+    {
+      "archive_path": "05_Raw_Orbital_Data/cell_15_history_58412.json.gz",
+      "archive_sha256": "36a976998d1f720888e844a63162f281d707599609073370f35c3fe930855497",
+      "http_status": 200,
+      "issues": {
+        "collected_after_cutoff": 3,
+        "older_than_336h": 43
+      },
+      "norad_id": 58412,
+      "raw_response_sha256": "bcd9fbe3826e5c14d08a7cce6286296b060e5c894ed8cb6e5f51fbc35c6a3ce1",
+      "raw_rows": 121,
+      "request": {
+        "end_date_jd": "2460900.484213",
+        "id": "58412",
+        "id_type": "catalog",
+        "start_date_jd": "2460878.2015437"
+      },
+      "retrieved_utc": "2026-12-16T07:14:06.824239+00:00",
+      "scope": "supplementary history only; not evidence of per-observation eligibility",
+      "semantic_valid_matching_id_rows": 121
+    },
+    {
+      "archive_path": "05_Raw_Orbital_Data/cell_15_history_59257.json.gz",
+      "archive_sha256": "0a460e16d82867025878299235264cecce7b878e5b2647564dfcd33f7bcdca58",
+      "http_status": 200,
+      "issues": {
+        "collected_after_cutoff": 3,
+        "older_than_336h": 47
+      },
+      "norad_id": 59257,
+      "raw_response_sha256": "3cc7d7e7c31b866e7d15d70dde6556971a5357d0797434b296290bd9fbf2f7e4",
+      "raw_rows": 120,
+      "request": {
+        "end_date_jd": "2460900.484213",
+        "id": "59257",
+        "id_type": "catalog",
+        "start_date_jd": "2460878.2015437"
+      },
+      "retrieved_utc": "2026-12-16T07:14:08.855529+00:00",
+      "scope": "supplementary history only; not evidence of per-observation eligibility",
+      "semantic_valid_matching_id_rows": 120
+    },
+    {
+      "archive_path": "05_Raw_Orbital_Data/cell_15_history_59524.json.gz",
+      "archive_sha256": "586d7cba8bc1516e905fc807135ddd7e1b72ec8b61276a18c74711db030fee70",
+      "http_status": 200,
+      "issues": {
+        "collected_after_cutoff": 4,
+        "older_than_336h": 51
+      },
+      "norad_id": 59524,
+      "raw_response_sha256": "27a665a74a50aa47f4ed51268dbe3c1f05b49ce1594c93a0bbbaaee560f71431",
+      "raw_rows": 143,
+      "request": {
+        "end_date_jd": "2460900.484213",
+        "id": "59524",
+        "id_type": "catalog",
+        "start_date_jd": "2460878.2015437"
+      },
+      "retrieved_utc": "2026-12-16T07:14:10.742711+00:00",
+      "scope": "supplementary history only; not evidence of per-observation eligibility",
+      "semantic_valid_matching_id_rows": 143
+    },
+    {
+      "archive_path": "05_Raw_Orbital_Data/cell_15_history_59528.json.gz",
+      "archive_sha256": "8a7a017e50d45bb0b9ac919f9572bd06942406fa35dea1fce3b7162feb44a7af",
+      "http_status": 200,
+      "issues": {
+        "collected_after_cutoff": 1,
+        "older_than_336h": 42
+      },
+      "norad_id": 59528,
+      "raw_response_sha256": "ad69c6c795355771478b6d326ba1452d4fb598606d308d712269c93a9bdb9892",
+      "raw_rows": 121,
+      "request": {
+        "end_date_jd": "2460900.484213",
+        "id": "59528",
+        "id_type": "catalog",
+        "start_date_jd": "2460878.2015437"
+      },
+      "retrieved_utc": "2026-12-16T07:14:12.815153+00:00",
+      "scope": "supplementary history only; not evidence of per-observation eligibility",
+      "semantic_valid_matching_id_rows": 121
+    },
+    {
+      "archive_path": "05_Raw_Orbital_Data/cell_15_history_59532.json.gz",
+      "archive_sha256": "538a89ecdf2bdae31a2c228c1c2f919beca45963593d057b5fb7c981b4d99c69",
+      "http_status": 200,
+      "issues": {
+        "collected_after_cutoff": 4,
+        "older_than_336h": 47
+      },
+      "norad_id": 59532,
+      "raw_response_sha256": "26b491cadfab3080897d0cd4fe1cc4c8f17f1bca92f4bf5c41a83320d6f692c6",
+      "raw_rows": 141,
+      "request": {
+        "end_date_jd": "2460900.484213",
+        "id": "59532",
+        "id_type": "catalog",
+        "start_date_jd": "2460878.2015437"
+      },
+      "retrieved_utc": "2026-12-16T07:14:14.744210+00:00",
+      "scope": "supplementary history only; not evidence of per-observation eligibility",
+      "semantic_valid_matching_id_rows": 141
+    },
+    {
+      "archive_path": "05_Raw_Orbital_Data/cell_15_history_59538.json.gz",
+      "archive_sha256": "0cb232e65ccb5e1f154f02566f131a82ba878708af54c90073b16c7481695a47",
+      "http_status": 200,
+      "issues": {
+        "collected_after_cutoff": 3,
+        "older_than_336h": 40
+      },
+      "norad_id": 59538,
+      "raw_response_sha256": "a920f950999f49dbb253e5a2b1bafea883084e8da70ca3c0bc750a5bb4ecb73c",
+      "raw_rows": 118,
+      "request": {
+        "end_date_jd": "2460900.484213",
+        "id": "59538",
+        "id_type": "catalog",
+        "start_date_jd": "2460878.2015437"
+      },
+      "retrieved_utc": "2026-12-16T07:14:16.853250+00:00",
+      "scope": "supplementary history only; not evidence of per-observation eligibility",
+      "semantic_valid_matching_id_rows": 118
+    },
+    {
+      "archive_path": "05_Raw_Orbital_Data/cell_15_history_60025.json.gz",
+      "archive_sha256": "55d10d690ffd00f40d0ab9b7b397f6096c6563944fd705f9e76c2ae5c7b30f26",
+      "http_status": 200,
+      "issues": {
+        "collected_after_cutoff": 3,
+        "older_than_336h": 42
+      },
+      "norad_id": 60025,
+      "raw_response_sha256": "4f7b787904c211a5129fae96ae920bcf7a41a1c51b7cfdc48057106cef104ca2",
+      "raw_rows": 113,
+      "request": {
+        "end_date_jd": "2460900.484213",
+        "id": "60025",
+        "id_type": "catalog",
+        "start_date_jd": "2460878.2015437"
+      },
+      "retrieved_utc": "2026-12-16T07:14:18.865106+00:00",
+      "scope": "supplementary history only; not evidence of per-observation eligibility",
+      "semantic_valid_matching_id_rows": 113
+    },
+    {
+      "archive_path": "05_Raw_Orbital_Data/cell_15_history_61915.json.gz",
+      "archive_sha256": "88c969fe52be58a5ad24e5bf3676dc928ffb20bf904a159a3f1d249b234ab48c",
+      "http_status": 200,
+      "issues": {
+        "collected_after_cutoff": 3,
+        "older_than_336h": 43
+      },
+      "norad_id": 61915,
+      "raw_response_sha256": "37238ad70bb5d5291f1227eff795527bb29346b9a4b7ea0ccd66acfeb3f01420",
+      "raw_rows": 121,
+      "request": {
+        "end_date_jd": "2460900.484213",
+        "id": "61915",
+        "id_type": "catalog",
+        "start_date_jd": "2460878.2015437"
+      },
+      "retrieved_utc": "2026-12-16T07:14:20.748446+00:00",
+      "scope": "supplementary history only; not evidence of per-observation eligibility",
+      "semantic_valid_matching_id_rows": 121
+    },
+    {
+      "archive_path": "05_Raw_Orbital_Data/cell_15_history_62204.json.gz",
+      "archive_sha256": "4539391c3b571ba1e9cdbca01fe4de24f085fc9f986430f257a7681d1f859be6",
+      "http_status": 200,
+      "issues": {
+        "collected_after_cutoff": 3,
+        "older_than_336h": 40
+      },
+      "norad_id": 62204,
+      "raw_response_sha256": "a2cd369c670a261d38619a33f19189af676c03c73b8e1840d878b273873f1516",
+      "raw_rows": 113,
+      "request": {
+        "end_date_jd": "2460900.484213",
+        "id": "62204",
+        "id_type": "catalog",
+        "start_date_jd": "2460878.2015437"
+      },
+      "retrieved_utc": "2026-12-16T07:14:22.860602+00:00",
+      "scope": "supplementary history only; not evidence of per-observation eligibility",
+      "semantic_valid_matching_id_rows": 113
+    }
+  ],
+  "issue_counts": {
+    "collected_after_cutoff": 400089
+  },
+  "observed_missing_ids_original": [
+    44717,
+    44973,
+    45062,
+    45532,
+    45780,
+    45784,
+    46052,
+    46131,
+    46159,
+    46542,
+    46556,
+    46566,
+    46579,
+    46582,
+    46588,
+    46685,
+    46696,
+    46714,
+    47133,
+    47728,
+    47745,
+    47767,
+    47862,
+    47882,
+    48465,
+    48475,
+    48556,
+    48562,
+    48566,
+    48571,
+    48572,
+    48593,
+    48597,
+    48604,
+    48880,
+    50843,
+    52616,
+    53201,
+    53407,
+    53475,
+    53505,
+    53506,
+    53630,
+    53649,
+    55487,
+    55656,
+    57078,
+    57440,
+    57471,
+    57502,
+    58412,
+    59257,
+    59524,
+    59528,
+    59532,
+    59538,
+    60025,
+    61915,
+    62204
+  ],
+  "plan_version": "1.0",
+  "project": "VA-LEO",
+  "raw_rows": 605693,
+  "selection_counts": {
+    "collection_conflicting_newest_elements": 33,
+    "collection_no_eligible_record": 399477,
+    "collection_selected": 205367,
+    "retro_conflicting_newest_elements": 121,
+    "retro_selected": 604756
+  },
+  "selection_policy": {
+    "collection_rule": "collection timestamp <= snapshot cutoff; proxy only",
+    "epoch_match_tolerance_seconds": 2,
+    "history_endpoint": "https://satchecker.cps.iau.org/tools/get-tle-data/",
+    "history_scope": "supplementary observed-missing IDs only; not mixed into primary candidate pool",
+    "max_snapshot_age_hours": 336,
+    "purpose": "tle_semantic_validation",
+    "schema": "1.0",
+    "selection": "latest eligible epoch; unresolved differing line pairs at equal newest epoch excluded; identical elements tie by earliest collection then source then row",
+    "source_snapshot_count": 22
+  },
+  "semantic_counts": {
+    "collection_screen_eligible_336h": 205604,
+    "retrospective_eligible_336h": 605693,
+    "semantic_valid": 605693
+  },
+  "snapshot_audits": [
+    {
+      "audit_path": "06_Processed_Data/cell_15_snapshot_20250804T120000Z_audit.csv.gz",
+      "audit_sha256": "93ce72b4e1a5747785ef766c84922a1f2d1223c0aeb22b38dfa9389ad1ad36c0",
+      "counts": {
+        "collection_screen_eligible_336h": 7936,
+        "retrospective_eligible_336h": 27488,
+        "semantic_valid": 27488
+      },
+      "issues": {
+        "collected_after_cutoff": 19552
+      },
+      "raw_rows": 27488,
+      "resolution": {
+        "collection_conflicting_newest_elements": 3,
+        "collection_no_eligible_record": 19536,
+        "collection_selected": 7923,
+        "retro_conflicting_newest_elements": 3,
+        "retro_selected": 27459
+      },
+      "snapshot_id": "snapshot_20250804T120000Z",
+      "utc": "2025-08-04T12:00:00+00:00"
+    },
+    {
+      "audit_path": "06_Processed_Data/cell_15_snapshot_20250804T180000Z_audit.csv.gz",
+      "audit_sha256": "aea63b78dfe909847b1fbbb4bc7fe62087990324c97dd24b1825aefb437689e5",
+      "counts": {
+        "collection_screen_eligible_336h": 1824,
+        "retrospective_eligible_336h": 27492,
+        "semantic_valid": 27492
+      },
+      "issues": {
+        "collected_after_cutoff": 25668
+      },
+      "raw_rows": 27492,
+      "resolution": {
+        "collection_no_eligible_record": 25643,
+        "collection_selected": 1823,
+        "retro_conflicting_newest_elements": 6,
+        "retro_selected": 27460
+      },
+      "snapshot_id": "snapshot_20250804T180000Z",
+      "utc": "2025-08-04T18:00:00+00:00"
+    },
+    {
+      "audit_path": "06_Processed_Data/cell_15_snapshot_20250805T120000Z_audit.csv.gz",
+      "audit_sha256": "afe89237efc2dae6224c8a2251843c10df6153f1bce91cb6721ed6b7210b491b",
+      "counts": {
+        "collection_screen_eligible_336h": 9004,
+        "retrospective_eligible_336h": 27501,
+        "semantic_valid": 27501
+      },
+      "issues": {
+        "collected_after_cutoff": 18497
+      },
+      "raw_rows": 27501,
+      "resolution": {
+        "collection_conflicting_newest_elements": 1,
+        "collection_no_eligible_record": 18480,
+        "collection_selected": 8995,
+        "retro_conflicting_newest_elements": 5,
+        "retro_selected": 27471
+      },
+      "snapshot_id": "snapshot_20250805T120000Z",
+      "utc": "2025-08-05T12:00:00+00:00"
+    },
+    {
+      "audit_path": "06_Processed_Data/cell_15_snapshot_20250805T180000Z_audit.csv.gz",
+      "audit_sha256": "8bf24aa31b813740eefa9863eaa4bc99296610ffce5822b80376c39a34ade660",
+      "counts": {
+        "collection_screen_eligible_336h": 9385,
+        "retrospective_eligible_336h": 27503,
+        "semantic_valid": 27503
+      },
+      "issues": {
+        "collected_after_cutoff": 18118
+      },
+      "raw_rows": 27503,
+      "resolution": {
+        "collection_no_eligible_record": 18093,
+        "collection_selected": 9384,
+        "retro_conflicting_newest_elements": 5,
+        "retro_selected": 27472
+      },
+      "snapshot_id": "snapshot_20250805T180000Z",
+      "utc": "2025-08-05T18:00:00+00:00"
+    },
+    {
+      "audit_path": "06_Processed_Data/cell_15_snapshot_20250806T120000Z_audit.csv.gz",
+      "audit_sha256": "5c93b4e486e956ae73e2700e8759f819141d28c5ecd3581cdc5d30145a8295d3",
+      "counts": {
+        "collection_screen_eligible_336h": 16067,
+        "retrospective_eligible_336h": 27502,
+        "semantic_valid": 27502
+      },
+      "issues": {
+        "collected_after_cutoff": 11435
+      },
+      "raw_rows": 27502,
+      "resolution": {
+        "collection_conflicting_newest_elements": 5,
+        "collection_no_eligible_record": 11431,
+        "collection_selected": 16040,
+        "retro_conflicting_newest_elements": 5,
+        "retro_selected": 27471
+      },
+      "snapshot_id": "snapshot_20250806T120000Z",
+      "utc": "2025-08-06T12:00:00+00:00"
+    },
+    {
+      "audit_path": "06_Processed_Data/cell_15_snapshot_20250806T180000Z_audit.csv.gz",
+      "audit_sha256": "75158c1cc7db4719eba84675c15f6eb23c798adfd74344ccbfa3878a92b72c1e",
+      "counts": {
+        "collection_screen_eligible_336h": 16049,
+        "retrospective_eligible_336h": 27504,
+        "semantic_valid": 27504
+      },
+      "issues": {
+        "collected_after_cutoff": 11455
+      },
+      "raw_rows": 27504,
+      "resolution": {
+        "collection_conflicting_newest_elements": 4,
+        "collection_no_eligible_record": 11446,
+        "collection_selected": 16026,
+        "retro_conflicting_newest_elements": 7,
+        "retro_selected": 27469
+      },
+      "snapshot_id": "snapshot_20250806T180000Z",
+      "utc": "2025-08-06T18:00:00+00:00"
+    },
+    {
+      "audit_path": "06_Processed_Data/cell_15_snapshot_20250807T120000Z_audit.csv.gz",
+      "audit_sha256": "e678875a5c7852c9a049e32b3f31715bab3c42639e81f7dd26ee4c5bce08eb59",
+      "counts": {
+        "collection_screen_eligible_336h": 10988,
+        "retrospective_eligible_336h": 27501,
+        "semantic_valid": 27501
+      },
+      "issues": {
+        "collected_after_cutoff": 16513
+      },
+      "raw_rows": 27501,
+      "resolution": {
+        "collection_conflicting_newest_elements": 5,
+        "collection_no_eligible_record": 16496,
+        "collection_selected": 10970,
+        "retro_conflicting_newest_elements": 6,
+        "retro_selected": 27465
+      },
+      "snapshot_id": "snapshot_20250807T120000Z",
+      "utc": "2025-08-07T12:00:00+00:00"
+    },
+    {
+      "audit_path": "06_Processed_Data/cell_15_snapshot_20250807T180000Z_audit.csv.gz",
+      "audit_sha256": "15ad265d4bebd2dd0c17dc8b45460a5202bc3249bcdcb0e88500aeb401cf772e",
+      "counts": {
+        "collection_screen_eligible_336h": 7554,
+        "retrospective_eligible_336h": 27503,
+        "semantic_valid": 27503
+      },
+      "issues": {
+        "collected_after_cutoff": 19949
+      },
+      "raw_rows": 27503,
+      "resolution": {
+        "collection_conflicting_newest_elements": 1,
+        "collection_no_eligible_record": 19916,
+        "collection_selected": 7551,
+        "retro_conflicting_newest_elements": 4,
+        "retro_selected": 27464
+      },
+      "snapshot_id": "snapshot_20250807T180000Z",
+      "utc": "2025-08-07T18:00:00+00:00"
+    },
+    {
+      "audit_path": "06_Processed_Data/cell_15_snapshot_20250808T000000Z_audit.csv.gz",
+      "audit_sha256": "0e215971c91a8b5bb5fb74bc358c7970cb288d1604c36fbe0adcc644791c85d6",
+      "counts": {
+        "collection_screen_eligible_336h": 3561,
+        "retrospective_eligible_336h": 27496,
+        "semantic_valid": 27496
+      },
+      "issues": {
+        "collected_after_cutoff": 23935
+      },
+      "raw_rows": 27496,
+      "resolution": {
+        "collection_no_eligible_record": 23901,
+        "collection_selected": 3560,
+        "retro_conflicting_newest_elements": 7,
+        "retro_selected": 27454
+      },
+      "snapshot_id": "snapshot_20250808T000000Z",
+      "utc": "2025-08-08T00:00:00+00:00"
+    },
+    {
+      "audit_path": "06_Processed_Data/cell_15_snapshot_20250808T120000Z_audit.csv.gz",
+      "audit_sha256": "dc088ec226f579bf5f2c6bd4f137cda294b9b627d2205857b31008699fcb020c",
+      "counts": {
+        "collection_screen_eligible_336h": 13049,
+        "retrospective_eligible_336h": 27525,
+        "semantic_valid": 27525
+      },
+      "issues": {
+        "collected_after_cutoff": 14476
+      },
+      "raw_rows": 27525,
+      "resolution": {
+        "collection_conflicting_newest_elements": 6,
+        "collection_no_eligible_record": 14463,
+        "collection_selected": 13021,
+        "retro_conflicting_newest_elements": 7,
+        "retro_selected": 27483
+      },
+      "snapshot_id": "snapshot_20250808T120000Z",
+      "utc": "2025-08-08T12:00:00+00:00"
+    },
+    {
+      "audit_path": "06_Processed_Data/cell_15_snapshot_20250808T180000Z_audit.csv.gz",
+      "audit_sha256": "d13427ff12aa79f64b1991b7aba3ed730e8dbce1fe0904205f5a55d59b4916a4",
+      "counts": {
+        "collection_screen_eligible_336h": 10105,
+        "retrospective_eligible_336h": 27533,
+        "semantic_valid": 27533
+      },
+      "issues": {
+        "collected_after_cutoff": 17428
+      },
+      "raw_rows": 27533,
+      "resolution": {
+        "collection_conflicting_newest_elements": 1,
+        "collection_no_eligible_record": 17393,
+        "collection_selected": 10096,
+        "retro_conflicting_newest_elements": 7,
+        "retro_selected": 27483
+      },
+      "snapshot_id": "snapshot_20250808T180000Z",
+      "utc": "2025-08-08T18:00:00+00:00"
+    },
+    {
+      "audit_path": "06_Processed_Data/cell_15_snapshot_20250809T000000Z_audit.csv.gz",
+      "audit_sha256": "75e76b6e6eeb8c09d6f067278139dffbdbd61f5dac41cbdc3c27c74ee32ad062",
+      "counts": {
+        "collection_screen_eligible_336h": 4897,
+        "retrospective_eligible_336h": 27566,
+        "semantic_valid": 27566
+      },
+      "issues": {
+        "collected_after_cutoff": 22669
+      },
+      "raw_rows": 27566,
+      "resolution": {
+        "collection_no_eligible_record": 22627,
+        "collection_selected": 4896,
+        "retro_conflicting_newest_elements": 3,
+        "retro_selected": 27520
+      },
+      "snapshot_id": "snapshot_20250809T000000Z",
+      "utc": "2025-08-09T00:00:00+00:00"
+    },
+    {
+      "audit_path": "06_Processed_Data/cell_15_snapshot_20250809T120000Z_audit.csv.gz",
+      "audit_sha256": "5a1622d931ba4511bd56febcaa082b102ea935411acdf57c597a244c09094761",
+      "counts": {
+        "collection_screen_eligible_336h": 11772,
+        "retrospective_eligible_336h": 27560,
+        "semantic_valid": 27560
+      },
+      "issues": {
+        "collected_after_cutoff": 15788
+      },
+      "raw_rows": 27560,
+      "resolution": {
+        "collection_conflicting_newest_elements": 2,
+        "collection_no_eligible_record": 15764,
+        "collection_selected": 11751,
+        "retro_conflicting_newest_elements": 6,
+        "retro_selected": 27511
+      },
+      "snapshot_id": "snapshot_20250809T120000Z",
+      "utc": "2025-08-09T12:00:00+00:00"
+    },
+    {
+      "audit_path": "06_Processed_Data/cell_15_snapshot_20250809T180000Z_audit.csv.gz",
+      "audit_sha256": "b81c7a9153b391c311fb0a7be2ebd785dc3b5cfef7f20c2cb08df5b95a1ab6c9",
+      "counts": {
+        "collection_screen_eligible_336h": 12082,
+        "retrospective_eligible_336h": 27560,
+        "semantic_valid": 27560
+      },
+      "issues": {
+        "collected_after_cutoff": 15478
+      },
+      "raw_rows": 27560,
+      "resolution": {
+        "collection_no_eligible_record": 15440,
+        "collection_selected": 12077,
+        "retro_conflicting_newest_elements": 6,
+        "retro_selected": 27511
+      },
+      "snapshot_id": "snapshot_20250809T180000Z",
+      "utc": "2025-08-09T18:00:00+00:00"
+    },
+    {
+      "audit_path": "06_Processed_Data/cell_15_snapshot_20250810T000000Z_audit.csv.gz",
+      "audit_sha256": "4ff60bd366c6bb35a3eda62b239dc85700322d4d9125093975e5f193131f6288",
+      "counts": {
+        "collection_screen_eligible_336h": 6652,
+        "retrospective_eligible_336h": 27561,
+        "semantic_valid": 27561
+      },
+      "issues": {
+        "collected_after_cutoff": 20909
+      },
+      "raw_rows": 27561,
+      "resolution": {
+        "collection_no_eligible_record": 20868,
+        "collection_selected": 6650,
+        "retro_conflicting_newest_elements": 7,
+        "retro_selected": 27511
+      },
+      "snapshot_id": "snapshot_20250810T000000Z",
+      "utc": "2025-08-10T00:00:00+00:00"
+    },
+    {
+      "audit_path": "06_Processed_Data/cell_15_snapshot_20250810T120000Z_audit.csv.gz",
+      "audit_sha256": "17b65cd54f90068835ab301a56ee45d29eec74f8c1089945457d3ebd70054714",
+      "counts": {
+        "collection_screen_eligible_336h": 11962,
+        "retrospective_eligible_336h": 27557,
+        "semantic_valid": 27557
+      },
+      "issues": {
+        "collected_after_cutoff": 15595
+      },
+      "raw_rows": 27557,
+      "resolution": {
+        "collection_conflicting_newest_elements": 4,
+        "collection_no_eligible_record": 15576,
+        "collection_selected": 11934,
+        "retro_conflicting_newest_elements": 6,
+        "retro_selected": 27508
+      },
+      "snapshot_id": "snapshot_20250810T120000Z",
+      "utc": "2025-08-10T12:00:00+00:00"
+    },
+    {
+      "audit_path": "06_Processed_Data/cell_15_snapshot_20250810T180000Z_audit.csv.gz",
+      "audit_sha256": "11d94152789eab8815f1b01af72a81d0d7a26267515997e5ff5d30042651e18a",
+      "counts": {
+        "collection_screen_eligible_336h": 11358,
+        "retrospective_eligible_336h": 27555,
+        "semantic_valid": 27555
+      },
+      "issues": {
+        "collected_after_cutoff": 16197
+      },
+      "raw_rows": 27555,
+      "resolution": {
+        "collection_no_eligible_record": 16166,
+        "collection_selected": 11346,
+        "retro_conflicting_newest_elements": 5,
+        "retro_selected": 27507
+      },
+      "snapshot_id": "snapshot_20250810T180000Z",
+      "utc": "2025-08-10T18:00:00+00:00"
+    },
+    {
+      "audit_path": "06_Processed_Data/cell_15_snapshot_20250811T000000Z_audit.csv.gz",
+      "audit_sha256": "cf630dddd4cad0429487a64bc2dd06d58c08f58d285ed9e90a9a994ff7e00a59",
+      "counts": {
+        "collection_screen_eligible_336h": 6380,
+        "retrospective_eligible_336h": 27550,
+        "semantic_valid": 27550
+      },
+      "issues": {
+        "collected_after_cutoff": 21170
+      },
+      "raw_rows": 27550,
+      "resolution": {
+        "collection_no_eligible_record": 21133,
+        "collection_selected": 6374,
+        "retro_conflicting_newest_elements": 7,
+        "retro_selected": 27500
+      },
+      "snapshot_id": "snapshot_20250811T000000Z",
+      "utc": "2025-08-11T00:00:00+00:00"
+    },
+    {
+      "audit_path": "06_Processed_Data/cell_15_snapshot_20250811T120000Z_audit.csv.gz",
+      "audit_sha256": "2292087affaa5f1c3c9de431588bc23562d2b971838c2c4e26c09d27a58d4feb",
+      "counts": {
+        "collection_screen_eligible_336h": 7268,
+        "retrospective_eligible_336h": 27550,
+        "semantic_valid": 27550
+      },
+      "issues": {
+        "collected_after_cutoff": 20282
+      },
+      "raw_rows": 27550,
+      "resolution": {
+        "collection_no_eligible_record": 20244,
+        "collection_selected": 7263,
+        "retro_conflicting_newest_elements": 3,
+        "retro_selected": 27504
+      },
+      "snapshot_id": "snapshot_20250811T120000Z",
+      "utc": "2025-08-11T12:00:00+00:00"
+    },
+    {
+      "audit_path": "06_Processed_Data/cell_15_snapshot_20250811T180000Z_audit.csv.gz",
+      "audit_sha256": "8fa5c28a7b8a312d74dc24ec7a6efac8c22c21f775ef018baafdf67082fdae33",
+      "counts": {
+        "collection_screen_eligible_336h": 12721,
+        "retrospective_eligible_336h": 27547,
+        "semantic_valid": 27547
+      },
+      "issues": {
+        "collected_after_cutoff": 14826
+      },
+      "raw_rows": 27547,
+      "resolution": {
+        "collection_conflicting_newest_elements": 1,
+        "collection_no_eligible_record": 14798,
+        "collection_selected": 12705,
+        "retro_conflicting_newest_elements": 6,
+        "retro_selected": 27498
+      },
+      "snapshot_id": "snapshot_20250811T180000Z",
+      "utc": "2025-08-11T18:00:00+00:00"
+    },
+    {
+      "audit_path": "06_Processed_Data/cell_15_snapshot_20250812T000000Z_audit.csv.gz",
+      "audit_sha256": "0be503c875a646b6da9f6756832c7dc522c3bc5940830fc96e473495ab40df0d",
+      "counts": {
+        "collection_screen_eligible_336h": 5886,
+        "retrospective_eligible_336h": 27546,
+        "semantic_valid": 27546
+      },
+      "issues": {
+        "collected_after_cutoff": 21660
+      },
+      "raw_rows": 27546,
+      "resolution": {
+        "collection_no_eligible_record": 21620,
+        "collection_selected": 5883,
+        "retro_conflicting_newest_elements": 5,
+        "retro_selected": 27498
+      },
+      "snapshot_id": "snapshot_20250812T000000Z",
+      "utc": "2025-08-12T00:00:00+00:00"
+    },
+    {
+      "audit_path": "06_Processed_Data/cell_15_snapshot_20250812T180000Z_audit.csv.gz",
+      "audit_sha256": "fc87aaefcbcd37fa5f24f216be4038aa5889033cfa1f569c45404516f6a82cf2",
+      "counts": {
+        "collection_screen_eligible_336h": 9104,
+        "retrospective_eligible_336h": 27593,
+        "semantic_valid": 27593
+      },
+      "issues": {
+        "collected_after_cutoff": 18489
+      },
+      "raw_rows": 27593,
+      "resolution": {
+        "collection_no_eligible_record": 18443,
+        "collection_selected": 9099,
+        "retro_conflicting_newest_elements": 5,
+        "retro_selected": 27537
+      },
+      "snapshot_id": "snapshot_20250812T180000Z",
+      "utc": "2025-08-12T18:00:00+00:00"
+    }
+  ],
+  "snapshot_count": 22,
+  "source_manifest_sha256": "efb77ea04c9127cc014aaf45730671f238b122d5a509339c8e9e4e225c65d7c2",
+  "supplementary_ids_with_valid_rows": 59
+}

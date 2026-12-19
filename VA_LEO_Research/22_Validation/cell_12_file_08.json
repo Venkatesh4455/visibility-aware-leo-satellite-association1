@@ -1,0 +1,200 @@
+{
+  "all_lines_decoded": true,
+  "blank_lines": 0,
+  "bytes": 18494807,
+  "columns": 42,
+  "comment_lines": 1,
+  "drive_relative_path": "04_Raw_Primary_Data/datasets/cross_us_trip_202508/starlink/jonathon-space-archive-2026-03-19/data/satcat.tsv",
+  "example_inconsistent_line_numbers": [],
+  "inconsistent_width_rows": 0,
+  "kind": "tsv",
+  "preliminary_column_name_matches": {
+    "handover": [],
+    "latency": [],
+    "pointing_geometry": [],
+    "pop": [],
+    "satellite_identifier": [
+      "Satcat"
+    ],
+    "throughput": [],
+    "timestamp": [],
+    "vehicle_latitude": [],
+    "vehicle_longitude": [],
+    "vehicle_speed": []
+  },
+  "rows": 68260,
+  "schema": [
+    {
+      "name": "JCAT",
+      "type": "text (raw TSV)"
+    },
+    {
+      "name": "Satcat",
+      "type": "text (raw TSV)"
+    },
+    {
+      "name": "Launch_Tag",
+      "type": "text (raw TSV)"
+    },
+    {
+      "name": "Piece",
+      "type": "text (raw TSV)"
+    },
+    {
+      "name": "Type",
+      "type": "text (raw TSV)"
+    },
+    {
+      "name": "Name",
+      "type": "text (raw TSV)"
+    },
+    {
+      "name": "PLName",
+      "type": "text (raw TSV)"
+    },
+    {
+      "name": "LDate",
+      "type": "text (raw TSV)"
+    },
+    {
+      "name": "Parent",
+      "type": "text (raw TSV)"
+    },
+    {
+      "name": "SDate",
+      "type": "text (raw TSV)"
+    },
+    {
+      "name": "Primary",
+      "type": "text (raw TSV)"
+    },
+    {
+      "name": "DDate",
+      "type": "text (raw TSV)"
+    },
+    {
+      "name": "Status",
+      "type": "text (raw TSV)"
+    },
+    {
+      "name": "Dest",
+      "type": "text (raw TSV)"
+    },
+    {
+      "name": "Owner",
+      "type": "text (raw TSV)"
+    },
+    {
+      "name": "State",
+      "type": "text (raw TSV)"
+    },
+    {
+      "name": "Manufacturer",
+      "type": "text (raw TSV)"
+    },
+    {
+      "name": "Bus",
+      "type": "text (raw TSV)"
+    },
+    {
+      "name": "Motor",
+      "type": "text (raw TSV)"
+    },
+    {
+      "name": "Mass",
+      "type": "text (raw TSV)"
+    },
+    {
+      "name": "MassFlag",
+      "type": "text (raw TSV)"
+    },
+    {
+      "name": "DryMass",
+      "type": "text (raw TSV)"
+    },
+    {
+      "name": "DryFlag",
+      "type": "text (raw TSV)"
+    },
+    {
+      "name": "TotMass",
+      "type": "text (raw TSV)"
+    },
+    {
+      "name": "TotFlag",
+      "type": "text (raw TSV)"
+    },
+    {
+      "name": "Length",
+      "type": "text (raw TSV)"
+    },
+    {
+      "name": "LFlag",
+      "type": "text (raw TSV)"
+    },
+    {
+      "name": "Diameter",
+      "type": "text (raw TSV)"
+    },
+    {
+      "name": "DFlag",
+      "type": "text (raw TSV)"
+    },
+    {
+      "name": "Span",
+      "type": "text (raw TSV)"
+    },
+    {
+      "name": "SpanFlag",
+      "type": "text (raw TSV)"
+    },
+    {
+      "name": "Shape",
+      "type": "text (raw TSV)"
+    },
+    {
+      "name": "ODate",
+      "type": "text (raw TSV)"
+    },
+    {
+      "name": "Perigee",
+      "type": "text (raw TSV)"
+    },
+    {
+      "name": "PF",
+      "type": "text (raw TSV)"
+    },
+    {
+      "name": "Apogee",
+      "type": "text (raw TSV)"
+    },
+    {
+      "name": "AF",
+      "type": "text (raw TSV)"
+    },
+    {
+      "name": "Inc",
+      "type": "text (raw TSV)"
+    },
+    {
+      "name": "IF",
+      "type": "text (raw TSV)"
+    },
+    {
+      "name": "OpOrbit",
+      "type": "text (raw TSV)"
+    },
+    {
+      "name": "OQUAL",
+      "type": "text (raw TSV)"
+    },
+    {
+      "name": "AltNames",
+      "type": "text (raw TSV)"
+    }
+  ],
+  "sha256": "0636e7d08517568a279e946e29431810e5a0d88c08379aa9aa4c30b02edfcfee",
+  "source_path": "datasets/cross_us_trip_202508/starlink/jonathon-space-archive-2026-03-19/data/satcat.tsv",
+  "status": "PASS",
+  "warnings": []
+}

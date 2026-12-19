@@ -1,0 +1,74 @@
+{
+  "coverage_note": "Membership is not geometric visibility or candidate recall; all groups retained for denominators.",
+  "horizon_disagreement_groups": 24,
+  "identity_status_by_track": {
+    "collection_screen": {
+      "AFTER_METADATA_DESCENT_INTERVAL": 2,
+      "CATALOG_SUPPORTED_STARLINK_PAYLOAD": 27397,
+      "NO_NUMBERED_STARLINK_IDENTITY_EVIDENCE": 177968
+    },
+    "retrospective": {
+      "AFTER_METADATA_DESCENT_INTERVAL": 44,
+      "CATALOG_SUPPORTED_STARLINK_PAYLOAD": 173887,
+      "NO_NUMBERED_STARLINK_IDENTITY_EVIDENCE": 430825
+    }
+  },
+  "membership": {
+    "collection_screen": {
+      "broad_count_min_median_max": [
+        1,
+        2319.0,
+        5395
+      ],
+      "broad_members": 26592,
+      "groups": 96394,
+      "network_geometry_groups": 18031,
+      "network_geometry_primary_members": 18031,
+      "observed_membership_status": {
+        "AMBIGUOUS_LABEL": 1465,
+        "NO_SELECTED_TLE": 68337,
+        "PRIMARY_CANDIDATE_MEMBER": 26592
+      },
+      "past_gps_geometry_groups": 18408,
+      "past_gps_geometry_primary_members": 18408,
+      "primary_count_min_median_max": [
+        1,
+        2319.0,
+        5395
+      ],
+      "primary_members": 26592,
+      "selected_fresh_observed": 26592,
+      "single_label_groups": 94929,
+      "source_rows": 98234,
+      "zero_primary_groups": 0
+    },
+    "retrospective": {
+      "broad_count_min_median_max": [
+        7877,
+        7904.0,
+        7946
+      ],
+      "broad_members": 93146,
+      "groups": 96394,
+      "network_geometry_groups": 66906,
+      "network_geometry_primary_members": 66906,
+      "observed_membership_status": {
+        "AMBIGUOUS_LABEL": 1465,
+        "NO_SELECTED_TLE": 1783,
+        "PRIMARY_CANDIDATE_MEMBER": 93146
+      },
+      "past_gps_geometry_groups": 67870,
+      "past_gps_geometry_primary_members": 67870,
+      "primary_count_min_median_max": [
+        7877,
+        7904.0,
+        7946
+      ],
+      "primary_members": 93146,
+      "selected_fresh_observed": 93146,
+      "single_label_groups": 94929,
+      "source_rows": 98234,
+      "zero_primary_groups": 0
+    }
+  }
+}

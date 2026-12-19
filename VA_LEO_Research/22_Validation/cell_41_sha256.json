@@ -1,0 +1,13 @@
+{
+  "01_Configuration/cell_41_modelling_policy.json": "3c3215c5efd238785af0f234e42cd80c7ab51b7ce975e571b4d92af99cebdbd3",
+  "03_Source_Registry/cell_41_modelling_inventory.json": "0f8875909cd42f5292f3ea84be387be9206b8161de92e99d6eaaaaf6382c42cf",
+  "06_Processed_Data/cell_41_feature_context.parquet": "0be35d55bd9d717e747759b535edbd26ce2bf393d688db29bff9bb1c19dd67d7",
+  "06_Processed_Data/cell_41_snapshot_audit.parquet": "b80aeeef19bf3c7fcc137e55a34f24fdc2fe0a2bc3eca788a9b41d1a2b8bbe84",
+  "06_Processed_Data/cell_41_split_context.parquet": "4c21baf302a86e5f50aeb301c3bc44040f1665ef376c864c1d5d0622d26aacab",
+  "06_Processed_Data/cell_41_target_coverage.parquet": "5ce97400e42c79284b0b342b4633383caf03d06a7338bae508646f6039af2392",
+  "06_Processed_Data/cell_41_target_groups.parquet": "2299dc56fa3c2a7171fe80d6f42ecc3633005ac6e4b2f94fb1b4eec33af1378e",
+  "06_Processed_Data/cell_41_virtual_dataset.py": "878e0dc2ed248cfafbc6ce76a94d6ae87631ce35fce939dce88ccace452233df",
+  "22_Validation/cell_41_modelling_summary.json": "0177dba22ad8bdfa352ff89d10385d6dc72c64c39d23f839fde08721fc753366",
+  "22_Validation/cell_41_modelling_validation.json": "5cb6a0cd110b99864573fd7bd1fbe00f90c166c4a2fc42f861021a7648534e14",
+  "22_Validation/cell_41_warning_assessment.json": "b3b2ef6677351101b3a4c69225e525a709d61e65c9f687d83d8dde4f14a7636c"
+}

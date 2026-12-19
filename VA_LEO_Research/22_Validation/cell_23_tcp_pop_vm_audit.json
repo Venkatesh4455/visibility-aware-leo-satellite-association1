@@ -1,0 +1,53 @@
+{
+  "artifact": {
+    "bytes": 5426114,
+    "path": "06_Processed_Data/cell_23_tcp_gps_pop_vm_sidecar.parquet",
+    "readback": "PASS",
+    "rows": 96394,
+    "sha256": "fbcd6fb51b2438e3cb5411372e3585821dbb433bbd9163487490aec4a512e27c"
+  },
+  "pop_known_consensus_candidate_disagreement_groups": 0,
+  "pop_missing_groups": 71,
+  "pop_missing_groups_with_corroborated_candidate": 0,
+  "pop_missing_source_rows": 71,
+  "pop_missing_source_rows_with_corroborated_candidate": 0,
+  "pop_nonnull_conflicting_groups": 0,
+  "pop_policy": "No authoritative fill; candidate only; August context only; no July cross-join.",
+  "primary_tcp_gps_past_only_groups": 70298,
+  "primary_tcp_gps_strict_groups": 46473,
+  "primary_tcp_valid_mbps_groups": 94758,
+  "satellite_order_decreases": 0,
+  "tcp_coverage": {
+    "1000": 94758,
+    "2000": 95037,
+    "500": 94567
+  },
+  "tcp_numeric": {
+    "finite": 137150,
+    "negative": 0,
+    "nonfinite": 0
+  },
+  "tcp_order_decreases": 0,
+  "tcp_rows": 137150,
+  "tcp_run_count": 568,
+  "tcp_shared_run_count": 524,
+  "vm_alignment": {
+    "ambiguous_candidate_run_target_groups": 0,
+    "candidate_pair_counts_top20": [],
+    "candidate_run_pairs": 0,
+    "decision": "VM_EXCLUDED_FROM_SCIENTIFIC_JOIN; candidate co-location does not establish common measurement session or QoS attribution",
+    "position_code_candidate_target_groups": 0,
+    "shared_run_ids": 0,
+    "temporal_candidate_target_groups": 0,
+    "unique_candidate_run_target_groups": 0,
+    "vm_source_rows": 165069,
+    "vm_timestamp_groups": 165009
+  },
+  "vm_numeric": {
+    "finite": 165069,
+    "negative": 0,
+    "nonfinite": 0
+  },
+  "vm_order_decreases": 0,
+  "vm_rows": 165069
+}

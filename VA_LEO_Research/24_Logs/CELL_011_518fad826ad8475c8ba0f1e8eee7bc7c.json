@@ -1,0 +1,12 @@
+{
+  "cell_id": "CELL_011",
+  "details": {
+    "checkpoint_sha256": "c20c2e792198c45a38051ff2b61b1d91eef53f80f689598db2ef8e24c21664b3",
+    "commit": "9a50f2fa7620b27c629b721bdde25924a17b5ba1",
+    "files": 8,
+    "status": "PASS"
+  },
+  "event": "primary_acquisition_verified",
+  "project": "VA-LEO",
+  "utc": "2026-12-16T06:31:07.829448+00:00"
+}

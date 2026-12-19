@@ -1,0 +1,35 @@
+{
+  "cell_id": "CELL_050",
+  "created_utc": "2026-12-17T14:58:28.628334+00:00",
+  "inference": {
+    "bootstrap_replicates": 2000,
+    "cluster_unit": "run_id",
+    "fdr": "Benjamini-Hochberg",
+    "permutation_replicates": 4999
+  },
+  "models_refit": false,
+  "outputs": {
+    "06_Processed_Data/cell_50_b04_top5_tie_audit.parquet": {
+      "path": "06_Processed_Data/cell_50_b04_top5_tie_audit.parquet"
+    },
+    "06_Processed_Data/cell_50_candidate_set_recall.parquet": {
+      "path": "06_Processed_Data/cell_50_candidate_set_recall.parquet"
+    },
+    "06_Processed_Data/cell_50_paired_cluster_comparisons.parquet": {
+      "path": "06_Processed_Data/cell_50_paired_cluster_comparisons.parquet"
+    },
+    "06_Processed_Data/cell_50_reconstructed_ranking_metrics.parquet": {
+      "path": "06_Processed_Data/cell_50_reconstructed_ranking_metrics.parquet"
+    }
+  },
+  "plan_version": "1.0",
+  "project": "VA-LEO",
+  "source_cell49_artifacts": [
+    "06_Processed_Data/cell_49_holdout_group_predictions.parquet",
+    "06_Processed_Data/cell_49_holdout_performance_summary.parquet",
+    "06_Processed_Data/cell_49_split_coverage.parquet",
+    "06_Processed_Data/cell_49_holdout_top5_candidates.parquet"
+  ],
+  "source_model_revision": "CELL_048_R1",
+  "test_scored_in_cell50": false
+}

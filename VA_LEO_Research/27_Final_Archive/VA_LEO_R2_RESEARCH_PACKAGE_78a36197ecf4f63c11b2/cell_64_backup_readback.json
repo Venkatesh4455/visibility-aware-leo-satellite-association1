@@ -1,0 +1,11 @@
+{
+  "drive_archive_bytes": 9920076,
+  "drive_archive_name": "VA_LEO_Research_Package.zip",
+  "drive_member_count": 1225,
+  "drive_member_sha256": "PASS",
+  "drive_mode": "RESEARCH_PACKAGE",
+  "drive_readback": "VERIFIED",
+  "drive_sha256": "78a36197ecf4f63c11b21c46c29324aa05bf67cfbbbc55154f0bada2886f20e3",
+  "drive_zip_crc": "PASS",
+  "files_verified_in_place_only": 672
+}

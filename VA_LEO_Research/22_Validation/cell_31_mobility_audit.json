@@ -1,0 +1,121 @@
+{
+  "gps_source_timestamp_reconciliation": "PASS",
+  "heading_source_timestamp_reconciliation": "PASS",
+  "no_gps_groups": 26096,
+  "past_only": {
+    "gps_speed_available": 46139,
+    "gps_speed_mps": {
+      "max": 64.99975082169922,
+      "median": 0.04348270202751722,
+      "min": 0.0,
+      "n": 46139,
+      "p95": 62.86895162355059
+    },
+    "groups": 70298,
+    "heading_available": 19544,
+    "heading_edge_displacement_m": {
+      "max": 32.60189452812996,
+      "median": 26.61879196041958,
+      "min": 1.0019744217947304,
+      "n": 19544,
+      "p95": 32.047729165233044
+    },
+    "heading_edge_duration_s": {
+      "max": 0.503,
+      "median": 0.5,
+      "min": 0.497,
+      "n": 19544,
+      "p95": 0.5
+    },
+    "motion_proxy": {
+      "MOBILE_PROXY": 20971,
+      "STATIONARY_PROXY": 25168,
+      "UNCLASSIFIED": 24159
+    },
+    "recorded_speed_available": 70298,
+    "recorded_speed_mps": {
+      "max": 44.5210737980096,
+      "median": 29.759049328518405,
+      "min": 0.0010000016576,
+      "n": 70298,
+      "p95": 38.243063391596806
+    },
+    "runs": 524,
+    "speed_disagreement_gt10_mps": 30431
+  },
+  "past_only_not_strict": {
+    "gps_speed_available": 397,
+    "gps_speed_mps": {
+      "max": 0.0,
+      "median": 0.0,
+      "min": 0.0,
+      "n": 397,
+      "p95": 0.0
+    },
+    "groups": 23825,
+    "heading_available": 0,
+    "heading_edge_displacement_m": {
+      "n": 0
+    },
+    "heading_edge_duration_s": {
+      "n": 0
+    },
+    "motion_proxy": {
+      "STATIONARY_PROXY": 397,
+      "UNCLASSIFIED": 23428
+    },
+    "recorded_speed_available": 23825,
+    "recorded_speed_mps": {
+      "max": 44.5210737980096,
+      "median": 35.847059419987204,
+      "min": 13.4460222880896,
+      "n": 23825,
+      "p95": 39.549865557748475
+    },
+    "runs": 357,
+    "speed_disagreement_gt10_mps": 397
+  },
+  "prefix_test": "PASS",
+  "prefix_test_points": 136582,
+  "strict_retrospective": {
+    "gps_speed_available": 45742,
+    "gps_speed_mps": {
+      "max": 64.99975082169922,
+      "median": 0.0753135734652233,
+      "min": 0.0,
+      "n": 45742,
+      "p95": 62.88184570903241
+    },
+    "groups": 46473,
+    "heading_available": 19544,
+    "heading_edge_displacement_m": {
+      "max": 32.60189452812996,
+      "median": 26.61879196041958,
+      "min": 1.0019744217947304,
+      "n": 19544,
+      "p95": 32.047729165233044
+    },
+    "heading_edge_duration_s": {
+      "max": 0.503,
+      "median": 0.5,
+      "min": 0.497,
+      "n": 19544,
+      "p95": 0.5
+    },
+    "motion_proxy": {
+      "MOBILE_PROXY": 20971,
+      "STATIONARY_PROXY": 24771,
+      "UNCLASSIFIED": 731
+    },
+    "recorded_speed_available": 46473,
+    "recorded_speed_mps": {
+      "max": 42.7570708740032,
+      "median": 23.469038902214404,
+      "min": 0.0010000016576,
+      "n": 46473,
+      "p95": 32.07805317249281
+    },
+    "runs": 477,
+    "speed_disagreement_gt10_mps": 30034
+  }
+}

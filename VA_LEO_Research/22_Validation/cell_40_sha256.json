@@ -1,0 +1,20 @@
+{
+  "01_Configuration/cell_40_inference_policy.json": "7acecd43c84e9c84446bed705a44a9aeb83644ca7704293f068520c4ce870d86",
+  "03_Source_Registry/cell_40_inference_inventory.json": "12e5afa2172482daeb6715a0a4a74d18b8a119ba38c2d30e765d33f55f87f4e7",
+  "06_Processed_Data/cell_40_adjusted_tests.parquet": "89ed3657976711c0f85128e7bf3e7069f9461139098d0c2495ad732f95fb631e",
+  "06_Processed_Data/cell_40_binary_robustness_coefficients.parquet": "e8141494690236739342d30cce136538b86ce7cfe193fee0f3ecc551209d9b98",
+  "06_Processed_Data/cell_40_binary_robustness_diagnostics.parquet": "118a7d834c7f38442f7f37fdcc6fd02b97342afdd6bf39b8bf9ac6784b075da2",
+  "06_Processed_Data/cell_40_date_omission_summary.parquet": "1604e673b578cacdcfe99dd33069ca02f68f6c485d0cfcbbfffaa45fbabfe166",
+  "06_Processed_Data/cell_40_diagnostic_review.parquet": "cf460e123ad33e0e8c804b94b975926fc2b1c41161ab1234d566a7e9e6dd426e",
+  "06_Processed_Data/cell_40_effect_sizes_ci.parquet": "c42744eb33637ac82e13ef735eac95c1f55cd79574c68cd48a9553c4984781a8",
+  "06_Processed_Data/cell_40_hypothesis_decisions.parquet": "13e08a4a301fc44045af146f546b8a9e0102ae057129da12b5ac9970b9003893",
+  "06_Processed_Data/cell_40_interval_support.parquet": "fcec735d7c93a7dccceb4f2e63bf76dd813a5b99beaf8e58dc2d54968e3d18eb",
+  "06_Processed_Data/cell_40_robustness_coefficients.parquet": "b8cc0f9cfcd27177bd395ece650b02fcc45589ce40877bee0188118874855bc7",
+  "06_Processed_Data/cell_40_robustness_diagnostics.parquet": "4a09aa04fd5a9d15836ddd0ecdaa5c1b283a210c1327007ec7da7abf4833af09",
+  "06_Processed_Data/cell_40_robustness_tests.parquet": "421ca1f46b60076e49c3327b2e3b6c4266d2c1f858728a8d2c2d10a763ade62e",
+  "06_Processed_Data/cell_40_sensitivity_tests.parquet": "838740a0168beb35fef97698d3f94c91a1ec6c51d96aac1114ed658e0ef5c7ba",
+  "22_Validation/cell_40_inference_summary.json": "c52979fae928d9c3b1b85541ac2ba83ad52b3c12ef6cafc0eb60819f548a49d8",
+  "22_Validation/cell_40_inference_validation.json": "57f98c9511c282281a400eee6bf0b489fe9061e56ebc458280d6ecff0a201bba",
+  "22_Validation/cell_40_warning_assessment.json": "d4700eee7ffa92c13a3ae9cf556d50b3ec7792b5df1442d47c5a45211d161de6",
+  "22_Validation/phase_05_validation.json": "726cd5279c2d1bf3db3a506be82f209b085f494e2699ed3500069f3c3f3e269a"
+}

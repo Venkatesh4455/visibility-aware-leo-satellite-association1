@@ -1,0 +1,60 @@
+{
+  "base_rankers": [
+    "conditional_logit",
+    "logistic_ranker",
+    "random_forest",
+    "xgboost"
+  ],
+  "cell_id": "CELL_047",
+  "choice_sets": 41320,
+  "interpretation": "Same-timestamp cross-model ranking agreement; not temporal handover or dwell-time stability.",
+  "metrics": {
+    "mean_pairwise_spearman_rank_correlation": {
+      "mean": 0.7239438201685563,
+      "median": 0.7231433607131625,
+      "p10": 0.6823084929465535,
+      "p90": 0.7678830278765801,
+      "valid_groups": 41320
+    },
+    "mean_pairwise_top5_jaccard": {
+      "mean": 0.633551721753561,
+      "median": 0.6269841269841269,
+      "p10": 0.4484126984126984,
+      "p90": 0.8333333333333334,
+      "valid_groups": 41320
+    },
+    "rrf_top1_rank_sd_across_base_models": {
+      "mean": 0.4455302060946466,
+      "median": 0.4330127018922193,
+      "p10": 0.0,
+      "p90": 1.118033988749895,
+      "valid_groups": 41320
+    },
+    "rrf_top1_support_share": {
+      "mean": 0.7221200387221685,
+      "median": 0.75,
+      "p10": 0.25,
+      "p90": 1.0,
+      "valid_groups": 41320
+    },
+    "rrf_top1_top2_score_margin": {
+      "mean": 0.001212527719305065,
+      "median": 0.0010576414595452194,
+      "p10": 0.00025601638504864355,
+      "p90": 0.0022365121115732883,
+      "valid_groups": 41320
+    }
+  },
+  "project": "VA-LEO",
+  "rrf_constant": 60,
+  "temporal_association_stability_measured": false,
+  "temporal_replay_reserved_for_cell_51": true,
+  "top1_support_share_distribution": {
+    "0.0": 1026,
+    "0.25": 4318,
+    "0.5": 10396,
+    "0.75": 8078,
+    "1.0": 17502
+  },
+  "train_metrics_are_in_sample": true
+}

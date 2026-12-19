@@ -1,0 +1,10 @@
+{
+  "cell_id": "CELL_020",
+  "details": {
+    "checkpoint_sha256": "7416995d4411c0998e438184e3a8fb0a0ef2c815edd944f36272bafc500331a4",
+    "status": "WARNING"
+  },
+  "event": "gps_quality_completed",
+  "project": "VA-LEO",
+  "utc": "2026-12-16T08:12:14.263515+00:00"
+}

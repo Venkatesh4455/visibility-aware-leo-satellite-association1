@@ -1,0 +1,113 @@
+{
+  "candidate_count_max": 428,
+  "candidate_count_median": 379.0,
+  "candidate_count_p95": 404.0,
+  "candidate_rows_modelled": 15671917,
+  "candidate_rows_reconstructed": 15671917,
+  "cell41_virtual_reader_verified": true,
+  "cell42_frozen_split_verified": true,
+  "cell44_warning_register_verified": true,
+  "cell_id": "CELL_045",
+  "cluster_covariance_successes": 2,
+  "completed_utc": "2026-12-17T10:45:29.855261+00:00",
+  "conditional_logistic_converged": true,
+  "conditional_logistic_covariance_available": true,
+  "conditional_logistic_covariance_diagnostics": {
+    "cluster_covariance_available": true,
+    "finite_sample_correction": 1.0034136812084502,
+    "information_condition_number": 58.522795200974706,
+    "information_rank": 7,
+    "parameter_count": 7,
+    "run_clusters": 307
+  },
+  "conditional_logistic_iterations": 18,
+  "conditional_logit_likelihood": "EXACT_CHOICE_SET_CONDITIONAL_LIKELIHOOD",
+  "conditional_logit_standard_errors": "RUN_CLUSTER_ROBUST_SANDWICH",
+  "covered_choice_sets_reconstructed": 41320,
+  "covered_training_choice_sets": 41320,
+  "execution_seconds": 1608.05,
+  "final_model_freeze": "PENDING_CELL_048",
+  "gps_single_label_evaluation_denominator": 42078,
+  "heldout_data_access": "Cell 41 reader loads snapshot-level mixed-split source artifacts, then filters to explicit TRAIN group IDs; no non-TRAIN choice sets enter the training matrix or model objective.",
+  "historical_checkpoints_verified": 43,
+  "hyperparameter_search": false,
+  "imputation_scope": "TRAIN_ONLY",
+  "logistic_ranker_converged": true,
+  "logistic_ranker_covariance_available": true,
+  "logistic_ranker_covariance_diagnostics": {
+    "cluster_covariance_available": true,
+    "finite_sample_correction": 1.0034379698819884,
+    "information_condition_number": 408.4290682158547,
+    "information_rank": 8,
+    "parameter_count": 8,
+    "run_clusters": 307
+  },
+  "logistic_ranker_iterations": 29,
+  "logistic_ranker_probabilities_calibrated": false,
+  "logistic_ranker_weighting": "per choice set: total weight 1.0; positive 0.5; all negatives collectively 0.5",
+  "max_tle_age_hours": 72,
+  "model_fit_successes": 2,
+  "new_execution_errors": 0,
+  "non_singleton_choice_sets_modelled": 41320,
+  "operator_ground_truth": "NOT_ESTABLISHED",
+  "orbit_track": "retrospective",
+  "plan_version": "1.0",
+  "predictors_excluded": [
+    {
+      "feature": "dwell0_censored",
+      "varying_choice_sets": 0
+    },
+    {
+      "feature": "dwell0_missing",
+      "varying_choice_sets": 0
+    },
+    "dwell0_censored",
+    "dwell0_missing"
+  ],
+  "predictors_modelled": [
+    "elevation_deg",
+    "slant_range_km",
+    "dwell0_seconds",
+    "heading_alignment_cos",
+    "heading_alignment_sin",
+    "observer_range_rate_proxy_mps",
+    "tle_age_hours"
+  ],
+  "predictors_requested": [
+    "elevation_deg",
+    "slant_range_km",
+    "dwell0_seconds",
+    "dwell0_censored",
+    "dwell0_missing",
+    "heading_alignment_cos",
+    "heading_alignment_sin",
+    "observer_range_rate_proxy_mps",
+    "tle_age_hours"
+  ],
+  "project": "VA-LEO",
+  "protocol": "primary_chronological",
+  "run_clusters": 307,
+  "scaling_scope": "TRAIN_ONLY",
+  "scheduled_checks": "PASS",
+  "singleton_choice_sets_excluded": 0,
+  "split": "TRAIN_ONLY",
+  "statistical_models_specified": 2,
+  "status": "WARNING",
+  "target_type": "SAME_TIMESTAMP_OBSERVED_ASSOCIATION_PROXY",
+  "test_scored": false,
+  "threshold_deg": 0,
+  "train_groups_in_frozen_manifest": 57483,
+  "training_candidate_coverage_recall": 0.981985835828699,
+  "training_coverage_denominator": {
+    "candidate_recall": 0.981985835828699,
+    "coverage_misses_excluded_from_conditional_fit": 758,
+    "covered_single_positive_choice_sets": 41320,
+    "gps_single_label_groups": 42078
+  },
+  "training_coverage_misses_excluded_from_conditional_fit": 758,
+  "validation_scored": false,
+  "warnings": [
+    "W16-LICENSE: OPEN",
+    "W20-TRAJECTORY: OPEN"
+  ]
+}

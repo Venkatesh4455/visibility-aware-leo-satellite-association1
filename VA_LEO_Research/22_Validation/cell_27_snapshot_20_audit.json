@@ -1,0 +1,91 @@
+{
+  "candidate_artifact": {
+    "bytes": 2954390,
+    "path": "06_Processed_Data/cell_27_snapshot_20_candidate_universe.parquet",
+    "readback": "PASS",
+    "rows": 40203,
+    "sha256": "f060045917a6f2d5d58ba069b48ebd663fc89d2439e637990756055237e6c418"
+  },
+  "identity_status_by_track": {
+    "collection_screen": {
+      "CATALOG_SUPPORTED_STARLINK_PAYLOAD": 2687,
+      "NO_NUMBERED_STARLINK_IDENTITY_EVIDENCE": 10018
+    },
+    "retrospective": {
+      "AFTER_METADATA_DESCENT_INTERVAL": 2,
+      "CATALOG_SUPPORTED_STARLINK_PAYLOAD": 7919,
+      "NO_NUMBERED_STARLINK_IDENTITY_EVIDENCE": 19577
+    }
+  },
+  "membership": {
+    "collection_screen": {
+      "broad_count_min_median_max": [
+        2687,
+        2687.0,
+        2687
+      ],
+      "broad_members": 3392,
+      "groups": 7182,
+      "network_geometry_groups": 2242,
+      "network_geometry_primary_members": 2242,
+      "observed_membership_status": {
+        "AMBIGUOUS_LABEL": 59,
+        "NO_SELECTED_TLE": 3731,
+        "PRIMARY_CANDIDATE_MEMBER": 3392
+      },
+      "past_gps_geometry_groups": 2242,
+      "past_gps_geometry_primary_members": 2242,
+      "primary_count_min_median_max": [
+        2687,
+        2687.0,
+        2687
+      ],
+      "primary_members": 3392,
+      "selected_fresh_observed": 3392,
+      "single_label_groups": 7123,
+      "source_rows": 7266,
+      "zero_primary_groups": 0
+    },
+    "retrospective": {
+      "broad_count_min_median_max": [
+        7918,
+        7918.0,
+        7918
+      ],
+      "broad_members": 6943,
+      "groups": 7182,
+      "network_geometry_groups": 4366,
+      "network_geometry_primary_members": 4366,
+      "observed_membership_status": {
+        "AMBIGUOUS_LABEL": 59,
+        "NO_SELECTED_TLE": 180,
+        "PRIMARY_CANDIDATE_MEMBER": 6943
+      },
+      "past_gps_geometry_groups": 4386,
+      "past_gps_geometry_primary_members": 4386,
+      "primary_count_min_median_max": [
+        7918,
+        7918.0,
+        7918
+      ],
+      "primary_members": 6943,
+      "selected_fresh_observed": 6943,
+      "single_label_groups": 7123,
+      "source_rows": 7266,
+      "zero_primary_groups": 0
+    }
+  },
+  "membership_artifact": {
+    "bytes": 109695,
+    "path": "06_Processed_Data/cell_27_snapshot_20_membership.parquet",
+    "readback": "PASS",
+    "rows": 14364,
+    "sha256": "ae39359f93f30d8f1fa961ce9566a01936b6c78eedcd1c3165cf62531682308e"
+  },
+  "raw_rows": 27547,
+  "selected_by_track": {
+    "collection_screen": 12705,
+    "retrospective": 27498
+  },
+  "snapshot_utc": "2025-08-11T18:00:00Z"
+}

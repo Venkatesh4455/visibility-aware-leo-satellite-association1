@@ -1,0 +1,80 @@
+{
+  "batch_groups": 64,
+  "bootstrap_seed": 52027,
+  "causal_claim": false,
+  "excluded_fields": [
+    "dwell0_censored",
+    "dwell0_missing",
+    "recorded_speed_mps",
+    "causal_speed_mps",
+    "previous_match",
+    "previous_unavailable",
+    "angular_rate_deg_s"
+  ],
+  "feature_group_rationale": {
+    "ORBITAL_GEOMETRY": "Elevation and slant range describe candidate geometry.",
+    "PAST_ONLY_MOBILITY": "Heading alignment cosine/sine and observer range-rate proxy are the Cell 46-declared past-only mobility-derived predictors.",
+    "TLE_RECENCY": "TLE age is a candidate-specific ephemeris recency/quality proxy.",
+    "VISIBILITY_DWELL": "Dwell0 is the candidate-specific estimated remaining visibility feature used by the frozen models."
+  },
+  "feature_groups": {
+    "ORBITAL_GEOMETRY": [
+      "elevation_deg",
+      "slant_range_km"
+    ],
+    "PAST_ONLY_MOBILITY": [
+      "heading_alignment_cos",
+      "heading_alignment_sin",
+      "observer_range_rate_proxy_mps"
+    ],
+    "TLE_RECENCY": [
+      "tle_age_hours"
+    ],
+    "VISIBILITY_DWELL": [
+      "dwell0_seconds"
+    ]
+  },
+  "inference": "Paired run-level delta with run-cluster bootstrap percentile intervals; no candidate-row independence assumption and no significance-based feature selection.",
+  "limits": [
+    "One deterministic permutation seed; repeat-seed sensitivity can be added in Cell 55/56.",
+    "Permutation can break cross-group feature dependence; results indicate predictive reliance, not causal effects.",
+    "No reduced-feature models were retrained; this is a frozen-model permutation ablation.",
+    "The observed association label is not operator ground truth."
+  ],
+  "max_tle_age_hours": 72,
+  "model_revision": "CELL_048_R1",
+  "no_model_refit": true,
+  "no_model_retuning": true,
+  "orbit_track": "retrospective",
+  "permutation_method": "deterministic joint within-choice-set permutation; same candidate-row permutation applied to all columns in a feature group",
+  "permutation_seed": 52026,
+  "permutation_unit": "One independent candidate-row permutation per group and feature group; all columns within a group share the same permutation.",
+  "primary_evaluation_scope": "Cell 49 covered held-out choice sets with exactly one observed association proxy label",
+  "protocol": "primary_chronological",
+  "rankers": [
+    "conditional_logit",
+    "logistic_ranker",
+    "random_forest",
+    "xgboost",
+    "rrf_consensus"
+  ],
+  "ranking": "Descending candidate score; ascending NORAD_ID breaks exact score ties; RRF uses reciprocal rank fusion constant 60.",
+  "reference_metrics": "Cell 49 held-out positive ranks; exact full-model reference, no rescoring.",
+  "run_cluster_bootstrap_replicates": 1000,
+  "source_cells": [
+    41,
+    42,
+    45,
+    46,
+    48,
+    49,
+    50,
+    51
+  ],
+  "splits": [
+    "VALIDATION",
+    "TEST"
+  ],
+  "test_used_for_model_selection": false,
+  "threshold_deg": 0
+}

@@ -1,0 +1,47 @@
+{
+  "license_files_in_pinned_inventory": [],
+  "live_web_terms_fetched_by_notebook": false,
+  "orbital_data": {
+    "note": "SatChecker service/software license does not automatically determine upstream TLE redistribution rights. Space-Track documentation describes basic SSA redistribution subject to citation; verify actual source/category and applicable terms. CelesTrak usage policy is not a blanket redistribution license.",
+    "sources_actual_counts": {
+      "celestrak": 156097,
+      "spacetrack": 449596
+    },
+    "status": "UPSTREAM_TERMS_REVIEW_REQUIRED_BEFORE_REDISTRIBUTION"
+  },
+  "pinned_commit": "9a50f2fa7620b27c629b721bdde25924a17b5ba1",
+  "pinned_readme_sha256": "57cfe97f497017683ee4e64c734cb783b6b52f7b9094a3225295e5705907cbd5",
+  "pinned_scope_lines": [
+    "Starlink satellite catalog snapshot (`satcat.tsv`, from Jonathan McDowell's GCAT).",
+    "## License",
+    "- **Dataset** (everything under `datasets/`) — [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/). See [LICENSE-DATA](LICENSE-DATA).",
+    "- **Software** (everything under `scripts/`, `plotting/`, `utilities/`) — MIT License. See [LICENSE-CODE](LICENSE-CODE)."
+  ],
+  "primary_measurements": {
+    "attribution": "Wang et al. (2026), DOI 10.1145/3789240.3827596, pinned repository and CC BY 4.0 link; indicate modifications.",
+    "license_reference_detected": true,
+    "status": "DECLARED_CC_BY_4_0_SCOPE"
+  },
+  "publication_policy": "Private research backup only for raw and third-party material; provide source links, commit, acquisition queries, hashes, attributed aggregate results and original analysis code. Do not release raw or row-level derived third-party material until rights and privacy review complete. This audit is not legal clearance.",
+  "reference_urls": {
+    "cc_by": "https://creativecommons.org/licenses/by/4.0/",
+    "celestrak": "https://celestrak.org/usage-policy.php",
+    "gcat": "https://planet4589.org/space/gcat/",
+    "primary": "https://github.com/NUWiNS/LEONET26-A-Cross-US-View-of-Starlink-PoP-and-Satellite-Assignment-Strategy-to-Mobile-Users",
+    "primary_doi": "https://doi.org/10.1145/3789240.3827596",
+    "satchecker_code": "https://github.com/iausathub/satchecker",
+    "satchecker_docs": "https://satchecker.readthedocs.io/en/latest/tools_data_access.html",
+    "space_track": "https://www.space-track.org/documentation"
+  },
+  "repository_software": {
+    "condition": "Retain copyright and MIT permission notice if reusing source; no source-code redistribution approval inferred here.",
+    "license_reference_detected": true,
+    "status": "DECLARED_MIT_SCOPE"
+  },
+  "third_party_catalog": {
+    "attribution": "McDowell, J. (2020), General Catalog of Artificial Space Objects, https://planet4589.org/space/gcat/",
+    "note": "Repository dataset license declaration does not independently establish third-party rights or exact snapshot terms.",
+    "source": "Jonathan McDowell, General Catalog of Artificial Space Objects (GCAT), March 2026 snapshot in repository",
+    "status": "UPSTREAM_SCOPE_REVIEW_REQUIRED"
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "artifacts": {
+    "cell_47_choice_set_rank_stability": {
+      "bytes": 1367718,
+      "path": "06_Processed_Data/cell_47_choice_set_rank_stability.parquet",
+      "readback": "PASS",
+      "rows": 41320,
+      "sha256": "4a79c10f1157a7e01e11da74b297043abc2ca9d676cad250a4a7bb31b25b0f45"
+    },
+    "cell_47_ranker_metrics": {
+      "bytes": 20484,
+      "path": "06_Processed_Data/cell_47_ranker_metrics.parquet",
+      "readback": "PASS",
+      "rows": 8,
+      "sha256": "a70d43e0d56e2535210e9835039b61cf5e4ef6cf8c4b036bb25968d4d7074019"
+    },
+    "train_top5_rankings": {
+      "bytes": 8198226,
+      "path": "06_Processed_Data/cell_47_train_top5_rankings.parquet",
+      "readback": "PASS",
+      "rows": 1033000,
+      "sha256": "1be5e3225436af6c1c604ec3b520085f52c205d10b8dd55c0017b1206ee6548f"
+    }
+  },
+  "cell_id": "CELL_047",
+  "completed_utc": "2026-12-17T12:06:32.351520+00:00",
+  "parent_checkpoints": [
+    "23_Checkpoints/CELL_045.json",
+    "23_Checkpoints/CELL_046.json"
+  ],
+  "plan_version": "1.0",
+  "project": "VA-LEO",
+  "rank_fusion": "Reciprocal Rank Fusion (RRF), constant=60, equal contribution from four component rankers.",
+  "rankers": [
+    "conditional_logit",
+    "logistic_ranker",
+    "random_forest",
+    "xgboost",
+    "rrf_consensus"
+  ],
+  "representation": "FULL_CHOICE_SET_TRAIN_RANKING_WITH_RRF_AND_CROSS_MODEL_AGREEMENT",
+  "source_scope": {
+    "covered_choice_sets_ranked": 41320,
+    "full_candidate_rows_scored": 15671917,
+    "max_tle_age_hours": 72,
+    "orbit_track": "retrospective",
+    "protocol": "primary_chronological",
+    "split": "TRAIN",
+    "threshold_deg": 0,
+    "train_groups": 57483
+  },
+  "test_scored": false,
+  "validation_scored": false
+}

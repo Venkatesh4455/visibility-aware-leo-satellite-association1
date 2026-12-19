@@ -1,0 +1,48 @@
+{
+  "cells": [
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40
+  ],
+  "closed_ids": [
+    "W15-01",
+    "W15-02",
+    "W15-05",
+    "W18-MISSING",
+    "W18-KEY",
+    "W19-ORDER",
+    "W19-RANGE"
+  ],
+  "completion": "COMPLETE_WITH_DOCUMENTED_RESTRICTIONS",
+  "documented_limitation_ids": [
+    "W15-03",
+    "W15-04",
+    "W13-VM",
+    "W19-ANGLE",
+    "W20-SPEED",
+    "W21-LIFECYCLE",
+    "W25-FRAME",
+    "W26-SOURCE-SEMANTICS",
+    "W30-DWELL",
+    "W40-LPM",
+    "W40-INFERENCE"
+  ],
+  "hypotheses_deferred": 3,
+  "hypotheses_with_primary_tests": 5,
+  "model_split_not_yet_validated": true,
+  "operational_eligibility": "NOT_ESTABLISHED",
+  "phase": 5,
+  "remaining_active_ids": [
+    "W16-LICENSE",
+    "W20-TRAJECTORY"
+  ],
+  "scheduled_checks": "PASS",
+  "source_integrity": "PASS",
+  "status": "WARNING",
+  "validated_cell40_report": "22_Validation/cell_40_inference_validation.json"
+}

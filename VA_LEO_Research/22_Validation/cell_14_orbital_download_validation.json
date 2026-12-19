@@ -1,0 +1,90 @@
+{
+  "archive_bytes": 42543451,
+  "cell_id": "CELL_014",
+  "completed_utc": "2026-12-16T07:02:35.656332+00:00",
+  "downloaded_this_run": 22,
+  "environment": {
+    "fresh_imports": "PASS",
+    "fresh_worker_required": false,
+    "git": "git version 2.43.0",
+    "git_lfs": "git-lfs/3.4.1 (GitHub; linux amd64; go 1.22.2)",
+    "initial_drift": {},
+    "max_workers": 2,
+    "pip_check": {
+      "output": "No broken requirements found.",
+      "returncode": 0
+    },
+    "python": "3.13.18",
+    "pythonhashseed_child_process_only": true,
+    "repair_count": 0,
+    "status": "PASS",
+    "versions": {
+      "duckdb": "1.3.2",
+      "jedi": "0.20.2",
+      "joblib": "1.6.0",
+      "lifelines": "0.30.3",
+      "matplotlib": "3.10.0",
+      "numpy": "2.4.6",
+      "openpyxl": "3.1.5",
+      "pandas": "2.2.3",
+      "psutil": "5.9.5",
+      "pyarrow": "23.0.1",
+      "requests": "2.34.2",
+      "scikit-learn": "1.6.1",
+      "scikit-posthocs": "0.19.0",
+      "scipy": "1.16.3",
+      "seaborn": "0.13.2",
+      "sgp4": "2.27",
+      "shap": "0.54.1",
+      "skyfield": "1.55",
+      "statsmodels": "0.15.0",
+      "tqdm": "4.67.3",
+      "xgboost": "3.4.1"
+    }
+  },
+  "execution_seconds": 184.92,
+  "license_scope_audit": "PENDING",
+  "live_storage": {
+    "account_free_bytes": 5928881054,
+    "additional_headroom_bytes": 4281554472,
+    "files": 172,
+    "mount_free_bytes": 5954646016,
+    "project_bytes": 218445528,
+    "quota_basis": "account API refresh (<=90s) less charged writes; live mount and project cap",
+    "quota_charged_bytes_before_write": 0,
+    "quota_snapshot_age_seconds": 0.093,
+    "requested_bytes": 5000000,
+    "same_account_identity_independently_verified": false
+  },
+  "observation_level_coverage": "PENDING",
+  "observed_ids_found_any_snapshot": 2803,
+  "observed_ids_missing_all_snapshots": 59,
+  "orbital_semantic_validation": "PENDING",
+  "plan_version": "1.0",
+  "preliminary_issues": {
+    "collected_after_snapshot": 400089,
+    "conflicting_id_groups": 778,
+    "duplicate_id_extra_rows": 816
+  },
+  "project": "VA-LEO",
+  "quota_api_evidence": {
+    "api_calls": 3,
+    "bulk_fallback": "NONE",
+    "cache_hits": 43,
+    "policy": "live mount every bulk write; bounded account quota age; charged writes deducted; final forced API refresh",
+    "retries": 0,
+    "successful_refreshes": 3,
+    "transient_failures": [],
+    "ttl_seconds": 90.0
+  },
+  "reused_snapshots": 0,
+  "scientific_join_validation": "PENDING",
+  "snapshot_count": 22,
+  "snapshot_rows": 605693,
+  "status": "WARNING",
+  "warnings": [
+    "Identifier audit: 0 invalid ID rows and 816 duplicate-ID extra rows across snapshots; raw records preserved; Cell 15 must resolve eligibility before modelling.",
+    "59 observed NORAD IDs absent from all acquired snapshots; coverage investigation required.",
+    "Collection-time exceptions detected; causal availability is not established. Cell 15 must audit separately."
+  ]
+}

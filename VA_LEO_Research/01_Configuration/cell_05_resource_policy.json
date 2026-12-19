@@ -1,0 +1,22 @@
+{
+  "bulk_persistence_authorized_by_quota_check": true,
+  "captured_utc": "2026-12-16T06:05:14.239954+00:00",
+  "cell_id": "CELL_005",
+  "compute_policy": "CPU-compatible",
+  "drive_additional_headroom_bytes_at_capture": 4499970429,
+  "drive_effective_project_cap_bytes": 4500000000,
+  "drive_max_project_bytes": 4500000000,
+  "drive_reserve_bytes": 1220000000,
+  "local_reserve_bytes": 10737418240,
+  "local_staging_budget_bytes": 104694452224,
+  "max_workers": 2,
+  "note": "Snapshot limits only; recalculate project bytes, account free space and runtime resources before major operations. Preserve scientific coverage; stop and document capacity shortfall.",
+  "plan_version": "1.0",
+  "processing": "local staging; compressed partitioned Parquet; batch checkpoints; no unrelated file deletion",
+  "project": "VA-LEO",
+  "quota_api_verified": true,
+  "recheck_before_large_writes": true,
+  "require_same_account_for_api_and_mount": true,
+  "suggested_ram_working_bytes": 7916079308,
+  "units": "GB=10^9 bytes; GiB=2^30 bytes"
+}

@@ -1,0 +1,41 @@
+{
+  "cell_id": "CELL_060",
+  "expected_formats": [
+    "pdf",
+    "png",
+    "svg"
+  ],
+  "figure_sources": {
+    "fig01_heldout_ranking_performance": "Cell 59 ranker error metrics reconciled to Cell 49",
+    "fig02_p01_free_error_decomposition": "Cell 59 ranker error metrics",
+    "fig03_paired_statistical_comparisons": "Cell 56 reuse of Cell 50 paired comparisons",
+    "fig04_feature_group_ablation": "Cell 52 feature-group ablation summary",
+    "fig05_sensitivity": "Cell 53 sensitivity summary",
+    "fig06_generalization": "Cell 54 generalization summary",
+    "fig07_runtime_memory": "Cell 56 runtime benchmark and computational validation",
+    "fig08_shap_importance": "Cell 57 SHAP importance summary",
+    "fig09_partial_dependence": "Cell 58 one-way PDP candidate-level artifact",
+    "fig10_interaction_surfaces": "Cell 58 two-way PDP interaction artifact",
+    "fig11_transition_errors": "Cell 59 sequential transition error summary",
+    "fig12_gps_failure_profile": "Cell 59 failure profiles; Cell 55 R5 GPS cohort cross-check"
+  },
+  "frozen_artifacts_only": true,
+  "matplotlib_backend": "Agg",
+  "models_refit": false,
+  "png_dpi": 300,
+  "predictions_rescored": false,
+  "roadmap_task": "Generate publication-quality figures",
+  "scientific_constraints": {
+    "conditional_vs_unconditional": "Clearly distinguish covered-group conditional ranking metrics from eligible-denominator coverage-adjusted metrics.",
+    "correlated_features": "Elevation and slant range are strongly correlated; PDP and interaction plots are model-behaviour diagnostics, not isolated causal effects.",
+    "low_support": "Mask or visibly flag two-way PDP cells with fewer than five observed candidates.",
+    "no_causal_claims": true,
+    "no_new_inference": true,
+    "scale": "Do not compare SHAP magnitudes or raw score levels across models with different score scales.",
+    "target": "SAME_TIMESTAMP_OBSERVED_ASSOCIATION_PROXY; not operator decision ground truth",
+    "test_scope": "Frozen held-out diagnostic; not pristine prospective confirmation because Cells 33-40 were exploratory before split freeze",
+    "transition_truth": "Observed association transition proxy, not confirmed Starlink operator handover."
+  },
+  "splits_modified": false,
+  "test_used_for_model_selection": false
+}

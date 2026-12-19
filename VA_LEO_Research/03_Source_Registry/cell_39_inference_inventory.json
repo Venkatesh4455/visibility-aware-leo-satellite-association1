@@ -1,0 +1,50 @@
+{
+  "artifacts": {
+    "choice_run_contrasts": {
+      "bytes": 57145,
+      "path": "06_Processed_Data/cell_39_choice_run_contrasts.parquet",
+      "readback": "PASS",
+      "rows": 5310,
+      "sha256": "52366be83107de1166a77f74103c21b201f826efe0cb19f0f7d168c1edc7bff7"
+    },
+    "hypothesis_raw_tests": {
+      "bytes": 9887,
+      "path": "06_Processed_Data/cell_39_hypothesis_raw_tests.parquet",
+      "readback": "PASS",
+      "rows": 43,
+      "sha256": "265d0e6d4c5d9f41499ba5d2eeba63d30d3f584d7b668c434183044dd67bc8d5"
+    },
+    "hypothesis_status": {
+      "bytes": 4638,
+      "path": "06_Processed_Data/cell_39_hypothesis_status.parquet",
+      "readback": "PASS",
+      "rows": 8,
+      "sha256": "ffd18367c0075e1413579702e86dd40f2d436678d76c57d69b834bb8bdd8c312"
+    },
+    "regression_coefficients": {
+      "bytes": 10983,
+      "path": "06_Processed_Data/cell_39_regression_coefficients.parquet",
+      "readback": "PASS",
+      "rows": 158,
+      "sha256": "dd0c64187772d8a8409e22fef8a47cfd52d81e8857d62b5f64db6a6a39f75a2f"
+    },
+    "regression_covariance": {
+      "bytes": 8604,
+      "path": "06_Processed_Data/cell_39_regression_covariance.parquet",
+      "readback": "PASS",
+      "rows": 748,
+      "sha256": "062b3ba8a8f125ebba1cedadb9da1846d92392066593b0cc8d08884a231347e1"
+    },
+    "regression_diagnostics": {
+      "bytes": 21043,
+      "path": "06_Processed_Data/cell_39_regression_diagnostics.parquet",
+      "readback": "PASS",
+      "rows": 43,
+      "sha256": "bbfdd341f9c52b551879cd0dbc8f56d0a7c14893798bf4e1533e5edffb43f41b"
+    }
+  },
+  "cell_id": "CELL_039",
+  "plan_version": "1.0",
+  "project": "VA-LEO",
+  "scope": "Inference evidence, not predictors. Raw p values and covariance retained for Cell 40; no model selection by significance."
+}

@@ -1,0 +1,251 @@
+{
+  "causal_claims": false,
+  "cell06_json_artifacts_inspected": 4,
+  "cell_id": "CELL_062",
+  "created_utc": "2026-12-17T20:05:20.708951+00:00",
+  "evidence_propositions": 11,
+  "finding_inventory": [
+    {
+      "assessment_status": "SUPPORTED_DESCRIPTIVELY",
+      "evidence_strength": "Moderate descriptive evidence",
+      "proposition_id": "RP01"
+    },
+    {
+      "assessment_status": "PARTIALLY_SUPPORTED",
+      "evidence_strength": "FDR-adjusted evidence on selected ranking metrics",
+      "proposition_id": "RP02"
+    },
+    {
+      "assessment_status": "NOT_SUPPORTED_AS_SUPERIOR",
+      "evidence_strength": "Existing FDR-adjusted comparisons do not establish superiority",
+      "proposition_id": "RP03"
+    },
+    {
+      "assessment_status": "SUPPORTED_AS_PREDICTIVE_RELIANCE",
+      "evidence_strength": "Convergent ablation and explainability evidence",
+      "proposition_id": "RP04"
+    },
+    {
+      "assessment_status": "PARTIALLY_SUPPORTED",
+      "evidence_strength": "Limited predictive-reliance evidence",
+      "proposition_id": "RP05"
+    },
+    {
+      "assessment_status": "INCONCLUSIVE",
+      "evidence_strength": "Weak/inconclusive ablation evidence; substantial missingness reported upstream",
+      "proposition_id": "RP06"
+    },
+    {
+      "assessment_status": "INCONCLUSIVE",
+      "evidence_strength": "Weak/inconsistent ablation evidence",
+      "proposition_id": "RP07"
+    },
+    {
+      "assessment_status": "NOT_SUPPORTED_FOR_RELIABLE_TRANSITION_DETECTION",
+      "evidence_strength": "Evidence against reliable proxy-transition detection; no operator ground truth",
+      "proposition_id": "RP08"
+    },
+    {
+      "assessment_status": "NOT_ESTABLISHED",
+      "evidence_strength": "Partial subgroup diagnostics; independent domain transfer not established",
+      "proposition_id": "RP09"
+    },
+    {
+      "assessment_status": "LIMITED_COMPUTATIONAL_SUPPORT",
+      "evidence_strength": "Sampled inference benchmark only",
+      "proposition_id": "RP10"
+    },
+    {
+      "assessment_status": "SUPPORTED_WITH_SCOPE_LIMITATION",
+      "evidence_strength": "Convergent but sample-scoped explainability evidence",
+      "proposition_id": "RP11"
+    }
+  ],
+  "frozen_hypothesis_entries_found": 0,
+  "frozen_hypothesis_register_status": "NOT_FOUND_IN_CELL06_JSON_OUTPUTS",
+  "full_pinned_environment_verified": false,
+  "models_refit": false,
+  "new_statistical_tests": false,
+  "operator_ground_truth": "NOT_ESTABLISHED",
+  "output_files": [
+    {
+      "bytes": 14937,
+      "path": "06_Processed_Data/cell_62_findings/cell_62_proposition_assessment.parquet",
+      "sha256": "47585cd227d34efa64562ee30f05ecba37a2b84797e69ce7646b37580aa2ee19"
+    },
+    {
+      "bytes": 4178,
+      "path": "06_Processed_Data/cell_62_findings/cell_62_key_metrics.parquet",
+      "sha256": "56e25a1e5695e62ede5898c5bffbf9e01b1b024f85cad2ff21f68c9fc2bfda18"
+    },
+    {
+      "bytes": 4043,
+      "path": "06_Processed_Data/cell_62_findings/cell_62_evidence_crosswalk.parquet",
+      "sha256": "abe709394a961056aba7e66ba7574daeddd2238da15e373765646df03325fa14"
+    },
+    {
+      "bytes": 3663,
+      "path": "06_Processed_Data/cell_62_findings/cell_62_warning_register.parquet",
+      "sha256": "bff7cfd444d7a4cae80cc265456896ef49637acc8babb7af2c8b643896d42400"
+    },
+    {
+      "bytes": 2864,
+      "path": "06_Processed_Data/cell_62_findings/cell_62_original_hypotheses.parquet",
+      "sha256": "61a54169cb7eb8fcd243578ee281be440b96be8128edad7b2b170a04b6f4fdcd"
+    },
+    {
+      "bytes": 19615,
+      "path": "06_Processed_Data/cell_62_findings/cell_62_proposition_assessment.csv",
+      "sha256": "3d13c0c1e596940c3bc9363e454eb144121e4fd1d265136377b728a346458a2b"
+    },
+    {
+      "bytes": 1336,
+      "path": "06_Processed_Data/cell_62_findings/cell_62_key_metrics.csv",
+      "sha256": "ff967085a5e564813ff7bfd2bdf8d537200ea1878ec457f700416b42ea405f1f"
+    },
+    {
+      "bytes": 4928,
+      "path": "06_Processed_Data/cell_62_findings/cell_62_evidence_crosswalk.csv",
+      "sha256": "ac8c228a12157c66a91207c2a5432a93760d2ca39d2836f1b1477b03b9e6ae54"
+    },
+    {
+      "bytes": 1699,
+      "path": "06_Processed_Data/cell_62_findings/cell_62_warning_register.csv",
+      "sha256": "cf93c16b4179d400f8b1bc7e8be392325410b4b231a727abe031ecd92f2ddaa0"
+    },
+    {
+      "bytes": 64,
+      "path": "06_Processed_Data/cell_62_findings/cell_62_original_hypotheses.csv",
+      "sha256": "6479c345a74b879e30f50d1ada84e91c245cd2fb2fcee434d208ad980f4b0cf7"
+    },
+    {
+      "bytes": 23059,
+      "path": "06_Processed_Data/cell_62_findings/cell_62_consolidated_findings_report.md",
+      "sha256": "2eee2ca6c37038d530996a30d79c4ac73eda64fdafe59e69390f4acffaa1f768"
+    },
+    {
+      "bytes": 877,
+      "path": "06_Processed_Data/cell_62_findings/cell_62_findings_summary.json",
+      "sha256": "d4871a53cb270db2d486c2417b6b4b3632c183e9d7fd0d79cfc7cdc872163de1"
+    },
+    {
+      "bytes": 17296,
+      "path": "06_Processed_Data/cell_62_findings/va_leo_hypothesis_findings.xlsx",
+      "sha256": "fee8df9d0ab916404bc0945601a91feb382825da8b0ea2c7895f4082606603a9"
+    }
+  ],
+  "predictions_rescored": false,
+  "project": "VA-LEO",
+  "research_title": "Visibility-Aware Satellite Association for Mobile LEO Networks: An Empirical Study Using Real-World Satellite and Vehicular Measurements",
+  "roadmap_task": "Evaluate research hypotheses and consolidate scientific findings",
+  "source_artifacts": [
+    {
+      "path": "00_Master_Plan/VA_LEO_Master_Plan_v1.0.json",
+      "sha256": "54c3cdb1182db8463f1ff77776939704def2d691929d2552c06a29988d45299b"
+    },
+    {
+      "path": "01_Configuration/cell_06_master_configuration.json",
+      "sha256": "51b8380b899a1bc94dd441299946152dc4fc1ad39ffcadb5f4b351930c5afefc"
+    },
+    {
+      "path": "03_Source_Registry/cell_60_figure_inventory.json",
+      "sha256": "f17e0052a3da21162d87f8809bc7b867bfa2fb2644e05cd4c9eceecdfa4f33c1"
+    },
+    {
+      "path": "03_Source_Registry/cell_61_table_inventory.json",
+      "sha256": "18b90fd0b4780d73a47c59668c388f110bd443c010cb4ea1bf9934aaeeb5e529"
+    },
+    {
+      "path": "06_Processed_Data/cell_52_feature_group_ablation_summary.parquet",
+      "sha256": "d542aded9ba8dd1bc73d5bccd67a3f2e061a7aa9ab7418f61d9e57d7d1810c1f"
+    },
+    {
+      "path": "06_Processed_Data/cell_52_feature_missingness.parquet",
+      "sha256": "c7ff69fe65ba1216987f09ab02ead656844c5be672042ed1c9c8edd561d2f8c9"
+    },
+    {
+      "path": "06_Processed_Data/cell_53_sensitivity_summary.parquet",
+      "sha256": "9fcfd7845b7c5b3c150dc1654e8d0c0c414ea08bc9fa937181c8e5771b13f396"
+    },
+    {
+      "path": "06_Processed_Data/cell_54_generalization_summary.parquet",
+      "sha256": "82fa6a1a1b270c00b3d29a9e83b7890d8367016aa4b1a273646a5d370d4230e7"
+    },
+    {
+      "path": "06_Processed_Data/cell_56_existing_statistical_comparisons.parquet",
+      "sha256": "da49a2c791796ceeca30ac843d9905c50574b0f6294e10b865e5b1762ada2e8f"
+    },
+    {
+      "path": "06_Processed_Data/cell_56_runtime_benchmark.parquet",
+      "sha256": "a2515774323de9fd4c07ffc3c9d0d890eacf0544ac66993bc63143f6e9e7167f"
+    },
+    {
+      "path": "06_Processed_Data/cell_57_permutation_importance_detail.parquet",
+      "sha256": "4ac8b252598a360c7dd578f4a8c8c81d35c422d2f316b63f89362b6565cb3904"
+    },
+    {
+      "path": "06_Processed_Data/cell_57_shap_importance_summary.parquet",
+      "sha256": "635a86ac3daaf612da58efc44debb276354b24c65e7322229e2661b0c6290a20"
+    },
+    {
+      "path": "06_Processed_Data/cell_58_interaction_summary.parquet",
+      "sha256": "9d9b165bff1279de93022e289ca17b814dea7d93326dde12dbd282a77d03177d"
+    },
+    {
+      "path": "06_Processed_Data/cell_58_pdp_1d_summary.parquet",
+      "sha256": "28db076befa7f24881f219b43ad17bd1c3afa4e79061d8b3136a8d03ac8040db"
+    },
+    {
+      "path": "06_Processed_Data/cell_59_failure_profiles.parquet",
+      "sha256": "ec0bb126e016940bffebd918e15e56bcc957378401e4497656986228067c8552"
+    },
+    {
+      "path": "06_Processed_Data/cell_59_gps_r5_crosscheck.parquet",
+      "sha256": "99d00b64652635f293c8901a2a74a763c3c52be32103966b2d6ca26349b851dd"
+    },
+    {
+      "path": "06_Processed_Data/cell_59_prediction_error_summary.parquet",
+      "sha256": "92f2fd5a61cbe69d22174428f572dcd2cfdbd82212ba601c7d4e87be0dcac8d4"
+    },
+    {
+      "path": "06_Processed_Data/cell_59_ranker_error_metrics.parquet",
+      "sha256": "7277eca47705012d3c961300e1517b51100267755a6082b01de838efb9c2bce6"
+    },
+    {
+      "path": "06_Processed_Data/cell_59_run_error_concentration.parquet",
+      "sha256": "4145e7939f9ad570e18b9708ae30a39c3575bc60f68be60b28cde55b2f57fb94"
+    },
+    {
+      "path": "06_Processed_Data/cell_59_transition_error_cases.parquet",
+      "sha256": "43d1477381dee429a84f61c57ee8355c6501cfd182672f61e493f5530719f6aa"
+    },
+    {
+      "path": "06_Processed_Data/cell_59_transition_error_summary.parquet",
+      "sha256": "507013a4f88d1c4ee965a171f5f80b946c2502c693969a4fba765fc9a0c5aa69"
+    },
+    {
+      "path": "22_Validation/cell_06_configuration_validation.json",
+      "sha256": "728cc98295f562059228a84ca1996f4419ba59538b8fc41b3f2ea2c5e6739122"
+    },
+    {
+      "path": "22_Validation/cell_06_sha256.json",
+      "sha256": "84d9fd27f3e74da8bfe742d2ba0e9f94071b8d1f5cbabe24db9d16b09ed5422e"
+    },
+    {
+      "path": "22_Validation/cell_56_computational_validation.json",
+      "sha256": "dd8f3849533649750fcca1503732bc9e98fc0804b76497f8423bb1234e251935"
+    },
+    {
+      "path": "22_Validation/cell_60_figure_validation.json",
+      "sha256": "fc4871b40ea7b248e06f957b9456036e4e179088472574c3a2603d210970d245"
+    },
+    {
+      "path": "22_Validation/cell_61_table_validation.json",
+      "sha256": "0a5d189fc60dd0761fb6f8c88af3d6cc08fbdf23ec1542436c2b874d038e1784"
+    }
+  ],
+  "source_artifacts_hash_verified": 26,
+  "splits_modified": false,
+  "status": "WARNING",
+  "test_used_for_model_selection": false
+}

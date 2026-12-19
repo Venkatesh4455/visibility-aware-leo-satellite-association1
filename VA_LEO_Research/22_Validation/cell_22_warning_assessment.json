@@ -1,0 +1,309 @@
+{
+  "closed_ids": [
+    "W15-01",
+    "W15-02"
+  ],
+  "documented_limitation_ids": [
+    "W15-03"
+  ],
+  "historical_confirmed_closures": [
+    "W15-01"
+  ],
+  "moved_to_documented_limitation_ids": [
+    "W15-03"
+  ],
+  "new_warning_ids": [],
+  "newly_closed_mitigation_ids": [
+    "W15-02"
+  ],
+  "partial_progress_ids": [
+    "W18-MISSING",
+    "W18-KEY",
+    "W19-ORDER",
+    "W20-TRAJECTORY",
+    "W20-SPEED"
+  ],
+  "previous_active_baseline_note": "Prior conversational assessment: 1 already mitigated, 14 remaining; legacy register did not encode categories.",
+  "previous_active_warnings": 14,
+  "previous_register_entries": 15,
+  "remaining_active_ids": [
+    "W15-04",
+    "W15-05",
+    "W13-VM",
+    "W16-LICENSE",
+    "W18-MISSING",
+    "W18-KEY",
+    "W19-ORDER",
+    "W19-RANGE",
+    "W19-ANGLE",
+    "W20-TRAJECTORY",
+    "W20-SPEED",
+    "W21-LIFECYCLE"
+  ],
+  "warning_count_definition": "Active issues exclude closed mitigations and separately documented non-resolved restrictions; the latter remain visible. Closure means stated mitigation verified, never ground truth or full source coverage.",
+  "warnings": [
+    {
+      "cell_17_assessment": "Preserved exclusion policy; no orbital record modification.",
+      "cell_18_assessment": "Restriction preserved; quality audit does not establish scientific join, orbital eligibility or publication rights.",
+      "cell_19_assessment": "Inherited policy retained; no change to orbital, scientific join or publication eligibility.",
+      "cell_20_assessment": "Inherited restriction retained; no change to orbital, association, joining or release eligibility.",
+      "cell_21_assessment": "Inherited restriction retained.",
+      "cell_22_assessment": "Cell 16 independent audit and Cell 15 counts verified: 121 retrospective and 33 collection-screen equal-epoch conflicts excluded. Conflict existence remains historical evidence.",
+      "classification": "CLOSED_MITIGATION",
+      "closure_evidence": {
+        "basis": "hash-verified Cell 15 and independent Cell 16 audit",
+        "collection_conflicts_excluded": 33,
+        "retro_conflicts_excluded": 121
+      },
+      "evidence": {
+        "retro_conflicts": 121,
+        "screen_conflicts": 33
+      },
+      "follow_up_cells": [
+        26,
+        53,
+        55
+      ],
+      "id": "W15-01",
+      "issue": "Equal-epoch conflicting orbital elements",
+      "prior_status": "ADDRESSED_BY_EXCLUSION",
+      "status": "CLOSED_BY_VERIFIED_EXCLUSION"
+    },
+    {
+      "cell_17_assessment": "Supplementary histories remain separate; candidate reconstruction later.",
+      "cell_18_assessment": "Restriction preserved; quality audit does not establish scientific join, orbital eligibility or publication rights.",
+      "cell_19_assessment": "Inherited policy retained; no change to orbital, scientific join or publication eligibility.",
+      "cell_20_assessment": "Inherited restriction retained; no change to orbital, association, joining or release eligibility.",
+      "cell_21_assessment": "59 missing bulk IDs have separate histories; no candidate augmentation.",
+      "cell_22_assessment": "59/59 missing-ID histories and 7,270 matching valid records verified. Primary snapshot deficit remains under W15-04; supplementary histories never augment primary candidate sets.",
+      "classification": "CLOSED_MITIGATION",
+      "closure_evidence": {
+        "bulk_missing_ids_remain": 59,
+        "matching_valid_rows": 7270,
+        "remaining_limitation_id": "W15-04",
+        "supplementary_ids": 59
+      },
+      "evidence": {
+        "recovered_ids": 59,
+        "valid_rows": 7270
+      },
+      "follow_up_cells": [
+        27,
+        32,
+        55
+      ],
+      "id": "W15-02",
+      "issue": "59 observed IDs missing from bulk snapshots",
+      "prior_status": "IDENTITY_RECONCILED_SUPPLEMENTARY_ONLY",
+      "restriction": "Do not augment candidate sets conditional on observed labels.",
+      "status": "CLOSED_TARGETED_RECOVERY_ONLY"
+    },
+    {
+      "cell_17_assessment": "Retrospective and collection-screened tracks kept distinct.",
+      "cell_18_assessment": "Restriction preserved; quality audit does not establish scientific join, orbital eligibility or publication rights.",
+      "cell_19_assessment": "Inherited policy retained; no change to orbital, scientific join or publication eligibility.",
+      "cell_20_assessment": "Inherited restriction retained; no change to orbital, association, joining or release eligibility.",
+      "cell_21_assessment": "Inherited restriction retained.",
+      "cell_22_assessment": "Collection-time screening completed in Cells 15–16; no contemporaneous publication or real-time claim. This is not a fully resolved scientific limitation.",
+      "classification": "DOCUMENTED_LIMITATION",
+      "evidence": {
+        "exceptions": 400089,
+        "screened_observations": 27375
+      },
+      "follow_up_cells": [
+        32,
+        41,
+        53
+      ],
+      "id": "W15-03",
+      "issue": "Collection time after requested epoch",
+      "prior_status": "SCREENED_NOT_PROOF_OF_PUBLICATION",
+      "status": "SCREENED_PUBLICATION_AVAILABILITY_UNPROVEN"
+    },
+    {
+      "cell_17_assessment": "Coverage limitation retained; no missing observations imputed.",
+      "cell_18_assessment": "Restriction preserved; quality audit does not establish scientific join, orbital eligibility or publication rights.",
+      "cell_19_assessment": "Inherited policy retained; no change to orbital, scientific join or publication eligibility.",
+      "cell_20_assessment": "Inherited restriction retained; no change to orbital, association, joining or release eligibility.",
+      "cell_21_assessment": "Inherited restriction retained.",
+      "cell_22_assessment": "Previous restriction retained; no unsupported closure.",
+      "classification": "ACTIVE",
+      "evidence": {
+        "collection_screen_uncovered": 70859,
+        "retrospective_uncovered": 1846
+      },
+      "follow_up_cells": [
+        24,
+        32,
+        49,
+        53,
+        55
+      ],
+      "id": "W15-04",
+      "issue": "Incomplete observation-level coverage",
+      "prior_status": "OPEN_SCIENTIFIC_LIMITATION",
+      "status": "OPEN_SCIENTIFIC_LIMITATION"
+    },
+    {
+      "cell_17_assessment": "Schema prerequisites assessed; joins and candidate eligibility pending.",
+      "cell_18_assessment": "Restriction preserved; quality audit does not establish scientific join, orbital eligibility or publication rights.",
+      "cell_19_assessment": "Inherited policy retained; no change to orbital, scientific join or publication eligibility.",
+      "cell_20_assessment": "Inherited restriction retained; no change to orbital, association, joining or release eligibility.",
+      "cell_21_assessment": "Exact observed identity and catalog reconciliation performed; historical candidate membership and scientific joins pending.",
+      "cell_22_assessment": "Previous restriction retained; no unsupported closure.",
+      "classification": "ACTIVE",
+      "follow_up_cells": [
+        23,
+        24,
+        27,
+        32,
+        63,
+        64
+      ],
+      "id": "W15-05",
+      "issue": "Historical candidate eligibility, scientific joins and licensing",
+      "prior_status": "IDENTITY_AUDITED_ELIGIBILITY_AND_JOINS_PENDING",
+      "restriction": "No operational availability or real-time performance claims; raw redistribution blocked pending upstream terms review.",
+      "status": "IDENTITY_AUDITED_ELIGIBILITY_AND_JOINS_PENDING"
+    },
+    {
+      "cell_17_assessment": "Direct run join explicitly blocked in integration key plan.",
+      "cell_18_assessment": "Restriction preserved; quality audit does not establish scientific join, orbital eligibility or publication rights.",
+      "cell_19_assessment": "Inherited policy retained; no change to orbital, scientific join or publication eligibility.",
+      "cell_20_assessment": "Inherited restriction retained; no change to orbital, association, joining or release eligibility.",
+      "cell_21_assessment": "Inherited restriction retained.",
+      "cell_22_assessment": "Previous restriction retained; no unsupported closure.",
+      "classification": "ACTIVE",
+      "follow_up_cells": [
+        23,
+        24,
+        38
+      ],
+      "id": "W13-VM",
+      "issue": "VM and association tables share no run IDs",
+      "prior_status": "OPEN_JOIN_VALIDATION",
+      "restriction": "Do not join solely by shared day or assume co-measurement; analyze separately if valid linkage cannot be established.",
+      "status": "OPEN_JOIN_VALIDATION"
+    },
+    {
+      "cell_17_assessment": "Third-party public redistribution remains blocked pending rights review.",
+      "cell_18_assessment": "Restriction preserved; quality audit does not establish scientific join, orbital eligibility or publication rights.",
+      "cell_19_assessment": "Inherited policy retained; no change to orbital, scientific join or publication eligibility.",
+      "cell_20_assessment": "Inherited restriction retained; no change to orbital, association, joining or release eligibility.",
+      "cell_21_assessment": "Inherited restriction retained.",
+      "cell_22_assessment": "Previous restriction retained; no unsupported closure.",
+      "classification": "ACTIVE",
+      "follow_up_cells": [
+        63,
+        64
+      ],
+      "id": "W16-LICENSE",
+      "issue": "Third-party and upstream redistribution scope",
+      "prior_status": "OPEN_PUBLIC_RELEASE_RESTRICTION",
+      "status": "OPEN_PUBLIC_RELEASE_RESTRICTION"
+    },
+    {
+      "cell_18_assessment": "Assess field-specific eligibility in Cells 19–24; no whole-row exclusion or imputation at audit stage.",
+      "cell_19_assessment": "Handover adjacency, gateway session-boundary and metadata null audits completed; event semantics and membership remain unverified.",
+      "cell_20_assessment": "Missingness policy retained; no GPS or handover imputation.",
+      "cell_21_assessment": "Launch/descent dates audited without filling missing dates; handover semantics remain pending.",
+      "cell_22_assessment": "Native annotations parsed and compared, missing handover not imputed; descent/PoP semantics remain for lifecycle and joins.",
+      "cell_22_evidence": {
+        "native_event_status_counts": {
+          "endpoint_not_verified_in_run": 94,
+          "matches_reconstructed_edge": 4180,
+          "multilabel_endpoint_ambiguous": 1238,
+          "same_timestamp_order_ambiguous": 1651
+        },
+        "native_nonnull_rows": 11901,
+        "native_null_rows": 86333,
+        "reconstructed_edges_without_native_match": 0,
+        "unparsed_annotation_rows": 0
+      },
+      "classification": "ACTIVE",
+      "id": "W18-MISSING",
+      "issue": "Critical-field unusable values present",
+      "prior_status": "CHARACTERIZED_NOT_IMPUTED",
+      "status": "HANDOVER_RECONSTRUCTED_OTHER_MISSINGNESS_PENDING"
+    },
+    {
+      "cell_18_assessment": "Require deterministic conflict policy and cardinality checks before integration; do not infer unique primary keys.",
+      "cell_19_assessment": "All 1,619 conflict groups reconciled and row-level identities preserved; joins must not multiply rows or arbitrarily resolve conflicts.",
+      "cell_20_assessment": "Simultaneous GPS points accepted only when positions agree; all measurement rows retained; VM and satellite measurement conflicts not collapsed.",
+      "cell_21_assessment": "1,465 simultaneous multi-label groups preserved; no association ground truth inferred.",
+      "cell_22_assessment": "All 1,465 multi-label groups preserved, break singleton segments; VM measurement conflicts and other satellite same-label row differences remain for joins.",
+      "cell_22_evidence": {
+        "all_source_rows_preserved": 98234,
+        "multi_label_groups": 1465,
+        "multi_label_rows": 3208
+      },
+      "classification": "ACTIVE",
+      "id": "W18-KEY",
+      "issue": "Proposed keys not universally complete and unique",
+      "prior_status": "MULTILABEL_IDENTITY_PRESERVED",
+      "status": "AMBIGUOUS_GROUPS_EXCLUDED_FROM_SINGLE_LABEL_TRANSITIONS"
+    },
+    {
+      "cell_20_assessment": "TCP/VM chronological unique timestamp groups constructed within run; original order preserved in sidecar. Other tables require later ordering.",
+      "cell_21_assessment": "Inherited restriction retained.",
+      "cell_22_assessment": "Chronological association groups strictly increase within runs; remaining network table ordering pending synchronization.",
+      "cell_22_evidence": {
+        "chronological_group_order": "PASS",
+        "source_order_decreases": 0
+      },
+      "classification": "ACTIVE",
+      "id": "W19-ORDER",
+      "issue": "Within-run timestamp reversals in source order; use explicit chronological sort with ties retained.",
+      "prior_status": "GPS_SORTED_OTHER_TABLES_PENDING",
+      "status": "GPS_AND_ASSOCIATION_ORDER_VALIDATED_OTHER_TABLES_PENDING"
+    },
+    {
+      "cell_20_assessment": "Recorded speed and movement diagnostics evaluated; non-GPS numerical conventions and eligibility remain pending.",
+      "cell_21_assessment": "Inherited restriction retained.",
+      "cell_22_assessment": "Previous restriction retained; no unsupported closure.",
+      "classification": "ACTIVE",
+      "id": "W19-RANGE",
+      "issue": "Non-angular values outside provisional ranges; raw preserved, eligibility pending.",
+      "prior_status": "GPS_SCREENED_OTHER_RANGES_PENDING",
+      "status": "GPS_SCREENED_OTHER_RANGES_PENDING"
+    },
+    {
+      "cell_20_assessment": "Inherited restriction retained; no change to orbital, association, joining or release eligibility.",
+      "cell_21_assessment": "Inherited restriction retained.",
+      "cell_22_assessment": "Previous restriction retained; no unsupported closure.",
+      "classification": "ACTIVE",
+      "id": "W19-ANGLE",
+      "issue": "Satellite angles preserved; degree-range diagnostics alone cannot establish unit or reference convention.",
+      "prior_status": "UNCONFIRMED_CONVENTION",
+      "status": "UNCONFIRMED_CONVENTION"
+    },
+    {
+      "cell_21_assessment": "Inherited restriction retained.",
+      "cell_22_assessment": "GPS jumps stratified by sampling cadence without changing thresholds or claiming ground truth; downstream coverage and threshold sensitivity pending.",
+      "cell_22_evidence_file": "22_Validation/cell_22_gps_cadence_diagnostics.json",
+      "classification": "ACTIVE",
+      "id": "W20-TRAJECTORY",
+      "issue": "Gap and high implied-speed flags; segments broken, raw points retained. Sensitivity required.",
+      "prior_status": "SCREENED_PROVISIONAL_THRESHOLDS",
+      "status": "CADENCE_DIAGNOSTICS_COMPLETED_SENSITIVITY_PENDING"
+    },
+    {
+      "cell_21_assessment": "Inherited restriction retained.",
+      "cell_22_assessment": "Recorded and derived speed disagreements stratified by cadence; independent accuracy not established.",
+      "cell_22_evidence_file": "22_Validation/cell_22_gps_cadence_diagnostics.json",
+      "classification": "ACTIVE",
+      "id": "W20-SPEED",
+      "issue": "Provisional recorded-speed and GPS-derived speed screening; source convention and measurement timing remain limitations.",
+      "prior_status": "SCREENED_NOT_GROUND_TRUTH",
+      "status": "CADENCE_DISAGREEMENT_DIAGNOSTICS_COMPLETED"
+    },
+    {
+      "cell_22_assessment": "Previous restriction retained; no unsupported closure.",
+      "classification": "ACTIVE",
+      "id": "W21-LIFECYCLE",
+      "issue": "Date gaps, discrepancies, or boundary cases remain diagnostic; GCAT phase end is not necessarily physical descent; operational service status not proven.",
+      "prior_status": "DAY_PRECISION_AND_PHASE_LIMITATIONS",
+      "status": "DAY_PRECISION_AND_PHASE_LIMITATIONS"
+    }
+  ]
+}

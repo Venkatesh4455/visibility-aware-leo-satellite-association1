@@ -1,0 +1,34 @@
+{
+  "coordinate_range_valid": "range check only, not validated vehicle position or CRS",
+  "key_policy": "source row identity unique; candidate key conflicts unresolved for joins; no first/last tie selection",
+  "local_dt": "original retained, no timezone inferred",
+  "satellite_coordinates": [
+    "latitude",
+    "longitude",
+    "altitude_meters"
+  ],
+  "scientific_join": "PENDING",
+  "stable_identity": "source SHA-256 + source_row_index",
+  "units": {
+    "angles": "unknown conventions; no conversion or wrapping",
+    "cwnd_kb": "unknown decimal/binary convention; retained",
+    "gateway.rtt_ms": "ms retained",
+    "metadata_dates": "original calendar fields retained; no null imputation",
+    "speed_mps": "provisional named mph x 0.44704; original retained",
+    "tcp.value": "Mbps (documented); throughput_mbps alias",
+    "vm.value": "ms (documented); rtt_ms alias"
+  },
+  "utc_time": "timestamp[ms, tz=UTC] from exact integer millisecond encoding",
+  "utc_ts": "original retained",
+  "vehicle_coordinates": {
+    "PoP": [
+      "lat",
+      "lon"
+    ],
+    "tcp/vm": [
+      "gps_lat",
+      "gps_lon"
+    ]
+  },
+  "warning_policy": "no handover null recoding; no active membership inferred from descent_date; no VM direct run join; no promotion of supplementary orbital history; no public third-party redistribution"
+}

@@ -1,0 +1,10 @@
+{
+  "cache_initial_invalid_rows": 0,
+  "cache_initial_max_delta_deg": 0.03512865969848278,
+  "comparable_crossings": 791,
+  "max_abs_crossing_delta_s": 1,
+  "mean_abs_crossing_delta_s": 0.056890012642225034,
+  "p95_abs_crossing_delta_s": 1.0,
+  "sample_rows": 643,
+  "status_mismatches": 0
+}

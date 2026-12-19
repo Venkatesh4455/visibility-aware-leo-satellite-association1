@@ -1,0 +1,77 @@
+{
+  "active_features": [
+    "elevation_deg",
+    "slant_range_km",
+    "dwell0_seconds",
+    "heading_alignment_cos",
+    "heading_alignment_sin",
+    "observer_range_rate_proxy_mps",
+    "tle_age_hours"
+  ],
+  "cell_id": "CELL_045",
+  "excluded_constant_after_preprocessing": [
+    "dwell0_censored",
+    "dwell0_missing"
+  ],
+  "excluded_low_within_set_support": [
+    {
+      "feature": "dwell0_censored",
+      "varying_choice_sets": 0
+    },
+    {
+      "feature": "dwell0_missing",
+      "varying_choice_sets": 0
+    }
+  ],
+  "imputation_medians_train_only": {
+    "dwell0_seconds": 318.0,
+    "elevation_deg": 9.600749015808105,
+    "heading_alignment_cos": 0.011951334774494171,
+    "heading_alignment_sin": 0.039364948868751526,
+    "observer_range_rate_proxy_mps": -0.2387881577014923,
+    "slant_range_km": 1728.2384033203125,
+    "tle_age_hours": 7.194433689117432
+  },
+  "original_features": [
+    "elevation_deg",
+    "slant_range_km",
+    "dwell0_seconds",
+    "dwell0_censored",
+    "dwell0_missing",
+    "heading_alignment_cos",
+    "heading_alignment_sin",
+    "observer_range_rate_proxy_mps",
+    "tle_age_hours"
+  ],
+  "project": "VA-LEO",
+  "standardization_mean_train_only": {
+    "dwell0_seconds": 328.2544425803174,
+    "elevation_deg": 14.065462661148748,
+    "heading_alignment_cos": 0.009532046284187473,
+    "heading_alignment_sin": 0.03259063606377337,
+    "observer_range_rate_proxy_mps": -0.2608572654729628,
+    "slant_range_km": 1697.6957723725657,
+    "tle_age_hours": 8.03754554711001
+  },
+  "standardization_scale_train_only": {
+    "dwell0_seconds": 199.89167534116888,
+    "elevation_deg": 14.334307454378553,
+    "heading_alignment_cos": 0.3926728223357863,
+    "heading_alignment_sin": 0.3827902917200043,
+    "observer_range_rate_proxy_mps": 18.64266050916677,
+    "slant_range_km": 580.2928772815541,
+    "tle_age_hours": 4.741074558712742
+  },
+  "standardization_scope": "all modelled candidate rows within covered TRAIN choice sets; no VALIDATION/TEST access",
+  "within_choice_set_variable_group_counts": {
+    "dwell0_censored": 0,
+    "dwell0_missing": 0,
+    "dwell0_seconds": 41320,
+    "elevation_deg": 41320,
+    "heading_alignment_cos": 12406,
+    "heading_alignment_sin": 12406,
+    "observer_range_rate_proxy_mps": 12406,
+    "slant_range_km": 41320,
+    "tle_age_hours": 41320
+  }
+}

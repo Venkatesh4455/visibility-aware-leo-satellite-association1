@@ -1,0 +1,39 @@
+{
+  "causal_claim": false,
+  "domain_protocol_restriction": "Alternative Cell 42 geo/PoP run-holdout protocols are audited but not scored because each requires independent training-only parameter/preprocessing estimation. Primary fitted models are not transferred.",
+  "geographical_unit": "Cell 42 geo_grid5",
+  "metric_estimands": {
+    "conditional": "Covered eligible groups only.",
+    "support": "Minimum 50 eligible groups and 5 run clusters is a descriptive adequacy flag, not a formal inferential threshold.",
+    "unconditional": "All eligible groups; coverage misses contribute zero."
+  },
+  "minimum_domain_support": {
+    "eligible_groups": 50,
+    "run_clusters": 5
+  },
+  "no_inference": "No p-values or confidence intervals are computed for the multiple domain strata.",
+  "no_model_refit": true,
+  "no_model_retuning": true,
+  "orbit_track": "retrospective",
+  "pop_unit": "Cell 42 consensus_pop",
+  "protocol": "primary_chronological",
+  "rankers": [
+    "conditional_logit",
+    "logistic_ranker",
+    "random_forest",
+    "xgboost",
+    "rrf_consensus",
+    "P01_FREE",
+    "B02_MAX_ELEVATION",
+    "B03_MIN_SLANT_RANGE",
+    "B04_MAX_REMAINING_VISIBILITY"
+  ],
+  "scope": "Frozen Cell 49 primary chronological predictions stratified by UTC date, Cell 42 5-degree geography and validated consensus PoP. Unseen-satellite groups are defined by Cell 42 training candidate-identity audit.",
+  "temporal_unit": "UTC calendar date",
+  "test_used_for_model_selection": false,
+  "unseen_satellite_definitions": [
+    "unseen_training_positive",
+    "unseen_training_candidate_identity",
+    "unseen_conditional_training_candidate_identity"
+  ]
+}

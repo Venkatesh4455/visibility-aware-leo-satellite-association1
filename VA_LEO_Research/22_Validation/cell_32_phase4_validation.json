@@ -1,0 +1,382 @@
+{
+  "candidate_rows": 33878676,
+  "cell_id": "CELL_032",
+  "completed_utc": "2026-12-16T11:17:20.303206+00:00",
+  "coverage_summary": {
+    "collection_screen": {
+      "directional_rows": 1731405,
+      "gps_groups": 70298,
+      "groups": 96394,
+      "heading_groups": 19544,
+      "horizon_disagreements": 0,
+      "member_denominator": 18408,
+      "no_tle": 50721,
+      "pairs": 121450848,
+      "recall_denominator": 69129,
+      "single_label": 94929,
+      "source_rows": 98234,
+      "strict_groups": 46473,
+      "thresholds": {
+        "visible_el0_age24": {
+          "hits": 18408,
+          "recall_all_gps_single_label": 0.266284771948097,
+          "recall_member_conditional_72h": null,
+          "rows": 6901421,
+          "zero_groups": 11065
+        },
+        "visible_el0_age48": {
+          "hits": 18408,
+          "recall_all_gps_single_label": 0.266284771948097,
+          "recall_member_conditional_72h": null,
+          "rows": 7181699,
+          "zero_groups": 7094
+        },
+        "visible_el0_age72": {
+          "hits": 18408,
+          "recall_all_gps_single_label": 0.266284771948097,
+          "recall_member_conditional_72h": 1.0,
+          "rows": 7196108,
+          "zero_groups": 6519
+        },
+        "visible_el10_age24": {
+          "hits": 18408,
+          "recall_all_gps_single_label": 0.266284771948097,
+          "recall_member_conditional_72h": null,
+          "rows": 3455933,
+          "zero_groups": 11930
+        },
+        "visible_el10_age48": {
+          "hits": 18408,
+          "recall_all_gps_single_label": 0.266284771948097,
+          "recall_member_conditional_72h": null,
+          "rows": 3569393,
+          "zero_groups": 7505
+        },
+        "visible_el10_age72": {
+          "hits": 18408,
+          "recall_all_gps_single_label": 0.266284771948097,
+          "recall_member_conditional_72h": 1.0,
+          "rows": 3574956,
+          "zero_groups": 6908
+        },
+        "visible_el20_age24": {
+          "hits": 18408,
+          "recall_all_gps_single_label": 0.266284771948097,
+          "recall_member_conditional_72h": null,
+          "rows": 1631556,
+          "zero_groups": 14034
+        },
+        "visible_el20_age48": {
+          "hits": 18408,
+          "recall_all_gps_single_label": 0.266284771948097,
+          "recall_member_conditional_72h": null,
+          "rows": 1683123,
+          "zero_groups": 8452
+        },
+        "visible_el20_age72": {
+          "hits": 18408,
+          "recall_all_gps_single_label": 0.266284771948097,
+          "recall_member_conditional_72h": 1.0,
+          "rows": 1685988,
+          "zero_groups": 7603
+        },
+        "visible_el25_age24": {
+          "hits": 18275,
+          "recall_all_gps_single_label": 0.26436083264621213,
+          "recall_member_conditional_72h": null,
+          "rows": 1165105,
+          "zero_groups": 15827
+        },
+        "visible_el25_age48": {
+          "hits": 18275,
+          "recall_all_gps_single_label": 0.26436083264621213,
+          "recall_member_conditional_72h": null,
+          "rows": 1201739,
+          "zero_groups": 9807
+        },
+        "visible_el25_age72": {
+          "hits": 18275,
+          "recall_all_gps_single_label": 0.26436083264621213,
+          "recall_member_conditional_72h": 0.9927748804867449,
+          "rows": 1203898,
+          "zero_groups": 8972
+        },
+        "visible_el30_age24": {
+          "hits": 17920,
+          "recall_all_gps_single_label": 0.25922550593817356,
+          "recall_member_conditional_72h": null,
+          "rows": 849904,
+          "zero_groups": 18045
+        },
+        "visible_el30_age48": {
+          "hits": 17920,
+          "recall_all_gps_single_label": 0.25922550593817356,
+          "recall_member_conditional_72h": null,
+          "rows": 876912,
+          "zero_groups": 11984
+        },
+        "visible_el30_age72": {
+          "hits": 17920,
+          "recall_all_gps_single_label": 0.25922550593817356,
+          "recall_member_conditional_72h": 0.973489787049109,
+          "rows": 878424,
+          "zero_groups": 11167
+        },
+        "visible_el40_age24": {
+          "hits": 16101,
+          "recall_all_gps_single_label": 0.23291238120036453,
+          "recall_member_conditional_72h": null,
+          "rows": 473318,
+          "zero_groups": 22112
+        },
+        "visible_el40_age48": {
+          "hits": 16101,
+          "recall_all_gps_single_label": 0.23291238120036453,
+          "recall_member_conditional_72h": null,
+          "rows": 488041,
+          "zero_groups": 16876
+        },
+        "visible_el40_age72": {
+          "hits": 16101,
+          "recall_all_gps_single_label": 0.23291238120036453,
+          "recall_member_conditional_72h": 0.8746740547588006,
+          "rows": 488837,
+          "zero_groups": 16268
+        }
+      },
+      "visible_rows": 7196108
+    },
+    "retrospective": {
+      "directional_rows": 7433087,
+      "gps_groups": 70298,
+      "groups": 96394,
+      "heading_groups": 19544,
+      "horizon_disagreements": 24,
+      "member_denominator": 67870,
+      "no_tle": 1259,
+      "pairs": 555468645,
+      "recall_denominator": 69129,
+      "single_label": 94929,
+      "source_rows": 98234,
+      "strict_groups": 46473,
+      "thresholds": {
+        "visible_el0_age24": {
+          "hits": 67846,
+          "recall_all_gps_single_label": 0.9814404953058774,
+          "recall_member_conditional_72h": null,
+          "rows": 26374670,
+          "zero_groups": 0
+        },
+        "visible_el0_age48": {
+          "hits": 67846,
+          "recall_all_gps_single_label": 0.9814404953058774,
+          "recall_member_conditional_72h": null,
+          "rows": 26668033,
+          "zero_groups": 0
+        },
+        "visible_el0_age72": {
+          "hits": 67846,
+          "recall_all_gps_single_label": 0.9814404953058774,
+          "recall_member_conditional_72h": 0.9996463827906291,
+          "rows": 26682568,
+          "zero_groups": 0
+        },
+        "visible_el10_age24": {
+          "hits": 67846,
+          "recall_all_gps_single_label": 0.9814404953058774,
+          "recall_member_conditional_72h": null,
+          "rows": 12700823,
+          "zero_groups": 0
+        },
+        "visible_el10_age48": {
+          "hits": 67846,
+          "recall_all_gps_single_label": 0.9814404953058774,
+          "recall_member_conditional_72h": null,
+          "rows": 12820721,
+          "zero_groups": 0
+        },
+        "visible_el10_age72": {
+          "hits": 67846,
+          "recall_all_gps_single_label": 0.9814404953058774,
+          "recall_member_conditional_72h": 0.9996463827906291,
+          "rows": 12826366,
+          "zero_groups": 0
+        },
+        "visible_el20_age24": {
+          "hits": 67748,
+          "recall_all_gps_single_label": 0.980022855820278,
+          "recall_member_conditional_72h": null,
+          "rows": 5967959,
+          "zero_groups": 0
+        },
+        "visible_el20_age48": {
+          "hits": 67748,
+          "recall_all_gps_single_label": 0.980022855820278,
+          "recall_member_conditional_72h": null,
+          "rows": 6022733,
+          "zero_groups": 0
+        },
+        "visible_el20_age72": {
+          "hits": 67748,
+          "recall_all_gps_single_label": 0.980022855820278,
+          "recall_member_conditional_72h": 0.9982024458523648,
+          "rows": 6025598,
+          "zero_groups": 0
+        },
+        "visible_el25_age24": {
+          "hits": 67132,
+          "recall_all_gps_single_label": 0.9711119790536533,
+          "recall_member_conditional_72h": null,
+          "rows": 4286075,
+          "zero_groups": 0
+        },
+        "visible_el25_age48": {
+          "hits": 67132,
+          "recall_all_gps_single_label": 0.9711119790536533,
+          "recall_member_conditional_72h": null,
+          "rows": 4324843,
+          "zero_groups": 0
+        },
+        "visible_el25_age72": {
+          "hits": 67132,
+          "recall_all_gps_single_label": 0.9711119790536533,
+          "recall_member_conditional_72h": 0.9891262708118462,
+          "rows": 4327002,
+          "zero_groups": 0
+        },
+        "visible_el30_age24": {
+          "hits": 65713,
+          "recall_all_gps_single_label": 0.9505851379305357,
+          "recall_member_conditional_72h": null,
+          "rows": 3144810,
+          "zero_groups": 0
+        },
+        "visible_el30_age48": {
+          "hits": 65713,
+          "recall_all_gps_single_label": 0.9505851379305357,
+          "recall_member_conditional_72h": null,
+          "rows": 3173309,
+          "zero_groups": 0
+        },
+        "visible_el30_age72": {
+          "hits": 65713,
+          "recall_all_gps_single_label": 0.9505851379305357,
+          "recall_member_conditional_72h": 0.9682186533077943,
+          "rows": 3174821,
+          "zero_groups": 0
+        },
+        "visible_el40_age24": {
+          "hits": 58520,
+          "recall_all_gps_single_label": 0.8465332928293481,
+          "recall_member_conditional_72h": null,
+          "rows": 1761407,
+          "zero_groups": 0
+        },
+        "visible_el40_age48": {
+          "hits": 58520,
+          "recall_all_gps_single_label": 0.8465332928293481,
+          "recall_member_conditional_72h": null,
+          "rows": 1777015,
+          "zero_groups": 0
+        },
+        "visible_el40_age72": {
+          "hits": 58520,
+          "recall_all_gps_single_label": 0.8465332928293481,
+          "recall_member_conditional_72h": 0.8622366288492707,
+          "rows": 1777811,
+          "zero_groups": 0
+        }
+      },
+      "visible_rows": 26682568
+    }
+  },
+  "dwell_counts": {
+    "dwell0_censored_count": 0,
+    "dwell0_crossing_count": 33878676,
+    "dwell0_failed_count": 0,
+    "dwell0_initial_below_count": 0,
+    "dwell25_censored_count": 0,
+    "dwell25_crossing_count": 5530900,
+    "dwell25_failed_count": 0,
+    "dwell25_initial_below_count": 28347776
+  },
+  "eligible_candidate_time_pairs": 676919493,
+  "execution_seconds": 398.9,
+  "final_modelling_sample": "PENDING",
+  "group_track_rows": 192788,
+  "horizon_disagreements_retained": 24,
+  "leakage_audit": {
+    "candidate_rows_checked": 33878676,
+    "collection_cutoff": "PASS",
+    "dwell_forecast_reference_gate": "PASS",
+    "feature_contract": "01_Configuration/cell_32_predictor_eligibility_policy.json",
+    "feature_scope": "Explicit allowlist; identity, targets, cohort flags and future data excluded from predictors.",
+    "future_GPS_timestamp_audit": "PASS",
+    "gps_prefix_points": 136582,
+    "horizon_group_id_lineage": "PASS_CELL26_CELL27_CELL28",
+    "limitations": [
+      "Historical publication availability unproven.",
+      "Stationary observer forecast; no future measured GPS used.",
+      "No operator ground truth or counterfactual QoS.",
+      "Training/validation/test leakage and fitted transformation audit not performed yet; scheduled Cells 41–42 and later evaluation."
+    ],
+    "observed_label_used_for_evaluation_only": true,
+    "physical_rank_and_dwell_alignment": "PASS",
+    "status": "PASS_WITH_DOCUMENTED_RESTRICTIONS",
+    "strict_retrospective_predictor_exclusion": "PASS",
+    "time_specific_TLE_lineage": "PASS"
+  },
+  "live_storage": {
+    "account_free_bytes": 4009542458,
+    "additional_headroom_bytes": 2367670875,
+    "files": 1190,
+    "mount_free_bytes": 4012691456,
+    "project_bytes": 2132329125,
+    "quota_basis": "account API refresh (<=90s) less charged writes; live mount and project cap",
+    "quota_charged_bytes_before_write": 0,
+    "quota_snapshot_age_seconds": 0.502,
+    "requested_bytes": 5000000,
+    "same_account_identity_independently_verified": false
+  },
+  "mobility_missingness": {
+    "gps_groups": 70298,
+    "gps_speed_groups": 46139,
+    "heading_groups": 19544,
+    "no_gps_groups": 26096,
+    "prefix_points": 136582,
+    "prefix_test": "PASS",
+    "source_timestamp_checks": "PASS",
+    "speed_disagreement_gt10_mps": 30431
+  },
+  "operational_eligibility": "NOT_ESTABLISHED",
+  "phase_04": "COMPLETE_WITH_DOCUMENTED_RESTRICTIONS",
+  "plan_version": "1.0",
+  "project": "VA-LEO",
+  "quota_api_evidence": {
+    "api_calls": 3,
+    "bulk_fallback": "NONE",
+    "cache_hits": 22,
+    "policy": "live mount every bulk write; bounded account quota age; charged writes deducted; final forced API refresh",
+    "retries": 0,
+    "successful_refreshes": 3,
+    "transient_failures": [],
+    "ttl_seconds": 90.0
+  },
+  "reused_batches": 0,
+  "scheduled_checks": "PASS",
+  "snapshots": 22,
+  "source_rows_per_track": 98234,
+  "status": "WARNING",
+  "timestamp_groups": 96394,
+  "warning_counts": {
+    "documented_scientific_limitations": 9,
+    "execution_errors": 0,
+    "execution_warnings": 0,
+    "historical_closed": 7,
+    "moved_to_documented": 1,
+    "new": 0,
+    "newly_closed": 1,
+    "previous_active": 4,
+    "remaining_active": 2
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "causal_claim": false,
+  "cell_id": "CELL_053",
+  "horizon_interpretation": "The source geometric dwell forecast is capped at 900 s. This experiment clips the frozen dwell0_seconds feature/comparator to shorter caps (60–600 s) and rescales P01 visibility utility to the tested cap. Statistical rankers are re-scored; tree rankers/RRF are not recomputed in this cell because their training negative-sampling sensitivity remains open. This is not validation of actual future orbital prediction accuracy.",
+  "models_refit": false,
+  "operator_ground_truth": "NOT_ESTABLISHED",
+  "remaining_active": {
+    "W16-LICENSE": "ACTIVE; no documentary licensing evidence is created by sensitivity analysis.",
+    "W20-TRAJECTORY": "ACTIVE_PARTIALLY_TESTED; strict retrospective GPS subgroup is reported, but trajectory truth and GPS disagreement remain unresolved.",
+    "W46-NEGATIVE-SAMPLING": "ACTIVE; frozen tree models are evaluated, not retrained under alternative negative-sampling caps. Dedicated sampling sensitivity remains for Cell 55.",
+    "W52-P01-FREE-ABLATION": "ACTIVE_LIMITATION; P01_FREE is included in this sensitivity cell, but Cell 52 did not perform its feature/component ablation; do not call that gap resolved."
+  },
+  "resolved_or_mitigated": {
+    "W50-PANDAS-DTYPE": "MITIGATED; nullable BooleanDtype conversion used for all nullable boolean masks.",
+    "W52-CI-ESTIMAND": "SUPPLEMENTARY_CORRECTION_PROVIDED; corrected Cell 52 pooled-estimand run-cluster intervals saved as a companion artifact; original Cell 52 files remain unchanged."
+  },
+  "sensitivity_scope": "One-factor-at-a-time. Elevation thresholds vary at max TLE age 72 h; TLE-age limits vary at elevation 0 degrees; dwell-feature horizon caps vary at elevation 0 degrees and age 72 h.",
+  "strict_gps_scope": "Evaluated cohort is the intersection gps_strict_retrospective AND evaluation_eligible. The raw strict-GPS provenance flag may also occur on ambiguous/non-evaluable groups; those are excluded from ranking denominators and counted in cell_53_strict_gps_cohort_audit.parquet. This is a data-quality sensitivity cohort, not proof that all trajectories are ground truth.",
+  "target_type": "SAME_TIMESTAMP_OBSERVED_ASSOCIATION_PROXY",
+  "test_used_for_model_selection": false
+}

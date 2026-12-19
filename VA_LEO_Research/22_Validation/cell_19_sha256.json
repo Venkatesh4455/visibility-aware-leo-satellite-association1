@@ -1,0 +1,23 @@
+{
+  "01_Configuration/cell_19_normalization_policy.json": "c3e36333f23645f3cafcbddf7d45641d47fee83eeb96bb3c6e0fe8064dedd296",
+  "03_Source_Registry/cell_19_normalized_table_inventory.json": "b35692f2c6a225d7058af9f1b0851171425c38b801ce31479d558bed307dfa5e",
+  "06_Processed_Data/cell_19_august_pop_normalized.parquet": "1d2966650f05c10f98e780a9823c2b17044c642d5f19a894f84d03bb925c1cf8",
+  "06_Processed_Data/cell_19_gateway_normalized.parquet": "a552c0988d66f7df74ce632fd543c4f56f7ae1d168d8fa8af3be6a2c6b9e1032",
+  "06_Processed_Data/cell_19_july_pop_normalized.parquet": "8fe6c28e995ffea2508e987fbe2a77be4a21800eb26ae4570431bc707c579f94",
+  "06_Processed_Data/cell_19_metadata_normalized.parquet": "1dd8b55cfedd0a34e1fffca691a9549eef835066612221ea11225c11f98b90e6",
+  "06_Processed_Data/cell_19_satellite_normalized.parquet": "097b3f120acb82623497dd1ace2a2c6a9fad2574248e3555c95b570b86b39fe3",
+  "06_Processed_Data/cell_19_tcp_normalized.parquet": "f5e5e8f9c064b71e5349813b8d95097482e4eea4bede7253c7b4e761dca2922b",
+  "06_Processed_Data/cell_19_vm_normalized.parquet": "52dae4d90c868a04c4c8229416e401874b7a40818fc405f3c90767adbffef3aa",
+  "22_Validation/cell_19_august_pop_normalization.json": "f55fca547e547ce894569e47df94c1e38661101c083b1305c326ca31514aa419",
+  "22_Validation/cell_19_conflict_missingness_audit.json": "eb8022df2cb1e4550da9818e4b5ae42d770a9ef3667d00e52acbedb7e270ea1b",
+  "22_Validation/cell_19_gateway_normalization.json": "1bd6aa282281a89ae8da7ac0b10e2649d26ed349b7b5dfab3090be5147e7c73f",
+  "22_Validation/cell_19_july_pop_normalization.json": "55ac4f184c7a94981408399e5804e5224eaf054b628adf12cf445551e7a9cda8",
+  "22_Validation/cell_19_metadata_normalization.json": "cdbf06afa2f8cb70d4575c917bcab6f7daf892a0d723704794a85f9301e67948",
+  "22_Validation/cell_19_normalization_validation.json": "14a400ab0d4e5f5d3cf861ca048b5d728ac7288356322cac03eed885eb38fd6f",
+  "22_Validation/cell_19_satellite_key_conflicts.json.gz": "e4c4b2a7a3f0fea84f566b6de4a32250b928647903a75898a5cb152f41818780",
+  "22_Validation/cell_19_satellite_normalization.json": "d530a81ab74fa238521cea415c15f4a7445126954a70071fd9b2d2b99289140a",
+  "22_Validation/cell_19_tcp_normalization.json": "b8f80470bb6fd285f9d13021994ec274897e9e97f42b8e0998b01eff640f8eee",
+  "22_Validation/cell_19_vm_key_conflicts.json.gz": "f9c5bc75130c222a2d96b01cb174e51d5b5e87e92286276c53f6affc559a9efd",
+  "22_Validation/cell_19_vm_normalization.json": "0ebc8b43bf12f3ca71b2f997301f43ce49542bb42899a009d3f9880827af97ba",
+  "22_Validation/cell_19_warning_assessment.json": "db5d3e5df325b354670370e17233c30dbcfbe72cb2570be619eef930f555e492"
+}

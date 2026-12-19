@@ -1,0 +1,101 @@
+{
+  "all_rows_decoded": true,
+  "batches_read": 11,
+  "bytes": 2784924,
+  "columns": 11,
+  "created_by": "parquet-cpp-arrow version 19.0.0",
+  "drive_relative_path": "04_Raw_Primary_Data/datasets/cross_us_trip_202508/measurements/icmp_ping_to_vm.parquet",
+  "format_version": "2.6",
+  "kind": "parquet",
+  "max_decoded_batch_bytes": 1948518,
+  "preliminary_column_name_matches": {
+    "handover": [],
+    "latency": [],
+    "pointing_geometry": [],
+    "pop": [],
+    "satellite_identifier": [],
+    "throughput": [],
+    "timestamp": [
+      "utc_ts"
+    ],
+    "vehicle_latitude": [
+      "gps_lat"
+    ],
+    "vehicle_longitude": [
+      "gps_lon"
+    ],
+    "vehicle_speed": [
+      "speed_mph"
+    ]
+  },
+  "row_group_count": 1,
+  "row_groups": [
+    {
+      "index": 0,
+      "rows": 165069,
+      "uncompressed_bytes": 9531096
+    }
+  ],
+  "rows": 165069,
+  "schema": [
+    {
+      "arrow_type": "double",
+      "name": "utc_ts",
+      "nullable": true
+    },
+    {
+      "arrow_type": "string",
+      "name": "local_dt",
+      "nullable": true
+    },
+    {
+      "arrow_type": "double",
+      "name": "value",
+      "nullable": true
+    },
+    {
+      "arrow_type": "int64",
+      "name": "run_id",
+      "nullable": true
+    },
+    {
+      "arrow_type": "string",
+      "name": "starlink_pop_code",
+      "nullable": true
+    },
+    {
+      "arrow_type": "uint8",
+      "name": "has_pop_transition",
+      "nullable": true
+    },
+    {
+      "arrow_type": "double",
+      "name": "gps_lat",
+      "nullable": true
+    },
+    {
+      "arrow_type": "double",
+      "name": "gps_lon",
+      "nullable": true
+    },
+    {
+      "arrow_type": "double",
+      "name": "speed_mph",
+      "nullable": true
+    },
+    {
+      "arrow_type": "string",
+      "name": "area_census",
+      "nullable": true
+    },
+    {
+      "arrow_type": "string",
+      "name": "event_labels_str",
+      "nullable": true
+    }
+  ],
+  "sha256": "71c6f1604654b50b552bf1f8c9f0d873a724ff31e7a26a9961955add2846a3db",
+  "source_path": "datasets/cross_us_trip_202508/measurements/icmp_ping_to_vm.parquet",
+  "status": "PASS",
+  "warnings": []
+}

@@ -1,0 +1,34 @@
+{
+  "commit": "9a50f2fa7620b27c629b721bdde25924a17b5ba1",
+  "dependence": "overlapping windows reuse gateway pings, TCP observations may be reused, within-run and across-run dependence must be addressed; no independent-observation claim",
+  "gateway": "whole-run recomputation; closed backward windows; overlapping membership allowed",
+  "gps": "recompute Cell 20 rule from normalized source; sensitivity 5/10/30 seconds and 45/65/85 m/s",
+  "leakage_policy": "All cohort flags, target NORAD, source IDs, native handover annotations, segment endpoints, retrospective GPS flags and orbital coverage of observed label are selection/audit/target metadata, not predictive inputs. Same-time availability not guaranteed. No feature approval until later leakage audit.",
+  "missingness_policy": {
+    "descent_date": "missing/uncertain date is not operational proof; W21-LIFECYCLE",
+    "gateway_interval": "null remains unavailable; no zero fill",
+    "handover": "native null not a false event; reconstructed labels only; ambiguous and censored segments explicit",
+    "pop": "no imputation; PoP-specific analysis requires nonnull unanimous observed code and zero missing source rows"
+  },
+  "model_feature_approval": false,
+  "no_raw_mutation": true,
+  "orbital": "retro vs collection screen separate; neither establishes operational status; no future TLE epochs; no supplementary label-selected candidate augmentation",
+  "phase4_geometry_input": "cell_24_validated_integration_cohorts.parquet; geometry_candidate_past_retro72 for preliminary observed-satellite checks; collection-screened and strict GPS tracks separate; geometry can be evaluated without network match. Full candidate universe must be constructed independently of observed labels. Do not use observed orbital coverage to select or augment constellation.",
+  "pop_imputation": false,
+  "primary_attrition_order": [
+    "AMBIGUOUS_LABEL",
+    "NO_PAST_ONLY_GPS",
+    "NO_OBSERVED_RETRO_ORBIT_72H",
+    "NO_NETWORK_MATCH",
+    "PRELIMINARY_NETWORK_GEOMETRY_CANDIDATE"
+  ],
+  "purpose": "independent_integration_validation_and_phase_3_gate",
+  "revision": "1.1",
+  "schema_projection": "Cell23 flat projection independently verified; norad_ids reattached in memory from Cell22 and compared to row-level identity",
+  "scope": "No scientific data imputation, no final modelling split, no operator ground truth, no counterfactual QoS.",
+  "speed": "recorded and derived speed remain separate; no ground truth; provisional mph conversion retained",
+  "status": "PREPROCESSING_VALIDATED_NOT_FINAL_MODEL_SAMPLE",
+  "tcp": "independent pandas merge_asof, same run, <= query time; primary 1s",
+  "vm": "not joined; independent descriptive scope only",
+  "vm_QoS_join": false
+}

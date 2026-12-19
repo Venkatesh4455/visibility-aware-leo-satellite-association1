@@ -1,0 +1,12 @@
+{
+  "cell_id": "CELL_045",
+  "details": {
+    "checkpoint_sha256": "021695527dfc3045660232e4829484f4079fbee6ad1aa60613a4b663e7af569f",
+    "conditional_logit_converged": true,
+    "logistic_ranker_converged": true,
+    "status": "WARNING"
+  },
+  "event": "statistical_association_models_fitted",
+  "project": "VA-LEO",
+  "utc": "2026-12-17T10:45:45.028051+00:00"
+}

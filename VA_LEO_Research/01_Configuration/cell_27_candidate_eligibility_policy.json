@@ -1,0 +1,18 @@
+{
+  "batch_size": 16384,
+  "candidate_coverage": "Observed labels used only after independent membership construction; geometry visibility deferred",
+  "catalog_provenance": "Pinned 2026 catalog is retrospective; neither track establishes contemporaneous catalog or TLE publication availability",
+  "commit": "9a50f2fa7620b27c629b721bdde25924a17b5ba1",
+  "documentation": "https://planet4589.org/space/gcat/web/cat/cols.html",
+  "freshness": "72h at each measurement (inclusive); exact epoch and screened collection at or before snapshot; original TLE strings retained",
+  "lifecycle": "Definite prelaunch or after explicit metadata descent interval excluded; GCAT DDate phase-end only; unresolved dates and boundaries flagged; no current catalog Status used to assert historical operation",
+  "purpose": "historical_candidate_constellation",
+  "raw_immutable": true,
+  "revision": "1.0",
+  "scope": "All selected objects in full Cell 15 snapshots; no label filter; primary canonical GCAT payload plus numbered Starlink catalog/metadata name; broad includes provisional exact TLE-name-only objects; excluded objects preserved",
+  "supplementary": "None; targeted histories remain separate",
+  "tracks": [
+    "retrospective",
+    "collection_screen"
+  ]
+}

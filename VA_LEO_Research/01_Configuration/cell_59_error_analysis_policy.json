@@ -1,0 +1,80 @@
+{
+  "candidate_count_bins": [
+    -1,
+    0,
+    5,
+    10,
+    20,
+    50,
+    1000000000
+  ],
+  "candidate_count_labels": [
+    "0",
+    "1-5",
+    "6-10",
+    "11-20",
+    "21-50",
+    ">50"
+  ],
+  "candidate_coverage_failure_interpretation": "Separate candidate-set coverage failure from ranking failure; coverage misses are not coded as ranking misses.",
+  "conditional_metrics": "Covered evaluation-eligible groups only.",
+  "corrected_gps_audit_source": "CELL_055_R5_GPS_COHORT_BATCH",
+  "coverage_adjusted_metrics": "Ranking successes divided by the complete evaluation-eligible denominator; coverage misses contribute zero.",
+  "detailed_candidate_rankers": [
+    "conditional_logit",
+    "logistic_ranker",
+    "random_forest",
+    "xgboost",
+    "P01_FREE"
+  ],
+  "failure_definitions": {
+    "candidate_coverage_failure": "Evaluation-eligible observed association is not present in the generated candidate set; this is a candidate-generation/coverage failure, not a ranking error.",
+    "top1_ranking_failure": "Observed candidate is covered but its frozen positive_rank is greater than 1.",
+    "top5_ranking_failure": "Observed candidate is covered but its frozen positive_rank is greater than 5.",
+    "transition_false_negative": "Observed association proxy changes between adjacent replay epochs while predicted top-1 satellite does not change.",
+    "transition_false_positive": "Predicted top-1 satellite changes between adjacent replay epochs while the observed association proxy does not change."
+  },
+  "full_pinned_environment_verified": false,
+  "gps_cohort_source": "CELL_037_MOBILITY_TRANSITION_GROUPS_GPS_COHORT",
+  "inference": "Descriptive error decomposition only; no new p-values, confidence intervals, or causal claims.",
+  "model_revision": "CELL_048_R1",
+  "no_hyperparameter_search": true,
+  "no_model_refit": true,
+  "no_new_inference": true,
+  "no_rescoring": true,
+  "no_split_change": true,
+  "no_test_based_model_selection": true,
+  "observed_label_source": "CELL_022_TIMESTAMP_GROUPS_SINGLE_LABEL_NORAD_ID",
+  "prediction_source": "CELL_049_FROZEN_HELDOUT_GROUP_PREDICTIONS",
+  "primary_protocol": "primary_chronological",
+  "rankers": [
+    "conditional_logit",
+    "logistic_ranker",
+    "random_forest",
+    "xgboost",
+    "rrf_consensus",
+    "P01_FREE",
+    "B02_MAX_ELEVATION",
+    "B03_MIN_SLANT_RANGE",
+    "B04_MAX_REMAINING_VISIBILITY"
+  ],
+  "scope": "Post-hoc descriptive failure analysis of immutable held-out predictions and replay edges.",
+  "sequential_source": "CELL_051_SEQUENTIAL_REPLAY_EDGES",
+  "top5_scan_batch_rows": 250000,
+  "top5_scan_rankers": [
+    "conditional_logit",
+    "logistic_ranker",
+    "random_forest",
+    "xgboost",
+    "P01_FREE"
+  ],
+  "transition_detailed_rankers": [
+    "conditional_logit",
+    "logistic_ranker",
+    "random_forest",
+    "xgboost",
+    "P01_FREE"
+  ],
+  "transition_interpretation": "Confusion metrics compare frozen predicted association changes with reconstructed observed association-transition proxies only.",
+  "transition_truth": "Observed association-transition proxy; not verified operator handover ground truth."
+}

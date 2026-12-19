@@ -1,0 +1,10 @@
+{
+  "cell_id": "CELL_036",
+  "details": {
+    "checkpoint_sha256": "4592bc31f3ead9a7e39563d12e8042ebcc7a3204377a5ee013b1e594c7f083a8",
+    "status": "WARNING"
+  },
+  "event": "visibility_stability_completed",
+  "project": "VA-LEO",
+  "utc": "2026-12-16T12:16:19.532919+00:00"
+}

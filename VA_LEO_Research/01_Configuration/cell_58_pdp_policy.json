@@ -1,0 +1,56 @@
+{
+  "cell_id": "CELL_058_R1",
+  "configuration": {
+    "constant_feature_policy": "A one-value feature receives a one-point descriptive PDP and is marked NOT_IDENTIFIABLE_FROM_SAMPLE_VARIATION; no trend interpretation is permitted.",
+    "interaction_definition": "Two-way partial dependence minus the two corresponding one-way partial dependences plus the split/model baseline mean score.",
+    "interaction_pairs": [
+      [
+        "elevation_deg",
+        "slant_range_km"
+      ],
+      [
+        "elevation_deg",
+        "dwell0_seconds"
+      ],
+      [
+        "slant_range_km",
+        "dwell0_seconds"
+      ]
+    ],
+    "no_hyperparameter_search": true,
+    "no_model_refit": true,
+    "no_split_change": true,
+    "no_test_based_model_selection": true,
+    "pdp_grid_policy": "Adaptive support-aware grids: use the configured empirical quantile grid when it has at least five distinct points; otherwise use all observed unique values when cardinality is at most four, or retain the collapsed observed quantile grid. Never invent values or add jitter.",
+    "pdp_interpretation": "Marginal model-score dependence; feature replacement can create combinations outside the observed joint feature distribution.",
+    "pdp_population": "Group-balanced Cell 57 explained candidate rows; not the full held-out candidate population.",
+    "pdp_quantiles": [
+      0.1,
+      0.2333333333,
+      0.3666666667,
+      0.5,
+      0.6333333333,
+      0.7666666667,
+      0.9
+    ],
+    "rows_per_split": 288,
+    "source_model_revision": "CELL_048_R1",
+    "source_sample": "Exact Cell 57 SHAP explained-row sample reconstructed from checkpoint-bound artifact",
+    "splits": [
+      "VALIDATION",
+      "TEST"
+    ]
+  },
+  "created_utc": "2026-12-17T19:20:46.755788+00:00",
+  "interpretation_rules": [
+    "PDP curves describe frozen-model score dependence under marginal feature replacement; they are not causal effects.",
+    "Adaptive grids use only observed quantile or unique feature values. Features with fewer than five supported grid points are retained with explicit grid/variation flags; a constant feature cannot support a trend interpretation.",
+    "Two-way interaction contrast is a descriptive non-additivity measure on each model score scale, not a causal or inferential interaction test.",
+    "The two linear rankers are additive in their linear-predictor score; near-zero two-way interaction contrasts are an implementation sanity check.",
+    "PDPs are evaluated on 288 group-balanced Cell 57 explained rows per split; do not generalize directly to all held-out candidates.",
+    "Correlated predictors can make marginal PDP combinations unrealistic. Consult pairwise feature correlations and local grid-bin counts.",
+    "Model-score scales differ across linear and tree model families; compare feature profiles within model, not absolute scores across models.",
+    "No p-values, confidence intervals, model refits, model selection, or split changes are produced."
+  ],
+  "project": "VA-LEO"
+}

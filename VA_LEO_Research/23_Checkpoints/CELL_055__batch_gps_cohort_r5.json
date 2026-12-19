@@ -1,0 +1,62 @@
+{
+  "payload": {
+    "batch_id": "gps_cohort_r5",
+    "cell_id": "CELL_055",
+    "completed_utc": "2026-12-17T18:35:34.719704+00:00",
+    "config_sha256": "51b8380b899a1bc94dd441299946152dc4fc1ad39ffcadb5f4b351930c5afefc",
+    "details": {
+      "W46_negative_sampling_refits": "NOT_PERFORMED",
+      "base_cell55_checkpoint_preserved": true,
+      "base_cell55_outputs_modified": false,
+      "gps_cohort_source": "06_Processed_Data/cell_37_mobility_transition_groups.parquet",
+      "gps_coordinate_perturbation": "NOT_RUN"
+    },
+    "elapsed_seconds": null,
+    "fingerprint": "c8b10246a2720e3e0f16b6bcb8095c51dac77d995346cedc6868c78173a09001",
+    "inputs": {
+      "06_Processed_Data/cell_37_mobility_transition_groups.parquet": "ae4a34e75417697191af429feaa11b948e80141217a540376e6a498e99f195bf",
+      "06_Processed_Data/cell_49_holdout_group_predictions.parquet": "665489c712e398568019acc07731afd7f60f3c9370c820c49cde5d921b5a7085",
+      "23_Checkpoints/CELL_037.json": "4d356134b8af57715f47af877f7a7926cc03a175b7277bedf78a5e47ce310250",
+      "23_Checkpoints/CELL_049.json": "032c25632b06cb0450da5a384b944bb41e3dd085470dea925c5c231a7267a3bc",
+      "23_Checkpoints/CELL_055.json": "113ec5960924fbfbad43721656f97ef0020b159da7a67f3a08578af483ef6ac4"
+    },
+    "module_sha256": "c78233a718f5ed5adc46044734daa66cdfabf67bfe1a48394f56c37070c5cda8",
+    "outputs": {
+      "06_Processed_Data/cell_55_gps_cohort_robustness_r5.parquet": "1316e761d528cbde5d22c6246ce944d446a1869317c71e71d6ca5f9c8f76c643",
+      "22_Validation/cell_55_gps_cohort_robustness_r5.json": "e0b4adbc0e6874ea6329308b4bd61acfe2cf2794c41d0b922972438fe4c28603",
+      "22_Validation/cell_55_gps_cohort_robustness_r5_sha256.json": "db7e8948ecd62602ccb295b9051fdd646f1878164c97a56bdb382d11b7b9dc53"
+    },
+    "parameters": {
+      "base_cell55_checkpoint_verified": true,
+      "full_pinned_environment_verified": false,
+      "git_lfs_package_index_refresh": "BYPASSED_FOR_LOCAL_AUDIT_ONLY",
+      "models_refit": false,
+      "purpose": "correct_cell55_gps_cohort_stratification_using_cell37_gps_cohort",
+      "rankers": [
+        "conditional_logit",
+        "logistic_ranker",
+        "random_forest",
+        "xgboost",
+        "rrf_consensus",
+        "P01_FREE",
+        "B02_MAX_ELEVATION",
+        "B03_MIN_SLANT_RANGE",
+        "B04_MAX_REMAINING_VISIBILITY"
+      ],
+      "splits_modified": false
+    },
+    "project": "VA-LEO",
+    "required_batch_records": {},
+    "schema_version": "1.0",
+    "status": "WARNING",
+    "warnings": [
+      "GPS subgroups are corrected using Cell 37 gps_cohort; the original gps_past_only-based split was not a strict-vs-non-strict comparison.",
+      "Raw-coordinate GPS perturbation remains not performed.",
+      "Alternative negative-sampling model refits remain not performed; W46 remains open.",
+      "The +/-1 rank envelope is not empirical operator-label validation.",
+      "W16 licensing and W20 trajectory limitations remain open.",
+      "Full pinned dependency environment was not certified; this companion used only NumPy, pandas and PyArrow and bypassed Git LFS index refresh."
+    ]
+  },
+  "payload_sha256": "943f8e7c1fb2946e0ee780a86fcc7739a84f79e85413091727967c2535160c6b"
+}

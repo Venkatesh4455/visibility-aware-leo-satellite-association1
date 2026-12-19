@@ -1,0 +1,40 @@
+{
+  "warning_dispositions": {
+    "W16-LICENSE": {
+      "reason": "PDP analysis cannot establish dataset licensing or redistribution permissions.",
+      "status": "OPEN_NOT_CLOSED"
+    },
+    "W20-TRAJECTORY": {
+      "reason": "PDP analysis does not validate GPS trajectory ground truth or coordinate perturbation.",
+      "status": "OPEN_PARTIALLY_AUDITED"
+    },
+    "W46-NEGATIVE-SAMPLING": {
+      "reason": "No alternative negative-sampling refits are performed in Cell 58.",
+      "status": "OPEN_NOT_CLOSED"
+    },
+    "W48-COMPACT-SEARCH": {
+      "reason": "Cell 58 uses frozen Cell 48 R1 models and does not expand the training-only search.",
+      "status": "DOCUMENTED_LIMITATION_RETAINED"
+    },
+    "W57-SAMPLE_SCOPE": {
+      "reason": "PDP and interactions use the same 288 explained candidate rows per split, not the full held-out candidate population.",
+      "status": "DOCUMENTED_LIMITATION_RETAINED"
+    },
+    "W57-SHAP-APPROXIMATION": {
+      "reason": "Cell 58 is complementary to approximate SHAP and does not upgrade the estimator to exact TreeSHAP.",
+      "status": "DOCUMENTED_METHOD_LIMITATION"
+    },
+    "W58-LOW-CARDINALITY-GRID": {
+      "reason": "Low-cardinality or constant features use only observed support values; such grids are descriptive and do not justify continuous trend claims.",
+      "status": "ADAPTIVE_HANDLING_WITH_EXPLICIT_FLAGS"
+    },
+    "W58-PDP-CORRELATION": {
+      "reason": "Marginal PDP feature replacement can create implausible combinations when predictors are correlated; pairwise correlations and grid support counts are provided.",
+      "status": "DOCUMENTED_METHOD_LIMITATION"
+    },
+    "W58-SCORE_SCALE": {
+      "reason": "Linear-model outputs are linear predictors; tree-model outputs are positive-proxy probabilities. Compare shapes within model, not magnitudes across model families.",
+      "status": "DOCUMENTED_METHOD_LIMITATION"
+    }
+  }
+}

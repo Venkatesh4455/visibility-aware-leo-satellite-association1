@@ -1,0 +1,49 @@
+{
+  "explain_groups_per_split": 24,
+  "feature_order": [
+    "elevation_deg",
+    "slant_range_km",
+    "dwell0_seconds",
+    "heading_alignment_cos",
+    "heading_alignment_sin",
+    "observer_range_rate_proxy_mps",
+    "tle_age_hours"
+  ],
+  "limitations": [
+    "48-group benchmark subset only; not full held-out population.",
+    "Groups with unknown observed-proxy labels remain in score-based SHAP but are excluded from label-dependent ranking/permutation metrics; unknown is never treated as negative.",
+    "Monte Carlo interventional Shapley estimates; not exact TreeSHAP.",
+    "Feature attribution is associational/model-explanatory, not causal.",
+    "Conditional-logit/logistic-ranker linear predictors and tree positive-class scores have different output scales; compare importance within model, not absolute SHAP magnitudes across model families.",
+    "Observed association labels are proxy outcomes, not operator-ground-truth satellite selections.",
+    "Permutation drops are descriptive sample estimates; no inferential p-values or confidence intervals are generated."
+  ],
+  "model_output_scales": {
+    "conditional_logit": "linear_predictor",
+    "logistic_ranker": "linear_predictor",
+    "random_forest": "positive_proxy_probability",
+    "xgboost": "positive_proxy_probability"
+  },
+  "no_hyperparameter_search": true,
+  "no_model_refit": true,
+  "no_split_change": true,
+  "no_test_based_model_selection": true,
+  "permutation_importance": "Each feature is independently shuffled among candidates within each target-known choice set; only groups with exactly one known observed-proxy positive enter MRR/NDCG@5. Unknown-label groups are excluded, never recoded as negatives.",
+  "permutation_importance_repeats": 5,
+  "permutation_unit": "Within-choice-set candidate-row permutation; ranking metrics use only groups with a fully observed one-positive proxy label",
+  "preprocessing": "Exact Cell 48 R1 TRAIN-only medians for imputation; frozen TRAIN mean/scale for the two linear models; tree models use imputed raw feature units.",
+  "ranking_metrics": [
+    "MRR",
+    "NDCG@5"
+  ],
+  "sample_selection": "Reuses the exact 24 Validation + 24 Test groups stored in Cell 56 inventory. SHAP uses all sample groups regardless of target observability; ranking/permutation metrics use the target-known subset only. SHAP rows are sampled uniformly within each group using fixed seed; no label-guided selection.",
+  "sample_source": "Exact deterministic 48-group sample recorded by Cell 56 benchmark inventory",
+  "shap_background": "Random deterministic sample from the same held-out split candidate pool; interpretation is relative to this reference distribution.",
+  "shap_background_rows_per_split": 64,
+  "shap_method": "Monte Carlo interventional Shapley value estimator; 16 random feature permutations per row; empirical split-specific held-out candidate background",
+  "shap_package_required": false,
+  "shap_permutation_paths": 16,
+  "shap_rows_per_group_max": 12,
+  "source_model_revision": "CELL_048_R1",
+  "unknown_target_handling": "Retain unknown-label groups for score-based SHAP; exclude them from label-dependent ranking and permutation metrics"
+}

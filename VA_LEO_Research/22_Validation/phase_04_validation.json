@@ -1,0 +1,46 @@
+{
+  "candidate_rows": 33878676,
+  "cells": [
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32
+  ],
+  "closed_ids": [
+    "W15-01",
+    "W15-02",
+    "W15-05",
+    "W18-MISSING",
+    "W18-KEY",
+    "W19-ORDER",
+    "W19-RANGE"
+  ],
+  "completion": "COMPLETE_WITH_DOCUMENTED_RESTRICTIONS",
+  "documented_limitation_ids": [
+    "W15-03",
+    "W15-04",
+    "W13-VM",
+    "W19-ANGLE",
+    "W20-SPEED",
+    "W21-LIFECYCLE",
+    "W25-FRAME",
+    "W26-SOURCE-SEMANTICS",
+    "W30-DWELL"
+  ],
+  "group_track_rows": 192788,
+  "model_split_not_yet_validated": true,
+  "next_phase_empirical_analysis_not_yet_completed": true,
+  "phase": 4,
+  "remaining_active_ids": [
+    "W16-LICENSE",
+    "W20-TRAJECTORY"
+  ],
+  "scheduled_checks": "PASS",
+  "source_integrity": "PASS",
+  "status": "WARNING",
+  "validated_cell32_report": "22_Validation/cell_32_phase4_validation.json"
+}

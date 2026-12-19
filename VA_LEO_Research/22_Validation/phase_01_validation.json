@@ -1,0 +1,22 @@
+{
+  "actual_vm_restart_tested": false,
+  "cells_01_to_08": {
+    "01": "USER_REPORTED_PASS",
+    "02": "PASS",
+    "03": "WARNING_RESOLVED_CELL_05",
+    "04": "WARNING_RESOLVED_CELL_05",
+    "05": "PASS",
+    "06": "PASS",
+    "07": "PASS",
+    "08": "PASS"
+  },
+  "dataset_downloaded": false,
+  "phase": 1,
+  "plan_version": "1.0",
+  "project": "VA-LEO",
+  "recovery_test_scope": "fresh subprocess; interrupted-run simulation using disposable Drive fixture",
+  "scientific_experiments_completed": 0,
+  "status": "PASS",
+  "validation_report_sha256": "0c7e46375e3fca31e0014f238f9f0522680a70fad2045b14bcdf76be1dface14",
+  "warnings": []
+}

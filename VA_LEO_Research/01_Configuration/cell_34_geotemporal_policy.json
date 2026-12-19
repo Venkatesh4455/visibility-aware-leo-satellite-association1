@@ -1,0 +1,24 @@
+{
+  "coverage": "All 36 elevation/freshness count and zero-group totals reconciled; 72h observed recall stratified using validated observed flags. 24/48h observed recall is not independently recomputed by stratum; prior global results retained. No GPS excluded from geometry denominator; zero candidates retained.",
+  "geo": "Fixed degree cells, not equal-area regions or state boundaries. Past-only matched vehicle coordinates only. No native satellite coordinates or PoP coordinate imputation. Grid labels encode southwest cell corner. Internal audit use only.",
+  "geographical_grid_deg": [
+    1,
+    5
+  ],
+  "missingness": "Explicit missing GPS and speed; zero-visible distinguished from no GPS",
+  "mobility": "Recorded speed bands and causal GPS proxy categories separate; 0.5 m/s cutoff and speed bands descriptive, not verified vehicle states. Strict cohort is future-informed retrospective audit only.",
+  "pre_split": "No outcome-driven threshold or split selection; no formal tests or causal claims",
+  "purpose": "geographical_temporal_mobility_analysis",
+  "recorded_speed_bins_mps": [
+    0.5,
+    10,
+    20,
+    30
+  ],
+  "restrictions": "No p-values, causal effects, model fitting, operational claims, VM association join, public redistribution or split optimization.",
+  "revision": "1.0",
+  "scope": "One association timestamp group per row, tracks separate; descriptive only",
+  "statistics": "Exact linear quantiles and sample SD for scalar group metrics; circular heading mean and resultant only; equal-run mean among runs with valid observations. Repeated observations and overlapping strata not independent.",
+  "temporal": "UTC calendar bins; occupied bins only, not continuous measurement duration. Run spans are first-to-last observation, not session uptime.",
+  "time_zone": "UTC"
+}

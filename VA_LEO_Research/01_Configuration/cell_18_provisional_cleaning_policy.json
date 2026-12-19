@@ -1,0 +1,71 @@
+{
+  "critical_fields_are_provisional": {
+    "august_pop": [
+      "utc_ts",
+      "lat",
+      "lon",
+      "pop_code"
+    ],
+    "gateway": [
+      "run_id",
+      "utc_ts",
+      "ping_session_id",
+      "icmp_seq",
+      "rtt_ms"
+    ],
+    "july_pop": [
+      "utc_ts",
+      "lat",
+      "lon",
+      "pop_code"
+    ],
+    "metadata": [
+      "satellite_name",
+      "norad_id"
+    ],
+    "satellite": [
+      "run_id",
+      "utc_ts",
+      "satellite_name",
+      "latitude",
+      "longitude",
+      "altitude_meters",
+      "calc_el",
+      "calc_az",
+      "obs_el",
+      "obs_az",
+      "handover"
+    ],
+    "tcp": [
+      "run_id",
+      "utc_ts",
+      "value",
+      "gps_lat",
+      "gps_lon",
+      "speed_mph"
+    ],
+    "vm": [
+      "run_id",
+      "utc_ts",
+      "value",
+      "gps_lat",
+      "gps_lon",
+      "speed_mph"
+    ]
+  },
+  "plan_version": "1.0",
+  "prior_policy_sha256": "415fce89141c3b61ef08309b3c829374b528780a3e26071cb7b2cf8a06288e5e",
+  "project": "VA-LEO",
+  "rules": [
+    "Preserve raw datasets and source row identity.",
+    "Null, NaN, infinity and blank strings are audited separately; do not substitute zero or impute critical keys.",
+    "Textual placeholder tokens are not automatically missing.",
+    "Retain repeated measurements unless evidence establishes duplicate observation semantics.",
+    "Never resolve conflicting key records by arbitrary first/last selection.",
+    "Validate units, coordinate ranges and timestamps in Cell 19; GPS in Cell 20; joins in Cells 23–24.",
+    "No direct VM run join; satellite positions are not vehicular GPS.",
+    "Maintain retrospective/collection-time tracks and supplementary history scope restrictions.",
+    "No redistribution of uncleared third-party raw data."
+  ],
+  "status": "PROVISIONAL_NO_MUTATION"
+}

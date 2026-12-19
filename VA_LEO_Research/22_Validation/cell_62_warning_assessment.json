@@ -1,0 +1,17 @@
+{
+  "W16-LICENSE": "OPEN — no licensing or redistribution determination made.",
+  "W20-TRAJECTORY": "OPEN_PARTIALLY_AUDITED — coordinate perturbation and independent trajectory truth validation remain unresolved.",
+  "W41-HOLDOUT": "DOCUMENTED_LIMITATION — Test is not pristine prospective confirmation.",
+  "W46-NEGATIVE-SAMPLING": "OPEN — alternate negative-sampling sensitivity/refits remain incomplete.",
+  "W48-COMPACT-SEARCH": "DOCUMENTED_LIMITATION — compact train-only model search retained.",
+  "W49-TARGET-PROXY": "DOCUMENTED_LIMITATION — prediction target is observed association proxy, not operator ground truth.",
+  "W51-TRANSITION-PROXY": "DOCUMENTED_LIMITATION — transition outcome is a proxy, not verified handover truth.",
+  "W54-DOMAIN-GENERALIZATION": "DOCUMENTED_LIMITATION — independent leave-one-domain-out fits not completed.",
+  "W57-SHAP": "DOCUMENTED_LIMITATION — approximate SHAP and small deterministic sample.",
+  "W58-PDP": "DOCUMENTED_LIMITATION — correlated features and low-support interaction grid.",
+  "W62-EVIDENCE-SCOPE": "DOCUMENTED_LIMITATION — synthesis reuses existing outputs; no new inference or post-hoc significance claims.",
+  "W62-HYPOTHESIS-REGISTER": "NOT_FOUND_IN_CELL06_JSON_OUTPUTS",
+  "cell_id": "CELL_062",
+  "no_warning_silently_closed": true,
+  "status": "WARNING"
+}

@@ -1,0 +1,36 @@
+{
+  "ages": [
+    24,
+    48,
+    72
+  ],
+  "candidate_recipe": {
+    "heading_alignment_cos": "cos(radians(relative_azimuth_deg))",
+    "heading_alignment_sin": "sin(radians(relative_azimuth_deg))",
+    "observer_range_rate_proxy_mps": "-causal_speed_mps * cos(radians(elevation_deg)) * cos(radians(relative_azimuth_deg)); observer motion component only, not total range rate",
+    "relative_azimuth_deg": "(azimuth_deg - heading_deg + 180) % 360 - 180"
+  },
+  "candidate_recipe_materialization": "On-demand by group_id and orbit_track joining group mobility to original Cell 28 candidate geometry; candidate_recipe in this notebook implements recipe; no candidate-level duplicate file. Group aggregates persisted.",
+  "candidate_scope": "All Cell 28 horizon-visible candidate rows, both tracks, <=72h TLE age. No observed-label-conditioned candidate selection.",
+  "compression": "zstd",
+  "density": "Visible candidate count divided by cap solid angle 2*pi*(1-sin(elevation threshold)); angular candidate density, not geographical or operational beam density. No-GPS groups missing, eligible zero groups zero.",
+  "directional_group_features": "Fraction within +/-45 degrees heading, circular alignment, observer range-rate proxy mean; missing if no defined heading or no candidates; azimuth resultant length independent of heading.",
+  "displacement_sensitivity": "Audit-only local tangent-plane perturbation: shift observer horizontal position 60 s * causal speed along causal heading with current satellite position frozen; compute elevation change and 25 degree exit count; not predicted future visibility, not operational, not a model predictor.",
+  "future_information": "No future measured GPS, TLE updates, serving labels, network outcomes, future handovers or strict GPS flags in predictor construction. Retrospective TLE availability not historically proven.",
+  "gps_match": "Latest same-run TCP point <= group timestamp and <=1000 ms old; no backward search for an alternative when latest point fails QC. Same Cell 24 coordinates.",
+  "heading": "Initial great-circle bearing from immediately preceding same-run eligible GPS point to matched point; edge must satisfy Cell 20 past-only QC, <=10 s, <=65 m/s; displacement >=1 m and derived speed >0.5 m/s. Otherwise missing; heading is a motion proxy, not instrument-measured orientation.",
+  "mobility_class": "UNCLASSIFIED if causal speed missing; STATIONARY_PROXY if <=0.5 m/s; MOBILE_PROXY otherwise.",
+  "purpose": "mobility_and_candidate_density_features",
+  "raw_immutable": true,
+  "revision": "1.0",
+  "speed": "Independent past-only haversine speed; recorded speed separate; no filling from future observations; neither is validated ground truth.",
+  "strict_policy": "Strict retrospective flags use future jump endpoint information and are excluded from predictors; used only for stratified audit.",
+  "thresholds": [
+    0,
+    10,
+    20,
+    25,
+    30,
+    40
+  ]
+}

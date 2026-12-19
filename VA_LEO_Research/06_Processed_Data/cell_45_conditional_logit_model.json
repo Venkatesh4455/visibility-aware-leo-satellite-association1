@@ -1,0 +1,51 @@
+{
+  "candidate_rows": 15671917,
+  "causal_claim": false,
+  "cell_id": "CELL_045",
+  "choice_sets": 41320,
+  "coefficients_standardized": [
+    0.5776873677524877,
+    -2.4080912290722574,
+    1.0015052497107975,
+    0.08889416679485493,
+    -0.12206852804642258,
+    0.12473795418401977,
+    -0.2625241489808432
+  ],
+  "covariance_diagnostics": {
+    "cluster_covariance_available": true,
+    "finite_sample_correction": 1.0034136812084502,
+    "information_condition_number": 58.522795200974706,
+    "information_rank": 7,
+    "parameter_count": 7,
+    "run_clusters": 307
+  },
+  "covered_choice_sets_excluded_from_conditional_fit_due_to_singleton_alternatives": 0,
+  "features": [
+    "elevation_deg",
+    "slant_range_km",
+    "dwell0_seconds",
+    "heading_alignment_cos",
+    "heading_alignment_sin",
+    "observer_range_rate_proxy_mps",
+    "tle_age_hours"
+  ],
+  "inference": "run-cluster sandwich standard errors; normal-reference Wald p-values and 95% intervals",
+  "intercept": null,
+  "label_semantics": "same-timestamp observed association proxy; operator ground truth not established",
+  "likelihood": "sum_g [beta*x_positive_g - logsumexp(X_g*beta)]",
+  "model": "conditional_logistic_regression",
+  "optimizer": {
+    "function_evaluations": 20,
+    "iterations": 18,
+    "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+    "method": "L-BFGS-B",
+    "negative_log_likelihood": 150861.50251597536,
+    "status": 0,
+    "success": true
+  },
+  "project": "VA-LEO",
+  "run_cluster_robust_covariance": true,
+  "standardization": "training candidate-row mean and standard deviation; median imputation fitted on TRAIN only",
+  "training_scope": "primary_chronological / TRAIN / retrospective / elevation >= 0 deg / TLE age <= 72 hours"
+}

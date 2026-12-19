@@ -1,0 +1,68 @@
+{
+  "ablation_convention": "Cell 52 delta_mrr = ablated_mrr - full_mrr; negative values indicate performance damage after feature-group permutation.",
+  "causal_claims": false,
+  "cell_id": "CELL_062",
+  "evidence_propositions": [
+    {
+      "assessment_status": "SUPPORTED_DESCRIPTIVELY",
+      "proposition_id": "RP01"
+    },
+    {
+      "assessment_status": "PARTIALLY_SUPPORTED",
+      "proposition_id": "RP02"
+    },
+    {
+      "assessment_status": "NOT_SUPPORTED_AS_SUPERIOR",
+      "proposition_id": "RP03"
+    },
+    {
+      "assessment_status": "SUPPORTED_AS_PREDICTIVE_RELIANCE",
+      "proposition_id": "RP04"
+    },
+    {
+      "assessment_status": "PARTIALLY_SUPPORTED",
+      "proposition_id": "RP05"
+    },
+    {
+      "assessment_status": "INCONCLUSIVE",
+      "proposition_id": "RP06"
+    },
+    {
+      "assessment_status": "INCONCLUSIVE",
+      "proposition_id": "RP07"
+    },
+    {
+      "assessment_status": "NOT_SUPPORTED_FOR_RELIABLE_TRANSITION_DETECTION",
+      "proposition_id": "RP08"
+    },
+    {
+      "assessment_status": "NOT_ESTABLISHED",
+      "proposition_id": "RP09"
+    },
+    {
+      "assessment_status": "LIMITED_COMPUTATIONAL_SUPPORT",
+      "proposition_id": "RP10"
+    },
+    {
+      "assessment_status": "SUPPORTED_WITH_SCOPE_LIMITATION",
+      "proposition_id": "RP11"
+    }
+  ],
+  "evidence_scope": "Checkpoint-verified, previously completed analyses; no new inferential tests.",
+  "explainability_convention": "SHAP/PDP remain sample-scoped; compare importance within model, not raw magnitudes across different score scales.",
+  "frozen_hypotheses_found": 0,
+  "full_pinned_environment_verified": false,
+  "hypothesis_handling": "Extract explicitly named hypotheses from Cell 06 checkpoint-bound JSON outputs. If absent, retain that absence as a limitation; do not invent preregistered hypotheses. Evidence propositions are labelled post-analysis synthesis.",
+  "inference_source": "Cell 50/56 paired comparison results are reused; no new p-values, confidence intervals or tests calculated.",
+  "metric_convention": "Conditional ranking metrics use covered groups; coverage-adjusted metrics use all eligible groups.",
+  "models_refit": false,
+  "new_statistical_tests": false,
+  "prediction_target": "SAME_TIMESTAMP_OBSERVED_ASSOCIATION_PROXY; not operator decision ground truth.",
+  "predictions_rescored": false,
+  "research_title": "Visibility-Aware Satellite Association for Mobile LEO Networks: An Empirical Study Using Real-World Satellite and Vehicular Measurements",
+  "roadmap_task": "Evaluate research hypotheses and consolidate scientific findings",
+  "splits_modified": false,
+  "test_scope": "Frozen held-out diagnostic, not pristine prospective confirmation because Cells 33-40 preceded split freeze.",
+  "test_used_for_model_selection": false,
+  "transition_target": "Observed association-transition proxy; not verified Starlink operator handover ground truth."
+}

@@ -1,0 +1,16 @@
+{
+  "gps_audited": true,
+  "other_ranges_pending": true,
+  "outstanding_range_evidence": {
+    "satellite": {
+      "altitude_meters": {
+        "finite": 98234,
+        "max": 2376.40986217452,
+        "min": -55.42308057369408,
+        "nonfinite_or_missing": 0,
+        "outside_range": 6287
+      }
+    }
+  },
+  "source": "Cell 19 range diagnostics"
+}

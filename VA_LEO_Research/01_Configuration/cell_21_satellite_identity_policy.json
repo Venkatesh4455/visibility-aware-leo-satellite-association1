@@ -1,0 +1,46 @@
+{
+  "candidate_membership": "Cell 27; no observed-ID-based candidate filter.",
+  "catalog": "numeric Satcat plus canonical S JCAT; never choose attached object by row order",
+  "catalog_documentation": "https://planet4589.org/space/gcat/web/cat/cols.html",
+  "catalog_scope": "Pinned 2026 catalog is retrospective evidence, not contemporaneous availability. LDate day precision; DDate is phase end, not necessarily reentry; null is not active service proof.",
+  "commit": "9a50f2fa7620b27c629b721bdde25924a17b5ba1",
+  "date_parser": "Exact ISO calendar days or YYYY Mon DD only; uncertain dates retained as raw strings.",
+  "history_and_catalog_fields": "Diagnostic only; exclude from causal predictive features absent contemporaneous evidence.",
+  "inherited_policy": {
+    "candidate_policy": "Only independently enumerated historical Starlink candidates after Cell 27 status checks; exclude label-conditioned supplementary histories from primary candidate ranking. Geometric visibility does not establish service availability.",
+    "data_leakage_policy": "No future observations in predictive inputs, and separate retrospective reconstruction from prospective claims.",
+    "exclusion_policy": "Never impute orbital identities or force conflicts; report eligible denominator and all-observation coverage; assess selection bias by date/run/region when joined.",
+    "frozen_configuration_unchanged": true,
+    "join_policy": "Use verified run/session and time matching; report exclusions and coverage; no forced VM join. Satellite latitude/longitude in source are satellite position, not vehicle GPS.",
+    "label_policy": "Estimated serving satellite; not operator ground truth.",
+    "limits": {
+      "max_cpu_workers": 2,
+      "max_drive_bytes": 4500000000,
+      "minimum_free_reserve_bytes": 1220000000
+    },
+    "main_track": "retrospective; held-out observation agreement, not real-time prediction or operational validation",
+    "performance_policy": "Observed network performance associations only; alternative QoS not observed, replay is simulated.",
+    "plan_version": "1.0",
+    "project": "VA-LEO",
+    "publication_policy": "Private research backup only for raw and third-party material; provide source links, commit, acquisition queries, hashes, attributed aggregate results and original analysis code. Do not release raw or row-level derived third-party material until rights and privacy review complete. This audit is not legal clearance.",
+    "sensitivity_track": "collection timestamp <= snapshot cutoff; does not prove contemporaneous availability",
+    "status": "ACQUISITION_PHASE_ELIGIBILITY_ADDENDUM",
+    "tle_age_hours": [
+      24,
+      48,
+      72,
+      336
+    ]
+  },
+  "lifecycle": "day-precision diagnostic only; no operational status inference",
+  "metadata_identity": "Unique NORAD derived from exact normalized name; catalog discrepancies do not change labels silently.",
+  "no_fuzzy_matching": true,
+  "no_geometry_join": true,
+  "no_public_redistribution": true,
+  "normalization": "trim uppercase collapse whitespace; exact metadata label only",
+  "preserve_all_association_rows": true,
+  "purpose": "satellite_identity_catalog_reconciliation",
+  "revision": "1.0",
+  "source_identity": "source table SHA-256 plus zero-based source_row_index",
+  "supplementary": "identity coverage only, never augment candidate sets"
+}

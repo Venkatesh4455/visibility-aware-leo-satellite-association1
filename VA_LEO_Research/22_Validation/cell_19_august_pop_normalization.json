@@ -1,0 +1,55 @@
+{
+  "angle_policy": null,
+  "batches": 1,
+  "bytes": 253216,
+  "coordinate_invalid_rows": 0,
+  "coordinate_missing_rows": 0,
+  "coordinate_role": "vehicle",
+  "handover_semantics": "NOT_RECODED",
+  "local_dt_policy": "Retained verbatim; timezone not inferred",
+  "normalized_columns": [
+    "pop_code",
+    "lat",
+    "lon",
+    "utc_ts",
+    "source_row_index",
+    "utc_time",
+    "utc_in_campaign",
+    "coordinate_range_valid"
+  ],
+  "normalized_path": "06_Processed_Data/cell_19_august_pop_normalized.parquet",
+  "normalized_sha256": "1d2966650f05c10f98e780a9823c2b17044c642d5f19a894f84d03bb925c1cf8",
+  "range_audit": {
+    "lat": {
+      "finite": 9087,
+      "max": 44.980859,
+      "min": 34.072009,
+      "nonfinite_or_missing": 0,
+      "outside_range": 0
+    },
+    "lon": {
+      "finite": 9087,
+      "max": -71.039062,
+      "min": -118.150822,
+      "nonfinite_or_missing": 0,
+      "outside_range": 0
+    }
+  },
+  "raw_columns_readback": "PASS",
+  "row_identity": "source file SHA-256 + zero-based original Parquet row index",
+  "rows": 9087,
+  "source_path": "04_Raw_Primary_Data/datasets/cross_us_trip_202508/measurements/starlink_pop_codes.parquet",
+  "source_sha256": "7b4f9277fcbca95b92872feaab3b03775ef7e992e5d4e81ca4dd63f4f0043957",
+  "table": "august_pop",
+  "timestamp": {
+    "global_decreases": 0,
+    "global_equal_adjacent": 0,
+    "invalid": 0,
+    "max_ms": 1755042240000,
+    "min_ms": 1754314380000,
+    "outside_campaign": 0,
+    "within_run_decreases": 0,
+    "within_run_equal_adjacent": 0
+  },
+  "unit_aliases": {}
+}

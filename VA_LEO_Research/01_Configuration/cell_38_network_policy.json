@@ -1,0 +1,15 @@
+{
+  "edge_gap_ms": 10000,
+  "inference": "No p-values, no training or counterfactual QoS, no operator ground truth. Fixed descriptive bins.",
+  "max_tle_age_h": 72,
+  "missingness": "No imputation; each outcome available separately and joint available sensitivity. Strict retrospective GPS is audit only.",
+  "next_edge": "Same-run consecutive comparable singleton labels. Next minus origin measured QoS, evaluation only. Separate sensitivity excludes reused TCP source or potentially overlapping gateway windows; no exact shared ping count inferred from intervals.",
+  "purpose": "measured_network_performance_relationships",
+  "revision": "1.0",
+  "scope": "Descriptive observed associations only; TCP backward <=1s and gateway trailing 1s window. Neither exact simultaneity nor causal effect established. VM excluded from association-level analysis.",
+  "thresholds_deg": [
+    0,
+    25
+  ],
+  "weighting": "Pooled, equal-run-weighted means and within-run demeaned Pearson; repeated samples and overlapping windows not independent."
+}

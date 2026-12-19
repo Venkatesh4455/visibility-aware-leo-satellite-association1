@@ -1,0 +1,13 @@
+﻿warning_id,status,reason
+W16-LICENSE,OPEN,"Dataset, repository, historical orbital-data and redistribution permissions are not established by statistical outputs."
+W20-TRAJECTORY,OPEN_PARTIALLY_AUDITED,GPS coordinate perturbation and independent trajectory truth validation remain unresolved.
+W46-NEGATIVE-SAMPLING,OPEN,Alternative negative-sampling refits/sensitivity for tree models remain incomplete.
+W48-COMPACT-SEARCH,DOCUMENTED_LIMITATION,Cell 48 R1 used compact training-only hyperparameter search.
+W41-HOLDOUT,DOCUMENTED_LIMITATION,TEST is not pristine prospective confirmation because Cells 33-40 were exploratory before split freeze.
+W49-TARGET-PROXY,DOCUMENTED_LIMITATION,"Prediction target is same-timestamp observed association proxy, not operator-selected satellite ground truth."
+W51-TRANSITION-PROXY,DOCUMENTED_LIMITATION,"Transition labels are observed association-transition proxies, not verified operator handovers."
+W54-DOMAIN-GENERALIZATION,DOCUMENTED_LIMITATION,Primary test geography/PoP overlap in unseen-domain classification; no independent leave-one-domain-out fits.
+W57-SHAP,DOCUMENTED_LIMITATION,"Approximate 16-path SHAP, small deterministic sample, and different model score scales."
+W58-PDP,DOCUMENTED_LIMITATION,Strong elevation/slant-range correlation and low-support interaction cells constrain PDP interpretation.
+W62-HYPOTHESIS-REGISTER,NOT_FOUND_IN_CELL06_JSON_OUTPUTS,Original hypotheses were searched in Cell 06 checkpoint-bound JSON outputs; post-hoc propositions are kept distinct from preregistered hypotheses.
+W62-EVIDENCE-SCOPE,DOCUMENTED_LIMITATION,Cell 62 consolidates prior outputs; it does not create new inferential evidence or causal estimates.

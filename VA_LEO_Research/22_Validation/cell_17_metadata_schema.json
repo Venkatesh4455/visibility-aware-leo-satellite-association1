@@ -1,0 +1,63 @@
+{
+  "batches": 1,
+  "candidate_key": [
+    "satellite_name"
+  ],
+  "columns": 9,
+  "drive_relative_path": "04_Raw_Primary_Data/datasets/cross_us_trip_202508/measurements/satellite_metadata_lookup.parquet",
+  "key_status": "PROPOSED_NOT_UNIQUENESS_VALIDATED",
+  "peak_batch_bytes": 647143,
+  "read_only": true,
+  "row_groups": 1,
+  "rows": 4858,
+  "schema": [
+    {
+      "arrow_type": "string",
+      "name": "satellite_name",
+      "nullable": true
+    },
+    {
+      "arrow_type": "string",
+      "name": "generation",
+      "nullable": true
+    },
+    {
+      "arrow_type": "double",
+      "name": "inclination_deg",
+      "nullable": true
+    },
+    {
+      "arrow_type": "string",
+      "name": "satcat_name",
+      "nullable": true
+    },
+    {
+      "arrow_type": "string",
+      "name": "jcat",
+      "nullable": true
+    },
+    {
+      "arrow_type": "string",
+      "name": "norad_id",
+      "nullable": true
+    },
+    {
+      "arrow_type": "string",
+      "name": "type",
+      "nullable": true
+    },
+    {
+      "arrow_type": "string",
+      "name": "launch_date",
+      "nullable": true
+    },
+    {
+      "arrow_type": "string",
+      "name": "descent_date",
+      "nullable": true
+    }
+  ],
+  "source_path": "datasets/cross_us_trip_202508/measurements/satellite_metadata_lookup.parquet",
+  "source_sha256": "fe2c2bf1eb9860f6bf8cf64ff2126d5492842a607add303596b7e5eadd35f722",
+  "table": "metadata"
+}

@@ -1,0 +1,27 @@
+﻿proposition_id,source_artifact,evidence_role,claim_scope
+RP01,06_Processed_Data/cell_59_ranker_error_metrics.parquet,supporting or qualifying evidence,descriptive/associational unless the cited source already contains FDR-adjusted inference
+RP01,06_Processed_Data/cell_59_prediction_error_summary.parquet,supporting or qualifying evidence,descriptive/associational unless the cited source already contains FDR-adjusted inference
+RP02,06_Processed_Data/cell_56_existing_statistical_comparisons.parquet,supporting or qualifying evidence,descriptive/associational unless the cited source already contains FDR-adjusted inference
+RP02,06_Processed_Data/cell_59_ranker_error_metrics.parquet,supporting or qualifying evidence,descriptive/associational unless the cited source already contains FDR-adjusted inference
+RP03,06_Processed_Data/cell_56_existing_statistical_comparisons.parquet,supporting or qualifying evidence,descriptive/associational unless the cited source already contains FDR-adjusted inference
+RP04,06_Processed_Data/cell_52_feature_group_ablation_summary.parquet,supporting or qualifying evidence,descriptive/associational unless the cited source already contains FDR-adjusted inference
+RP04,06_Processed_Data/cell_57_shap_importance_summary.parquet,supporting or qualifying evidence,descriptive/associational unless the cited source already contains FDR-adjusted inference
+RP04,06_Processed_Data/cell_57_permutation_importance_detail.parquet,supporting or qualifying evidence,descriptive/associational unless the cited source already contains FDR-adjusted inference
+RP04,06_Processed_Data/cell_58_pdp_1d_summary.parquet,supporting or qualifying evidence,descriptive/associational unless the cited source already contains FDR-adjusted inference
+RP05,06_Processed_Data/cell_52_feature_group_ablation_summary.parquet,supporting or qualifying evidence,descriptive/associational unless the cited source already contains FDR-adjusted inference
+RP05,06_Processed_Data/cell_57_shap_importance_summary.parquet,supporting or qualifying evidence,descriptive/associational unless the cited source already contains FDR-adjusted inference
+RP05,06_Processed_Data/cell_58_pdp_1d_summary.parquet,supporting or qualifying evidence,descriptive/associational unless the cited source already contains FDR-adjusted inference
+RP06,06_Processed_Data/cell_52_feature_group_ablation_summary.parquet,supporting or qualifying evidence,descriptive/associational unless the cited source already contains FDR-adjusted inference
+RP06,06_Processed_Data/cell_52_feature_missingness.parquet,supporting or qualifying evidence,descriptive/associational unless the cited source already contains FDR-adjusted inference
+RP06,06_Processed_Data/cell_59_transition_error_summary.parquet,supporting or qualifying evidence,descriptive/associational unless the cited source already contains FDR-adjusted inference
+RP07,06_Processed_Data/cell_52_feature_group_ablation_summary.parquet,supporting or qualifying evidence,descriptive/associational unless the cited source already contains FDR-adjusted inference
+RP07,06_Processed_Data/cell_57_shap_importance_summary.parquet,supporting or qualifying evidence,descriptive/associational unless the cited source already contains FDR-adjusted inference
+RP08,06_Processed_Data/cell_59_transition_error_summary.parquet,supporting or qualifying evidence,descriptive/associational unless the cited source already contains FDR-adjusted inference
+RP08,06_Processed_Data/cell_59_transition_error_cases.parquet,supporting or qualifying evidence,descriptive/associational unless the cited source already contains FDR-adjusted inference
+RP09,06_Processed_Data/cell_54_generalization_summary.parquet,supporting or qualifying evidence,descriptive/associational unless the cited source already contains FDR-adjusted inference
+RP10,06_Processed_Data/cell_56_runtime_benchmark.parquet,supporting or qualifying evidence,descriptive/associational unless the cited source already contains FDR-adjusted inference
+RP10,22_Validation/cell_56_computational_validation.json,supporting or qualifying evidence,descriptive/associational unless the cited source already contains FDR-adjusted inference
+RP11,06_Processed_Data/cell_57_shap_importance_summary.parquet,supporting or qualifying evidence,descriptive/associational unless the cited source already contains FDR-adjusted inference
+RP11,06_Processed_Data/cell_57_permutation_importance_detail.parquet,supporting or qualifying evidence,descriptive/associational unless the cited source already contains FDR-adjusted inference
+RP11,06_Processed_Data/cell_58_pdp_1d_summary.parquet,supporting or qualifying evidence,descriptive/associational unless the cited source already contains FDR-adjusted inference
+RP11,06_Processed_Data/cell_58_interaction_summary.parquet,supporting or qualifying evidence,descriptive/associational unless the cited source already contains FDR-adjusted inference

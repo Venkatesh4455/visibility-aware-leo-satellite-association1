@@ -1,0 +1,42 @@
+{
+  "batch_size": 16384,
+  "candidate_constellation": "pending Cell 27; construct independently of observed labels",
+  "commit": "9a50f2fa7620b27c629b721bdde25924a17b5ba1",
+  "frame": "TEME SGP4 WGS72 default; GMST1982 using Skyfield builtin UT1; pseudo Earth-fixed, no polar motion",
+  "geometric_above_horizon": "not operational visibility; no obstruction, RF, refraction or service claim",
+  "geometry_scope": "observer GPS from Cell 24, past-only eligibility; strict retrospective flags separate",
+  "height_sensitivity": "0 vs 1 km, not a terrain bound",
+  "leakage": "Observed satellite identity and geometry are audit/label metadata only; no model feature approval. Collection screen not proof of publication. No supplementary histories used. No future TLE epochs.",
+  "observer": "WGS84 geodetic lat/lon; assumed ellipsoidal height 0 km, sensitivity at 1 km",
+  "packages": {
+    "numpy": "2.4.6",
+    "pandas": "2.2.3",
+    "pyarrow": "23.0.1",
+    "sgp4": "2.27",
+    "skyfield": "1.55"
+  },
+  "purpose": "observed_satellite_sgp4_geometry_and_coordinate_validation",
+  "raw_immutable": true,
+  "reference": "Skyfield EarthSatellite ITRS and unrefracted altaz, deterministic samples",
+  "references": [
+    "https://rhodesmill.org/skyfield/api-framelib.html",
+    "https://rhodesmill.org/skyfield/api-satellites.html",
+    "https://rhodesmill.org/skyfield/api-iokit.html"
+  ],
+  "revision": "1.0",
+  "scope": "observed labels only; no candidate universe, no operational or actual handover claims",
+  "selection": "Cell 15 selected snapshot records, <=snapshot cutoff; age <=72h at measurement; no supplementary records",
+  "tracks": [
+    "retrospective",
+    "collection_screen"
+  ],
+  "units": {
+    "TEME_position": "km",
+    "TEME_velocity": "km/s",
+    "azimuth": "degrees clockwise from true north; undefined at zenith/nadir",
+    "elevation": "degrees above geometric horizon",
+    "fixed_position": "km",
+    "observer_height": "assumed ellipsoidal km",
+    "range": "km"
+  }
+}

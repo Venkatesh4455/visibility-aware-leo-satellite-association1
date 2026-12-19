@@ -1,0 +1,76 @@
+{
+  "batches": 801,
+  "candidate_key": [
+    "run_id",
+    "ping_session_id",
+    "icmp_seq",
+    "utc_ts"
+  ],
+  "columns": 11,
+  "drive_relative_path": "04_Raw_Primary_Data/datasets/cross_us_trip_202508/measurements/icmp_ping_to_sl_gateway.parquet",
+  "key_status": "PROPOSED_NOT_UNIQUENESS_VALIDATED",
+  "peak_batch_bytes": 1996800,
+  "read_only": true,
+  "row_groups": 13,
+  "rows": 13114287,
+  "schema": [
+    {
+      "arrow_type": "int64",
+      "name": "utc_ts",
+      "nullable": true
+    },
+    {
+      "arrow_type": "string",
+      "name": "local_dt",
+      "nullable": true
+    },
+    {
+      "arrow_type": "double",
+      "name": "rtt_ms",
+      "nullable": true
+    },
+    {
+      "arrow_type": "int64",
+      "name": "run_id",
+      "nullable": true
+    },
+    {
+      "arrow_type": "string",
+      "name": "starlink_pop_code",
+      "nullable": true
+    },
+    {
+      "arrow_type": "string",
+      "name": "measurement",
+      "nullable": true
+    },
+    {
+      "arrow_type": "uint8",
+      "name": "has_pop_transition",
+      "nullable": true
+    },
+    {
+      "arrow_type": "int64",
+      "name": "ping_session_id",
+      "nullable": true
+    },
+    {
+      "arrow_type": "int64",
+      "name": "icmp_seq",
+      "nullable": true
+    },
+    {
+      "arrow_type": "double",
+      "name": "jitter_ms",
+      "nullable": true
+    },
+    {
+      "arrow_type": "double",
+      "name": "response_interval_ms",
+      "nullable": true
+    }
+  ],
+  "source_path": "datasets/cross_us_trip_202508/measurements/icmp_ping_to_sl_gateway.parquet",
+  "source_sha256": "63c54be806b4ad1c5c2c36be9d7b471ecc13c9d986fb744e107450f68181507d",
+  "table": "gateway"
+}

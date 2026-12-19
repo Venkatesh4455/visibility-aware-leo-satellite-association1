@@ -1,0 +1,92 @@
+{
+  "cell_id": "CELL_048",
+  "configuration": {
+    "group_weighting": "per choice set: total 1.0; positive 0.5; sampled negatives collectively 0.5",
+    "include_history": false,
+    "internal_tuning_fraction_of_runs": 0.2,
+    "internal_tuning_seed": 4802026,
+    "internal_tuning_split": "RUN_DISJOINT_WITHIN_TRAIN_ONLY",
+    "max_negative_candidates_per_training_choice_set": 48,
+    "max_tle_age_hours": 72,
+    "negative_sampling_seed": 2026,
+    "orbit_track": "retrospective",
+    "prediction_batch_rows": 200000,
+    "primary_selection_metric": "macro_mean_reciprocal_rank_full_candidate_sets",
+    "protocol": "primary_chronological",
+    "search_space": {
+      "random_forest": {
+        "rf_cell46_reference": {
+          "bootstrap": true,
+          "max_depth": 16,
+          "max_features": "sqrt",
+          "max_samples": 0.8,
+          "min_samples_leaf": 20,
+          "n_estimators": 120
+        },
+        "rf_regularized": {
+          "bootstrap": true,
+          "max_depth": 12,
+          "max_features": 0.8,
+          "max_samples": 0.8,
+          "min_samples_leaf": 40,
+          "n_estimators": 160
+        }
+      },
+      "xgboost": {
+        "xgb_cell46_reference": {
+          "colsample_bytree": 0.9,
+          "learning_rate": 0.06,
+          "max_depth": 6,
+          "min_child_weight": 20,
+          "n_estimators": 140,
+          "reg_alpha": 0.05,
+          "reg_lambda": 2.0,
+          "subsample": 0.8
+        },
+        "xgb_regularized": {
+          "colsample_bytree": 0.8,
+          "learning_rate": 0.05,
+          "max_depth": 4,
+          "min_child_weight": 40,
+          "n_estimators": 180,
+          "reg_alpha": 0.1,
+          "reg_lambda": 5.0,
+          "subsample": 0.8
+        }
+      }
+    },
+    "secondary_selection_metric": "macro_mean_ndcg_at_5_full_candidate_sets",
+    "threshold_deg": 0,
+    "workers": 2
+  },
+  "feature_contract_source": "CELL_45_TRAIN_ONLY_APPROVED_FEATURES",
+  "freeze_policy": "Selected tree configurations are refitted on all covered TRAIN groups using the Cell 46 deterministic sampled training policy. Cell 45 statistical models are carried forward unchanged. Cell 47 RRF constant=60 and equal contribution are fixed.",
+  "no_repeated_tuning_after_freeze": true,
+  "operator_ground_truth": "NOT_ESTABLISHED",
+  "parent_checkpoints": [
+    "23_Checkpoints/CELL_045.json",
+    "23_Checkpoints/CELL_046.json",
+    "23_Checkpoints/CELL_047.json",
+    "23_Checkpoints/CELL_048.json"
+  ],
+  "plan_version": "1.0",
+  "preprocessing_policy": "Internal-tune imputation medians are estimated exclusively from all candidate rows of internal-fit groups; the same medians are applied to tune groups. Final-refit medians are separately estimated from all covered TRAIN candidate rows.",
+  "probabilities_calibrated": false,
+  "prohibited_inputs": [
+    "teacher-forced history",
+    "future transitions",
+    "next observation gap",
+    "recorded/causal speed",
+    "unverified angular rate",
+    "QoS outcomes",
+    "Cell 44 heuristic ranks/scores"
+  ],
+  "project": "VA-LEO",
+  "revision": "R1_PREPROCESSING_CORRECTION",
+  "sampling_policy": "Exact deterministic reproduction of Cell 46 sample; positive retained; up to 48 negative candidates per choice set; per-choice-set total sample weight 1.0.",
+  "split_policy": "No official VALIDATION or TEST access; internal tuning partition consists only of run-disjoint groups from TRAIN.",
+  "test_scored": false,
+  "training_target": "SAME_TIMESTAMP_OBSERVED_ASSOCIATION_PROXY",
+  "tuning_policy": "Select tree hyperparameters using macro mean MRR on complete candidate sets from internal run-disjoint TRAIN tuning runs; mean NDCG@5 is the tie-break metric.",
+  "validation_scored": false
+}

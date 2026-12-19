@@ -1,0 +1,19 @@
+{
+  "01_Configuration/cell_62_findings_policy.json": "7df2ca69f368c32b998665deb36162fbde811bdca55f3778e63aa1ec9426ef0d",
+  "03_Source_Registry/cell_62_findings_inventory.json": "666ba532dc2c77287ab89e05d964fb3e0db472846e0f8c78a55e4e8b6e20d29f",
+  "06_Processed_Data/cell_62_findings/cell_62_consolidated_findings_report.md": "2eee2ca6c37038d530996a30d79c4ac73eda64fdafe59e69390f4acffaa1f768",
+  "06_Processed_Data/cell_62_findings/cell_62_evidence_crosswalk.csv": "ac8c228a12157c66a91207c2a5432a93760d2ca39d2836f1b1477b03b9e6ae54",
+  "06_Processed_Data/cell_62_findings/cell_62_evidence_crosswalk.parquet": "abe709394a961056aba7e66ba7574daeddd2238da15e373765646df03325fa14",
+  "06_Processed_Data/cell_62_findings/cell_62_findings_summary.json": "d4871a53cb270db2d486c2417b6b4b3632c183e9d7fd0d79cfc7cdc872163de1",
+  "06_Processed_Data/cell_62_findings/cell_62_key_metrics.csv": "ff967085a5e564813ff7bfd2bdf8d537200ea1878ec457f700416b42ea405f1f",
+  "06_Processed_Data/cell_62_findings/cell_62_key_metrics.parquet": "56e25a1e5695e62ede5898c5bffbf9e01b1b024f85cad2ff21f68c9fc2bfda18",
+  "06_Processed_Data/cell_62_findings/cell_62_original_hypotheses.csv": "6479c345a74b879e30f50d1ada84e91c245cd2fb2fcee434d208ad980f4b0cf7",
+  "06_Processed_Data/cell_62_findings/cell_62_original_hypotheses.parquet": "61a54169cb7eb8fcd243578ee281be440b96be8128edad7b2b170a04b6f4fdcd",
+  "06_Processed_Data/cell_62_findings/cell_62_proposition_assessment.csv": "3d13c0c1e596940c3bc9363e454eb144121e4fd1d265136377b728a346458a2b",
+  "06_Processed_Data/cell_62_findings/cell_62_proposition_assessment.parquet": "47585cd227d34efa64562ee30f05ecba37a2b84797e69ce7646b37580aa2ee19",
+  "06_Processed_Data/cell_62_findings/cell_62_warning_register.csv": "cf93c16b4179d400f8b1bc7e8be392325410b4b231a727abe031ecd92f2ddaa0",
+  "06_Processed_Data/cell_62_findings/cell_62_warning_register.parquet": "bff7cfd444d7a4cae80cc265456896ef49637acc8babb7af2c8b643896d42400",
+  "06_Processed_Data/cell_62_findings/va_leo_hypothesis_findings.xlsx": "fee8df9d0ab916404bc0945601a91feb382825da8b0ea2c7895f4082606603a9",
+  "22_Validation/cell_62_findings_validation.json": "2aaff40672a90fa6f3f9b98a6c8512610cf4d81096ea59893eda1c69dcd9378d",
+  "22_Validation/cell_62_warning_assessment.json": "89b0d74cd07b65a646de3685123ecb6b2623f45af9fdfadda6438d23ed763319"
+}

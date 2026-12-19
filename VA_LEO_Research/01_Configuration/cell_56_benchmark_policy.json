@@ -1,0 +1,23 @@
+{
+  "benchmark_sample": "One largest candidate-bearing snapshot per split; up to 24 groups per split, spaced by candidate count.",
+  "limits": "Small deterministic microbenchmark is not a production-scale load test; times depend on Colab runtime hardware/load.",
+  "max_tle_age_hours": 72,
+  "memory": "Array byte counts plus process RSS snapshots and process-wide peak; no per-model allocation claim.",
+  "model_revision": "CELL_048_R1",
+  "model_scoring": "Exact Cell 49 preprocessing and Cell 48 R1 frozen model artifacts.",
+  "no_hyperparameter_search": true,
+  "no_model_refit": true,
+  "no_split_change": true,
+  "no_test_based_model_selection": true,
+  "orbit_track": "retrospective",
+  "protocol": "primary_chronological",
+  "ranking_reconciliation": "Top-1 satellite identity matched exactly to Cell 49 for four models and RRF.",
+  "ranking_repeats": 9,
+  "rrf_constant": 60,
+  "sample_groups_per_split": 24,
+  "score_repeats": 9,
+  "snapshot_selection": "largest held-out snapshot by candidate-bearing group count; deterministic candidate-count-spaced sample",
+  "statistics": "Existing Cell 49/50 outputs reused; no new tests or p-values.",
+  "threshold_deg": 0,
+  "timing": "Warm-up excluded; nine wall-clock repetitions; median, p95 and minimum reported."
+}

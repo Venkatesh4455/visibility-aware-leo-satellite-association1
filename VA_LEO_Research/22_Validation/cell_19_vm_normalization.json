@@ -1,0 +1,101 @@
+{
+  "angle_policy": null,
+  "batches": 11,
+  "bytes": 4809021,
+  "conflict_report": "22_Validation/cell_19_vm_key_conflicts.json.gz",
+  "coordinate_invalid_rows": 0,
+  "coordinate_missing_rows": 0,
+  "coordinate_role": "vehicle",
+  "handover_semantics": "NOT_RECODED",
+  "key_conflicts": {
+    "extra_key_rows": 60,
+    "multiple_satellite_label_groups": 0,
+    "repeated_groups": 60,
+    "resolution": "Preserve all rows; repeated keys are not unique joins. No arbitrary first/last selection.",
+    "rows_in_repeated_groups": 120,
+    "varying_field_groups": {
+      "local_dt": 60,
+      "value": 60
+    }
+  },
+  "local_dt_policy": "Retained verbatim; timezone not inferred",
+  "normalized_columns": [
+    "utc_ts",
+    "local_dt",
+    "value",
+    "run_id",
+    "starlink_pop_code",
+    "has_pop_transition",
+    "gps_lat",
+    "gps_lon",
+    "speed_mph",
+    "area_census",
+    "event_labels_str",
+    "source_row_index",
+    "utc_time",
+    "utc_in_campaign",
+    "coordinate_range_valid",
+    "rtt_ms",
+    "speed_mps"
+  ],
+  "normalized_path": "06_Processed_Data/cell_19_vm_normalized.parquet",
+  "normalized_sha256": "52dae4d90c868a04c4c8229416e401874b7a40818fc405f3c90767adbffef3aa",
+  "range_audit": {
+    "gps_lat": {
+      "finite": 165069,
+      "max": 44.98074887142861,
+      "min": 34.0830828619048,
+      "nonfinite_or_missing": 0,
+      "outside_range": 0
+    },
+    "gps_lon": {
+      "finite": 165069,
+      "max": -71.09561166190483,
+      "min": -118.15085862380963,
+      "nonfinite_or_missing": 0,
+      "outside_range": 0
+    },
+    "speed_mph": {
+      "finite": 165069,
+      "max": 99.79213034,
+      "min": 0.0,
+      "nonfinite_or_missing": 0,
+      "outside_range": 0
+    },
+    "value": {
+      "finite": 165069,
+      "max": 475.0,
+      "min": 13.4,
+      "nonfinite_or_missing": 0,
+      "outside_range": 0
+    }
+  },
+  "raw_columns_readback": "PASS",
+  "row_identity": "source file SHA-256 + zero-based original Parquet row index",
+  "rows": 165069,
+  "source_path": "04_Raw_Primary_Data/datasets/cross_us_trip_202508/measurements/icmp_ping_to_vm.parquet",
+  "source_sha256": "71c6f1604654b50b552bf1f8c9f0d873a724ff31e7a26a9961955add2846a3db",
+  "table": "vm",
+  "timestamp": {
+    "global_decreases": 0,
+    "global_equal_adjacent": 60,
+    "invalid": 0,
+    "max_ms": 1755042033287,
+    "min_ms": 1754316215926,
+    "outside_campaign": 0,
+    "within_run_decreases": 0,
+    "within_run_equal_adjacent": 60
+  },
+  "unit_aliases": {
+    "rtt_ms": {
+      "basis": "documented Cell 17 unit",
+      "conversion": "none",
+      "source": "value"
+    },
+    "speed_mps": {
+      "basis": "mph field-name inference; provisional SI conversion, not approved feature",
+      "factor": 0.44704,
+      "source": "speed_mph"
+    }
+  }
+}

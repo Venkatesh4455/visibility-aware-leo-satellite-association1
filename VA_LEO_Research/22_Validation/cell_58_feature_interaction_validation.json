@@ -1,0 +1,41 @@
+{
+  "adaptive_grid_policy": "Adaptive support-aware grids: use the configured empirical quantile grid when it has at least five distinct points; otherwise use all observed unique values when cardinality is at most four, or retain the collapsed observed quantile grid. Never invent values or add jitter.",
+  "cell_id": "CELL_058_R1",
+  "created_utc": "2026-12-17T19:20:46.755788+00:00",
+  "feature_count": 7,
+  "feature_pair_diagnostic_rows": 42,
+  "full_pinned_environment_verified": false,
+  "groups_per_split": 24,
+  "interaction_summary_rows": 24,
+  "interaction_surface_rows": 1176,
+  "linear_model_interaction_sanity_pass": true,
+  "linear_model_max_interaction_contrast": {
+    "TEST|conditional_logit|elevation_deg|dwell0_seconds": 6.106226635438361e-16,
+    "TEST|conditional_logit|elevation_deg|slant_range_km": 7.216449660063518e-16,
+    "TEST|conditional_logit|slant_range_km|dwell0_seconds": 8.881784197001252e-16,
+    "TEST|logistic_ranker|elevation_deg|dwell0_seconds": 1.7763568394002505e-15,
+    "TEST|logistic_ranker|elevation_deg|slant_range_km": 1.7763568394002505e-15,
+    "TEST|logistic_ranker|slant_range_km|dwell0_seconds": 1.7763568394002505e-15,
+    "VALIDATION|conditional_logit|elevation_deg|dwell0_seconds": 3.608224830031759e-16,
+    "VALIDATION|conditional_logit|elevation_deg|slant_range_km": 7.494005416219807e-16,
+    "VALIDATION|conditional_logit|slant_range_km|dwell0_seconds": 8.049116928532385e-16,
+    "VALIDATION|logistic_ranker|elevation_deg|dwell0_seconds": 1.7763568394002505e-15,
+    "VALIDATION|logistic_ranker|elevation_deg|slant_range_km": 2.6645352591003757e-15,
+    "VALIDATION|logistic_ranker|slant_range_km|dwell0_seconds": 3.552713678800501e-15
+  },
+  "low_cardinality_or_constant_features": [],
+  "models": [
+    "conditional_logit",
+    "logistic_ranker",
+    "random_forest",
+    "xgboost"
+  ],
+  "models_refit": false,
+  "pdp_rows": 288,
+  "project": "VA-LEO",
+  "rows_per_split": 288,
+  "sample_rows": 576,
+  "splits_modified": false,
+  "status": "PASS_WITH_WARNINGS",
+  "test_used_for_model_selection": false
+}

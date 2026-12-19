@@ -1,0 +1,81 @@
+{
+  "carried_forward_limitations": {
+    "W41-HOLDOUT": {
+      "detail": "Cells 33–40 included full-period descriptive/inferential exposure before the split freeze; later TEST evaluation is not untouched prospective confirmation.",
+      "status": "DOCUMENTED_LIMITATION_RETAINED"
+    },
+    "W42-HOLDOUT-SCOPE": {
+      "detail": "Chronological/run-disjoint primary split does not establish independence across every date, region or satellite identity.",
+      "status": "DOCUMENTED_LIMITATION_RETAINED"
+    },
+    "W48-COMPACT-SEARCH": {
+      "detail": "The frozen tree-model selection used a compact two-configuration search per family, not an exhaustive hyperparameter search. Cell 56 does not retune frozen models.",
+      "status": "DOCUMENTED_LIMITATION_RETAINED"
+    },
+    "W49-PROBABILITY-CALIBRATION": {
+      "detail": "Ranking scores are used for ordering; they have not been established as calibrated probabilities.",
+      "status": "DOCUMENTED_LIMITATION_RETAINED"
+    },
+    "W50-CLUSTER-INFERENCE": {
+      "detail": "Cell 50 run-cluster bootstrap/sign-flip inference remains conditional on the run-cluster sampling design; Cell 56 reuses it without generating new p-values.",
+      "status": "DOCUMENTED_METHOD_LIMITATION"
+    },
+    "W51-REPLAY-PROXY": {
+      "detail": "Sequential replay uses reconstructed same-run association transitions, not confirmed operator handovers or a complete operational handover controller.",
+      "status": "DOCUMENTED_LIMITATION_RETAINED"
+    },
+    "W54-DOMAIN-SUBGROUP": {
+      "detail": "Geographic/PoP subgroup diagnostics are not independent leave-one-domain-out model fits; geography and PoP effects cannot be isolated in the primary TEST cohort.",
+      "status": "DOCUMENTED_LIMITATION_RETAINED"
+    },
+    "W54-MULTIPLE-STRATA": {
+      "detail": "Small subgroup summaries are descriptive; no subgroup confidence intervals or multiple-testing-adjusted significance claims are generated in Cell 56.",
+      "status": "DOCUMENTED_LIMITATION_RETAINED"
+    }
+  },
+  "cell_id": "CELL_056",
+  "no_warning_silently_closed": true,
+  "notes": [
+    "Cell 55 R5 corrected the strict-retrospective versus past-only non-strict GPS cohort classification; it did not perform coordinate perturbation.",
+    "Cell 56 benchmarks frozen models only; it does not perform alternate negative-sampling refits.",
+    "Cell 11 licensing evidence remains documented as pending scope audit; public/third-party redistribution remains unauthorized by this check."
+  ],
+  "previous_active_ids": [
+    "W16-LICENSE",
+    "W20-TRAJECTORY",
+    "W46-NEGATIVE-SAMPLING"
+  ],
+  "remaining_active_ids": [
+    "W16-LICENSE",
+    "W20-TRAJECTORY",
+    "W46-NEGATIVE-SAMPLING"
+  ],
+  "status": "WARNING",
+  "warning_dispositions": {
+    "W16-LICENSE": {
+      "cell56_action": "Verified existing pinned license-evidence record; no legal scope/third-party rights determination is possible from a computational benchmark.",
+      "evidence_status": "DOCUMENTED_PENDING_SCOPE_AUDIT",
+      "redistribution_authorized_by_existing_evidence": false,
+      "required_follow_up": "Review dataset, code, measurement files and third-party catalog terms before any external redistribution or public release.",
+      "status": "OPEN_NOT_CLOSED"
+    },
+    "W20-TRAJECTORY": {
+      "cell55_r5_corrected_gps_cohort_audit": "VERIFIED",
+      "cell56_action": "Carried forward corrected Cell 55 R5 GPS cohorts; direction differs between validation and test, so no consistent strict-GPS performance advantage is claimed.",
+      "coordinate_perturbation": "NOT_RUN",
+      "required_follow_up": "Do not claim trajectory validity or GPS error robustness until raw-coordinate perturbation and independent trajectory validation are completed.",
+      "status": "OPEN_PARTIALLY_AUDITED",
+      "strict_gps_mrr_advantage_test": true,
+      "strict_gps_mrr_advantage_validation": false,
+      "trajectory_ground_truth": "NOT_ESTABLISHED"
+    },
+    "W46-NEGATIVE-SAMPLING": {
+      "alternative_refits": "NOT_PERFORMED",
+      "cell56_action": "Benchmarked only the already frozen Cell 48 R1 models; no alternate-sampling models were fitted or substituted.",
+      "original_max_negative_sample_per_choice_set": 48,
+      "original_sampling_method": "stable group-specific simple random sampling without replacement; all observed positive candidates retained",
+      "required_follow_up": "A separately prespecified TRAIN-only sampling-sensitivity experiment is still required; it must not replace the frozen primary models or use validation/test for model selection.",
+      "status": "OPEN_NOT_CLOSED"
+    }
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "cell_id": "CELL_030",
+  "details": {
+    "checkpoint_sha256": "290c28ad6478207fd895f0284da9072fadaf1e090eb3b2f4b70f7649a1de1702",
+    "status": "WARNING"
+  },
+  "event": "dwell_features_audited",
+  "project": "VA-LEO",
+  "utc": "2026-12-16T10:42:52.296048+00:00"
+}

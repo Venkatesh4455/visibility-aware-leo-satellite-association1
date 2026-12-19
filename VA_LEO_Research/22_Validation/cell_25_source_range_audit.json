@@ -1,0 +1,145 @@
+{
+  "altitude_meters": {
+    "diagnostic_bounds": [
+      0,
+      2000000
+    ],
+    "finite": 98234,
+    "interpretation": "diagnostic only; source angular convention not confirmed; altitude threshold provisional",
+    "max": 2376.40986217452,
+    "min": -55.42308057369408,
+    "nonfinite_or_missing": 0,
+    "outside_diagnostic_bounds": 6287,
+    "rows": 98234
+  },
+  "angular_sep": {
+    "diagnostic_bounds": [
+      0,
+      180
+    ],
+    "finite": 98234,
+    "interpretation": "diagnostic only; source angular convention not confirmed; altitude threshold provisional",
+    "max": 113.84916309639434,
+    "min": 0.0055722993503332,
+    "nonfinite_or_missing": 0,
+    "outside_diagnostic_bounds": 0,
+    "rows": 98234
+  },
+  "az_diff": {
+    "diagnostic_bounds": [
+      -360,
+      360
+    ],
+    "finite": 98234,
+    "interpretation": "diagnostic only; source angular convention not confirmed; altitude threshold provisional",
+    "max": 357.98809632960496,
+    "min": 0.0001086995983143,
+    "nonfinite_or_missing": 0,
+    "outside_diagnostic_bounds": 0,
+    "rows": 98234
+  },
+  "calc_az": {
+    "diagnostic_bounds": [
+      0,
+      360
+    ],
+    "finite": 98234,
+    "interpretation": "diagnostic only; source angular convention not confirmed; altitude threshold provisional",
+    "max": 359.99035538550623,
+    "min": 0.0091861109097199,
+    "nonfinite_or_missing": 0,
+    "outside_diagnostic_bounds": 0,
+    "rows": 98234
+  },
+  "calc_el": {
+    "diagnostic_bounds": [
+      -90,
+      90
+    ],
+    "finite": 98234,
+    "interpretation": "diagnostic only; source angular convention not confirmed; altitude threshold provisional",
+    "max": 89.94188892480025,
+    "min": 13.44170509937316,
+    "nonfinite_or_missing": 0,
+    "outside_diagnostic_bounds": 0,
+    "rows": 98234
+  },
+  "el_diff": {
+    "diagnostic_bounds": [
+      -180,
+      180
+    ],
+    "finite": 98234,
+    "interpretation": "diagnostic only; source angular convention not confirmed; altitude threshold provisional",
+    "max": 48.28615619097687,
+    "min": 1.64772313766548e-05,
+    "nonfinite_or_missing": 0,
+    "outside_diagnostic_bounds": 0,
+    "rows": 98234
+  },
+  "latitude": {
+    "diagnostic_bounds": [
+      -90,
+      90
+    ],
+    "finite": 98234,
+    "interpretation": "diagnostic only; source angular convention not confirmed; altitude threshold provisional",
+    "max": 44.97824279880269,
+    "min": 34.078735746378634,
+    "nonfinite_or_missing": 0,
+    "outside_diagnostic_bounds": 0,
+    "rows": 98234
+  },
+  "longitude": {
+    "diagnostic_bounds": [
+      -180,
+      180
+    ],
+    "finite": 98234,
+    "interpretation": "diagnostic only; source angular convention not confirmed; altitude threshold provisional",
+    "max": -72.83579099999993,
+    "min": -118.15028319587988,
+    "nonfinite_or_missing": 0,
+    "outside_diagnostic_bounds": 0,
+    "rows": 98234
+  },
+  "obs_az": {
+    "diagnostic_bounds": [
+      0,
+      360
+    ],
+    "finite": 98234,
+    "interpretation": "diagnostic only; source angular convention not confirmed; altitude threshold provisional",
+    "max": 358.7811247648687,
+    "min": 1.2188752351312928,
+    "nonfinite_or_missing": 0,
+    "outside_diagnostic_bounds": 0,
+    "rows": 98234
+  },
+  "obs_el": {
+    "diagnostic_bounds": [
+      -90,
+      90
+    ],
+    "finite": 98234,
+    "interpretation": "diagnostic only; source angular convention not confirmed; altitude threshold provisional",
+    "max": 88.70967741935483,
+    "min": 11.64012154483109,
+    "nonfinite_or_missing": 0,
+    "outside_diagnostic_bounds": 0,
+    "rows": 98234
+  },
+  "total_difference": {
+    "diagnostic_bounds": [
+      0,
+      360
+    ],
+    "finite": 98234,
+    "interpretation": "diagnostic only; source angular convention not confirmed; altitude threshold provisional",
+    "max": 3462.5966028374096,
+    "min": 11.421924760293724,
+    "nonfinite_or_missing": 0,
+    "outside_diagnostic_bounds": 95010,
+    "rows": 98234
+  }
+}

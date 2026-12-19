@@ -1,0 +1,223 @@
+{
+  "candidate_artifact": {
+    "bytes": 27800588,
+    "path": "06_Processed_Data/cell_28_snapshot_13_visible_candidates.parquet",
+    "readback": "PASS",
+    "rows": 1078146,
+    "sha256": "f42c3fbb0e469388c383ad531e137b0a61645948e55902f479b99bf0eb65adda"
+  },
+  "cell25_reference_agreement": {
+    "collection_screen": {
+      "comparisons": 0,
+      "max_elevation_range_azimuth_difference": null
+    },
+    "retrospective": {
+      "comparisons": 2563,
+      "max_elevation_range_azimuth_difference": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "group_artifact": {
+    "bytes": 203770,
+    "path": "06_Processed_Data/cell_28_snapshot_13_group_visibility.parquet",
+    "readback": "PASS",
+    "rows": 8514,
+    "sha256": "03ccac5cf02da1d4005a5a3ab073e7841edb1e9d9db1130b372a54b486203baf"
+  },
+  "membership": {
+    "collection_screen": {
+      "eligible_pair_attempts": 841952,
+      "failed_pairs": 0,
+      "gps_groups": 2656,
+      "gps_single_label_denominator": 2644,
+      "groups": 4257,
+      "member_conditional_denominator": 0,
+      "no_gps_groups": 1601,
+      "observed_status": {
+        "AMBIGUOUS_LABEL": 12,
+        "NO_ELIGIBLE_GPS": 1601,
+        "OBSERVED_NOT_IN_CANDIDATE_SET": 2644
+      },
+      "source_rows": 4287,
+      "thresholds": {
+        "0": {
+          "candidate_rows": 39215,
+          "min_median_max": [
+            10,
+            14.0,
+            22
+          ],
+          "observed_hits": 0,
+          "recall_all_gps_single_label": 0.0,
+          "recall_member_conditional": null,
+          "zero_visible_groups": 0
+        },
+        "10": {
+          "candidate_rows": 16754,
+          "min_median_max": [
+            2,
+            6.0,
+            10
+          ],
+          "observed_hits": 0,
+          "recall_all_gps_single_label": 0.0,
+          "recall_member_conditional": null,
+          "zero_visible_groups": 0
+        },
+        "20": {
+          "candidate_rows": 7778,
+          "min_median_max": [
+            0,
+            3.0,
+            6
+          ],
+          "observed_hits": 0,
+          "recall_all_gps_single_label": 0.0,
+          "recall_member_conditional": null,
+          "zero_visible_groups": 16
+        },
+        "25": {
+          "candidate_rows": 5516,
+          "min_median_max": [
+            0,
+            2.0,
+            5
+          ],
+          "observed_hits": 0,
+          "recall_all_gps_single_label": 0.0,
+          "recall_member_conditional": null,
+          "zero_visible_groups": 90
+        },
+        "30": {
+          "candidate_rows": 3992,
+          "min_median_max": [
+            0,
+            1.0,
+            4
+          ],
+          "observed_hits": 0,
+          "recall_all_gps_single_label": 0.0,
+          "recall_member_conditional": null,
+          "zero_visible_groups": 248
+        },
+        "40": {
+          "candidate_rows": 2161,
+          "min_median_max": [
+            0,
+            1.0,
+            3
+          ],
+          "observed_hits": 0,
+          "recall_all_gps_single_label": 0.0,
+          "recall_member_conditional": null,
+          "zero_visible_groups": 827
+        }
+      },
+      "valid_pairs": 841952
+    },
+    "retrospective": {
+      "eligible_pair_attempts": 21043488,
+      "failed_pairs": 0,
+      "gps_groups": 2656,
+      "gps_single_label_denominator": 2644,
+      "groups": 4257,
+      "member_conditional_denominator": 2563,
+      "no_gps_groups": 1601,
+      "observed_status": {
+        "AMBIGUOUS_LABEL": 12,
+        "NO_ELIGIBLE_GPS": 1601,
+        "OBSERVED_ABOVE_HORIZON": 2563,
+        "OBSERVED_NOT_IN_CANDIDATE_SET": 81
+      },
+      "source_rows": 4287,
+      "thresholds": {
+        "0": {
+          "candidate_rows": 1038931,
+          "min_median_max": [
+            370,
+            391.0,
+            415
+          ],
+          "observed_hits": 2563,
+          "recall_all_gps_single_label": 0.9693645990922845,
+          "recall_member_conditional": 1.0,
+          "zero_visible_groups": 0
+        },
+        "10": {
+          "candidate_rows": 510266,
+          "min_median_max": [
+            172,
+            193.0,
+            206
+          ],
+          "observed_hits": 2563,
+          "recall_all_gps_single_label": 0.9693645990922845,
+          "recall_member_conditional": 1.0,
+          "zero_visible_groups": 0
+        },
+        "20": {
+          "candidate_rows": 237265,
+          "min_median_max": [
+            79,
+            89.0,
+            103
+          ],
+          "observed_hits": 2563,
+          "recall_all_gps_single_label": 0.9693645990922845,
+          "recall_member_conditional": 1.0,
+          "zero_visible_groups": 0
+        },
+        "25": {
+          "candidate_rows": 172182,
+          "min_median_max": [
+            51,
+            65.0,
+            75
+          ],
+          "observed_hits": 2563,
+          "recall_all_gps_single_label": 0.9693645990922845,
+          "recall_member_conditional": 1.0,
+          "zero_visible_groups": 0
+        },
+        "30": {
+          "candidate_rows": 126287,
+          "min_median_max": [
+            36,
+            48.0,
+            57
+          ],
+          "observed_hits": 2563,
+          "recall_all_gps_single_label": 0.9693645990922845,
+          "recall_member_conditional": 1.0,
+          "zero_visible_groups": 0
+        },
+        "40": {
+          "candidate_rows": 73246,
+          "min_median_max": [
+            19,
+            28.0,
+            37
+          ],
+          "observed_hits": 2467,
+          "recall_all_gps_single_label": 0.9330559757942511,
+          "recall_member_conditional": 0.962543893874366,
+          "zero_visible_groups": 0
+        }
+      },
+      "valid_pairs": 21043488
+    }
+  },
+  "sgp4_error_codes_eligible_pairs": {
+    "collection_screen": {
+      "0": 841952
+    },
+    "retrospective": {
+      "0": 21043488
+    }
+  },
+  "snapshot_utc": "2025-08-09T12:00:00Z",
+  "visible_rows": 1078146
+}

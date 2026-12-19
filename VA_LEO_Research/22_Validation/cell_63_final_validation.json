@@ -1,0 +1,28 @@
+{
+  "Cell62_outputs_overwritten": false,
+  "RP05_corrected": true,
+  "RP06_source_completeness_verified": true,
+  "RP10_runtime_stages_separated": true,
+  "cell62_claim_propositions": 11,
+  "cell62_original_outputs_hash_verified": 13,
+  "cell_id": "CELL_063",
+  "checkpoint_lineage": {
+    "batches_expected": 2,
+    "batches_verified": 2,
+    "cell62_status": "WARNING",
+    "discovered_valid": 61,
+    "invalid_optional": 0,
+    "mandatory_expected": 31,
+    "mandatory_verified": 31,
+    "missing_optional": 1
+  },
+  "claim_traceability_rows": 11,
+  "crosswalk_sources_hash_bound": 14,
+  "execution_seconds": 75.28,
+  "full_pinned_environment_verified": false,
+  "models_refit": false,
+  "new_statistical_tests": false,
+  "predictions_rescored": false,
+  "splits_modified": false,
+  "validation_status": "PASS_WITH_WARNINGS"
+}

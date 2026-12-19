@@ -1,0 +1,48 @@
+{
+  "ages": [
+    24,
+    48,
+    72
+  ],
+  "candidate_scope": "All Cell 28 >=0 degree, <=72h valid candidate rows; no subsampling or observed-label filtering",
+  "compression": "zstd",
+  "feature_recipe": {
+    "azimuth_sin_cos": "sin/cos(radians(azimuth_deg)); missing if undefined",
+    "elevation_margin25_deg": "elevation_deg - 25 (diagnostic reference, not a frozen model threshold)",
+    "elevation_sin": "sin(radians(elevation_deg))",
+    "range_log_km": "natural log(slant_range_km)",
+    "relative_elevation_0deg": "(elevation-min)/(max-min), constant -> 0",
+    "relative_range_0deg": "(range-min)/(max-min), constant -> 0",
+    "tle_age_fraction_72h": "tle_age_hours/72",
+    "tle_freshness_margin_hours": "72-tle_age_hours"
+  },
+  "materialization": "Rank arrays persisted; source geometry referenced; group moments persisted; redundant derived floats computed on demand using exact formulas",
+  "normalization": "Within same timestamp and track only; min-max over full horizon/72h candidate set; constant group returns 0; no future or training/test statistics",
+  "prohibited_inputs": [
+    "observed satellite labels",
+    "observed direction residuals",
+    "future vehicle coordinates",
+    "future TLE epochs",
+    "network outcomes",
+    "native unconfirmed fields"
+  ],
+  "purpose": "visibility_aware_geometry_features",
+  "rank": "Within group and track, elevation descending and range ascending; ties broken by ascending NORAD ID. Ranks use full horizon/72h universe; recompute within any restricted alternative set for subset-relative rank.",
+  "raw_immutable": true,
+  "revision": "1.0",
+  "sidecar_join": "Zero-based source Parquet physical row ordinal in the exact hash-verified snapshot candidate artifact; read in stored row order; no sorting or predicate filtering before alignment",
+  "source_key": [
+    "group_id",
+    "orbit_track",
+    "norad_id"
+  ],
+  "thresholds": [
+    0,
+    10,
+    20,
+    25,
+    30,
+    40
+  ],
+  "track_restriction": "Retrospective records not proof of real-time availability; collection-screened track is separate sensitivity"
+}

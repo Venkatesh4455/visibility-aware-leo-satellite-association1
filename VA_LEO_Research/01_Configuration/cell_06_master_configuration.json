@@ -1,0 +1,940 @@
+{
+  "ablation_features": [
+    "geometry",
+    "visibility_duration",
+    "mobility",
+    "stability"
+  ],
+  "ablations": {
+    "A01": [
+      1,
+      0,
+      0,
+      0
+    ],
+    "A02": [
+      0,
+      1,
+      0,
+      0
+    ],
+    "A03": [
+      1,
+      1,
+      0,
+      0
+    ],
+    "A04": [
+      1,
+      0,
+      1,
+      0
+    ],
+    "A05": [
+      1,
+      1,
+      1,
+      0
+    ],
+    "A06": [
+      1,
+      1,
+      0,
+      1
+    ],
+    "A07": [
+      1,
+      0,
+      1,
+      1
+    ],
+    "A08": [
+      1,
+      1,
+      1,
+      1
+    ]
+  },
+  "baselines": {
+    "B01": "Random visible satellite",
+    "B02": "Maximum elevation",
+    "B03": "Minimum slant range",
+    "B04": "Maximum predicted remaining visibility",
+    "B05": "Minimum angular rate",
+    "B06": "Previous-satellite persistence",
+    "B07": "Conventional geometry-only weighted scoring",
+    "B08": "Conditional logistic ranking",
+    "B09": "Random Forest",
+    "B10": "Gradient boosting",
+    "B11": "XGBoost candidate ranking"
+  },
+  "cell_id": "CELL_006",
+  "configuration_decisions": {
+    "alpha_and_ci": "Predeclared conventional 0.05/95% thresholds.",
+    "deferred_values": "Commit, sample eligibility, exact split, mobility bins, scoring weights and detailed tuning grids depend on verified data; freeze before relevant testing.",
+    "reproducibility": "Set Python/NumPy seeds; child processes inherit PYTHONHASHSEED and thread caps; interpreter hash seed cannot be retroactively changed; reproducibility of every library is not guaranteed.",
+    "split_targets": "60/20/20 is an initial target, not a verified split or requirement to fragment groups."
+  },
+  "configuration_status": "FROZEN",
+  "environment_reference": {
+    "direct_packages": {
+      "duckdb": "1.3.2",
+      "joblib": "1.6.0",
+      "lifelines": "0.30.3",
+      "matplotlib": "3.10.0",
+      "numpy": "2.4.6",
+      "openpyxl": "3.1.5",
+      "pandas": "2.2.3",
+      "psutil": "5.9.5",
+      "pyarrow": "23.0.1",
+      "requests": "2.34.2",
+      "scikit-learn": "1.6.1",
+      "scikit-posthocs": "0.19.0",
+      "scipy": "1.16.3",
+      "seaborn": "0.13.2",
+      "sgp4": "2.27",
+      "shap": "0.54.1",
+      "skyfield": "1.55",
+      "statsmodels": "0.15.0",
+      "tqdm": "4.67.3",
+      "xgboost": "3.4.1"
+    },
+    "jedi": "0.20.2",
+    "requirements_sha256": "6005cb95cb03cadcb27b9d1f07ca82e63d708a45f7edd7965e7f7ea6a0666b23",
+    "restore_policy": "Verify and restore pinned package versions and resource limits on reconnect; full checkpoint framework pending implementation."
+  },
+  "evaluation": {
+    "availability_policy": "Geometric visibility does not prove operational availability.",
+    "counterfactual_policy": "Replay stability is simulated; no actual alternative-satellite QoS gain claims.",
+    "experiment_status": [
+      "PLANNED",
+      "PASS",
+      "WARNING",
+      "FAIL",
+      "NOT_APPLICABLE"
+    ],
+    "feature_policy": "No future measured coordinates or outcomes, no label-derived inputs; causal history only.",
+    "freeze_policy": "Scientific changes require versioned change log and justification; no silent overwrite.",
+    "geographical_protocol": "Separate held-out geographical segments and leave-one-PoP-out where adequate; do not tune using these test folds.",
+    "label_policy": "Estimated serving satellite, not independent ground truth; geometry-based label inference may induce circular agreement. Exclude observed dish pointing and label-derived geometry from prospective model features; report agreement, not true operator accuracy.",
+    "metrics": {
+      "classification": [
+        "accuracy",
+        "balanced accuracy",
+        "precision",
+        "recall",
+        "F1"
+      ],
+      "coverage": [
+        "serving-satellite candidate inclusion rate",
+        "conditional ranking",
+        "unconditional ranking"
+      ],
+      "efficiency": [
+        "runtime",
+        "inference latency",
+        "memory"
+      ],
+      "inference": [
+        "effect sizes",
+        "p-values",
+        "95% confidence intervals"
+      ],
+      "network": [
+        "throughput percentiles",
+        "RTT percentiles",
+        "jitter"
+      ],
+      "probability": [
+        "log loss",
+        "Brier score",
+        "calibration error"
+      ],
+      "ranking": [
+        "top-1",
+        "top-3",
+        "top-5",
+        "MRR",
+        "NDCG"
+      ],
+      "robustness": [
+        "performance degradation"
+      ],
+      "stability": [
+        "handovers per hour",
+        "dwell time",
+        "switching rate"
+      ],
+      "visibility": [
+        "elevation margin",
+        "remaining visibility",
+        "slant range"
+      ]
+    },
+    "network_join_policy": "Only validated compatible sessions and temporal joins; report unmatched coverage.",
+    "pre_split_exploration": "Before split freeze, only quality checks and descriptive reporting; model and inference choices must not use future test outcomes. Separate retrospective descriptive results from confirmatory held-out evaluation.",
+    "reporting_policy": "No fabricated results; preserve negative results; no unsupported novelty or causal claims; document unavailable experiments and limitations.",
+    "split_protocol": "Target 60/20/20 development/validation/test chronological groups if supported; use contiguous sessions/trajectory groups, no overlapping decision windows, purge at least the maximum actual feature/label horizon; freeze exact manifests before modelling. If insufficient independent groups, document and use justified grouped alternative without claiming unsupported generalization.",
+    "tuning": "Training/validation only; fit preprocessing on training only; no test tuning.",
+    "unseen_satellite_protocol": "Evaluate naturally held-out satellite identities or a predefined group-based holdout with feasible candidate sets; report coverage separately."
+  },
+  "experiments": [
+    {
+      "id": "E01",
+      "name": "Historical orbital reconstruction accuracy",
+      "primary_cell": "CELL_026",
+      "primary_objective": "RO1",
+      "status": "PLANNED"
+    },
+    {
+      "id": "E02",
+      "name": "Serving satellite candidate-set coverage",
+      "primary_cell": "CELL_032",
+      "primary_objective": "RO1",
+      "status": "PLANNED"
+    },
+    {
+      "id": "E03",
+      "name": "Elevation-based selection preference",
+      "primary_cell": "CELL_035",
+      "primary_objective": "RO2",
+      "status": "PLANNED"
+    },
+    {
+      "id": "E04",
+      "name": "Slant-range-based selection preference",
+      "primary_cell": "CELL_035",
+      "primary_objective": "RO2",
+      "status": "PLANNED"
+    },
+    {
+      "id": "E05",
+      "name": "Remaining visibility preference",
+      "primary_cell": "CELL_036",
+      "primary_objective": "RO3",
+      "status": "PLANNED"
+    },
+    {
+      "id": "E06",
+      "name": "Vehicle speed versus handover frequency",
+      "primary_cell": "CELL_037",
+      "primary_objective": "RO3",
+      "status": "PLANNED"
+    },
+    {
+      "id": "E07",
+      "name": "Vehicle heading versus association stability",
+      "primary_cell": "CELL_037",
+      "primary_objective": "RO3",
+      "status": "PLANNED"
+    },
+    {
+      "id": "E08",
+      "name": "Latitude versus visible satellite density",
+      "primary_cell": "CELL_034",
+      "primary_objective": "RO1",
+      "status": "PLANNED"
+    },
+    {
+      "id": "E09",
+      "name": "Satellite generation and inclination effects",
+      "primary_cell": "CELL_035",
+      "primary_objective": "RO2",
+      "status": "PLANNED"
+    },
+    {
+      "id": "E10",
+      "name": "Visibility versus measured throughput",
+      "primary_cell": "CELL_038",
+      "primary_objective": "RO6",
+      "status": "PLANNED"
+    },
+    {
+      "id": "E11",
+      "name": "Visibility versus measured gateway latency",
+      "primary_cell": "CELL_038",
+      "primary_objective": "RO6",
+      "status": "PLANNED"
+    },
+    {
+      "id": "E12",
+      "name": "Visibility versus measured end-to-end latency",
+      "primary_cell": "CELL_038",
+      "primary_objective": "RO6",
+      "status": "PLANNED"
+    },
+    {
+      "id": "E13",
+      "name": "Visibility versus measured jitter",
+      "primary_cell": "CELL_038",
+      "primary_objective": "RO6",
+      "status": "PLANNED"
+    },
+    {
+      "id": "E14",
+      "name": "Conventional association baseline comparison",
+      "primary_cell": "CELL_049",
+      "primary_objective": "RO5",
+      "status": "PLANNED"
+    },
+    {
+      "id": "E15",
+      "name": "Machine learning baseline comparison",
+      "primary_cell": "CELL_049",
+      "primary_objective": "RO5",
+      "status": "PLANNED"
+    },
+    {
+      "id": "E16",
+      "name": "Proposed VA-LEO performance",
+      "primary_cell": "CELL_049",
+      "primary_objective": "RO4",
+      "status": "PLANNED"
+    },
+    {
+      "id": "E17",
+      "name": "Top-K satellite ranking evaluation",
+      "primary_cell": "CELL_050",
+      "primary_objective": "RO5",
+      "status": "PLANNED"
+    },
+    {
+      "id": "E18",
+      "name": "Simulated handover frequency reduction",
+      "primary_cell": "CELL_051",
+      "primary_objective": "RO5",
+      "status": "PLANNED"
+    },
+    {
+      "id": "E19",
+      "name": "Simulated association dwell-time comparison",
+      "primary_cell": "CELL_051",
+      "primary_objective": "RO5",
+      "status": "PLANNED"
+    },
+    {
+      "id": "E20",
+      "name": "Feature-group ablation study",
+      "primary_cell": "CELL_052",
+      "primary_objective": "RO7",
+      "status": "PLANNED"
+    },
+    {
+      "id": "E21",
+      "name": "Minimum elevation threshold sensitivity",
+      "primary_cell": "CELL_053",
+      "primary_objective": "RO7",
+      "status": "PLANNED"
+    },
+    {
+      "id": "E22",
+      "name": "Historical TLE freshness sensitivity",
+      "primary_cell": "CELL_053",
+      "primary_objective": "RO7",
+      "status": "PLANNED"
+    },
+    {
+      "id": "E23",
+      "name": "Visibility prediction horizon sensitivity",
+      "primary_cell": "CELL_053",
+      "primary_objective": "RO7",
+      "status": "PLANNED"
+    },
+    {
+      "id": "E24",
+      "name": "Temporal generalization",
+      "primary_cell": "CELL_054",
+      "primary_objective": "RO7",
+      "status": "PLANNED"
+    },
+    {
+      "id": "E25",
+      "name": "Geographical generalization",
+      "primary_cell": "CELL_054",
+      "primary_objective": "RO7",
+      "status": "PLANNED"
+    },
+    {
+      "id": "E26",
+      "name": "Leave-one-PoP-out validation",
+      "primary_cell": "CELL_054",
+      "primary_objective": "RO7",
+      "status": "PLANNED"
+    },
+    {
+      "id": "E27",
+      "name": "Unseen-satellite generalization",
+      "primary_cell": "CELL_054",
+      "primary_objective": "RO7",
+      "status": "PLANNED"
+    },
+    {
+      "id": "E28",
+      "name": "Missing feature robustness",
+      "primary_cell": "CELL_055",
+      "primary_objective": "RO7",
+      "status": "PLANNED"
+    },
+    {
+      "id": "E29",
+      "name": "GPS measurement perturbation robustness",
+      "primary_cell": "CELL_055",
+      "primary_objective": "RO7",
+      "status": "PLANNED"
+    },
+    {
+      "id": "E30",
+      "name": "Estimated association-label uncertainty",
+      "primary_cell": "CELL_055",
+      "primary_objective": "RO7",
+      "status": "PLANNED"
+    },
+    {
+      "id": "E31",
+      "name": "Computational execution time",
+      "primary_cell": "CELL_056",
+      "primary_objective": "RO7",
+      "status": "PLANNED"
+    },
+    {
+      "id": "E32",
+      "name": "Memory consumption and scalability",
+      "primary_cell": "CELL_056",
+      "primary_objective": "RO7",
+      "status": "PLANNED"
+    },
+    {
+      "id": "E33",
+      "name": "Statistical comparison of association methods",
+      "primary_cell": "CELL_056",
+      "primary_objective": "RO5",
+      "status": "PLANNED"
+    },
+    {
+      "id": "E34",
+      "name": "Feature importance and model explainability",
+      "primary_cell": "CELL_057",
+      "primary_objective": "RO7",
+      "status": "PLANNED"
+    },
+    {
+      "id": "E35",
+      "name": "Confidence interval and uncertainty analysis",
+      "primary_cell": "CELL_040",
+      "primary_objective": "RO7",
+      "status": "PLANNED"
+    },
+    {
+      "id": "E36",
+      "name": "Visibility–stability trade-off analysis",
+      "primary_cell": "CELL_051",
+      "primary_objective": "RO5",
+      "status": "PLANNED"
+    }
+  ],
+  "figures": {
+    "Fig01": "Research methodology architecture",
+    "Fig02": "Dataset integration framework",
+    "Fig03": "Cross-US vehicular trajectory map",
+    "Fig04": "Vehicle speed distribution",
+    "Fig05": "Temporal measurement coverage",
+    "Fig06": "Visible satellite density",
+    "Fig07": "Satellite elevation distribution",
+    "Fig08": "Azimuth–elevation visibility plot",
+    "Fig09": "Satellite slant-range distribution",
+    "Fig10": "Remaining visibility duration distribution",
+    "Fig11": "Feature correlation heatmap",
+    "Fig12": "Visibility versus throughput",
+    "Fig13": "Visibility versus latency",
+    "Fig14": "Mobility versus handover frequency",
+    "Fig15": "Association dwell-time distribution",
+    "Fig16": "Baseline model comparison",
+    "Fig17": "Top-K ranking performance",
+    "Fig18": "Precision–recall curves",
+    "Fig19": "Handover comparison",
+    "Fig20": "Ablation study results",
+    "Fig21": "Elevation threshold sensitivity",
+    "Fig22": "Temporal and spatial generalization",
+    "Fig23": "SHAP feature importance",
+    "Fig24": "Feature dependence and interactions",
+    "Fig25": "Computational scalability and efficiency"
+  },
+  "hypotheses": {
+    "H1": {
+      "statement": "Satellite elevation significantly influences satellite association.",
+      "status": "NOT_TESTED"
+    },
+    "H2": {
+      "statement": "Satellite slant range is associated with satellite selection probability.",
+      "status": "NOT_TESTED"
+    },
+    "H3": {
+      "statement": "Predicted remaining visibility duration improves association stability.",
+      "status": "NOT_TESTED"
+    },
+    "H4": {
+      "statement": "Vehicular mobility characteristics are associated with handover frequency.",
+      "status": "NOT_TESTED"
+    },
+    "H5": {
+      "statement": "Combining multiple visibility features improves association prediction compared with individual-feature baselines.",
+      "status": "NOT_TESTED"
+    },
+    "H6": {
+      "statement": "Satellite visibility characteristics are associated with observed throughput and latency.",
+      "status": "NOT_TESTED"
+    },
+    "H7": {
+      "statement": "The proposed visibility-aware framework generalizes to held-out temporal and geographical segments.",
+      "status": "NOT_TESTED"
+    },
+    "H8": {
+      "statement": "Incorporating association stability reduces simulated unnecessary satellite transitions.",
+      "status": "NOT_TESTED"
+    }
+  },
+  "objectives": {
+    "RO1": "Reconstruct historical LEO satellite visibility along vehicular trajectories.",
+    "RO2": "Investigate relationships between satellite visibility and estimated association decisions.",
+    "RO3": "Evaluate the influence of vehicular mobility on satellite association stability.",
+    "RO4": "Develop a visibility-aware satellite association framework.",
+    "RO5": "Compare the proposed framework against conventional association baselines.",
+    "RO6": "Investigate relationships between visibility characteristics, throughput and latency.",
+    "RO7": "Evaluate model robustness, generalization and computational efficiency."
+  },
+  "output_policy": {
+    "checkpoint": "Cell-level and batch-level hash-verified persistent checkpoints; full framework scheduled in plan.",
+    "formats": [
+      "Parquet ZSTD",
+      "JSON",
+      "CSV",
+      "Excel",
+      "LaTeX",
+      "PNG 300–600 DPI",
+      "PDF",
+      "SVG"
+    ],
+    "notebook_output": "Current execution and evidence only; no chat or review instructions.",
+    "warnings": "Diagnose and address previous warnings; retain original records; do not suppress."
+  },
+  "phases": [
+    {
+      "cells": [
+        {
+          "cell_id": "CELL_001",
+          "task": "Mount Google Drive and authenticate"
+        },
+        {
+          "cell_id": "CELL_002",
+          "task": "Create complete research directory structure"
+        },
+        {
+          "cell_id": "CELL_003",
+          "task": "Install required Python libraries and Git LFS"
+        },
+        {
+          "cell_id": "CELL_004",
+          "task": "Capture hardware and software environment"
+        },
+        {
+          "cell_id": "CELL_005",
+          "task": "Check RAM, CPU, disk and Drive storage"
+        },
+        {
+          "cell_id": "CELL_006",
+          "task": "Freeze project configuration, hypotheses and random seeds"
+        },
+        {
+          "cell_id": "CELL_007",
+          "task": "Develop checkpoint, logging, hashing and recovery functions"
+        },
+        {
+          "cell_id": "CELL_008",
+          "task": "Test checkpoint restoration and environment reproducibility"
+        }
+      ],
+      "name": "Environment and reproducibility",
+      "phase": 1
+    },
+    {
+      "cells": [
+        {
+          "cell_id": "CELL_009",
+          "task": "Configure GitHub repository and SatChecker API sources"
+        },
+        {
+          "cell_id": "CELL_010",
+          "task": "Resolve and pin GitHub commit version and file inventory"
+        },
+        {
+          "cell_id": "CELL_011",
+          "task": "Automatically download primary dataset using Git LFS"
+        },
+        {
+          "cell_id": "CELL_012",
+          "task": "Verify file sizes, SHA-256 hashes and Parquet integrity"
+        },
+        {
+          "cell_id": "CELL_013",
+          "task": "Extract actual measurement time ranges and satellite inventory"
+        },
+        {
+          "cell_id": "CELL_014",
+          "task": "Automatically download matching historical TLE snapshots"
+        },
+        {
+          "cell_id": "CELL_015",
+          "task": "Validate TLE formats, epochs, checksums and NORAD IDs"
+        },
+        {
+          "cell_id": "CELL_016",
+          "task": "Audit dataset coverage, licenses and source completeness"
+        }
+      ],
+      "name": "Automatic dataset acquisition",
+      "phase": 2
+    },
+    {
+      "cells": [
+        {
+          "cell_id": "CELL_017",
+          "task": "Load all primary Parquet tables and inventory columns"
+        },
+        {
+          "cell_id": "CELL_018",
+          "task": "Analyze missing values, duplicates and inconsistent types"
+        },
+        {
+          "cell_id": "CELL_019",
+          "task": "Standardize timestamps, units and coordinate formats"
+        },
+        {
+          "cell_id": "CELL_020",
+          "task": "Clean GPS trajectories and detect invalid mobility measurements"
+        },
+        {
+          "cell_id": "CELL_021",
+          "task": "Normalize satellite names and resolve NORAD IDs"
+        },
+        {
+          "cell_id": "CELL_022",
+          "task": "Reconstruct handover events and continuous association segments"
+        },
+        {
+          "cell_id": "CELL_023",
+          "task": "Synchronize satellite observations, GPS, throughput and latency"
+        },
+        {
+          "cell_id": "CELL_024",
+          "task": "Validate joins, unmatched records and final sample eligibility"
+        }
+      ],
+      "name": "Data preprocessing and integration",
+      "phase": 3
+    },
+    {
+      "cells": [
+        {
+          "cell_id": "CELL_025",
+          "task": "Configure SGP4 orbital propagation and coordinate conversion"
+        },
+        {
+          "cell_id": "CELL_026",
+          "task": "Validate propagated satellite positions and observed pointing geometry"
+        },
+        {
+          "cell_id": "CELL_027",
+          "task": "Reconstruct historical Starlink candidate constellation"
+        },
+        {
+          "cell_id": "CELL_028",
+          "task": "Calculate geometrically visible candidate satellites along vehicle trajectories"
+        },
+        {
+          "cell_id": "CELL_029",
+          "task": "Calculate elevation, azimuth, slant range and angular rates"
+        },
+        {
+          "cell_id": "CELL_030",
+          "task": "Estimate remaining visibility, elevation margin and predicted dwell time"
+        },
+        {
+          "cell_id": "CELL_031",
+          "task": "Engineer mobility, candidate density and satellite diversity features"
+        },
+        {
+          "cell_id": "CELL_032",
+          "task": "Validate geometry accuracy, candidate coverage and feature leakage"
+        }
+      ],
+      "name": "Orbital reconstruction and visibility",
+      "phase": 4
+    },
+    {
+      "cells": [
+        {
+          "cell_id": "CELL_033",
+          "task": "Descriptive statistics and feature distribution analysis"
+        },
+        {
+          "cell_id": "CELL_034",
+          "task": "Geographical and temporal mobility analysis"
+        },
+        {
+          "cell_id": "CELL_035",
+          "task": "Compare estimated serving satellites against visible alternatives"
+        },
+        {
+          "cell_id": "CELL_036",
+          "task": "Analyze visibility duration and association stability"
+        },
+        {
+          "cell_id": "CELL_037",
+          "task": "Investigate mobility effects on handovers"
+        },
+        {
+          "cell_id": "CELL_038",
+          "task": "Analyze visibility relationships with throughput, RTT and jitter"
+        },
+        {
+          "cell_id": "CELL_039",
+          "task": "Perform statistical hypothesis testing and adjusted regression"
+        },
+        {
+          "cell_id": "CELL_040",
+          "task": "Calculate effect sizes, confidence intervals and multiple-testing corrections"
+        }
+      ],
+      "name": "Empirical and statistical analysis",
+      "phase": 5
+    },
+    {
+      "cells": [
+        {
+          "cell_id": "CELL_041",
+          "task": "Define prediction targets, eligible features and evaluation protocols"
+        },
+        {
+          "cell_id": "CELL_042",
+          "task": "Create leakage-free temporal and geographical data splits"
+        },
+        {
+          "cell_id": "CELL_043",
+          "task": "Implement conventional satellite association baselines"
+        },
+        {
+          "cell_id": "CELL_044",
+          "task": "Develop visibility-aware multi-criteria association scoring"
+        },
+        {
+          "cell_id": "CELL_045",
+          "task": "Train conditional logistic and logistic ranking models"
+        },
+        {
+          "cell_id": "CELL_046",
+          "task": "Train Random Forest and gradient-boosted models"
+        },
+        {
+          "cell_id": "CELL_047",
+          "task": "Develop candidate-ranking and association-stability models"
+        },
+        {
+          "cell_id": "CELL_048",
+          "task": "Perform training-only hyperparameter optimization and freeze models"
+        }
+      ],
+      "name": "Association framework and modelling",
+      "phase": 6
+    },
+    {
+      "cells": [
+        {
+          "cell_id": "CELL_049",
+          "task": "Evaluate frozen models on held-out observations"
+        },
+        {
+          "cell_id": "CELL_050",
+          "task": "Evaluate ranking metrics and candidate-set recall"
+        },
+        {
+          "cell_id": "CELL_051",
+          "task": "Perform sequential association replay and handover comparison"
+        },
+        {
+          "cell_id": "CELL_052",
+          "task": "Conduct feature-group ablation experiments"
+        },
+        {
+          "cell_id": "CELL_053",
+          "task": "Perform elevation threshold, TLE age and prediction-horizon sensitivity"
+        },
+        {
+          "cell_id": "CELL_054",
+          "task": "Evaluate temporal, spatial, PoP and unseen-satellite generalization"
+        },
+        {
+          "cell_id": "CELL_055",
+          "task": "Test missing data, GPS perturbations and association-label uncertainty"
+        },
+        {
+          "cell_id": "CELL_056",
+          "task": "Benchmark model latency, runtime, memory and statistical differences"
+        }
+      ],
+      "name": "Comparative and robustness experiments",
+      "phase": 7
+    },
+    {
+      "cells": [
+        {
+          "cell_id": "CELL_057",
+          "task": "Calculate SHAP values and permutation feature importance"
+        },
+        {
+          "cell_id": "CELL_058",
+          "task": "Conduct feature interaction and partial dependence analysis"
+        },
+        {
+          "cell_id": "CELL_059",
+          "task": "Analyze prediction errors and association failure cases"
+        },
+        {
+          "cell_id": "CELL_060",
+          "task": "Generate publication-quality figures"
+        },
+        {
+          "cell_id": "CELL_061",
+          "task": "Generate manuscript-ready tables and numerical results"
+        },
+        {
+          "cell_id": "CELL_062",
+          "task": "Evaluate research hypotheses and consolidate scientific findings"
+        },
+        {
+          "cell_id": "CELL_063",
+          "task": "Perform final reproducibility, integrity and claim-to-evidence audit"
+        },
+        {
+          "cell_id": "CELL_064",
+          "task": "Export research package and verify final Google Drive backup"
+        }
+      ],
+      "name": "Explainability, findings and final validation",
+      "phase": 8
+    }
+  ],
+  "plan_version": "1.0",
+  "primary_seed": 42,
+  "project": "VA-LEO",
+  "proposed_model": {
+    "id": "P01",
+    "name": "VA-LEO",
+    "score": "w1*E + w2*R + w3*V + w4*M - w5*H",
+    "utilities": {
+      "E": "normalized elevation",
+      "H": "switching penalty",
+      "M": "mobility compatibility",
+      "R": "normalized inverse slant range",
+      "V": "predicted remaining visibility"
+    },
+    "weights": "Training/validation only; nonnegative; normalization and tuning specified before test evaluation."
+  },
+  "random_seeds": [
+    42,
+    123,
+    2026,
+    3407,
+    9999
+  ],
+  "research_title": "Visibility-Aware Satellite Association for Mobile LEO Networks: An Empirical Study Using Real-World Satellite and Vehicular Measurements",
+  "resource_constraints": {
+    "compute_policy": "CPU-compatible",
+    "drive_max_project_bytes": 4500000000,
+    "drive_reserve_bytes": 1220000000,
+    "dynamic_resource_recheck": true,
+    "max_workers": 2,
+    "native_threads_per_worker": 1,
+    "resource_policy_reference": "01_Configuration/cell_05_resource_policy.json",
+    "resource_policy_sha256": "2a41508059586342efb4c387516fe5e594448a41b333899d1a7d3128b84931cc"
+  },
+  "sensitivity": {
+    "gps_perturbation_m": [
+      5,
+      10,
+      25,
+      50
+    ],
+    "minimum_elevation_deg": [
+      10,
+      20,
+      25,
+      30,
+      40
+    ],
+    "missing_feature_percent": [
+      5,
+      10,
+      20,
+      30
+    ],
+    "mobility_boundaries": "Determine from physical definitions and development data only; freeze before held-out testing.",
+    "mobility_groups": [
+      "stationary",
+      "low",
+      "medium",
+      "high"
+    ],
+    "not_operator_thresholds": true,
+    "prediction_horizon_seconds": [
+      30,
+      60,
+      120,
+      300
+    ],
+    "switching_penalty": "Multiple normalized levels; freeze at model specification before evaluation.",
+    "tle_maximum_age_hours": [
+      24,
+      48,
+      72
+    ]
+  },
+  "sources": {
+    "acquisition": "Automatic; Git LFS; HTTP retries and cache; no manual upload.",
+    "historical_policy": "Retrieve matching orbital records for actual observation timestamps; causal prediction uses records with epoch at or before decision time; distinguish epoch from historical publication availability.",
+    "primary_release_year": 2026,
+    "primary_repository": "https://github.com/NUWiNS/LEONET26-A-Cross-US-View-of-Starlink-PoP-and-Satellite-Assignment-Strategy-to-Mobile-Users",
+    "repository_commit": null,
+    "support_documentation": "https://satchecker.readthedocs.io/en/latest/tools_data_access.html",
+    "support_snapshot_example": "https://satchecker.cps.iau.org/tools/tles-at-epoch/?epoch=2460888.5&format=zip"
+  },
+  "statistics": {
+    "alpha": 0.05,
+    "confidence_level": 0.95,
+    "inference": "Use only tests with valid assumptions and adequate independent groups; cluster/block by compatible sessions or contiguous trajectory segments; report effect sizes, CIs, exclusions, multiplicity and negative results.",
+    "multiple_testing": "Benjamini-Hochberg within predeclared hypothesis families",
+    "test_direction": "Two-sided unless a directional test is justified and fixed before evaluating results.",
+    "tests": [
+      "Shapiro-Wilk",
+      "Anderson-Darling",
+      "Pearson correlation",
+      "Spearman correlation",
+      "Kendall tau",
+      "Mann-Whitney U",
+      "Kruskal-Wallis",
+      "Dunn post-hoc",
+      "Wilcoxon signed-rank",
+      "Friedman",
+      "Chi-square",
+      "Fisher exact",
+      "Levene",
+      "conditional logistic regression",
+      "robust or clustered regression",
+      "Poisson or negative binomial regression",
+      "survival analysis",
+      "block bootstrap",
+      "permutation tests",
+      "Benjamini-Hochberg",
+      "VIF"
+    ]
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "cell_id": "CELL_047",
+  "details": {
+    "candidate_rows_scored": 15671917,
+    "checkpoint_sha256": "23c4c30689d9b265a04a9b0a0bc2ec7ea47154baa038e3bd2890931d26e0836b",
+    "covered_choice_sets": 41320,
+    "rankers": [
+      "conditional_logit",
+      "logistic_ranker",
+      "random_forest",
+      "xgboost",
+      "rrf_consensus"
+    ]
+  },
+  "event": "candidate_ranking_and_cross_model_stability_framework_created",
+  "project": "VA-LEO",
+  "utc": "2026-12-17T12:06:44.242485+00:00"
+}

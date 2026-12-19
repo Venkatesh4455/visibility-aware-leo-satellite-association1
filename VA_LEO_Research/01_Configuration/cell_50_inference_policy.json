@@ -1,0 +1,71 @@
+{
+  "B04_audit_scope": "Persisted top-5 ranking rows only; not full candidate-level censoring prevalence.",
+  "bootstrap_replicates": 2000,
+  "comparisons": [
+    [
+      "P01_FREE",
+      "conditional_logit"
+    ],
+    [
+      "P01_FREE",
+      "logistic_ranker"
+    ],
+    [
+      "P01_FREE",
+      "random_forest"
+    ],
+    [
+      "P01_FREE",
+      "xgboost"
+    ],
+    [
+      "P01_FREE",
+      "rrf_consensus"
+    ],
+    [
+      "P01_FREE",
+      "B02_MAX_ELEVATION"
+    ],
+    [
+      "P01_FREE",
+      "B03_MIN_SLANT_RANGE"
+    ],
+    [
+      "P01_FREE",
+      "B04_MAX_REMAINING_VISIBILITY"
+    ]
+  ],
+  "conditional_metrics": "Covered observed-association groups only.",
+  "coverage_adjusted_metrics": "Eligible GPS single-label groups; coverage misses contribute zero.",
+  "fdr_method": "Benjamini-Hochberg",
+  "fdr_scope": "global_all_prespecified_split_mode_metric_comparisons",
+  "interpretation": "Paired differences are group-weighted and runs are the resampling/permutation clusters. Positive P01_FREE-minus-comparator favors P01_FREE.",
+  "metrics": [
+    "top1",
+    "top3",
+    "top5",
+    "mrr",
+    "ndcg5"
+  ],
+  "model_revision": "CELL_048_R1",
+  "modes": [
+    "conditional_covered",
+    "coverage_adjusted_eligible"
+  ],
+  "no_model_refit": true,
+  "no_model_tuning": true,
+  "no_new_candidate_scoring": true,
+  "p_values": "Cluster-level paired sign-flip tests; BH-adjusted globally across the prespecified family.",
+  "permutation_replicates": 4999,
+  "primary_method": "paired_run_cluster_bootstrap_percentile_ci",
+  "protocol": "primary_chronological",
+  "random_seed": 20261217,
+  "source_cell": 49,
+  "splits": [
+    "VALIDATION",
+    "TEST"
+  ],
+  "test_method": "paired_run_cluster_sign_flip_permutation",
+  "test_use": "Diagnostic evaluation only; no model selection, retuning, or refitting.",
+  "test_used_for_model_selection": false
+}

@@ -1,0 +1,13 @@
+{
+  "cell_id": "CELL_049",
+  "details": {
+    "candidate_rows_scored": 10114552,
+    "checkpoint_sha256": "032c25632b06cb0450da5a384b944bb41e3dd085470dea925c5c231a7267a3bc",
+    "heldout_groups": 37961,
+    "model_revision": "CELL_048_R1",
+    "status": "WARNING"
+  },
+  "event": "frozen_heldout_model_evaluation_completed",
+  "project": "VA-LEO",
+  "utc": "2026-12-17T14:43:28.362443+00:00"
+}

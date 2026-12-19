@@ -1,0 +1,23 @@
+{
+  "conditional_metrics": "Covered GPS single-label groups only.",
+  "coverage_adjusted_metrics": "Covered-group ranking successes divided by the full GPS single-label evaluation denominator; coverage misses contribute zero.",
+  "heldout_splits": [
+    "VALIDATION",
+    "TEST"
+  ],
+  "include_history": false,
+  "max_tle_age_hours": 72,
+  "model_revision": "CELL_048_R1",
+  "no_model_refit_or_selection": true,
+  "no_probability_calibration": true,
+  "orbit_track": "retrospective",
+  "pre_split_exposure": "W41-HOLDOUT is disclosed; TEST is not described as untouched prospective confirmation.",
+  "prediction_batch_groups": 80,
+  "probability_interpretation": "Scores are ranking values only; probabilities are not calibrated.",
+  "protocol": "primary_chronological",
+  "rank_tie_break": "descending_score_then_ascending_NORAD_ID",
+  "rrf_constant": 60,
+  "scope": "Frozen held-out evaluation only; no fitting, preprocessing estimation, tuning, calibration, or test-driven selection.",
+  "threshold_deg": 0,
+  "top_k_saved": 5
+}

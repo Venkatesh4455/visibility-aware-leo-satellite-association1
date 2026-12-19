@@ -1,0 +1,10 @@
+{
+  "cell_id": "CELL_031",
+  "details": {
+    "checkpoint_sha256": "fe7e653d9ffea3413ad963528ceec56cb32dc039e28b4c90892c7ae1334bd2a7",
+    "status": "WARNING"
+  },
+  "event": "mobility_density_features_audited",
+  "project": "VA-LEO",
+  "utc": "2026-12-16T10:57:56.157788+00:00"
+}

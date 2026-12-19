@@ -1,0 +1,47 @@
+{
+  "cell_id": "CELL_049",
+  "coverage_source": "06_Processed_Data/cell_42_split_coverage.parquet",
+  "created_utc": "2026-12-17T14:43:16.685989+00:00",
+  "frozen_model_manifest": "06_Processed_Data/cell_48_r1_frozen_model_manifest.json",
+  "max_tle_age_hours": 72,
+  "model_revision": "CELL_048_R1",
+  "models": [
+    "conditional_logit",
+    "logistic_ranker",
+    "random_forest",
+    "xgboost",
+    "rrf_consensus",
+    "P01_FREE",
+    "B02_MAX_ELEVATION",
+    "B03_MIN_SLANT_RANGE",
+    "B04_MAX_REMAINING_VISIBILITY"
+  ],
+  "operator_ground_truth": "NOT_ESTABLISHED",
+  "orbit_track": "retrospective",
+  "outputs": {
+    "06_Processed_Data/cell_49_holdout_group_predictions.parquet": {
+      "path": "06_Processed_Data/cell_49_holdout_group_predictions.parquet",
+      "sha256": "665489c712e398568019acc07731afd7f60f3c9370c820c49cde5d921b5a7085"
+    },
+    "06_Processed_Data/cell_49_holdout_performance_summary.parquet": {
+      "path": "06_Processed_Data/cell_49_holdout_performance_summary.parquet",
+      "sha256": "8d669666b53df339ed31801f2ee7a611bf21dc070c2f4f16f7c82f0c14360c13"
+    },
+    "06_Processed_Data/cell_49_holdout_top5_candidates.parquet": {
+      "path": "06_Processed_Data/cell_49_holdout_top5_candidates.parquet",
+      "sha256": "d5de504397d1383b1e8752dddaf1daa81028dfa28016435333adf3d1379b4cc7"
+    },
+    "06_Processed_Data/cell_49_split_coverage.parquet": {
+      "path": "06_Processed_Data/cell_49_split_coverage.parquet",
+      "sha256": "3457e7db0ffd1f7c4b90f30e2d7a74c24ee479e9e244153497db37d1e0ccb279"
+    }
+  },
+  "plan_version": "1.0",
+  "project": "VA-LEO",
+  "protocol": "primary_chronological",
+  "split_manifest": "06_Processed_Data/cell_42_group_split_manifest.parquet",
+  "test_scored": true,
+  "test_used_for_model_selection": false,
+  "threshold_deg": 0,
+  "validation_scored": true
+}

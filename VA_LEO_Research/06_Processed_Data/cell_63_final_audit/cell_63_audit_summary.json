@@ -1,0 +1,151 @@
+{
+  "project": "VA-LEO",
+  "cell_id": "CELL_063",
+  "status": "PASS_WITH_WARNINGS",
+  "generated_utc": "2026-12-17T20:41:20.779955+00:00",
+  "checkpoint_summary": {
+    "mandatory_expected": 31,
+    "mandatory_verified": 31,
+    "batches_expected": 2,
+    "batches_verified": 2,
+    "discovered_valid": 61,
+    "missing_optional": 1,
+    "invalid_optional": 0,
+    "cell62_status": "WARNING"
+  },
+  "claim_audit": {
+    "proposition_count": 11,
+    "crosswalk_source_count": 14,
+    "claim_traceability_rows": 11,
+    "RP02_B02_fdr_q_values": {
+      "top1": 0.7922105263157896,
+      "top5": 0.0020869565217391303,
+      "mrr": 0.017898305084745762,
+      "ndcg5": 0.000744186046511628
+    },
+    "RP02_B02_fdr_significance": {
+      "top1": false,
+      "top5": true,
+      "mrr": true,
+      "ndcg5": true
+    },
+    "RP03_learned_and_RRF_all_fdr_nonsignificant": true,
+    "RP04_geometry": {
+      "rows": 10,
+      "mean_delta_mrr": -0.22326112770726528,
+      "negative_delta_mrr_rows": 10,
+      "run_cluster_intervals_excluding_zero": {
+        "top1": 10,
+        "top3": 10,
+        "top5": 10,
+        "mrr": 10,
+        "ndcg5": 10
+      }
+    },
+    "RP05_visibility_dwell": {
+      "rows": 10,
+      "mean_delta_mrr": -0.040955762862890585,
+      "negative_delta_mrr_rows": 10,
+      "run_cluster_intervals_excluding_zero": {
+        "top1": 10,
+        "top3": 10,
+        "top5": 10,
+        "mrr": 10,
+        "ndcg5": 10
+      }
+    },
+    "RP06_mobility": {
+      "rows": 10,
+      "mean_delta_mrr": -0.00240130275718268,
+      "negative_delta_mrr_rows": 9,
+      "run_cluster_intervals_excluding_zero": {
+        "top1": 0,
+        "top3": 0,
+        "top5": 0,
+        "mrr": 0,
+        "ndcg5": 0
+      }
+    },
+    "RP06_missingness": {
+      "VALIDATION": 0.714475843962541,
+      "TEST": 0.7866025654824499
+    },
+    "RP07_TLE_recency": {
+      "rows": 10,
+      "mean_delta_mrr": -0.0025332200172605234,
+      "negative_delta_mrr_rows": 7,
+      "run_cluster_intervals_excluding_zero": {
+        "top1": 2,
+        "top3": 1,
+        "top5": 1,
+        "mrr": 2,
+        "ndcg5": 2
+      }
+    },
+    "RP09_generalization_rows": 333,
+    "RP09_generalization_families": [
+      "DOMAIN_SEEN_STATUS",
+      "GEOGRAPHICAL_5DEG_GRID",
+      "TEMPORAL_UTC_DATE",
+      "UNSEEN_SATELLITE",
+      "VALIDATED_POP"
+    ],
+    "RP10_runtime": {
+      "candidate_score_inference_seconds": {
+        "conditional_logit": 0.0001847959997576254,
+        "logistic_ranker": 0.0001999969999815221,
+        "random_forest": 0.23376227099970492,
+        "xgboost": 0.10168985300015265
+      },
+      "within_choice_set_ranking_plus_rrf_seconds": 0.019175320999693213,
+      "model_deserialization_seconds": {
+        "random_forest": 0.8736808640001072,
+        "xgboost": 0.06167107200008104,
+        "conditional_logit": null,
+        "logistic_ranker": null
+      },
+      "candidate_rows": 18156,
+      "choice_sets": 48,
+      "repeats": 9,
+      "benchmark_scope": "small deterministic held-out microbenchmark; not a full-load or end-to-end scalability test"
+    }
+  },
+  "original_hypothesis_entries_in_cell62_output": 0,
+  "warning_statuses_retained": {
+    "W16-LICENSE": "OPEN",
+    "W20-TRAJECTORY": "OPEN_PARTIALLY_AUDITED",
+    "W46-NEGATIVE-SAMPLING": "OPEN",
+    "W48-COMPACT-SEARCH": "DOCUMENTED_LIMITATION",
+    "W41-HOLDOUT": "DOCUMENTED_LIMITATION",
+    "W49-TARGET-PROXY": "DOCUMENTED_LIMITATION",
+    "W51-TRANSITION-PROXY": "DOCUMENTED_LIMITATION",
+    "W54-DOMAIN-GENERALIZATION": "DOCUMENTED_LIMITATION",
+    "W57-SHAP": "DOCUMENTED_LIMITATION",
+    "W58-PDP": "DOCUMENTED_LIMITATION",
+    "W62-HYPOTHESIS-REGISTER": "NOT_FOUND_IN_CELL06_JSON_OUTPUTS",
+    "W62-EVIDENCE-SCOPE": "DOCUMENTED_LIMITATION"
+  },
+  "models_refit": false,
+  "predictions_rescored": false,
+  "new_statistical_tests": false,
+  "splits_modified": false,
+  "full_pinned_environment_verified": false,
+  "cell62_original_report_workbook_preserved": true,
+  "correction_addendum_created": true,
+  "unresolved": {
+    "W16_LICENSE": "OPEN",
+    "W20_TRAJECTORY": "OPEN_PARTIALLY_AUDITED",
+    "W46_NEGATIVE_SAMPLING": "OPEN",
+    "full_pinned_environment": "NOT_VERIFIED",
+    "independent_geography_pop_holdout_fitting": "NOT_PERFORMED",
+    "operator_selected_satellite_ground_truth": "NOT_ESTABLISHED",
+    "operator_handover_ground_truth": "NOT_ESTABLISHED"
+  },
+  "package_versions": {
+    "numpy": "2.4.6",
+    "pandas": "2.2.3",
+    "pyarrow": "23.0.1",
+    "openpyxl": "3.1.5"
+  },
+  "execution_seconds": 65.26
+}

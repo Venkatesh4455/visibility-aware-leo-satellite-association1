@@ -1,0 +1,220 @@
+{
+  "candidate_artifact": {
+    "bytes": 2173630,
+    "path": "06_Processed_Data/cell_28_snapshot_12_visible_candidates.parquet",
+    "readback": "PASS",
+    "rows": 74103,
+    "sha256": "0556369af81af99e8fcf8a2730133d5c01d196289568f42b06e90db47b14cddc"
+  },
+  "cell25_reference_agreement": {
+    "collection_screen": {
+      "comparisons": 0,
+      "max_elevation_range_azimuth_difference": null
+    },
+    "retrospective": {
+      "comparisons": 190,
+      "max_elevation_range_azimuth_difference": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "group_artifact": {
+    "bytes": 41758,
+    "path": "06_Processed_Data/cell_28_snapshot_12_group_visibility.parquet",
+    "readback": "PASS",
+    "rows": 384,
+    "sha256": "4b5c93d906da44590cda78174c793b1ec41f12a54567afaaacf2d0991f91c3cf"
+  },
+  "membership": {
+    "collection_screen": {
+      "eligible_pair_attempts": 28310,
+      "failed_pairs": 0,
+      "gps_groups": 190,
+      "gps_single_label_denominator": 190,
+      "groups": 192,
+      "member_conditional_denominator": 0,
+      "no_gps_groups": 2,
+      "observed_status": {
+        "NO_ELIGIBLE_GPS": 2,
+        "OBSERVED_NOT_IN_CANDIDATE_SET": 190
+      },
+      "source_rows": 192,
+      "thresholds": {
+        "0": {
+          "candidate_rows": 981,
+          "min_median_max": [
+            4,
+            6.0,
+            6
+          ],
+          "observed_hits": 0,
+          "recall_all_gps_single_label": 0.0,
+          "recall_member_conditional": null,
+          "zero_visible_groups": 0
+        },
+        "10": {
+          "candidate_rows": 276,
+          "min_median_max": [
+            1,
+            1.0,
+            2
+          ],
+          "observed_hits": 0,
+          "recall_all_gps_single_label": 0.0,
+          "recall_member_conditional": null,
+          "zero_visible_groups": 0
+        },
+        "20": {
+          "candidate_rows": 183,
+          "min_median_max": [
+            0,
+            1.0,
+            1
+          ],
+          "observed_hits": 0,
+          "recall_all_gps_single_label": 0.0,
+          "recall_member_conditional": null,
+          "zero_visible_groups": 7
+        },
+        "25": {
+          "candidate_rows": 150,
+          "min_median_max": [
+            0,
+            1.0,
+            1
+          ],
+          "observed_hits": 0,
+          "recall_all_gps_single_label": 0.0,
+          "recall_member_conditional": null,
+          "zero_visible_groups": 40
+        },
+        "30": {
+          "candidate_rows": 126,
+          "min_median_max": [
+            0,
+            1.0,
+            1
+          ],
+          "observed_hits": 0,
+          "recall_all_gps_single_label": 0.0,
+          "recall_member_conditional": null,
+          "zero_visible_groups": 64
+        },
+        "40": {
+          "candidate_rows": 89,
+          "min_median_max": [
+            0,
+            0.0,
+            1
+          ],
+          "observed_hits": 0,
+          "recall_all_gps_single_label": 0.0,
+          "recall_member_conditional": null,
+          "zero_visible_groups": 101
+        }
+      },
+      "valid_pairs": 28310
+    },
+    "retrospective": {
+      "eligible_pair_attempts": 1505370,
+      "failed_pairs": 0,
+      "gps_groups": 190,
+      "gps_single_label_denominator": 190,
+      "groups": 192,
+      "member_conditional_denominator": 190,
+      "no_gps_groups": 2,
+      "observed_status": {
+        "NO_ELIGIBLE_GPS": 2,
+        "OBSERVED_ABOVE_HORIZON": 190
+      },
+      "source_rows": 192,
+      "thresholds": {
+        "0": {
+          "candidate_rows": 73122,
+          "min_median_max": [
+            381,
+            385.0,
+            390
+          ],
+          "observed_hits": 190,
+          "recall_all_gps_single_label": 1.0,
+          "recall_member_conditional": 1.0,
+          "zero_visible_groups": 0
+        },
+        "10": {
+          "candidate_rows": 35464,
+          "min_median_max": [
+            182,
+            186.0,
+            192
+          ],
+          "observed_hits": 190,
+          "recall_all_gps_single_label": 1.0,
+          "recall_member_conditional": 1.0,
+          "zero_visible_groups": 0
+        },
+        "20": {
+          "candidate_rows": 16653,
+          "min_median_max": [
+            83,
+            87.5,
+            91
+          ],
+          "observed_hits": 190,
+          "recall_all_gps_single_label": 1.0,
+          "recall_member_conditional": 1.0,
+          "zero_visible_groups": 0
+        },
+        "25": {
+          "candidate_rows": 12563,
+          "min_median_max": [
+            62,
+            67.0,
+            70
+          ],
+          "observed_hits": 190,
+          "recall_all_gps_single_label": 1.0,
+          "recall_member_conditional": 1.0,
+          "zero_visible_groups": 0
+        },
+        "30": {
+          "candidate_rows": 10076,
+          "min_median_max": [
+            45,
+            53.5,
+            59
+          ],
+          "observed_hits": 190,
+          "recall_all_gps_single_label": 1.0,
+          "recall_member_conditional": 1.0,
+          "zero_visible_groups": 0
+        },
+        "40": {
+          "candidate_rows": 6141,
+          "min_median_max": [
+            26,
+            32.0,
+            39
+          ],
+          "observed_hits": 190,
+          "recall_all_gps_single_label": 1.0,
+          "recall_member_conditional": 1.0,
+          "zero_visible_groups": 0
+        }
+      },
+      "valid_pairs": 1505370
+    }
+  },
+  "sgp4_error_codes_eligible_pairs": {
+    "collection_screen": {
+      "0": 28310
+    },
+    "retrospective": {
+      "0": 1505370
+    }
+  },
+  "snapshot_utc": "2025-08-09T00:00:00Z",
+  "visible_rows": 74103
+}

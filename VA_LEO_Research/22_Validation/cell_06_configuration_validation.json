@@ -1,0 +1,49 @@
+{
+  "cell_id": "CELL_006",
+  "checks": {
+    "configuration_freeze": "PASS",
+    "fresh_imports": "PASS",
+    "persistent_evidence": "PASS",
+    "plan_inventory": "PASS",
+    "previous_evidence": "PASS",
+    "research_versions": "PASS",
+    "seeds": "PASS",
+    "storage_preflight": "PASS"
+  },
+  "completed_utc": "2026-12-16T06:10:39.761808+00:00",
+  "configuration_sha256": "51b8380b899a1bc94dd441299946152dc4fc1ad39ffcadb5f4b351930c5afefc",
+  "execution_seconds": 9.93,
+  "master_plan_sha256": "54c3cdb1182db8463f1ff77776939704def2d691929d2552c06a29988d45299b",
+  "pip_check": {
+    "output": "No broken requirements found.",
+    "returncode": 0
+  },
+  "plan_version": "1.0",
+  "predecessor": {
+    "index_sha256": "4c04dbdb3180dbf427d032db2fe70e39c1efca1c4d3c2001ed80758278f230dd",
+    "requirements_sha256": "6005cb95cb03cadcb27b9d1f07ca82e63d708a45f7edd7965e7f7ea6a0666b23",
+    "resource_policy_sha256": "2a41508059586342efb4c387516fe5e594448a41b333899d1a7d3128b84931cc",
+    "status": "PASS"
+  },
+  "project": "VA-LEO",
+  "seed_application": {
+    "current_interpreter_hash_seed_reinitialized": false,
+    "generator_default_seed": 42,
+    "max_workers": 2,
+    "native_threads_per_worker": 1,
+    "numpy_legacy": 42,
+    "probe": "PASS",
+    "python_random": 42,
+    "pythonhashseed_environment_before": null,
+    "pythonhashseed_for_child_processes": "42"
+  },
+  "started_utc": "2026-12-16T06:10:29.836651+00:00",
+  "status": "PASS",
+  "storage_preflight": {
+    "estimated_max_write_bytes": 1049859,
+    "mount_free_bytes": 6143557632,
+    "project_logical_bytes_before": 34345,
+    "quota_basis": "Cell 05 verified account snapshot plus live mount preflight for small evidence; no new account quota query."
+  },
+  "warnings": []
+}

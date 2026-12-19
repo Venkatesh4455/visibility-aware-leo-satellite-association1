@@ -1,0 +1,649 @@
+{
+  "cell_id": "CELL_061",
+  "created_utc": "2026-12-17T19:50:47.593828+00:00",
+  "formats": [
+    "CSV",
+    "XLSX",
+    "LaTeX"
+  ],
+  "latex_table_count": 16,
+  "models_refit": false,
+  "new_statistical_tests": false,
+  "outputs": {
+    "06_Processed_Data/cell_61_tables/README_cell_61_tables.txt": {
+      "bytes": 621,
+      "sha256": "b9fb0ab121afbc42d9aa8f7b14cdcf5f0f9e688a365186a06204921d16e20d49"
+    },
+    "06_Processed_Data/cell_61_tables/t01_candidate_coverage.csv": {
+      "bytes": 1148,
+      "sha256": "4049b1f80c8ee610cabe1c8e2c78d1f68ff9f2eda2ae1545d608997b0d2c691f"
+    },
+    "06_Processed_Data/cell_61_tables/t01_candidate_coverage.tex": {
+      "bytes": 1791,
+      "sha256": "e71e43abedb2240bfc528dc7458ab49e21953f4090a8828c0970af463be8f512"
+    },
+    "06_Processed_Data/cell_61_tables/t02_heldout_ranking.csv": {
+      "bytes": 2519,
+      "sha256": "4f75a267048b71f2ba50760bc0c5528fa53bfe7432bb8746bf3cc0b7a86c95b2"
+    },
+    "06_Processed_Data/cell_61_tables/t02_heldout_ranking.tex": {
+      "bytes": 2263,
+      "sha256": "55318e5d5740a76845be29bb933dbf36e971566f51064c0c1a0d48245e045221"
+    },
+    "06_Processed_Data/cell_61_tables/t03_statistical_comparisons.csv": {
+      "bytes": 5188,
+      "sha256": "2a636af55db0daa03f85778bbbc1c8df886cf3fbe74ac71ce6dd5e71842ba0f0"
+    },
+    "06_Processed_Data/cell_61_tables/t03_statistical_comparisons.tex": {
+      "bytes": 4862,
+      "sha256": "8365ad065638f8b6d069648b7af64cd497b6fd0755450efc16ad413e6adeba73"
+    },
+    "06_Processed_Data/cell_61_tables/t04_feature_ablation.csv": {
+      "bytes": 5820,
+      "sha256": "f68cadb81338eb1fffa8d8aff89f13db0df3c0c2ce229a08895f01e38abde26d"
+    },
+    "06_Processed_Data/cell_61_tables/t04_feature_ablation.tex": {
+      "bytes": 4488,
+      "sha256": "87992c024371fe992e7e751c99790eda8a7b901dc4b6e13101d71859b0710821"
+    },
+    "06_Processed_Data/cell_61_tables/t05_sensitivity.csv": {
+      "bytes": 30085,
+      "sha256": "87d624ddaad2d6ee3fb222859bcec3bd665d594e0c2128187459dbc8c9fde35c"
+    },
+    "06_Processed_Data/cell_61_tables/t05_sensitivity.tex": {
+      "bytes": 34162,
+      "sha256": "142a4a4dd94c55c5a057704e9d6d5a1994cd3cf19001980102a05657f362173d"
+    },
+    "06_Processed_Data/cell_61_tables/t06_generalization.csv": {
+      "bytes": 44956,
+      "sha256": "a19be99fd90b71102b3a8fd3cb92a97c62a2f5d1ff666c4cf460ef09f3cb668e"
+    },
+    "06_Processed_Data/cell_61_tables/t06_generalization.tex": {
+      "bytes": 37704,
+      "sha256": "3ec452853d6c141e7d8d257dc92fd7997692769f848680622b85e01d5f60a709"
+    },
+    "06_Processed_Data/cell_61_tables/t07_runtime_latency.csv": {
+      "bytes": 999,
+      "sha256": "08424aff0e8d24a5e68637d8bac24c90705af95e3ea88b7b6337ee6086eb47d9"
+    },
+    "06_Processed_Data/cell_61_tables/t07_runtime_latency.tex": {
+      "bytes": 1470,
+      "sha256": "574048a8a7e738125e8dbdafd6a9d4a6357734e6e1e6081a428a91b47a2f4b8d"
+    },
+    "06_Processed_Data/cell_61_tables/t08_memory_resources.csv": {
+      "bytes": 11480,
+      "sha256": "3be9d50b4e67338e0f814befb4ece07bdd45ad4152f3b19fc135ac29949f011b"
+    },
+    "06_Processed_Data/cell_61_tables/t08_memory_resources.tex": {
+      "bytes": 12581,
+      "sha256": "6e4ea35542081c1f10e4125b23135e6516b671814bd9ebe1bf74adf48f1d50ae"
+    },
+    "06_Processed_Data/cell_61_tables/t09_shap_importance.csv": {
+      "bytes": 7814,
+      "sha256": "18c2a35486963c676e58a3865f8b00dffeddbb558a2fce73c69b278d26463177"
+    },
+    "06_Processed_Data/cell_61_tables/t09_shap_importance.tex": {
+      "bytes": 7652,
+      "sha256": "72d74103cb2e0feb3f494b53335677ee4485759d404da33ee506a0f5ac28cad8"
+    },
+    "06_Processed_Data/cell_61_tables/t10_permutation_importance.csv": {
+      "bytes": 34556,
+      "sha256": "04f369a5f1741bd6e972183fa22c4a418d0622e94a1b39c1a30644271730ad66"
+    },
+    "06_Processed_Data/cell_61_tables/t10_permutation_importance.tex": {
+      "bytes": 26579,
+      "sha256": "1351975ad294dae0a48aee3ee018ec6ed4bd0048b71b1be7bf7fad09b36c4efc"
+    },
+    "06_Processed_Data/cell_61_tables/t11_pdp_profiles.csv": {
+      "bytes": 12954,
+      "sha256": "7fec50cb2cafe69e4c1e74cad315dd567dd45ecb4171c3c8223491640e51c8c6"
+    },
+    "06_Processed_Data/cell_61_tables/t11_pdp_profiles.tex": {
+      "bytes": 11935,
+      "sha256": "fb50585f2947f40ff75910992e41096308fd5e0de4d24be919cc15392cf9a9cb"
+    },
+    "06_Processed_Data/cell_61_tables/t12_interactions.csv": {
+      "bytes": 4306,
+      "sha256": "c0898790921fea9b18ab7c422b4ef7b04885301e92c37a200412d120737d7ea7"
+    },
+    "06_Processed_Data/cell_61_tables/t12_interactions.tex": {
+      "bytes": 4326,
+      "sha256": "15414a31c0f17dbf72a584b6c63646f0ce801019d2dcd57a2295c8ba5fd5b15d"
+    },
+    "06_Processed_Data/cell_61_tables/t13_prediction_errors.csv": {
+      "bytes": 10427,
+      "sha256": "d80f3170da1d1cb25bf48150ea0b4e01a0f91f6685f74fe779817f939c913c51"
+    },
+    "06_Processed_Data/cell_61_tables/t13_prediction_errors.tex": {
+      "bytes": 11232,
+      "sha256": "058bc247d34dba5a864a05ed06de86a6ee09003f1441d98a50932753cbe9da8d"
+    },
+    "06_Processed_Data/cell_61_tables/t14_transitions.csv": {
+      "bytes": 7010,
+      "sha256": "97464d6fa27bfd43479413d0e597777b4fbbdc5afb50e70bdd18c9334443acb0"
+    },
+    "06_Processed_Data/cell_61_tables/t14_transitions.tex": {
+      "bytes": 6130,
+      "sha256": "a1e858f00962c5d3656736f74df778e18c058f702d16a97d68b60151d4e9e425"
+    },
+    "06_Processed_Data/cell_61_tables/t15_failure_profiles.csv": {
+      "bytes": 6229,
+      "sha256": "254bbd89ab57629c72889f4b7dbd538315cc951633feb1142b6d795dc6b13c07"
+    },
+    "06_Processed_Data/cell_61_tables/t15_failure_profiles.tex": {
+      "bytes": 6179,
+      "sha256": "e188cf9c7c6365689ae84661d7ac2f8c14efa7c41043247b7240b55d30ce70e6"
+    },
+    "06_Processed_Data/cell_61_tables/t16_gps_cohorts.csv": {
+      "bytes": 11121,
+      "sha256": "3d0a0bb0e282ddeff39205ecd01ef2c64d180eed93cd1542e007b6624482d149"
+    },
+    "06_Processed_Data/cell_61_tables/t16_gps_cohorts.tex": {
+      "bytes": 10965,
+      "sha256": "b94810a3a442ddc3e8d911e443b70727b1a50e37f0cbdaf850a805caf264bd47"
+    },
+    "06_Processed_Data/cell_61_tables/t17_run_concentration.csv": {
+      "bytes": 179421,
+      "sha256": "37cb9b2f328df4804138ea6358cc74c1431f49a5b04d49deeae5c223f153c84c"
+    },
+    "06_Processed_Data/cell_61_tables/va_leo_manuscript_tables.xlsx": {
+      "bytes": 248100,
+      "sha256": "a54cb3624af8eea8def178ae19c3e2b4b125b9e543a6f839b0caf2a425424836"
+    }
+  },
+  "plan_version": "1.1",
+  "predictions_rescored": false,
+  "project": "VA-LEO",
+  "research_title": "Visibility-Aware Satellite Association for Mobile LEO Networks: An Empirical Study Using Real-World Satellite and Vehicular Measurements",
+  "roadmap_task": "Generate manuscript-ready tables and numerical results",
+  "source_artifact_count": 16,
+  "source_artifacts": [
+    {
+      "path": "06_Processed_Data/cell_59_ranker_error_metrics.parquet",
+      "sha256": "7277eca47705012d3c961300e1517b51100267755a6082b01de838efb9c2bce6"
+    },
+    {
+      "path": "06_Processed_Data/cell_56_existing_statistical_comparisons.parquet",
+      "sha256": "da49a2c791796ceeca30ac843d9905c50574b0f6294e10b865e5b1762ada2e8f"
+    },
+    {
+      "path": "06_Processed_Data/cell_52_feature_group_ablation_summary.parquet",
+      "sha256": "d542aded9ba8dd1bc73d5bccd67a3f2e061a7aa9ab7418f61d9e57d7d1810c1f"
+    },
+    {
+      "path": "06_Processed_Data/cell_53_sensitivity_summary.parquet",
+      "sha256": "9fcfd7845b7c5b3c150dc1654e8d0c0c414ea08bc9fa937181c8e5771b13f396"
+    },
+    {
+      "path": "06_Processed_Data/cell_54_generalization_summary.parquet",
+      "sha256": "82fa6a1a1b270c00b3d29a9e83b7890d8367016aa4b1a273646a5d370d4230e7"
+    },
+    {
+      "path": "06_Processed_Data/cell_56_runtime_benchmark.parquet",
+      "sha256": "a2515774323de9fd4c07ffc3c9d0d890eacf0544ac66993bc63143f6e9e7167f"
+    },
+    {
+      "path": "22_Validation/cell_56_computational_validation.json",
+      "sha256": "dd8f3849533649750fcca1503732bc9e98fc0804b76497f8423bb1234e251935"
+    },
+    {
+      "path": "06_Processed_Data/cell_57_shap_importance_summary.parquet",
+      "sha256": "635a86ac3daaf612da58efc44debb276354b24c65e7322229e2661b0c6290a20"
+    },
+    {
+      "path": "06_Processed_Data/cell_57_permutation_importance_detail.parquet",
+      "sha256": "4ac8b252598a360c7dd578f4a8c8c81d35c422d2f316b63f89362b6565cb3904"
+    },
+    {
+      "path": "06_Processed_Data/cell_58_pdp_1d_summary.parquet",
+      "sha256": "28db076befa7f24881f219b43ad17bd1c3afa4e79061d8b3136a8d03ac8040db"
+    },
+    {
+      "path": "06_Processed_Data/cell_58_interaction_summary.parquet",
+      "sha256": "9d9b165bff1279de93022e289ca17b814dea7d93326dde12dbd282a77d03177d"
+    },
+    {
+      "path": "06_Processed_Data/cell_59_prediction_error_summary.parquet",
+      "sha256": "92f2fd5a61cbe69d22174428f572dcd2cfdbd82212ba601c7d4e87be0dcac8d4"
+    },
+    {
+      "path": "06_Processed_Data/cell_59_transition_error_summary.parquet",
+      "sha256": "507013a4f88d1c4ee965a171f5f80b946c2502c693969a4fba765fc9a0c5aa69"
+    },
+    {
+      "path": "06_Processed_Data/cell_59_failure_profiles.parquet",
+      "sha256": "ec0bb126e016940bffebd918e15e56bcc957378401e4497656986228067c8552"
+    },
+    {
+      "path": "06_Processed_Data/cell_59_gps_r5_crosscheck.parquet",
+      "sha256": "99d00b64652635f293c8901a2a74a763c3c52be32103966b2d6ca26349b851dd"
+    },
+    {
+      "path": "06_Processed_Data/cell_59_run_error_concentration.parquet",
+      "sha256": "4145e7939f9ad570e18b9708ae30a39c3575bc60f68be60b28cde55b2f57fb94"
+    }
+  ],
+  "splits_modified": false,
+  "table_count": 17,
+  "table_inventory": [
+    {
+      "caption": "Candidate-set coverage by split and ranking method",
+      "columns": [
+        "split",
+        "ranker",
+        "eligible_groups",
+        "covered_groups",
+        "coverage_misses",
+        "candidate_coverage"
+      ],
+      "csv_path": "06_Processed_Data/cell_61_tables/t01_candidate_coverage.csv",
+      "latex_exported": true,
+      "latex_path": "06_Processed_Data/cell_61_tables/t01_candidate_coverage.tex",
+      "note": "Coverage is the fraction of evaluation-eligible observed associations present in the generated candidate set.",
+      "rows": 18,
+      "sheet_name": "T01_Coverage",
+      "source_artifacts": [
+        "ranker_metrics"
+      ],
+      "table_id": "T01_candidate_coverage"
+    },
+    {
+      "caption": "Held-out satellite-association ranking performance",
+      "columns": [
+        "split",
+        "ranker",
+        "conditional_top1",
+        "conditional_top3",
+        "conditional_top5",
+        "conditional_mrr",
+        "coverage_adjusted_top1",
+        "coverage_adjusted_top5"
+      ],
+      "csv_path": "06_Processed_Data/cell_61_tables/t02_heldout_ranking.csv",
+      "latex_exported": true,
+      "latex_path": "06_Processed_Data/cell_61_tables/t02_heldout_ranking.tex",
+      "note": "Conditional metrics are calculated on covered groups; coverage-adjusted metrics use all eligible groups. Do not compare them as the same denominator.",
+      "rows": 18,
+      "sheet_name": "T02_Ranking",
+      "source_artifacts": [
+        "ranker_metrics"
+      ],
+      "table_id": "T02_heldout_ranking"
+    },
+    {
+      "caption": "Paired held-out ranking comparisons with multiplicity adjustment",
+      "columns": [
+        "split",
+        "metric_scope",
+        "ranker_a",
+        "ranker_b",
+        "metric",
+        "delta_a_minus_b",
+        "ci95_low",
+        "ci95_high",
+        "p_value_cluster_signflip",
+        "q_value_bh_global",
+        "fdr_significant_0_05"
+      ],
+      "csv_path": "06_Processed_Data/cell_61_tables/t03_statistical_comparisons.csv",
+      "latex_exported": true,
+      "latex_path": "06_Processed_Data/cell_61_tables/t03_statistical_comparisons.tex",
+      "note": "Existing Cell 50 inference reused; no new tests were run in Cell 61.",
+      "rows": 32,
+      "sheet_name": "T03_Statistics",
+      "source_artifacts": [
+        "statistical"
+      ],
+      "table_id": "T03_statistical_comparisons"
+    },
+    {
+      "caption": "Feature-group ablation and ranking-metric changes",
+      "columns": [
+        "split",
+        "ranker",
+        "feature_group",
+        "full_mrr",
+        "ablated_mrr",
+        "delta_mrr",
+        "run_cluster_ci95_low_delta_mrr",
+        "run_cluster_ci95_high_delta_mrr"
+      ],
+      "csv_path": "06_Processed_Data/cell_61_tables/t04_feature_ablation.csv",
+      "latex_exported": true,
+      "latex_path": "06_Processed_Data/cell_61_tables/t04_feature_ablation.tex",
+      "note": "Frozen-model group permutation/ablation evidence; not causal feature effects or reduced-feature retraining.",
+      "rows": 40,
+      "sheet_name": "T04_Ablation",
+      "source_artifacts": [
+        "ablation"
+      ],
+      "table_id": "T04_feature_ablation"
+    },
+    {
+      "caption": "Elevation, TLE-age and prediction-horizon sensitivity",
+      "columns": [
+        "scenario_id",
+        "scenario_family",
+        "split",
+        "cohort",
+        "ranker",
+        "minimum_elevation_deg",
+        "maximum_tle_age_hours",
+        "visibility_horizon_cap_seconds",
+        "conditional_mrr"
+      ],
+      "csv_path": "06_Processed_Data/cell_61_tables/t05_sensitivity.csv",
+      "latex_exported": true,
+      "latex_path": "06_Processed_Data/cell_61_tables/t05_sensitivity.tex",
+      "note": "Sensitivity scenarios are reported as recorded in Cell 53; no scenario is selected using TEST.",
+      "rows": 312,
+      "sheet_name": "T05_Sensitivity",
+      "source_artifacts": [
+        "sensitivity"
+      ],
+      "table_id": "T05_sensitivity"
+    },
+    {
+      "caption": "Temporal, geographical, PoP and unseen-satellite diagnostics",
+      "columns": [
+        "analysis_family",
+        "split",
+        "ranker",
+        "eligible_groups",
+        "covered_groups",
+        "candidate_coverage",
+        "conditional_top1",
+        "conditional_top5",
+        "conditional_mrr",
+        "unconditional_mrr"
+      ],
+      "csv_path": "06_Processed_Data/cell_61_tables/t06_generalization.csv",
+      "latex_exported": true,
+      "latex_path": "06_Processed_Data/cell_61_tables/t06_generalization.tex",
+      "note": "Subgroup diagnostics are descriptive. Primary TEST categories do not isolate time, geography and PoP effects.",
+      "rows": 333,
+      "sheet_name": "T06_Generalization",
+      "source_artifacts": [
+        "generalization"
+      ],
+      "table_id": "T06_generalization"
+    },
+    {
+      "caption": "Frozen-model inference latency and runtime benchmark",
+      "columns": [
+        "stage",
+        "model",
+        "candidate_rows",
+        "median_seconds",
+        "p95_seconds",
+        "milliseconds_per_1000_candidates",
+        "candidate_rows_per_second"
+      ],
+      "csv_path": "06_Processed_Data/cell_61_tables/t07_runtime_latency.csv",
+      "latex_exported": true,
+      "latex_path": "06_Processed_Data/cell_61_tables/t07_runtime_latency.tex",
+      "note": "Cell 56 sampled inference benchmark; not a full end-to-end pipeline or network handover runtime.",
+      "rows": 9,
+      "sheet_name": "T07_Runtime",
+      "source_artifacts": [
+        "runtime"
+      ],
+      "table_id": "T07_runtime_latency"
+    },
+    {
+      "caption": "Computational memory and resource measurements",
+      "columns": [
+        "metric",
+        "value"
+      ],
+      "csv_path": "06_Processed_Data/cell_61_tables/t08_memory_resources.csv",
+      "latex_exported": true,
+      "latex_path": "06_Processed_Data/cell_61_tables/t08_memory_resources.tex",
+      "note": "RSS snapshots and process-wide high-water mark are not isolated per-model peak allocations.",
+      "rows": 88,
+      "sheet_name": "T08_Memory",
+      "source_artifacts": [
+        "memory_validation"
+      ],
+      "table_id": "T08_memory_resources"
+    },
+    {
+      "caption": "Global SHAP feature importance by model and split",
+      "columns": [
+        "split",
+        "model",
+        "feature",
+        "mean_abs_shap",
+        "mean_shap",
+        "shap_sd",
+        "importance_rank",
+        "score_scale",
+        "explained_rows",
+        "background_rows",
+        "permutation_paths"
+      ],
+      "csv_path": "06_Processed_Data/cell_61_tables/t09_shap_importance.csv",
+      "latex_exported": true,
+      "latex_path": "06_Processed_Data/cell_61_tables/t09_shap_importance.tex",
+      "note": "Compare feature rankings within each model. Raw SHAP magnitudes are not directly comparable across different score scales.",
+      "rows": 56,
+      "sheet_name": "T09_SHAP",
+      "source_artifacts": [
+        "shap"
+      ],
+      "table_id": "T09_shap_importance"
+    },
+    {
+      "caption": "Group-aware permutation importance on ranking performance",
+      "columns": [
+        "split",
+        "model",
+        "feature",
+        "groups",
+        "baseline_mrr",
+        "mrr_importance_drop",
+        "baseline_ndcg5",
+        "ndcg5_importance_drop"
+      ],
+      "csv_path": "06_Processed_Data/cell_61_tables/t10_permutation_importance.csv",
+      "latex_exported": true,
+      "latex_path": "06_Processed_Data/cell_61_tables/t10_permutation_importance.tex",
+      "note": "Positive importance drop means ranking performance decreased after within-choice-set permutation; descriptive sample evidence only.",
+      "rows": 280,
+      "sheet_name": "T10_Permutation",
+      "source_artifacts": [
+        "permutation"
+      ],
+      "table_id": "T10_permutation_importance"
+    },
+    {
+      "caption": "One-way partial-dependence profiles by model and split",
+      "columns": [
+        "split",
+        "model",
+        "feature",
+        "grid_min_q10_q90",
+        "grid_max_q10_q90",
+        "pdp_score_min",
+        "pdp_score_max",
+        "pdp_score_range",
+        "baseline_mean_score",
+        "score_scale",
+        "n_background_candidates",
+        "n_groups",
+        "grid_strategy",
+        "feature_unique_values",
+        "grid_point_count",
+        "feature_variation_status"
+      ],
+      "csv_path": "06_Processed_Data/cell_61_tables/t11_pdp_profiles.csv",
+      "latex_exported": true,
+      "latex_path": "06_Processed_Data/cell_61_tables/t11_pdp_profiles.tex",
+      "note": "PDP is a model-behaviour diagnostic. Strong elevation/slant-range correlation limits isolated-feature interpretation.",
+      "rows": 56,
+      "sheet_name": "T11_PDP",
+      "source_artifacts": [
+        "pdp_summary"
+      ],
+      "table_id": "T11_pdp_profiles"
+    },
+    {
+      "caption": "Two-way feature interaction contrasts and support diagnostics",
+      "columns": [
+        "split",
+        "model",
+        "feature_a",
+        "feature_b",
+        "mean_abs_interaction_contrast",
+        "max_abs_interaction_contrast",
+        "interaction_contrast_sd",
+        "relative_interaction_magnitude",
+        "low_support_grid_cells_lt5",
+        "grid_cells",
+        "minimum_grid_cell_n",
+        "maximum_grid_cell_n",
+        "score_scale"
+      ],
+      "csv_path": "06_Processed_Data/cell_61_tables/t12_interactions.csv",
+      "latex_exported": true,
+      "latex_path": "06_Processed_Data/cell_61_tables/t12_interactions.tex",
+      "note": "Low-support grid cells and correlated predictors make interaction surfaces exploratory, not definitive physical interactions.",
+      "rows": 24,
+      "sheet_name": "T12_Interactions",
+      "source_artifacts": [
+        "interaction_summary"
+      ],
+      "table_id": "T12_interactions"
+    },
+    {
+      "caption": "Prediction-error and association-failure summary",
+      "columns": [
+        "split",
+        "ranker",
+        "error_class",
+        "groups",
+        "mean_candidate_count",
+        "eligible_groups",
+        "share_of_eligible"
+      ],
+      "csv_path": "06_Processed_Data/cell_61_tables/t13_prediction_errors.csv",
+      "latex_exported": true,
+      "latex_path": "06_Processed_Data/cell_61_tables/t13_prediction_errors.tex",
+      "note": "Candidate coverage failures are distinguished from ranking failures; labels remain observed-association proxies.",
+      "rows": 108,
+      "sheet_name": "T13_Errors",
+      "source_artifacts": [
+        "prediction_errors"
+      ],
+      "table_id": "T13_prediction_errors"
+    },
+    {
+      "caption": "Sequential observed-association transition diagnostics",
+      "columns": [
+        "split",
+        "ranker",
+        "scope",
+        "edge_count",
+        "true_positive_proxy_transitions",
+        "false_positive_proxy_transitions",
+        "false_negative_proxy_transitions",
+        "true_negative_proxy_nontransitions",
+        "transition_precision",
+        "transition_recall",
+        "transition_f1",
+        "transition_agreement",
+        "observed_proxy_transition_rate",
+        "predicted_transition_rate"
+      ],
+      "csv_path": "06_Processed_Data/cell_61_tables/t14_transitions.csv",
+      "latex_exported": true,
+      "latex_path": "06_Processed_Data/cell_61_tables/t14_transitions.tex",
+      "note": "Observed association-transition proxy; not verified Starlink operator handover ground truth.",
+      "rows": 36,
+      "sheet_name": "T14_Transitions",
+      "source_artifacts": [
+        "transitions"
+      ],
+      "table_id": "T14_transitions"
+    },
+    {
+      "caption": "Prediction-failure profiles by cohort and evaluation dimension",
+      "columns": [
+        "profile_type",
+        "split",
+        "ranker",
+        "profile_value",
+        "eligible_groups",
+        "candidate_coverage",
+        "conditional_top1",
+        "conditional_top5"
+      ],
+      "csv_path": "06_Processed_Data/cell_61_tables/t15_failure_profiles.csv",
+      "latex_exported": true,
+      "latex_path": "06_Processed_Data/cell_61_tables/t15_failure_profiles.tex",
+      "note": "Profile-level differences are descriptive and do not establish causal subgroup effects.",
+      "rows": 54,
+      "sheet_name": "T15_Failures",
+      "source_artifacts": [
+        "failure_profiles"
+      ],
+      "table_id": "T15_failure_profiles"
+    },
+    {
+      "caption": "Corrected GPS-cohort ranking and coverage cross-check",
+      "columns": [
+        "split",
+        "gps_cohort",
+        "ranker",
+        "crosscheck_status",
+        "eligible_groups",
+        "ranked_groups",
+        "ranking_coverage",
+        "top1",
+        "top5",
+        "mrr_conditional",
+        "mrr_unconditional"
+      ],
+      "csv_path": "06_Processed_Data/cell_61_tables/t16_gps_cohorts.csv",
+      "latex_exported": true,
+      "latex_path": "06_Processed_Data/cell_61_tables/t16_gps_cohorts.tex",
+      "note": "Uses Cell 55 R5 corrected GPS cohort definitions; coordinate perturbation and trajectory ground-truth validation remain open.",
+      "rows": 72,
+      "sheet_name": "T16_GPS",
+      "source_artifacts": [
+        "gps_crosscheck"
+      ],
+      "table_id": "T16_gps_cohorts"
+    },
+    {
+      "caption": "Run-level prediction-error concentration (supplementary detail)",
+      "columns": [
+        "split",
+        "ranker",
+        "run_id",
+        "eligible_groups",
+        "coverage_misses",
+        "covered_groups",
+        "top1_correct_groups",
+        "top5_correct_groups",
+        "top1_miss_groups_covered",
+        "top5_miss_groups_covered",
+        "candidate_coverage",
+        "conditional_top1",
+        "conditional_top5"
+      ],
+      "csv_path": "06_Processed_Data/cell_61_tables/t17_run_concentration.csv",
+      "latex_exported": false,
+      "latex_path": null,
+      "note": "Supplementary descriptive detail; not a table of independent candidate-level statistical observations.",
+      "rows": 1908,
+      "sheet_name": "T17_Run_Appendix",
+      "source_artifacts": [
+        "run_concentration"
+      ],
+      "table_id": "T17_run_concentration"
+    }
+  ],
+  "test_used_for_model_selection": false,
+  "workbook_path": "06_Processed_Data/cell_61_tables/va_leo_manuscript_tables.xlsx"
+}

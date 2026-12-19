@@ -1,0 +1,4274 @@
+{
+  "days": {
+    "2025-08-04": {
+      "groups": 9690,
+      "primary_candidate_groups": 7847
+    },
+    "2025-08-05": {
+      "groups": 10729,
+      "primary_candidate_groups": 7963
+    },
+    "2025-08-06": {
+      "groups": 10862,
+      "primary_candidate_groups": 7708
+    },
+    "2025-08-07": {
+      "groups": 10850,
+      "primary_candidate_groups": 6671
+    },
+    "2025-08-08": {
+      "groups": 10151,
+      "primary_candidate_groups": 6923
+    },
+    "2025-08-09": {
+      "groups": 13175,
+      "primary_candidate_groups": 8142
+    },
+    "2025-08-10": {
+      "groups": 13161,
+      "primary_candidate_groups": 9617
+    },
+    "2025-08-11": {
+      "groups": 12264,
+      "primary_candidate_groups": 8047
+    },
+    "2025-08-12": {
+      "groups": 5512,
+      "primary_candidate_groups": 3988
+    }
+  },
+  "runs": [
+    {
+      "collection_candidate_groups": 0,
+      "groups": 198,
+      "past_only_gps_groups": 101,
+      "primary_candidate_groups": 99,
+      "run_id": "1754326213166",
+      "strict_gps_groups": 22
+    },
+    {
+      "collection_candidate_groups": 0,
+      "groups": 194,
+      "past_only_gps_groups": 179,
+      "primary_candidate_groups": 174,
+      "run_id": "1754326587348",
+      "strict_gps_groups": 168
+    },
+    {
+      "collection_candidate_groups": 0,
+      "groups": 187,
+      "past_only_gps_groups": 145,
+      "primary_candidate_groups": 143,
+      "run_id": "1754327000331",
+      "strict_gps_groups": 117
+    },
+    {
+      "collection_candidate_groups": 0,
+      "groups": 187,
+      "past_only_gps_groups": 185,
+      "primary_candidate_groups": 184,
+      "run_id": "1754327372864",
+      "strict_gps_groups": 185
+    },
+    {
+      "collection_candidate_groups": 0,
+      "groups": 182,
+      "past_only_gps_groups": 173,
+      "primary_candidate_groups": 173,
+      "run_id": "1754327797704",
+      "strict_gps_groups": 166
+    },
+    {
+      "collection_candidate_groups": 0,
+      "groups": 158,
+      "past_only_gps_groups": 140,
+      "primary_candidate_groups": 139,
+      "run_id": "1754328202648",
+      "strict_gps_groups": 126
+    },
+    {
+      "collection_candidate_groups": 0,
+      "groups": 189,
+      "past_only_gps_groups": 188,
+      "primary_candidate_groups": 186,
+      "run_id": "1754328679626",
+      "strict_gps_groups": 188
+    },
+    {
+      "collection_candidate_groups": 0,
+      "groups": 188,
+      "past_only_gps_groups": 185,
+      "primary_candidate_groups": 185,
+      "run_id": "1754329041973",
+      "strict_gps_groups": 185
+    },
+    {
+      "collection_candidate_groups": 0,
+      "groups": 175,
+      "past_only_gps_groups": 174,
+      "primary_candidate_groups": 174,
+      "run_id": "1754329405611",
+      "strict_gps_groups": 174
+    },
+    {
+      "collection_candidate_groups": 0,
+      "groups": 181,
+      "past_only_gps_groups": 180,
+      "primary_candidate_groups": 180,
+      "run_id": "1754329783320",
+      "strict_gps_groups": 180
+    },
+    {
+      "collection_candidate_groups": 0,
+      "groups": 196,
+      "past_only_gps_groups": 194,
+      "primary_candidate_groups": 187,
+      "run_id": "1754330419638",
+      "strict_gps_groups": 194
+    },
+    {
+      "collection_candidate_groups": 0,
+      "groups": 194,
+      "past_only_gps_groups": 192,
+      "primary_candidate_groups": 171,
+      "run_id": "1754330792069",
+      "strict_gps_groups": 192
+    },
+    {
+      "collection_candidate_groups": 0,
+      "groups": 187,
+      "past_only_gps_groups": 183,
+      "primary_candidate_groups": 179,
+      "run_id": "1754331156334",
+      "strict_gps_groups": 181
+    },
+    {
+      "collection_candidate_groups": 0,
+      "groups": 186,
+      "past_only_gps_groups": 185,
+      "primary_candidate_groups": 185,
+      "run_id": "1754331582989",
+      "strict_gps_groups": 185
+    },
+    {
+      "collection_candidate_groups": 0,
+      "groups": 182,
+      "past_only_gps_groups": 179,
+      "primary_candidate_groups": 177,
+      "run_id": "1754331960307",
+      "strict_gps_groups": 179
+    },
+    {
+      "collection_candidate_groups": 0,
+      "groups": 194,
+      "past_only_gps_groups": 191,
+      "primary_candidate_groups": 184,
+      "run_id": "1754332528973",
+      "strict_gps_groups": 191
+    },
+    {
+      "collection_candidate_groups": 0,
+      "groups": 190,
+      "past_only_gps_groups": 188,
+      "primary_candidate_groups": 75,
+      "run_id": "1754332994175",
+      "strict_gps_groups": 188
+    },
+    {
+      "collection_candidate_groups": 0,
+      "groups": 188,
+      "past_only_gps_groups": 187,
+      "primary_candidate_groups": 107,
+      "run_id": "1754333356349",
+      "strict_gps_groups": 187
+    },
+    {
+      "collection_candidate_groups": 0,
+      "groups": 166,
+      "past_only_gps_groups": 164,
+      "primary_candidate_groups": 159,
+      "run_id": "1754333759991",
+      "strict_gps_groups": 164
+    },
+    {
+      "collection_candidate_groups": 0,
+      "groups": 110,
+      "past_only_gps_groups": 109,
+      "primary_candidate_groups": 104,
+      "run_id": "1754336255049",
+      "strict_gps_groups": 109
+    },
+    {
+      "collection_candidate_groups": 0,
+      "groups": 191,
+      "past_only_gps_groups": 188,
+      "primary_candidate_groups": 180,
+      "run_id": "1754336625495",
+      "strict_gps_groups": 188
+    },
+    {
+      "collection_candidate_groups": 0,
+      "groups": 192,
+      "past_only_gps_groups": 190,
+      "primary_candidate_groups": 190,
+      "run_id": "1754337010053",
+      "strict_gps_groups": 190
+    },
+    {
+      "collection_candidate_groups": 0,
+      "groups": 186,
+      "past_only_gps_groups": 185,
+      "primary_candidate_groups": 185,
+      "run_id": "1754337372545",
+      "strict_gps_groups": 185
+    },
+    {
+      "collection_candidate_groups": 0,
+      "groups": 185,
+      "past_only_gps_groups": 154,
+      "primary_candidate_groups": 144,
+      "run_id": "1754337743713",
+      "strict_gps_groups": 123
+    },
+    {
+      "collection_candidate_groups": 0,
+      "groups": 197,
+      "past_only_gps_groups": 195,
+      "primary_candidate_groups": 160,
+      "run_id": "1754338110966",
+      "strict_gps_groups": 195
+    },
+    {
+      "collection_candidate_groups": 0,
+      "groups": 191,
+      "past_only_gps_groups": 169,
+      "primary_candidate_groups": 157,
+      "run_id": "1754338474814",
+      "strict_gps_groups": 150
+    },
+    {
+      "collection_candidate_groups": 0,
+      "groups": 194,
+      "past_only_gps_groups": 134,
+      "primary_candidate_groups": 131,
+      "run_id": "1754338866955",
+      "strict_gps_groups": 63
+    },
+    {
+      "collection_candidate_groups": 0,
+      "groups": 194,
+      "past_only_gps_groups": 119,
+      "primary_candidate_groups": 112,
+      "run_id": "1754339238841",
+      "strict_gps_groups": 42
+    },
+    {
+      "collection_candidate_groups": 0,
+      "groups": 182,
+      "past_only_gps_groups": 97,
+      "primary_candidate_groups": 95,
+      "run_id": "1754339618591",
+      "strict_gps_groups": 12
+    },
+    {
+      "collection_candidate_groups": 0,
+      "groups": 193,
+      "past_only_gps_groups": 106,
+      "primary_candidate_groups": 58,
+      "run_id": "1754339979205",
+      "strict_gps_groups": 9
+    },
+    {
+      "collection_candidate_groups": 0,
+      "groups": 195,
+      "past_only_gps_groups": 155,
+      "primary_candidate_groups": 152,
+      "run_id": "1754340514274",
+      "strict_gps_groups": 114
+    },
+    {
+      "collection_candidate_groups": 0,
+      "groups": 187,
+      "past_only_gps_groups": 180,
+      "primary_candidate_groups": 180,
+      "run_id": "1754341057053",
+      "strict_gps_groups": 176
+    },
+    {
+      "collection_candidate_groups": 0,
+      "groups": 182,
+      "past_only_gps_groups": 181,
+      "primary_candidate_groups": 177,
+      "run_id": "1754341495760",
+      "strict_gps_groups": 181
+    },
+    {
+      "collection_candidate_groups": 0,
+      "groups": 192,
+      "past_only_gps_groups": 190,
+      "primary_candidate_groups": 190,
+      "run_id": "1754342126224",
+      "strict_gps_groups": 190
+    },
+    {
+      "collection_candidate_groups": 0,
+      "groups": 191,
+      "past_only_gps_groups": 190,
+      "primary_candidate_groups": 151,
+      "run_id": "1754342510579",
+      "strict_gps_groups": 190
+    },
+    {
+      "collection_candidate_groups": 0,
+      "groups": 193,
+      "past_only_gps_groups": 191,
+      "primary_candidate_groups": 148,
+      "run_id": "1754342879704",
+      "strict_gps_groups": 191
+    },
+    {
+      "collection_candidate_groups": 0,
+      "groups": 184,
+      "past_only_gps_groups": 184,
+      "primary_candidate_groups": 182,
+      "run_id": "1754343269250",
+      "strict_gps_groups": 184
+    },
+    {
+      "collection_candidate_groups": 0,
+      "groups": 195,
+      "past_only_gps_groups": 193,
+      "primary_candidate_groups": 144,
+      "run_id": "1754345415009",
+      "strict_gps_groups": 193
+    },
+    {
+      "collection_candidate_groups": 0,
+      "groups": 200,
+      "past_only_gps_groups": 180,
+      "primary_candidate_groups": 94,
+      "run_id": "1754345779450",
+      "strict_gps_groups": 158
+    },
+    {
+      "collection_candidate_groups": 0,
+      "groups": 188,
+      "past_only_gps_groups": 162,
+      "primary_candidate_groups": 162,
+      "run_id": "1754346231499",
+      "strict_gps_groups": 136
+    },
+    {
+      "collection_candidate_groups": 0,
+      "groups": 187,
+      "past_only_gps_groups": 184,
+      "primary_candidate_groups": 179,
+      "run_id": "1754346621061",
+      "strict_gps_groups": 184
+    },
+    {
+      "collection_candidate_groups": 0,
+      "groups": 177,
+      "past_only_gps_groups": 0,
+      "primary_candidate_groups": 0,
+      "run_id": "1754347096199",
+      "strict_gps_groups": 0
+    },
+    {
+      "collection_candidate_groups": 0,
+      "groups": 194,
+      "past_only_gps_groups": 192,
+      "primary_candidate_groups": 184,
+      "run_id": "1754347479053",
+      "strict_gps_groups": 192
+    },
+    {
+      "collection_candidate_groups": 0,
+      "groups": 194,
+      "past_only_gps_groups": 193,
+      "primary_candidate_groups": 189,
+      "run_id": "1754347844195",
+      "strict_gps_groups": 193
+    },
+    {
+      "collection_candidate_groups": 0,
+      "groups": 188,
+      "past_only_gps_groups": 168,
+      "primary_candidate_groups": 160,
+      "run_id": "1754348224806",
+      "strict_gps_groups": 148
+    },
+    {
+      "collection_candidate_groups": 0,
+      "groups": 184,
+      "past_only_gps_groups": 123,
+      "primary_candidate_groups": 119,
+      "run_id": "1754348726807",
+      "strict_gps_groups": 51
+    },
+    {
+      "collection_candidate_groups": 0,
+      "groups": 193,
+      "past_only_gps_groups": 179,
+      "primary_candidate_groups": 177,
+      "run_id": "1754349086900",
+      "strict_gps_groups": 160
+    },
+    {
+      "collection_candidate_groups": 0,
+      "groups": 194,
+      "past_only_gps_groups": 187,
+      "primary_candidate_groups": 187,
+      "run_id": "1754349446734",
+      "strict_gps_groups": 182
+    },
+    {
+      "collection_candidate_groups": 0,
+      "groups": 187,
+      "past_only_gps_groups": 106,
+      "primary_candidate_groups": 105,
+      "run_id": "1754349824461",
+      "strict_gps_groups": 1
+    },
+    {
+      "collection_candidate_groups": 0,
+      "groups": 185,
+      "past_only_gps_groups": 117,
+      "primary_candidate_groups": 116,
+      "run_id": "1754350252416",
+      "strict_gps_groups": 34
+    },
+    {
+      "collection_candidate_groups": 0,
+      "groups": 172,
+      "past_only_gps_groups": 93,
+      "primary_candidate_groups": 88,
+      "run_id": "1754350627507",
+      "strict_gps_groups": 2
+    },
+    {
+      "collection_candidate_groups": 0,
+      "groups": 191,
+      "past_only_gps_groups": 190,
+      "primary_candidate_groups": 186,
+      "run_id": "1754350998295",
+      "strict_gps_groups": 190
+    },
+    {
+      "collection_candidate_groups": 0,
+      "groups": 191,
+      "past_only_gps_groups": 188,
+      "primary_candidate_groups": 170,
+      "run_id": "1754406457478",
+      "strict_gps_groups": 188
+    },
+    {
+      "collection_candidate_groups": 0,
+      "groups": 189,
+      "past_only_gps_groups": 188,
+      "primary_candidate_groups": 184,
+      "run_id": "1754406913742",
+      "strict_gps_groups": 188
+    },
+    {
+      "collection_candidate_groups": 0,
+      "groups": 167,
+      "past_only_gps_groups": 167,
+      "primary_candidate_groups": 157,
+      "run_id": "1754411710572",
+      "strict_gps_groups": 167
+    },
+    {
+      "collection_candidate_groups": 0,
+      "groups": 189,
+      "past_only_gps_groups": 180,
+      "primary_candidate_groups": 177,
+      "run_id": "1754412063179",
+      "strict_gps_groups": 166
+    },
+    {
+      "collection_candidate_groups": 0,
+      "groups": 190,
+      "past_only_gps_groups": 145,
+      "primary_candidate_groups": 137,
+      "run_id": "1754412415845",
+      "strict_gps_groups": 90
+    },
+    {
+      "collection_candidate_groups": 0,
+      "groups": 189,
+      "past_only_gps_groups": 83,
+      "primary_candidate_groups": 83,
+      "run_id": "1754412768450",
+      "strict_gps_groups": 1
+    },
+    {
+      "collection_candidate_groups": 0,
+      "groups": 182,
+      "past_only_gps_groups": 82,
+      "primary_candidate_groups": 79,
+      "run_id": "1754413275781",
+      "strict_gps_groups": 5
+    },
+    {
+      "collection_candidate_groups": 0,
+      "groups": 193,
+      "past_only_gps_groups": 92,
+      "primary_candidate_groups": 91,
+      "run_id": "1754413628374",
+      "strict_gps_groups": 3
+    },
+    {
+      "collection_candidate_groups": 0,
+      "groups": 186,
+      "past_only_gps_groups": 167,
+      "primary_candidate_groups": 163,
+      "run_id": "1754413980989",
+      "strict_gps_groups": 153
+    },
+    {
+      "collection_candidate_groups": 0,
+      "groups": 183,
+      "past_only_gps_groups": 137,
+      "primary_candidate_groups": 136,
+      "run_id": "1754414333631",
+      "strict_gps_groups": 82
+    },
+    {
+      "collection_candidate_groups": 0,
+      "groups": 182,
+      "past_only_gps_groups": 112,
+      "primary_candidate_groups": 111,
+      "run_id": "1754414753168",
+      "strict_gps_groups": 30
+    },
+    {
+      "collection_candidate_groups": 0,
+      "groups": 185,
+      "past_only_gps_groups": 184,
+      "primary_candidate_groups": 177,
+      "run_id": "1754415105827",
+      "strict_gps_groups": 184
+    },
+    {
+      "collection_candidate_groups": 0,
+      "groups": 193,
+      "past_only_gps_groups": 153,
+      "primary_candidate_groups": 152,
+      "run_id": "1754415458441",
+      "strict_gps_groups": 118
+    },
+    {
+      "collection_candidate_groups": 0,
+      "groups": 188,
+      "past_only_gps_groups": 84,
+      "primary_candidate_groups": 83,
+      "run_id": "1754415811063",
+      "strict_gps_groups": 0
+    },
+    {
+      "collection_candidate_groups": 0,
+      "groups": 191,
+      "past_only_gps_groups": 159,
+      "primary_candidate_groups": 157,
+      "run_id": "1754416322978",
+      "strict_gps_groups": 136
+    },
+    {
+      "collection_candidate_groups": 0,
+      "groups": 183,
+      "past_only_gps_groups": 182,
+      "primary_candidate_groups": 149,
+      "run_id": "1754416675573",
+      "strict_gps_groups": 182
+    },
+    {
+      "collection_candidate_groups": 13,
+      "groups": 141,
+      "past_only_gps_groups": 101,
+      "primary_candidate_groups": 87,
+      "run_id": "1754417028167",
+      "strict_gps_groups": 48
+    },
+    {
+      "collection_candidate_groups": 19,
+      "groups": 189,
+      "past_only_gps_groups": 106,
+      "primary_candidate_groups": 106,
+      "run_id": "1754417380793",
+      "strict_gps_groups": 37
+    },
+    {
+      "collection_candidate_groups": 59,
+      "groups": 190,
+      "past_only_gps_groups": 171,
+      "primary_candidate_groups": 164,
+      "run_id": "1754417788151",
+      "strict_gps_groups": 150
+    },
+    {
+      "collection_candidate_groups": 47,
+      "groups": 185,
+      "past_only_gps_groups": 184,
+      "primary_candidate_groups": 183,
+      "run_id": "1754418140699",
+      "strict_gps_groups": 184
+    },
+    {
+      "collection_candidate_groups": 22,
+      "groups": 184,
+      "past_only_gps_groups": 184,
+      "primary_candidate_groups": 183,
+      "run_id": "1754418493305",
+      "strict_gps_groups": 184
+    },
+    {
+      "collection_candidate_groups": 43,
+      "groups": 141,
+      "past_only_gps_groups": 140,
+      "primary_candidate_groups": 140,
+      "run_id": "1754418845886",
+      "strict_gps_groups": 140
+    },
+    {
+      "collection_candidate_groups": 90,
+      "groups": 185,
+      "past_only_gps_groups": 185,
+      "primary_candidate_groups": 161,
+      "run_id": "1754420397554",
+      "strict_gps_groups": 185
+    },
+    {
+      "collection_candidate_groups": 76,
+      "groups": 180,
+      "past_only_gps_groups": 152,
+      "primary_candidate_groups": 148,
+      "run_id": "1754420750176",
+      "strict_gps_groups": 139
+    },
+    {
+      "collection_candidate_groups": 90,
+      "groups": 195,
+      "past_only_gps_groups": 109,
+      "primary_candidate_groups": 107,
+      "run_id": "1754421102818",
+      "strict_gps_groups": 23
+    },
+    {
+      "collection_candidate_groups": 45,
+      "groups": 194,
+      "past_only_gps_groups": 102,
+      "primary_candidate_groups": 100,
+      "run_id": "1754421455543",
+      "strict_gps_groups": 1
+    },
+    {
+      "collection_candidate_groups": 105,
+      "groups": 182,
+      "past_only_gps_groups": 181,
+      "primary_candidate_groups": 177,
+      "run_id": "1754421851794",
+      "strict_gps_groups": 181
+    },
+    {
+      "collection_candidate_groups": 90,
+      "groups": 187,
+      "past_only_gps_groups": 187,
+      "primary_candidate_groups": 173,
+      "run_id": "1754422204402",
+      "strict_gps_groups": 187
+    },
+    {
+      "collection_candidate_groups": 40,
+      "groups": 180,
+      "past_only_gps_groups": 179,
+      "primary_candidate_groups": 177,
+      "run_id": "1754422557114",
+      "strict_gps_groups": 179
+    },
+    {
+      "collection_candidate_groups": 106,
+      "groups": 197,
+      "past_only_gps_groups": 196,
+      "primary_candidate_groups": 160,
+      "run_id": "1754422910701",
+      "strict_gps_groups": 196
+    },
+    {
+      "collection_candidate_groups": 70,
+      "groups": 192,
+      "past_only_gps_groups": 191,
+      "primary_candidate_groups": 172,
+      "run_id": "1754423360170",
+      "strict_gps_groups": 191
+    },
+    {
+      "collection_candidate_groups": 33,
+      "groups": 189,
+      "past_only_gps_groups": 172,
+      "primary_candidate_groups": 162,
+      "run_id": "1754423712794",
+      "strict_gps_groups": 160
+    },
+    {
+      "collection_candidate_groups": 63,
+      "groups": 185,
+      "past_only_gps_groups": 184,
+      "primary_candidate_groups": 183,
+      "run_id": "1754424065445",
+      "strict_gps_groups": 184
+    },
+    {
+      "collection_candidate_groups": 24,
+      "groups": 178,
+      "past_only_gps_groups": 94,
+      "primary_candidate_groups": 91,
+      "run_id": "1754424418077",
+      "strict_gps_groups": 0
+    },
+    {
+      "collection_candidate_groups": 61,
+      "groups": 187,
+      "past_only_gps_groups": 138,
+      "primary_candidate_groups": 137,
+      "run_id": "1754425081578",
+      "strict_gps_groups": 93
+    },
+    {
+      "collection_candidate_groups": 48,
+      "groups": 193,
+      "past_only_gps_groups": 192,
+      "primary_candidate_groups": 179,
+      "run_id": "1754425434229",
+      "strict_gps_groups": 192
+    },
+    {
+      "collection_candidate_groups": 111,
+      "groups": 186,
+      "past_only_gps_groups": 184,
+      "primary_candidate_groups": 184,
+      "run_id": "1754425786792",
+      "strict_gps_groups": 184
+    },
+    {
+      "collection_candidate_groups": 27,
+      "groups": 179,
+      "past_only_gps_groups": 173,
+      "primary_candidate_groups": 167,
+      "run_id": "1754426139432",
+      "strict_gps_groups": 171
+    },
+    {
+      "collection_candidate_groups": 51,
+      "groups": 194,
+      "past_only_gps_groups": 193,
+      "primary_candidate_groups": 183,
+      "run_id": "1754426560698",
+      "strict_gps_groups": 193
+    },
+    {
+      "collection_candidate_groups": 60,
+      "groups": 192,
+      "past_only_gps_groups": 118,
+      "primary_candidate_groups": 108,
+      "run_id": "1754426913314",
+      "strict_gps_groups": 60
+    },
+    {
+      "collection_candidate_groups": 61,
+      "groups": 188,
+      "past_only_gps_groups": 111,
+      "primary_candidate_groups": 108,
+      "run_id": "1754427266032",
+      "strict_gps_groups": 36
+    },
+    {
+      "collection_candidate_groups": 35,
+      "groups": 188,
+      "past_only_gps_groups": 130,
+      "primary_candidate_groups": 127,
+      "run_id": "1754427618656",
+      "strict_gps_groups": 69
+    },
+    {
+      "collection_candidate_groups": 47,
+      "groups": 190,
+      "past_only_gps_groups": 188,
+      "primary_candidate_groups": 183,
+      "run_id": "1754429263792",
+      "strict_gps_groups": 188
+    },
+    {
+      "collection_candidate_groups": 4,
+      "groups": 178,
+      "past_only_gps_groups": 86,
+      "primary_candidate_groups": 82,
+      "run_id": "1754429616391",
+      "strict_gps_groups": 1
+    },
+    {
+      "collection_candidate_groups": 0,
+      "groups": 163,
+      "past_only_gps_groups": 116,
+      "primary_candidate_groups": 113,
+      "run_id": "1754429980259",
+      "strict_gps_groups": 64
+    },
+    {
+      "collection_candidate_groups": 40,
+      "groups": 194,
+      "past_only_gps_groups": 119,
+      "primary_candidate_groups": 119,
+      "run_id": "1754430332876",
+      "strict_gps_groups": 39
+    },
+    {
+      "collection_candidate_groups": 12,
+      "groups": 189,
+      "past_only_gps_groups": 95,
+      "primary_candidate_groups": 95,
+      "run_id": "1754430752322",
+      "strict_gps_groups": 1
+    },
+    {
+      "collection_candidate_groups": 30,
+      "groups": 191,
+      "past_only_gps_groups": 91,
+      "primary_candidate_groups": 78,
+      "run_id": "1754431104923",
+      "strict_gps_groups": 6
+    },
+    {
+      "collection_candidate_groups": 81,
+      "groups": 182,
+      "past_only_gps_groups": 118,
+      "primary_candidate_groups": 113,
+      "run_id": "1754431457550",
+      "strict_gps_groups": 49
+    },
+    {
+      "collection_candidate_groups": 1,
+      "groups": 162,
+      "past_only_gps_groups": 119,
+      "primary_candidate_groups": 113,
+      "run_id": "1754431812297",
+      "strict_gps_groups": 86
+    },
+    {
+      "collection_candidate_groups": 11,
+      "groups": 189,
+      "past_only_gps_groups": 117,
+      "primary_candidate_groups": 116,
+      "run_id": "1754432214253",
+      "strict_gps_groups": 31
+    },
+    {
+      "collection_candidate_groups": 34,
+      "groups": 191,
+      "past_only_gps_groups": 189,
+      "primary_candidate_groups": 186,
+      "run_id": "1754432566860",
+      "strict_gps_groups": 189
+    },
+    {
+      "collection_candidate_groups": 22,
+      "groups": 187,
+      "past_only_gps_groups": 90,
+      "primary_candidate_groups": 88,
+      "run_id": "1754432919440",
+      "strict_gps_groups": 1
+    },
+    {
+      "collection_candidate_groups": 90,
+      "groups": 181,
+      "past_only_gps_groups": 130,
+      "primary_candidate_groups": 130,
+      "run_id": "1754433272036",
+      "strict_gps_groups": 86
+    },
+    {
+      "collection_candidate_groups": 28,
+      "groups": 195,
+      "past_only_gps_groups": 109,
+      "primary_candidate_groups": 106,
+      "run_id": "1754433798132",
+      "strict_gps_groups": 0
+    },
+    {
+      "collection_candidate_groups": 34,
+      "groups": 193,
+      "past_only_gps_groups": 89,
+      "primary_candidate_groups": 87,
+      "run_id": "1754434150810",
+      "strict_gps_groups": 0
+    },
+    {
+      "collection_candidate_groups": 56,
+      "groups": 191,
+      "past_only_gps_groups": 132,
+      "primary_candidate_groups": 127,
+      "run_id": "1754434503346",
+      "strict_gps_groups": 85
+    },
+    {
+      "collection_candidate_groups": 21,
+      "groups": 191,
+      "past_only_gps_groups": 156,
+      "primary_candidate_groups": 154,
+      "run_id": "1754434856098",
+      "strict_gps_groups": 126
+    },
+    {
+      "collection_candidate_groups": 0,
+      "groups": 185,
+      "past_only_gps_groups": 0,
+      "primary_candidate_groups": 0,
+      "run_id": "1754488462780",
+      "strict_gps_groups": 0
+    },
+    {
+      "collection_candidate_groups": 0,
+      "groups": 177,
+      "past_only_gps_groups": 175,
+      "primary_candidate_groups": 151,
+      "run_id": "1754488815423",
+      "strict_gps_groups": 175
+    },
+    {
+      "collection_candidate_groups": 0,
+      "groups": 193,
+      "past_only_gps_groups": 130,
+      "primary_candidate_groups": 122,
+      "run_id": "1754489167960",
+      "strict_gps_groups": 84
+    },
+    {
+      "collection_candidate_groups": 0,
+      "groups": 192,
+      "past_only_gps_groups": 189,
+      "primary_candidate_groups": 185,
+      "run_id": "1754489520530",
+      "strict_gps_groups": 189
+    },
+    {
+      "collection_candidate_groups": 0,
+      "groups": 188,
+      "past_only_gps_groups": 103,
+      "primary_candidate_groups": 103,
+      "run_id": "1754489935034",
+      "strict_gps_groups": 0
+    },
+    {
+      "collection_candidate_groups": 0,
+      "groups": 183,
+      "past_only_gps_groups": 82,
+      "primary_candidate_groups": 82,
+      "run_id": "1754490287539",
+      "strict_gps_groups": 1
+    },
+    {
+      "collection_candidate_groups": 0,
+      "groups": 181,
+      "past_only_gps_groups": 89,
+      "primary_candidate_groups": 88,
+      "run_id": "1754490640177",
+      "strict_gps_groups": 0
+    },
+    {
+      "collection_candidate_groups": 0,
+      "groups": 197,
+      "past_only_gps_groups": 113,
+      "primary_candidate_groups": 110,
+      "run_id": "1754490992718",
+      "strict_gps_groups": 3
+    },
+    {
+      "collection_candidate_groups": 0,
+      "groups": 195,
+      "past_only_gps_groups": 98,
+      "primary_candidate_groups": 98,
+      "run_id": "1754491401174",
+      "strict_gps_groups": 0
+    },
+    {
+      "collection_candidate_groups": 0,
+      "groups": 185,
+      "past_only_gps_groups": 101,
+      "primary_candidate_groups": 99,
+      "run_id": "1754491753733",
+      "strict_gps_groups": 1
+    },
+    {
+      "collection_candidate_groups": 0,
+      "groups": 185,
+      "past_only_gps_groups": 104,
+      "primary_candidate_groups": 103,
+      "run_id": "1754492106343",
+      "strict_gps_groups": 2
+    },
+    {
+      "collection_candidate_groups": 0,
+      "groups": 186,
+      "past_only_gps_groups": 159,
+      "primary_candidate_groups": 147,
+      "run_id": "1754492458965",
+      "strict_gps_groups": 140
+    },
+    {
+      "collection_candidate_groups": 0,
+      "groups": 196,
+      "past_only_gps_groups": 148,
+      "primary_candidate_groups": 146,
+      "run_id": "1754493004423",
+      "strict_gps_groups": 104
+    },
+    {
+      "collection_candidate_groups": 0,
+      "groups": 182,
+      "past_only_gps_groups": 123,
+      "primary_candidate_groups": 119,
+      "run_id": "1754493357143",
+      "strict_gps_groups": 58
+    },
+    {
+      "collection_candidate_groups": 0,
+      "groups": 187,
+      "past_only_gps_groups": 186,
+      "primary_candidate_groups": 180,
+      "run_id": "1754493709706",
+      "strict_gps_groups": 186
+    },
+    {
+      "collection_candidate_groups": 0,
+      "groups": 181,
+      "past_only_gps_groups": 181,
+      "primary_candidate_groups": 179,
+      "run_id": "1754494062389",
+      "strict_gps_groups": 181
+    },
+    {
+      "collection_candidate_groups": 0,
+      "groups": 189,
+      "past_only_gps_groups": 185,
+      "primary_candidate_groups": 185,
+      "run_id": "1754494524709",
+      "strict_gps_groups": 184
+    },
+    {
+      "collection_candidate_groups": 0,
+      "groups": 194,
+      "past_only_gps_groups": 154,
+      "primary_candidate_groups": 153,
+      "run_id": "1754494877319",
+      "strict_gps_groups": 110
+    },
+    {
+      "collection_candidate_groups": 0,
+      "groups": 186,
+      "past_only_gps_groups": 146,
+      "primary_candidate_groups": 143,
+      "run_id": "1754495229990",
+      "strict_gps_groups": 108
+    },
+    {
+      "collection_candidate_groups": 0,
+      "groups": 189,
+      "past_only_gps_groups": 186,
+      "primary_candidate_groups": 183,
+      "run_id": "1754495582504",
+      "strict_gps_groups": 186
+    },
+    {
+      "collection_candidate_groups": 0,
+      "groups": 142,
+      "past_only_gps_groups": 140,
+      "primary_candidate_groups": 140,
+      "run_id": "1754496180433",
+      "strict_gps_groups": 140
+    },
+    {
+      "collection_candidate_groups": 0,
+      "groups": 193,
+      "past_only_gps_groups": 94,
+      "primary_candidate_groups": 92,
+      "run_id": "1754496533013",
+      "strict_gps_groups": 0
+    },
+    {
+      "collection_candidate_groups": 0,
+      "groups": 191,
+      "past_only_gps_groups": 182,
+      "primary_candidate_groups": 182,
+      "run_id": "1754496885616",
+      "strict_gps_groups": 175
+    },
+    {
+      "collection_candidate_groups": 0,
+      "groups": 176,
+      "past_only_gps_groups": 173,
+      "primary_candidate_groups": 173,
+      "run_id": "1754497238275",
+      "strict_gps_groups": 172
+    },
+    {
+      "collection_candidate_groups": 0,
+      "groups": 183,
+      "past_only_gps_groups": 101,
+      "primary_candidate_groups": 99,
+      "run_id": "1754497736539",
+      "strict_gps_groups": 24
+    },
+    {
+      "collection_candidate_groups": 0,
+      "groups": 198,
+      "past_only_gps_groups": 181,
+      "primary_candidate_groups": 180,
+      "run_id": "1754498089040",
+      "strict_gps_groups": 168
+    },
+    {
+      "collection_candidate_groups": 0,
+      "groups": 194,
+      "past_only_gps_groups": 193,
+      "primary_candidate_groups": 192,
+      "run_id": "1754498441795",
+      "strict_gps_groups": 193
+    },
+    {
+      "collection_candidate_groups": 0,
+      "groups": 193,
+      "past_only_gps_groups": 161,
+      "primary_candidate_groups": 154,
+      "run_id": "1754498794401",
+      "strict_gps_groups": 132
+    },
+    {
+      "collection_candidate_groups": 0,
+      "groups": 190,
+      "past_only_gps_groups": 87,
+      "primary_candidate_groups": 75,
+      "run_id": "1754499221592",
+      "strict_gps_groups": 4
+    },
+    {
+      "collection_candidate_groups": 0,
+      "groups": 185,
+      "past_only_gps_groups": 81,
+      "primary_candidate_groups": 81,
+      "run_id": "1754499574101",
+      "strict_gps_groups": 3
+    },
+    {
+      "collection_candidate_groups": 0,
+      "groups": 197,
+      "past_only_gps_groups": 101,
+      "primary_candidate_groups": 93,
+      "run_id": "1754499926611",
+      "strict_gps_groups": 1
+    },
+    {
+      "collection_candidate_groups": 0,
+      "groups": 195,
+      "past_only_gps_groups": 110,
+      "primary_candidate_groups": 99,
+      "run_id": "1754500279201",
+      "strict_gps_groups": 28
+    },
+    {
+      "collection_candidate_groups": 0,
+      "groups": 189,
+      "past_only_gps_groups": 95,
+      "primary_candidate_groups": 95,
+      "run_id": "1754500747591",
+      "strict_gps_groups": 16
+    },
+    {
+      "collection_candidate_groups": 0,
+      "groups": 187,
+      "past_only_gps_groups": 108,
+      "primary_candidate_groups": 107,
+      "run_id": "1754501100238",
+      "strict_gps_groups": 31
+    },
+    {
+      "collection_candidate_groups": 0,
+      "groups": 185,
+      "past_only_gps_groups": 183,
+      "primary_candidate_groups": 174,
+      "run_id": "1754501452861",
+      "strict_gps_groups": 183
+    },
+    {
+      "collection_candidate_groups": 0,
+      "groups": 196,
+      "past_only_gps_groups": 194,
+      "primary_candidate_groups": 192,
+      "run_id": "1754501805402",
+      "strict_gps_groups": 194
+    },
+    {
+      "collection_candidate_groups": 182,
+      "groups": 188,
+      "past_only_gps_groups": 186,
+      "primary_candidate_groups": 185,
+      "run_id": "1754509439913",
+      "strict_gps_groups": 186
+    },
+    {
+      "collection_candidate_groups": 107,
+      "groups": 189,
+      "past_only_gps_groups": 175,
+      "primary_candidate_groups": 173,
+      "run_id": "1754509792521",
+      "strict_gps_groups": 161
+    },
+    {
+      "collection_candidate_groups": 111,
+      "groups": 158,
+      "past_only_gps_groups": 157,
+      "primary_candidate_groups": 157,
+      "run_id": "1754510145062",
+      "strict_gps_groups": 157
+    },
+    {
+      "collection_candidate_groups": 92,
+      "groups": 197,
+      "past_only_gps_groups": 94,
+      "primary_candidate_groups": 92,
+      "run_id": "1754510915301",
+      "strict_gps_groups": 0
+    },
+    {
+      "collection_candidate_groups": 93,
+      "groups": 191,
+      "past_only_gps_groups": 97,
+      "primary_candidate_groups": 93,
+      "run_id": "1754511267878",
+      "strict_gps_groups": 2
+    },
+    {
+      "collection_candidate_groups": 63,
+      "groups": 192,
+      "past_only_gps_groups": 105,
+      "primary_candidate_groups": 99,
+      "run_id": "1754511620433",
+      "strict_gps_groups": 35
+    },
+    {
+      "collection_candidate_groups": 100,
+      "groups": 186,
+      "past_only_gps_groups": 107,
+      "primary_candidate_groups": 100,
+      "run_id": "1754511973074",
+      "strict_gps_groups": 40
+    },
+    {
+      "collection_candidate_groups": 108,
+      "groups": 195,
+      "past_only_gps_groups": 186,
+      "primary_candidate_groups": 175,
+      "run_id": "1754512403232",
+      "strict_gps_groups": 177
+    },
+    {
+      "collection_candidate_groups": 59,
+      "groups": 195,
+      "past_only_gps_groups": 94,
+      "primary_candidate_groups": 70,
+      "run_id": "1754512761967",
+      "strict_gps_groups": 11
+    },
+    {
+      "collection_candidate_groups": 92,
+      "groups": 191,
+      "past_only_gps_groups": 110,
+      "primary_candidate_groups": 108,
+      "run_id": "1754513114585",
+      "strict_gps_groups": 35
+    },
+    {
+      "collection_candidate_groups": 173,
+      "groups": 193,
+      "past_only_gps_groups": 189,
+      "primary_candidate_groups": 188,
+      "run_id": "1754513467276",
+      "strict_gps_groups": 188
+    },
+    {
+      "collection_candidate_groups": 55,
+      "groups": 178,
+      "past_only_gps_groups": 88,
+      "primary_candidate_groups": 88,
+      "run_id": "1754514026653",
+      "strict_gps_groups": 1
+    },
+    {
+      "collection_candidate_groups": 34,
+      "groups": 199,
+      "past_only_gps_groups": 115,
+      "primary_candidate_groups": 114,
+      "run_id": "1754514379279",
+      "strict_gps_groups": 41
+    },
+    {
+      "collection_candidate_groups": 89,
+      "groups": 188,
+      "past_only_gps_groups": 161,
+      "primary_candidate_groups": 153,
+      "run_id": "1754514731906",
+      "strict_gps_groups": 137
+    },
+    {
+      "collection_candidate_groups": 96,
+      "groups": 184,
+      "past_only_gps_groups": 152,
+      "primary_candidate_groups": 147,
+      "run_id": "1754515084656",
+      "strict_gps_groups": 124
+    },
+    {
+      "collection_candidate_groups": 156,
+      "groups": 188,
+      "past_only_gps_groups": 186,
+      "primary_candidate_groups": 184,
+      "run_id": "1754515483936",
+      "strict_gps_groups": 186
+    },
+    {
+      "collection_candidate_groups": 145,
+      "groups": 169,
+      "past_only_gps_groups": 168,
+      "primary_candidate_groups": 145,
+      "run_id": "1754515836454",
+      "strict_gps_groups": 168
+    },
+    {
+      "collection_candidate_groups": 187,
+      "groups": 193,
+      "past_only_gps_groups": 191,
+      "primary_candidate_groups": 187,
+      "run_id": "1754516189089",
+      "strict_gps_groups": 191
+    },
+    {
+      "collection_candidate_groups": 141,
+      "groups": 193,
+      "past_only_gps_groups": 190,
+      "primary_candidate_groups": 144,
+      "run_id": "1754516541670",
+      "strict_gps_groups": 190
+    },
+    {
+      "collection_candidate_groups": 140,
+      "groups": 192,
+      "past_only_gps_groups": 190,
+      "primary_candidate_groups": 140,
+      "run_id": "1754516932298",
+      "strict_gps_groups": 190
+    },
+    {
+      "collection_candidate_groups": 165,
+      "groups": 188,
+      "past_only_gps_groups": 186,
+      "primary_candidate_groups": 169,
+      "run_id": "1754517284921",
+      "strict_gps_groups": 186
+    },
+    {
+      "collection_candidate_groups": 75,
+      "groups": 170,
+      "past_only_gps_groups": 169,
+      "primary_candidate_groups": 93,
+      "run_id": "1754517637577",
+      "strict_gps_groups": 169
+    },
+    {
+      "collection_candidate_groups": 0,
+      "groups": 202,
+      "past_only_gps_groups": 200,
+      "primary_candidate_groups": 199,
+      "run_id": "1754584822403",
+      "strict_gps_groups": 200
+    },
+    {
+      "collection_candidate_groups": 0,
+      "groups": 197,
+      "past_only_gps_groups": 195,
+      "primary_candidate_groups": 168,
+      "run_id": "1754585175001",
+      "strict_gps_groups": 195
+    },
+    {
+      "collection_candidate_groups": 0,
+      "groups": 182,
+      "past_only_gps_groups": 179,
+      "primary_candidate_groups": 169,
+      "run_id": "1754585527596",
+      "strict_gps_groups": 179
+    },
+    {
+      "collection_candidate_groups": 0,
+      "groups": 188,
+      "past_only_gps_groups": 185,
+      "primary_candidate_groups": 183,
+      "run_id": "1754585880101",
+      "strict_gps_groups": 185
+    },
+    {
+      "collection_candidate_groups": 0,
+      "groups": 184,
+      "past_only_gps_groups": 181,
+      "primary_candidate_groups": 181,
+      "run_id": "1754586366945",
+      "strict_gps_groups": 181
+    },
+    {
+      "collection_candidate_groups": 0,
+      "groups": 176,
+      "past_only_gps_groups": 174,
+      "primary_candidate_groups": 128,
+      "run_id": "1754586719438",
+      "strict_gps_groups": 174
+    },
+    {
+      "collection_candidate_groups": 0,
+      "groups": 196,
+      "past_only_gps_groups": 194,
+      "primary_candidate_groups": 193,
+      "run_id": "1754587071961",
+      "strict_gps_groups": 194
+    },
+    {
+      "collection_candidate_groups": 0,
+      "groups": 190,
+      "past_only_gps_groups": 183,
+      "primary_candidate_groups": 183,
+      "run_id": "1754587424588",
+      "strict_gps_groups": 174
+    },
+    {
+      "collection_candidate_groups": 0,
+      "groups": 188,
+      "past_only_gps_groups": 130,
+      "primary_candidate_groups": 127,
+      "run_id": "1754587941760",
+      "strict_gps_groups": 72
+    },
+    {
+      "collection_candidate_groups": 0,
+      "groups": 147,
+      "past_only_gps_groups": 70,
+      "primary_candidate_groups": 69,
+      "run_id": "1754588294271",
+      "strict_gps_groups": 0
+    },
+    {
+      "collection_candidate_groups": 0,
+      "groups": 195,
+      "past_only_gps_groups": 94,
+      "primary_candidate_groups": 94,
+      "run_id": "1754588646781",
+      "strict_gps_groups": 3
+    },
+    {
+      "collection_candidate_groups": 0,
+      "groups": 191,
+      "past_only_gps_groups": 105,
+      "primary_candidate_groups": 88,
+      "run_id": "1754588999329",
+      "strict_gps_groups": 39
+    },
+    {
+      "collection_candidate_groups": 0,
+      "groups": 195,
+      "past_only_gps_groups": 105,
+      "primary_candidate_groups": 105,
+      "run_id": "1754589468152",
+      "strict_gps_groups": 2
+    },
+    {
+      "collection_candidate_groups": 79,
+      "groups": 184,
+      "past_only_gps_groups": 183,
+      "primary_candidate_groups": 171,
+      "run_id": "1754589820767",
+      "strict_gps_groups": 183
+    },
+    {
+      "collection_candidate_groups": 23,
+      "groups": 153,
+      "past_only_gps_groups": 152,
+      "primary_candidate_groups": 152,
+      "run_id": "1754590173258",
+      "strict_gps_groups": 152
+    },
+    {
+      "collection_candidate_groups": 117,
+      "groups": 189,
+      "past_only_gps_groups": 188,
+      "primary_candidate_groups": 164,
+      "run_id": "1754590525828",
+      "strict_gps_groups": 188
+    },
+    {
+      "collection_candidate_groups": 62,
+      "groups": 145,
+      "past_only_gps_groups": 78,
+      "primary_candidate_groups": 74,
+      "run_id": "1754591922069",
+      "strict_gps_groups": 12
+    },
+    {
+      "collection_candidate_groups": 93,
+      "groups": 195,
+      "past_only_gps_groups": 100,
+      "primary_candidate_groups": 100,
+      "run_id": "1754592274575",
+      "strict_gps_groups": 2
+    },
+    {
+      "collection_candidate_groups": 68,
+      "groups": 188,
+      "past_only_gps_groups": 93,
+      "primary_candidate_groups": 91,
+      "run_id": "1754592627138",
+      "strict_gps_groups": 2
+    },
+    {
+      "collection_candidate_groups": 77,
+      "groups": 188,
+      "past_only_gps_groups": 88,
+      "primary_candidate_groups": 87,
+      "run_id": "1754592979727",
+      "strict_gps_groups": 2
+    },
+    {
+      "collection_candidate_groups": 95,
+      "groups": 178,
+      "past_only_gps_groups": 107,
+      "primary_candidate_groups": 107,
+      "run_id": "1754593429901",
+      "strict_gps_groups": 0
+    },
+    {
+      "collection_candidate_groups": 91,
+      "groups": 169,
+      "past_only_gps_groups": 94,
+      "primary_candidate_groups": 92,
+      "run_id": "1754593782415",
+      "strict_gps_groups": 1
+    },
+    {
+      "collection_candidate_groups": 56,
+      "groups": 191,
+      "past_only_gps_groups": 100,
+      "primary_candidate_groups": 92,
+      "run_id": "1754594134963",
+      "strict_gps_groups": 0
+    },
+    {
+      "collection_candidate_groups": 40,
+      "groups": 190,
+      "past_only_gps_groups": 99,
+      "primary_candidate_groups": 96,
+      "run_id": "1754594487511",
+      "strict_gps_groups": 1
+    },
+    {
+      "collection_candidate_groups": 57,
+      "groups": 171,
+      "past_only_gps_groups": 134,
+      "primary_candidate_groups": 127,
+      "run_id": "1754594875005",
+      "strict_gps_groups": 92
+    },
+    {
+      "collection_candidate_groups": 95,
+      "groups": 183,
+      "past_only_gps_groups": 109,
+      "primary_candidate_groups": 109,
+      "run_id": "1754595227502",
+      "strict_gps_groups": 29
+    },
+    {
+      "collection_candidate_groups": 63,
+      "groups": 163,
+      "past_only_gps_groups": 106,
+      "primary_candidate_groups": 105,
+      "run_id": "1754595580072",
+      "strict_gps_groups": 47
+    },
+    {
+      "collection_candidate_groups": 110,
+      "groups": 192,
+      "past_only_gps_groups": 145,
+      "primary_candidate_groups": 110,
+      "run_id": "1754595932632",
+      "strict_gps_groups": 98
+    },
+    {
+      "collection_candidate_groups": 0,
+      "groups": 191,
+      "past_only_gps_groups": 92,
+      "primary_candidate_groups": 0,
+      "run_id": "1754596458732",
+      "strict_gps_groups": 2
+    },
+    {
+      "collection_candidate_groups": 0,
+      "groups": 191,
+      "past_only_gps_groups": 125,
+      "primary_candidate_groups": 0,
+      "run_id": "1754596811232",
+      "strict_gps_groups": 63
+    },
+    {
+      "collection_candidate_groups": 0,
+      "groups": 180,
+      "past_only_gps_groups": 97,
+      "primary_candidate_groups": 0,
+      "run_id": "1754597163767",
+      "strict_gps_groups": 33
+    },
+    {
+      "collection_candidate_groups": 120,
+      "groups": 193,
+      "past_only_gps_groups": 191,
+      "primary_candidate_groups": 191,
+      "run_id": "1754597516328",
+      "strict_gps_groups": 191
+    },
+    {
+      "collection_candidate_groups": 122,
+      "groups": 175,
+      "past_only_gps_groups": 173,
+      "primary_candidate_groups": 122,
+      "run_id": "1754598911014",
+      "strict_gps_groups": 173
+    },
+    {
+      "collection_candidate_groups": 85,
+      "groups": 192,
+      "past_only_gps_groups": 106,
+      "primary_candidate_groups": 106,
+      "run_id": "1754599263472",
+      "strict_gps_groups": 2
+    },
+    {
+      "collection_candidate_groups": 50,
+      "groups": 191,
+      "past_only_gps_groups": 98,
+      "primary_candidate_groups": 97,
+      "run_id": "1754599616444",
+      "strict_gps_groups": 1
+    },
+    {
+      "collection_candidate_groups": 70,
+      "groups": 185,
+      "past_only_gps_groups": 90,
+      "primary_candidate_groups": 90,
+      "run_id": "1754599970048",
+      "strict_gps_groups": 0
+    },
+    {
+      "collection_candidate_groups": 73,
+      "groups": 189,
+      "past_only_gps_groups": 92,
+      "primary_candidate_groups": 91,
+      "run_id": "1754600481057",
+      "strict_gps_groups": 18
+    },
+    {
+      "collection_candidate_groups": 118,
+      "groups": 183,
+      "past_only_gps_groups": 152,
+      "primary_candidate_groups": 152,
+      "run_id": "1754600833586",
+      "strict_gps_groups": 126
+    },
+    {
+      "collection_candidate_groups": 148,
+      "groups": 186,
+      "past_only_gps_groups": 165,
+      "primary_candidate_groups": 163,
+      "run_id": "1754601186132",
+      "strict_gps_groups": 152
+    },
+    {
+      "collection_candidate_groups": 64,
+      "groups": 187,
+      "past_only_gps_groups": 100,
+      "primary_candidate_groups": 98,
+      "run_id": "1754601538659",
+      "strict_gps_groups": 36
+    },
+    {
+      "collection_candidate_groups": 63,
+      "groups": 186,
+      "past_only_gps_groups": 73,
+      "primary_candidate_groups": 71,
+      "run_id": "1754601974233",
+      "strict_gps_groups": 2
+    },
+    {
+      "collection_candidate_groups": 54,
+      "groups": 176,
+      "past_only_gps_groups": 91,
+      "primary_candidate_groups": 91,
+      "run_id": "1754602326853",
+      "strict_gps_groups": 0
+    },
+    {
+      "collection_candidate_groups": 104,
+      "groups": 158,
+      "past_only_gps_groups": 104,
+      "primary_candidate_groups": 104,
+      "run_id": "1754602679383",
+      "strict_gps_groups": 37
+    },
+    {
+      "collection_candidate_groups": 115,
+      "groups": 193,
+      "past_only_gps_groups": 125,
+      "primary_candidate_groups": 124,
+      "run_id": "1754603031989",
+      "strict_gps_groups": 47
+    },
+    {
+      "collection_candidate_groups": 62,
+      "groups": 189,
+      "past_only_gps_groups": 78,
+      "primary_candidate_groups": 77,
+      "run_id": "1754603548109",
+      "strict_gps_groups": 1
+    },
+    {
+      "collection_candidate_groups": 59,
+      "groups": 187,
+      "past_only_gps_groups": 82,
+      "primary_candidate_groups": 82,
+      "run_id": "1754603900695",
+      "strict_gps_groups": 6
+    },
+    {
+      "collection_candidate_groups": 59,
+      "groups": 181,
+      "past_only_gps_groups": 89,
+      "primary_candidate_groups": 89,
+      "run_id": "1754604253279",
+      "strict_gps_groups": 15
+    },
+    {
+      "collection_candidate_groups": 80,
+      "groups": 194,
+      "past_only_gps_groups": 131,
+      "primary_candidate_groups": 128,
+      "run_id": "1754604605814",
+      "strict_gps_groups": 55
+    },
+    {
+      "collection_candidate_groups": 60,
+      "groups": 190,
+      "past_only_gps_groups": 78,
+      "primary_candidate_groups": 77,
+      "run_id": "1754605228615",
+      "strict_gps_groups": 3
+    },
+    {
+      "collection_candidate_groups": 62,
+      "groups": 186,
+      "past_only_gps_groups": 84,
+      "primary_candidate_groups": 82,
+      "run_id": "1754605581202",
+      "strict_gps_groups": 0
+    },
+    {
+      "collection_candidate_groups": 120,
+      "groups": 183,
+      "past_only_gps_groups": 136,
+      "primary_candidate_groups": 135,
+      "run_id": "1754605933808",
+      "strict_gps_groups": 87
+    },
+    {
+      "collection_candidate_groups": 0,
+      "groups": 162,
+      "past_only_gps_groups": 87,
+      "primary_candidate_groups": 11,
+      "run_id": "1754606286403",
+      "strict_gps_groups": 3
+    },
+    {
+      "collection_candidate_groups": 25,
+      "groups": 191,
+      "past_only_gps_groups": 104,
+      "primary_candidate_groups": 101,
+      "run_id": "1754606711008",
+      "strict_gps_groups": 0
+    },
+    {
+      "collection_candidate_groups": 77,
+      "groups": 189,
+      "past_only_gps_groups": 90,
+      "primary_candidate_groups": 90,
+      "run_id": "1754607063558",
+      "strict_gps_groups": 9
+    },
+    {
+      "collection_candidate_groups": 50,
+      "groups": 176,
+      "past_only_gps_groups": 130,
+      "primary_candidate_groups": 96,
+      "run_id": "1754607416161",
+      "strict_gps_groups": 90
+    },
+    {
+      "collection_candidate_groups": 49,
+      "groups": 182,
+      "past_only_gps_groups": 113,
+      "primary_candidate_groups": 111,
+      "run_id": "1754607768676",
+      "strict_gps_groups": 69
+    },
+    {
+      "collection_candidate_groups": 164,
+      "groups": 196,
+      "past_only_gps_groups": 195,
+      "primary_candidate_groups": 195,
+      "run_id": "1754610322052",
+      "strict_gps_groups": 195
+    },
+    {
+      "collection_candidate_groups": 103,
+      "groups": 191,
+      "past_only_gps_groups": 190,
+      "primary_candidate_groups": 165,
+      "run_id": "1754610674626",
+      "strict_gps_groups": 190
+    },
+    {
+      "collection_candidate_groups": 100,
+      "groups": 187,
+      "past_only_gps_groups": 184,
+      "primary_candidate_groups": 168,
+      "run_id": "1754611027208",
+      "strict_gps_groups": 184
+    },
+    {
+      "collection_candidate_groups": 0,
+      "groups": 180,
+      "past_only_gps_groups": 178,
+      "primary_candidate_groups": 156,
+      "run_id": "1754611379763",
+      "strict_gps_groups": 178
+    },
+    {
+      "collection_candidate_groups": 0,
+      "groups": 56,
+      "past_only_gps_groups": 56,
+      "primary_candidate_groups": 30,
+      "run_id": "1754671335856",
+      "strict_gps_groups": 56
+    },
+    {
+      "collection_candidate_groups": 0,
+      "groups": 196,
+      "past_only_gps_groups": 194,
+      "primary_candidate_groups": 191,
+      "run_id": "1754671688490",
+      "strict_gps_groups": 194
+    },
+    {
+      "collection_candidate_groups": 0,
+      "groups": 188,
+      "past_only_gps_groups": 186,
+      "primary_candidate_groups": 186,
+      "run_id": "1754672041012",
+      "strict_gps_groups": 186
+    },
+    {
+      "collection_candidate_groups": 0,
+      "groups": 149,
+      "past_only_gps_groups": 147,
+      "primary_candidate_groups": 139,
+      "run_id": "1754672393770",
+      "strict_gps_groups": 147
+    },
+    {
+      "collection_candidate_groups": 0,
+      "groups": 184,
+      "past_only_gps_groups": 182,
+      "primary_candidate_groups": 145,
+      "run_id": "1754672904065",
+      "strict_gps_groups": 182
+    },
+    {
+      "collection_candidate_groups": 0,
+      "groups": 195,
+      "past_only_gps_groups": 192,
+      "primary_candidate_groups": 186,
+      "run_id": "1754673256598",
+      "strict_gps_groups": 192
+    },
+    {
+      "collection_candidate_groups": 0,
+      "groups": 194,
+      "past_only_gps_groups": 191,
+      "primary_candidate_groups": 167,
+      "run_id": "1754673609253",
+      "strict_gps_groups": 191
+    },
+    {
+      "collection_candidate_groups": 0,
+      "groups": 190,
+      "past_only_gps_groups": 186,
+      "primary_candidate_groups": 186,
+      "run_id": "1754673961822",
+      "strict_gps_groups": 184
+    },
+    {
+      "collection_candidate_groups": 26,
+      "groups": 196,
+      "past_only_gps_groups": 113,
+      "primary_candidate_groups": 113,
+      "run_id": "1754678117520",
+      "strict_gps_groups": 35
+    },
+    {
+      "collection_candidate_groups": 0,
+      "groups": 195,
+      "past_only_gps_groups": 95,
+      "primary_candidate_groups": 94,
+      "run_id": "1754678470127",
+      "strict_gps_groups": 0
+    },
+    {
+      "collection_candidate_groups": 18,
+      "groups": 186,
+      "past_only_gps_groups": 94,
+      "primary_candidate_groups": 72,
+      "run_id": "1754678822644",
+      "strict_gps_groups": 3
+    },
+    {
+      "collection_candidate_groups": 43,
+      "groups": 184,
+      "past_only_gps_groups": 121,
+      "primary_candidate_groups": 121,
+      "run_id": "1754679175374",
+      "strict_gps_groups": 45
+    },
+    {
+      "collection_candidate_groups": 41,
+      "groups": 175,
+      "past_only_gps_groups": 98,
+      "primary_candidate_groups": 98,
+      "run_id": "1754679575494",
+      "strict_gps_groups": 7
+    },
+    {
+      "collection_candidate_groups": 67,
+      "groups": 196,
+      "past_only_gps_groups": 109,
+      "primary_candidate_groups": 106,
+      "run_id": "1754679928229",
+      "strict_gps_groups": 3
+    },
+    {
+      "collection_candidate_groups": 0,
+      "groups": 194,
+      "past_only_gps_groups": 105,
+      "primary_candidate_groups": 99,
+      "run_id": "1754680280912",
+      "strict_gps_groups": 0
+    },
+    {
+      "collection_candidate_groups": 2,
+      "groups": 189,
+      "past_only_gps_groups": 109,
+      "primary_candidate_groups": 109,
+      "run_id": "1754680633470",
+      "strict_gps_groups": 1
+    },
+    {
+      "collection_candidate_groups": 37,
+      "groups": 183,
+      "past_only_gps_groups": 92,
+      "primary_candidate_groups": 90,
+      "run_id": "1754681167528",
+      "strict_gps_groups": 3
+    },
+    {
+      "collection_candidate_groups": 33,
+      "groups": 200,
+      "past_only_gps_groups": 132,
+      "primary_candidate_groups": 129,
+      "run_id": "1754681520240",
+      "strict_gps_groups": 54
+    },
+    {
+      "collection_candidate_groups": 39,
+      "groups": 197,
+      "past_only_gps_groups": 107,
+      "primary_candidate_groups": 105,
+      "run_id": "1754681884081",
+      "strict_gps_groups": 14
+    },
+    {
+      "collection_candidate_groups": 0,
+      "groups": 71,
+      "past_only_gps_groups": 0,
+      "primary_candidate_groups": 0,
+      "run_id": "1754682505224",
+      "strict_gps_groups": 0
+    },
+    {
+      "collection_candidate_groups": 8,
+      "groups": 186,
+      "past_only_gps_groups": 98,
+      "primary_candidate_groups": 98,
+      "run_id": "1754682918622",
+      "strict_gps_groups": 2
+    },
+    {
+      "collection_candidate_groups": 107,
+      "groups": 185,
+      "past_only_gps_groups": 183,
+      "primary_candidate_groups": 183,
+      "run_id": "1754683271140",
+      "strict_gps_groups": 183
+    },
+    {
+      "collection_candidate_groups": 14,
+      "groups": 176,
+      "past_only_gps_groups": 138,
+      "primary_candidate_groups": 136,
+      "run_id": "1754683624801",
+      "strict_gps_groups": 91
+    },
+    {
+      "collection_candidate_groups": 0,
+      "groups": 184,
+      "past_only_gps_groups": 92,
+      "primary_candidate_groups": 91,
+      "run_id": "1754683977444",
+      "strict_gps_groups": 2
+    },
+    {
+      "collection_candidate_groups": 35,
+      "groups": 178,
+      "past_only_gps_groups": 93,
+      "primary_candidate_groups": 82,
+      "run_id": "1754684382577",
+      "strict_gps_groups": 1
+    },
+    {
+      "collection_candidate_groups": 19,
+      "groups": 179,
+      "past_only_gps_groups": 91,
+      "primary_candidate_groups": 91,
+      "run_id": "1754684735104",
+      "strict_gps_groups": 20
+    },
+    {
+      "collection_candidate_groups": 45,
+      "groups": 187,
+      "past_only_gps_groups": 104,
+      "primary_candidate_groups": 104,
+      "run_id": "1754685087638",
+      "strict_gps_groups": 0
+    },
+    {
+      "collection_candidate_groups": 60,
+      "groups": 184,
+      "past_only_gps_groups": 106,
+      "primary_candidate_groups": 105,
+      "run_id": "1754685441338",
+      "strict_gps_groups": 11
+    },
+    {
+      "collection_candidate_groups": 20,
+      "groups": 186,
+      "past_only_gps_groups": 105,
+      "primary_candidate_groups": 99,
+      "run_id": "1754685938327",
+      "strict_gps_groups": 1
+    },
+    {
+      "collection_candidate_groups": 28,
+      "groups": 178,
+      "past_only_gps_groups": 176,
+      "primary_candidate_groups": 176,
+      "run_id": "1754686290852",
+      "strict_gps_groups": 176
+    },
+    {
+      "collection_candidate_groups": 86,
+      "groups": 178,
+      "past_only_gps_groups": 176,
+      "primary_candidate_groups": 176,
+      "run_id": "1754686643483",
+      "strict_gps_groups": 176
+    },
+    {
+      "collection_candidate_groups": 39,
+      "groups": 190,
+      "past_only_gps_groups": 187,
+      "primary_candidate_groups": 187,
+      "run_id": "1754686996025",
+      "strict_gps_groups": 187
+    },
+    {
+      "collection_candidate_groups": 122,
+      "groups": 181,
+      "past_only_gps_groups": 179,
+      "primary_candidate_groups": 179,
+      "run_id": "1754688437535",
+      "strict_gps_groups": 179
+    },
+    {
+      "collection_candidate_groups": 12,
+      "groups": 190,
+      "past_only_gps_groups": 109,
+      "primary_candidate_groups": 109,
+      "run_id": "1754688790161",
+      "strict_gps_groups": 56
+    },
+    {
+      "collection_candidate_groups": 55,
+      "groups": 186,
+      "past_only_gps_groups": 176,
+      "primary_candidate_groups": 174,
+      "run_id": "1754689142699",
+      "strict_gps_groups": 169
+    },
+    {
+      "collection_candidate_groups": 57,
+      "groups": 186,
+      "past_only_gps_groups": 148,
+      "primary_candidate_groups": 148,
+      "run_id": "1754689495335",
+      "strict_gps_groups": 115
+    },
+    {
+      "collection_candidate_groups": 62,
+      "groups": 186,
+      "past_only_gps_groups": 137,
+      "primary_candidate_groups": 131,
+      "run_id": "1754690487181",
+      "strict_gps_groups": 107
+    },
+    {
+      "collection_candidate_groups": 30,
+      "groups": 189,
+      "past_only_gps_groups": 181,
+      "primary_candidate_groups": 178,
+      "run_id": "1754690839769",
+      "strict_gps_groups": 177
+    },
+    {
+      "collection_candidate_groups": 94,
+      "groups": 186,
+      "past_only_gps_groups": 185,
+      "primary_candidate_groups": 185,
+      "run_id": "1754691192349",
+      "strict_gps_groups": 185
+    },
+    {
+      "collection_candidate_groups": 50,
+      "groups": 187,
+      "past_only_gps_groups": 168,
+      "primary_candidate_groups": 168,
+      "run_id": "1754691544891",
+      "strict_gps_groups": 144
+    },
+    {
+      "collection_candidate_groups": 17,
+      "groups": 179,
+      "past_only_gps_groups": 97,
+      "primary_candidate_groups": 97,
+      "run_id": "1754692045191",
+      "strict_gps_groups": 29
+    },
+    {
+      "collection_candidate_groups": 54,
+      "groups": 192,
+      "past_only_gps_groups": 165,
+      "primary_candidate_groups": 163,
+      "run_id": "1754692398998",
+      "strict_gps_groups": 139
+    },
+    {
+      "collection_candidate_groups": 53,
+      "groups": 185,
+      "past_only_gps_groups": 120,
+      "primary_candidate_groups": 120,
+      "run_id": "1754692751611",
+      "strict_gps_groups": 47
+    },
+    {
+      "collection_candidate_groups": 45,
+      "groups": 188,
+      "past_only_gps_groups": 102,
+      "primary_candidate_groups": 100,
+      "run_id": "1754693104127",
+      "strict_gps_groups": 2
+    },
+    {
+      "collection_candidate_groups": 29,
+      "groups": 186,
+      "past_only_gps_groups": 84,
+      "primary_candidate_groups": 83,
+      "run_id": "1754693539498",
+      "strict_gps_groups": 3
+    },
+    {
+      "collection_candidate_groups": 8,
+      "groups": 159,
+      "past_only_gps_groups": 73,
+      "primary_candidate_groups": 72,
+      "run_id": "1754693892075",
+      "strict_gps_groups": 3
+    },
+    {
+      "collection_candidate_groups": 43,
+      "groups": 195,
+      "past_only_gps_groups": 90,
+      "primary_candidate_groups": 90,
+      "run_id": "1754694244592",
+      "strict_gps_groups": 3
+    },
+    {
+      "collection_candidate_groups": 59,
+      "groups": 189,
+      "past_only_gps_groups": 100,
+      "primary_candidate_groups": 100,
+      "run_id": "1754694601244",
+      "strict_gps_groups": 33
+    },
+    {
+      "collection_candidate_groups": 53,
+      "groups": 189,
+      "past_only_gps_groups": 83,
+      "primary_candidate_groups": 80,
+      "run_id": "1754695180461",
+      "strict_gps_groups": 2
+    },
+    {
+      "collection_candidate_groups": 36,
+      "groups": 179,
+      "past_only_gps_groups": 82,
+      "primary_candidate_groups": 82,
+      "run_id": "1754695532967",
+      "strict_gps_groups": 10
+    },
+    {
+      "collection_candidate_groups": 65,
+      "groups": 192,
+      "past_only_gps_groups": 92,
+      "primary_candidate_groups": 91,
+      "run_id": "1754695885484",
+      "strict_gps_groups": 7
+    },
+    {
+      "collection_candidate_groups": 76,
+      "groups": 192,
+      "past_only_gps_groups": 106,
+      "primary_candidate_groups": 105,
+      "run_id": "1754696238022",
+      "strict_gps_groups": 46
+    },
+    {
+      "collection_candidate_groups": 100,
+      "groups": 189,
+      "past_only_gps_groups": 141,
+      "primary_candidate_groups": 140,
+      "run_id": "1754696638781",
+      "strict_gps_groups": 112
+    },
+    {
+      "collection_candidate_groups": 31,
+      "groups": 185,
+      "past_only_gps_groups": 122,
+      "primary_candidate_groups": 115,
+      "run_id": "1754696991314",
+      "strict_gps_groups": 40
+    },
+    {
+      "collection_candidate_groups": 59,
+      "groups": 172,
+      "past_only_gps_groups": 166,
+      "primary_candidate_groups": 163,
+      "run_id": "1754697343850",
+      "strict_gps_groups": 160
+    },
+    {
+      "collection_candidate_groups": 0,
+      "groups": 192,
+      "past_only_gps_groups": 190,
+      "primary_candidate_groups": 190,
+      "run_id": "1754697696335",
+      "strict_gps_groups": 190
+    },
+    {
+      "collection_candidate_groups": 0,
+      "groups": 188,
+      "past_only_gps_groups": 185,
+      "primary_candidate_groups": 185,
+      "run_id": "1754753416306",
+      "strict_gps_groups": 185
+    },
+    {
+      "collection_candidate_groups": 0,
+      "groups": 193,
+      "past_only_gps_groups": 191,
+      "primary_candidate_groups": 191,
+      "run_id": "1754753768919",
+      "strict_gps_groups": 191
+    },
+    {
+      "collection_candidate_groups": 0,
+      "groups": 187,
+      "past_only_gps_groups": 0,
+      "primary_candidate_groups": 0,
+      "run_id": "1754754121385",
+      "strict_gps_groups": 0
+    },
+    {
+      "collection_candidate_groups": 0,
+      "groups": 177,
+      "past_only_gps_groups": 81,
+      "primary_candidate_groups": 81,
+      "run_id": "1754754571523",
+      "strict_gps_groups": 1
+    },
+    {
+      "collection_candidate_groups": 0,
+      "groups": 161,
+      "past_only_gps_groups": 79,
+      "primary_candidate_groups": 78,
+      "run_id": "1754754924078",
+      "strict_gps_groups": 1
+    },
+    {
+      "collection_candidate_groups": 0,
+      "groups": 191,
+      "past_only_gps_groups": 128,
+      "primary_candidate_groups": 128,
+      "run_id": "1754755276567",
+      "strict_gps_groups": 53
+    },
+    {
+      "collection_candidate_groups": 0,
+      "groups": 189,
+      "past_only_gps_groups": 131,
+      "primary_candidate_groups": 131,
+      "run_id": "1754755629156",
+      "strict_gps_groups": 76
+    },
+    {
+      "collection_candidate_groups": 0,
+      "groups": 182,
+      "past_only_gps_groups": 176,
+      "primary_candidate_groups": 154,
+      "run_id": "1754756215133",
+      "strict_gps_groups": 171
+    },
+    {
+      "collection_candidate_groups": 0,
+      "groups": 182,
+      "past_only_gps_groups": 89,
+      "primary_candidate_groups": 89,
+      "run_id": "1754756567609",
+      "strict_gps_groups": 1
+    },
+    {
+      "collection_candidate_groups": 0,
+      "groups": 190,
+      "past_only_gps_groups": 77,
+      "primary_candidate_groups": 77,
+      "run_id": "1754756921200",
+      "strict_gps_groups": 0
+    },
+    {
+      "collection_candidate_groups": 0,
+      "groups": 190,
+      "past_only_gps_groups": 98,
+      "primary_candidate_groups": 98,
+      "run_id": "1754757280894",
+      "strict_gps_groups": 1
+    },
+    {
+      "collection_candidate_groups": 0,
+      "groups": 184,
+      "past_only_gps_groups": 87,
+      "primary_candidate_groups": 86,
+      "run_id": "1754757704156",
+      "strict_gps_groups": 0
+    },
+    {
+      "collection_candidate_groups": 0,
+      "groups": 181,
+      "past_only_gps_groups": 81,
+      "primary_candidate_groups": 71,
+      "run_id": "1754758056715",
+      "strict_gps_groups": 7
+    },
+    {
+      "collection_candidate_groups": 0,
+      "groups": 182,
+      "past_only_gps_groups": 106,
+      "primary_candidate_groups": 105,
+      "run_id": "1754758409305",
+      "strict_gps_groups": 0
+    },
+    {
+      "collection_candidate_groups": 0,
+      "groups": 191,
+      "past_only_gps_groups": 103,
+      "primary_candidate_groups": 103,
+      "run_id": "1754758761843",
+      "strict_gps_groups": 16
+    },
+    {
+      "collection_candidate_groups": 0,
+      "groups": 187,
+      "past_only_gps_groups": 108,
+      "primary_candidate_groups": 108,
+      "run_id": "1754759371838",
+      "strict_gps_groups": 1
+    },
+    {
+      "collection_candidate_groups": 0,
+      "groups": 184,
+      "past_only_gps_groups": 89,
+      "primary_candidate_groups": 88,
+      "run_id": "1754759724432",
+      "strict_gps_groups": 0
+    },
+    {
+      "collection_candidate_groups": 0,
+      "groups": 181,
+      "past_only_gps_groups": 180,
+      "primary_candidate_groups": 180,
+      "run_id": "1754760076917",
+      "strict_gps_groups": 180
+    },
+    {
+      "collection_candidate_groups": 0,
+      "groups": 195,
+      "past_only_gps_groups": 193,
+      "primary_candidate_groups": 140,
+      "run_id": "1754760429389",
+      "strict_gps_groups": 193
+    },
+    {
+      "collection_candidate_groups": 0,
+      "groups": 191,
+      "past_only_gps_groups": 190,
+      "primary_candidate_groups": 188,
+      "run_id": "1754760978394",
+      "strict_gps_groups": 190
+    },
+    {
+      "collection_candidate_groups": 0,
+      "groups": 182,
+      "past_only_gps_groups": 96,
+      "primary_candidate_groups": 94,
+      "run_id": "1754761330986",
+      "strict_gps_groups": 19
+    },
+    {
+      "collection_candidate_groups": 0,
+      "groups": 188,
+      "past_only_gps_groups": 89,
+      "primary_candidate_groups": 88,
+      "run_id": "1754761683443",
+      "strict_gps_groups": 1
+    },
+    {
+      "collection_candidate_groups": 0,
+      "groups": 181,
+      "past_only_gps_groups": 99,
+      "primary_candidate_groups": 99,
+      "run_id": "1754762036208",
+      "strict_gps_groups": 34
+    },
+    {
+      "collection_candidate_groups": 5,
+      "groups": 191,
+      "past_only_gps_groups": 159,
+      "primary_candidate_groups": 159,
+      "run_id": "1754762422735",
+      "strict_gps_groups": 137
+    },
+    {
+      "collection_candidate_groups": 51,
+      "groups": 193,
+      "past_only_gps_groups": 102,
+      "primary_candidate_groups": 101,
+      "run_id": "1754762775248",
+      "strict_gps_groups": 21
+    },
+    {
+      "collection_candidate_groups": 42,
+      "groups": 187,
+      "past_only_gps_groups": 186,
+      "primary_candidate_groups": 186,
+      "run_id": "1754763127820",
+      "strict_gps_groups": 186
+    },
+    {
+      "collection_candidate_groups": 116,
+      "groups": 181,
+      "past_only_gps_groups": 180,
+      "primary_candidate_groups": 178,
+      "run_id": "1754763480282",
+      "strict_gps_groups": 180
+    },
+    {
+      "collection_candidate_groups": 43,
+      "groups": 198,
+      "past_only_gps_groups": 93,
+      "primary_candidate_groups": 93,
+      "run_id": "1754764068609",
+      "strict_gps_groups": 1
+    },
+    {
+      "collection_candidate_groups": 27,
+      "groups": 193,
+      "past_only_gps_groups": 95,
+      "primary_candidate_groups": 94,
+      "run_id": "1754764426184",
+      "strict_gps_groups": 0
+    },
+    {
+      "collection_candidate_groups": 39,
+      "groups": 187,
+      "past_only_gps_groups": 98,
+      "primary_candidate_groups": 98,
+      "run_id": "1754764778656",
+      "strict_gps_groups": 12
+    },
+    {
+      "collection_candidate_groups": 28,
+      "groups": 185,
+      "past_only_gps_groups": 117,
+      "primary_candidate_groups": 117,
+      "run_id": "1754765131132",
+      "strict_gps_groups": 53
+    },
+    {
+      "collection_candidate_groups": 39,
+      "groups": 183,
+      "past_only_gps_groups": 87,
+      "primary_candidate_groups": 87,
+      "run_id": "1754765811977",
+      "strict_gps_groups": 21
+    },
+    {
+      "collection_candidate_groups": 95,
+      "groups": 189,
+      "past_only_gps_groups": 188,
+      "primary_candidate_groups": 188,
+      "run_id": "1754766164435",
+      "strict_gps_groups": 188
+    },
+    {
+      "collection_candidate_groups": 75,
+      "groups": 187,
+      "past_only_gps_groups": 158,
+      "primary_candidate_groups": 156,
+      "run_id": "1754766516904",
+      "strict_gps_groups": 132
+    },
+    {
+      "collection_candidate_groups": 25,
+      "groups": 183,
+      "past_only_gps_groups": 98,
+      "primary_candidate_groups": 89,
+      "run_id": "1754766869394",
+      "strict_gps_groups": 1
+    },
+    {
+      "collection_candidate_groups": 81,
+      "groups": 176,
+      "past_only_gps_groups": 111,
+      "primary_candidate_groups": 111,
+      "run_id": "1754767260097",
+      "strict_gps_groups": 44
+    },
+    {
+      "collection_candidate_groups": 40,
+      "groups": 159,
+      "past_only_gps_groups": 92,
+      "primary_candidate_groups": 92,
+      "run_id": "1754767612592",
+      "strict_gps_groups": 18
+    },
+    {
+      "collection_candidate_groups": 60,
+      "groups": 181,
+      "past_only_gps_groups": 108,
+      "primary_candidate_groups": 105,
+      "run_id": "1754767972299",
+      "strict_gps_groups": 2
+    },
+    {
+      "collection_candidate_groups": 28,
+      "groups": 186,
+      "past_only_gps_groups": 73,
+      "primary_candidate_groups": 73,
+      "run_id": "1754768324785",
+      "strict_gps_groups": 1
+    },
+    {
+      "collection_candidate_groups": 58,
+      "groups": 183,
+      "past_only_gps_groups": 91,
+      "primary_candidate_groups": 91,
+      "run_id": "1754768709540",
+      "strict_gps_groups": 1
+    },
+    {
+      "collection_candidate_groups": 33,
+      "groups": 179,
+      "past_only_gps_groups": 82,
+      "primary_candidate_groups": 82,
+      "run_id": "1754769062011",
+      "strict_gps_groups": 1
+    },
+    {
+      "collection_candidate_groups": 92,
+      "groups": 184,
+      "past_only_gps_groups": 141,
+      "primary_candidate_groups": 140,
+      "run_id": "1754769414543",
+      "strict_gps_groups": 95
+    },
+    {
+      "collection_candidate_groups": 44,
+      "groups": 192,
+      "past_only_gps_groups": 190,
+      "primary_candidate_groups": 190,
+      "run_id": "1754769767040",
+      "strict_gps_groups": 190
+    },
+    {
+      "collection_candidate_groups": 100,
+      "groups": 183,
+      "past_only_gps_groups": 157,
+      "primary_candidate_groups": 157,
+      "run_id": "1754772227656",
+      "strict_gps_groups": 134
+    },
+    {
+      "collection_candidate_groups": 62,
+      "groups": 185,
+      "past_only_gps_groups": 109,
+      "primary_candidate_groups": 79,
+      "run_id": "1754772580179",
+      "strict_gps_groups": 38
+    },
+    {
+      "collection_candidate_groups": 10,
+      "groups": 139,
+      "past_only_gps_groups": 56,
+      "primary_candidate_groups": 50,
+      "run_id": "1754772932732",
+      "strict_gps_groups": 1
+    },
+    {
+      "collection_candidate_groups": 51,
+      "groups": 196,
+      "past_only_gps_groups": 96,
+      "primary_candidate_groups": 91,
+      "run_id": "1754773296435",
+      "strict_gps_groups": 2
+    },
+    {
+      "collection_candidate_groups": 75,
+      "groups": 186,
+      "past_only_gps_groups": 99,
+      "primary_candidate_groups": 99,
+      "run_id": "1754773689097",
+      "strict_gps_groups": 0
+    },
+    {
+      "collection_candidate_groups": 10,
+      "groups": 187,
+      "past_only_gps_groups": 99,
+      "primary_candidate_groups": 99,
+      "run_id": "1754774041555",
+      "strict_gps_groups": 1
+    },
+    {
+      "collection_candidate_groups": 59,
+      "groups": 178,
+      "past_only_gps_groups": 97,
+      "primary_candidate_groups": 97,
+      "run_id": "1754774394081",
+      "strict_gps_groups": 1
+    },
+    {
+      "collection_candidate_groups": 66,
+      "groups": 142,
+      "past_only_gps_groups": 100,
+      "primary_candidate_groups": 100,
+      "run_id": "1754774746557",
+      "strict_gps_groups": 56
+    },
+    {
+      "collection_candidate_groups": 87,
+      "groups": 188,
+      "past_only_gps_groups": 139,
+      "primary_candidate_groups": 139,
+      "run_id": "1754775250793",
+      "strict_gps_groups": 76
+    },
+    {
+      "collection_candidate_groups": 52,
+      "groups": 189,
+      "past_only_gps_groups": 110,
+      "primary_candidate_groups": 110,
+      "run_id": "1754775603279",
+      "strict_gps_groups": 1
+    },
+    {
+      "collection_candidate_groups": 14,
+      "groups": 184,
+      "past_only_gps_groups": 126,
+      "primary_candidate_groups": 126,
+      "run_id": "1754775955814",
+      "strict_gps_groups": 48
+    },
+    {
+      "collection_candidate_groups": 11,
+      "groups": 177,
+      "past_only_gps_groups": 176,
+      "primary_candidate_groups": 176,
+      "run_id": "1754776308262",
+      "strict_gps_groups": 176
+    },
+    {
+      "collection_candidate_groups": 20,
+      "groups": 137,
+      "past_only_gps_groups": 126,
+      "primary_candidate_groups": 78,
+      "run_id": "1754777366654",
+      "strict_gps_groups": 116
+    },
+    {
+      "collection_candidate_groups": 54,
+      "groups": 183,
+      "past_only_gps_groups": 86,
+      "primary_candidate_groups": 85,
+      "run_id": "1754777719186",
+      "strict_gps_groups": 1
+    },
+    {
+      "collection_candidate_groups": 45,
+      "groups": 182,
+      "past_only_gps_groups": 76,
+      "primary_candidate_groups": 75,
+      "run_id": "1754778071715",
+      "strict_gps_groups": 0
+    },
+    {
+      "collection_candidate_groups": 4,
+      "groups": 186,
+      "past_only_gps_groups": 94,
+      "primary_candidate_groups": 94,
+      "run_id": "1754778431387",
+      "strict_gps_groups": 0
+    },
+    {
+      "collection_candidate_groups": 25,
+      "groups": 188,
+      "past_only_gps_groups": 102,
+      "primary_candidate_groups": 101,
+      "run_id": "1754778830780",
+      "strict_gps_groups": 0
+    },
+    {
+      "collection_candidate_groups": 11,
+      "groups": 183,
+      "past_only_gps_groups": 82,
+      "primary_candidate_groups": 82,
+      "run_id": "1754779183290",
+      "strict_gps_groups": 0
+    },
+    {
+      "collection_candidate_groups": 48,
+      "groups": 181,
+      "past_only_gps_groups": 103,
+      "primary_candidate_groups": 102,
+      "run_id": "1754779535802",
+      "strict_gps_groups": 1
+    },
+    {
+      "collection_candidate_groups": 45,
+      "groups": 178,
+      "past_only_gps_groups": 92,
+      "primary_candidate_groups": 78,
+      "run_id": "1754779888355",
+      "strict_gps_groups": 1
+    },
+    {
+      "collection_candidate_groups": 48,
+      "groups": 189,
+      "past_only_gps_groups": 82,
+      "primary_candidate_groups": 82,
+      "run_id": "1754780274226",
+      "strict_gps_groups": 1
+    },
+    {
+      "collection_candidate_groups": 51,
+      "groups": 188,
+      "past_only_gps_groups": 79,
+      "primary_candidate_groups": 79,
+      "run_id": "1754780626689",
+      "strict_gps_groups": 1
+    },
+    {
+      "collection_candidate_groups": 30,
+      "groups": 185,
+      "past_only_gps_groups": 79,
+      "primary_candidate_groups": 79,
+      "run_id": "1754780979228",
+      "strict_gps_groups": 0
+    },
+    {
+      "collection_candidate_groups": 18,
+      "groups": 177,
+      "past_only_gps_groups": 73,
+      "primary_candidate_groups": 73,
+      "run_id": "1754781331725",
+      "strict_gps_groups": 1
+    },
+    {
+      "collection_candidate_groups": 22,
+      "groups": 175,
+      "past_only_gps_groups": 99,
+      "primary_candidate_groups": 97,
+      "run_id": "1754781805882",
+      "strict_gps_groups": 27
+    },
+    {
+      "collection_candidate_groups": 86,
+      "groups": 188,
+      "past_only_gps_groups": 187,
+      "primary_candidate_groups": 185,
+      "run_id": "1754782158395",
+      "strict_gps_groups": 187
+    },
+    {
+      "collection_candidate_groups": 46,
+      "groups": 187,
+      "past_only_gps_groups": 186,
+      "primary_candidate_groups": 162,
+      "run_id": "1754782510948",
+      "strict_gps_groups": 186
+    },
+    {
+      "collection_candidate_groups": 85,
+      "groups": 188,
+      "past_only_gps_groups": 187,
+      "primary_candidate_groups": 185,
+      "run_id": "1754782863462",
+      "strict_gps_groups": 187
+    },
+    {
+      "collection_candidate_groups": 0,
+      "groups": 184,
+      "past_only_gps_groups": 183,
+      "primary_candidate_groups": 182,
+      "run_id": "1754786700452",
+      "strict_gps_groups": 183
+    },
+    {
+      "collection_candidate_groups": 0,
+      "groups": 180,
+      "past_only_gps_groups": 179,
+      "primary_candidate_groups": 176,
+      "run_id": "1754787053045",
+      "strict_gps_groups": 179
+    },
+    {
+      "collection_candidate_groups": 0,
+      "groups": 167,
+      "past_only_gps_groups": 166,
+      "primary_candidate_groups": 166,
+      "run_id": "1754787405583",
+      "strict_gps_groups": 166
+    },
+    {
+      "collection_candidate_groups": 0,
+      "groups": 100,
+      "past_only_gps_groups": 98,
+      "primary_candidate_groups": 98,
+      "run_id": "1754787758153",
+      "strict_gps_groups": 98
+    },
+    {
+      "collection_candidate_groups": 0,
+      "groups": 146,
+      "past_only_gps_groups": 146,
+      "primary_candidate_groups": 145,
+      "run_id": "1754840548903",
+      "strict_gps_groups": 146
+    },
+    {
+      "collection_candidate_groups": 0,
+      "groups": 189,
+      "past_only_gps_groups": 187,
+      "primary_candidate_groups": 185,
+      "run_id": "1754840901486",
+      "strict_gps_groups": 187
+    },
+    {
+      "collection_candidate_groups": 0,
+      "groups": 189,
+      "past_only_gps_groups": 188,
+      "primary_candidate_groups": 183,
+      "run_id": "1754841254012",
+      "strict_gps_groups": 188
+    },
+    {
+      "collection_candidate_groups": 0,
+      "groups": 187,
+      "past_only_gps_groups": 186,
+      "primary_candidate_groups": 154,
+      "run_id": "1754841606588",
+      "strict_gps_groups": 186
+    },
+    {
+      "collection_candidate_groups": 0,
+      "groups": 180,
+      "past_only_gps_groups": 179,
+      "primary_candidate_groups": 173,
+      "run_id": "1754841993054",
+      "strict_gps_groups": 179
+    },
+    {
+      "collection_candidate_groups": 0,
+      "groups": 165,
+      "past_only_gps_groups": 150,
+      "primary_candidate_groups": 143,
+      "run_id": "1754842345615",
+      "strict_gps_groups": 141
+    },
+    {
+      "collection_candidate_groups": 0,
+      "groups": 190,
+      "past_only_gps_groups": 165,
+      "primary_candidate_groups": 162,
+      "run_id": "1754842698148",
+      "strict_gps_groups": 150
+    },
+    {
+      "collection_candidate_groups": 0,
+      "groups": 187,
+      "past_only_gps_groups": 186,
+      "primary_candidate_groups": 183,
+      "run_id": "1754843050806",
+      "strict_gps_groups": 186
+    },
+    {
+      "collection_candidate_groups": 0,
+      "groups": 183,
+      "past_only_gps_groups": 128,
+      "primary_candidate_groups": 121,
+      "run_id": "1754843461919",
+      "strict_gps_groups": 85
+    },
+    {
+      "collection_candidate_groups": 0,
+      "groups": 177,
+      "past_only_gps_groups": 159,
+      "primary_candidate_groups": 155,
+      "run_id": "1754843814530",
+      "strict_gps_groups": 136
+    },
+    {
+      "collection_candidate_groups": 0,
+      "groups": 174,
+      "past_only_gps_groups": 148,
+      "primary_candidate_groups": 145,
+      "run_id": "1754844166996",
+      "strict_gps_groups": 109
+    },
+    {
+      "collection_candidate_groups": 0,
+      "groups": 185,
+      "past_only_gps_groups": 184,
+      "primary_candidate_groups": 156,
+      "run_id": "1754844519579",
+      "strict_gps_groups": 184
+    },
+    {
+      "collection_candidate_groups": 0,
+      "groups": 182,
+      "past_only_gps_groups": 72,
+      "primary_candidate_groups": 71,
+      "run_id": "1754844975456",
+      "strict_gps_groups": 1
+    },
+    {
+      "collection_candidate_groups": 0,
+      "groups": 179,
+      "past_only_gps_groups": 100,
+      "primary_candidate_groups": 97,
+      "run_id": "1754845328088",
+      "strict_gps_groups": 24
+    },
+    {
+      "collection_candidate_groups": 0,
+      "groups": 176,
+      "past_only_gps_groups": 175,
+      "primary_candidate_groups": 173,
+      "run_id": "1754845680617",
+      "strict_gps_groups": 175
+    },
+    {
+      "collection_candidate_groups": 0,
+      "groups": 190,
+      "past_only_gps_groups": 96,
+      "primary_candidate_groups": 96,
+      "run_id": "1754846033140",
+      "strict_gps_groups": 28
+    },
+    {
+      "collection_candidate_groups": 0,
+      "groups": 186,
+      "past_only_gps_groups": 79,
+      "primary_candidate_groups": 50,
+      "run_id": "1754846440466",
+      "strict_gps_groups": 1
+    },
+    {
+      "collection_candidate_groups": 0,
+      "groups": 183,
+      "past_only_gps_groups": 80,
+      "primary_candidate_groups": 76,
+      "run_id": "1754846793026",
+      "strict_gps_groups": 0
+    },
+    {
+      "collection_candidate_groups": 0,
+      "groups": 186,
+      "past_only_gps_groups": 81,
+      "primary_candidate_groups": 80,
+      "run_id": "1754847145605",
+      "strict_gps_groups": 1
+    },
+    {
+      "collection_candidate_groups": 0,
+      "groups": 176,
+      "past_only_gps_groups": 174,
+      "primary_candidate_groups": 173,
+      "run_id": "1754847498053",
+      "strict_gps_groups": 174
+    },
+    {
+      "collection_candidate_groups": 0,
+      "groups": 183,
+      "past_only_gps_groups": 182,
+      "primary_candidate_groups": 179,
+      "run_id": "1754847883275",
+      "strict_gps_groups": 182
+    },
+    {
+      "collection_candidate_groups": 0,
+      "groups": 178,
+      "past_only_gps_groups": 135,
+      "primary_candidate_groups": 133,
+      "run_id": "1754848235848",
+      "strict_gps_groups": 98
+    },
+    {
+      "collection_candidate_groups": 0,
+      "groups": 181,
+      "past_only_gps_groups": 104,
+      "primary_candidate_groups": 102,
+      "run_id": "1754848588395",
+      "strict_gps_groups": 55
+    },
+    {
+      "collection_candidate_groups": 50,
+      "groups": 184,
+      "past_only_gps_groups": 97,
+      "primary_candidate_groups": 97,
+      "run_id": "1754848940931",
+      "strict_gps_groups": 35
+    },
+    {
+      "collection_candidate_groups": 10,
+      "groups": 189,
+      "past_only_gps_groups": 104,
+      "primary_candidate_groups": 91,
+      "run_id": "1754849754143",
+      "strict_gps_groups": 48
+    },
+    {
+      "collection_candidate_groups": 0,
+      "groups": 186,
+      "past_only_gps_groups": 168,
+      "primary_candidate_groups": 168,
+      "run_id": "1754850106626",
+      "strict_gps_groups": 156
+    },
+    {
+      "collection_candidate_groups": 31,
+      "groups": 189,
+      "past_only_gps_groups": 187,
+      "primary_candidate_groups": 139,
+      "run_id": "1754850459232",
+      "strict_gps_groups": 187
+    },
+    {
+      "collection_candidate_groups": 23,
+      "groups": 180,
+      "past_only_gps_groups": 179,
+      "primary_candidate_groups": 173,
+      "run_id": "1754850811721",
+      "strict_gps_groups": 179
+    },
+    {
+      "collection_candidate_groups": 0,
+      "groups": 182,
+      "past_only_gps_groups": 180,
+      "primary_candidate_groups": 178,
+      "run_id": "1754852879755",
+      "strict_gps_groups": 180
+    },
+    {
+      "collection_candidate_groups": 74,
+      "groups": 192,
+      "past_only_gps_groups": 98,
+      "primary_candidate_groups": 98,
+      "run_id": "1754853232209",
+      "strict_gps_groups": 0
+    },
+    {
+      "collection_candidate_groups": 9,
+      "groups": 191,
+      "past_only_gps_groups": 85,
+      "primary_candidate_groups": 74,
+      "run_id": "1754853584767",
+      "strict_gps_groups": 19
+    },
+    {
+      "collection_candidate_groups": 0,
+      "groups": 182,
+      "past_only_gps_groups": 88,
+      "primary_candidate_groups": 88,
+      "run_id": "1754853937366",
+      "strict_gps_groups": 1
+    },
+    {
+      "collection_candidate_groups": 13,
+      "groups": 184,
+      "past_only_gps_groups": 97,
+      "primary_candidate_groups": 73,
+      "run_id": "1754854480594",
+      "strict_gps_groups": 0
+    },
+    {
+      "collection_candidate_groups": 62,
+      "groups": 181,
+      "past_only_gps_groups": 103,
+      "primary_candidate_groups": 103,
+      "run_id": "1754854833084",
+      "strict_gps_groups": 5
+    },
+    {
+      "collection_candidate_groups": 117,
+      "groups": 188,
+      "past_only_gps_groups": 187,
+      "primary_candidate_groups": 163,
+      "run_id": "1754855185639",
+      "strict_gps_groups": 187
+    },
+    {
+      "collection_candidate_groups": 64,
+      "groups": 191,
+      "past_only_gps_groups": 187,
+      "primary_candidate_groups": 187,
+      "run_id": "1754855538157",
+      "strict_gps_groups": 183
+    },
+    {
+      "collection_candidate_groups": 45,
+      "groups": 186,
+      "past_only_gps_groups": 74,
+      "primary_candidate_groups": 74,
+      "run_id": "1754856118705",
+      "strict_gps_groups": 1
+    },
+    {
+      "collection_candidate_groups": 27,
+      "groups": 181,
+      "past_only_gps_groups": 85,
+      "primary_candidate_groups": 85,
+      "run_id": "1754856471373",
+      "strict_gps_groups": 1
+    },
+    {
+      "collection_candidate_groups": 4,
+      "groups": 195,
+      "past_only_gps_groups": 98,
+      "primary_candidate_groups": 98,
+      "run_id": "1754856823914",
+      "strict_gps_groups": 1
+    },
+    {
+      "collection_candidate_groups": 47,
+      "groups": 191,
+      "past_only_gps_groups": 121,
+      "primary_candidate_groups": 120,
+      "run_id": "1754857176511",
+      "strict_gps_groups": 63
+    },
+    {
+      "collection_candidate_groups": 46,
+      "groups": 177,
+      "past_only_gps_groups": 131,
+      "primary_candidate_groups": 131,
+      "run_id": "1754858415057",
+      "strict_gps_groups": 81
+    },
+    {
+      "collection_candidate_groups": 139,
+      "groups": 194,
+      "past_only_gps_groups": 191,
+      "primary_candidate_groups": 191,
+      "run_id": "1754858767604",
+      "strict_gps_groups": 191
+    },
+    {
+      "collection_candidate_groups": 36,
+      "groups": 188,
+      "past_only_gps_groups": 98,
+      "primary_candidate_groups": 96,
+      "run_id": "1754859120117",
+      "strict_gps_groups": 1
+    },
+    {
+      "collection_candidate_groups": 45,
+      "groups": 185,
+      "past_only_gps_groups": 129,
+      "primary_candidate_groups": 129,
+      "run_id": "1754859472711",
+      "strict_gps_groups": 80
+    },
+    {
+      "collection_candidate_groups": 0,
+      "groups": 182,
+      "past_only_gps_groups": 0,
+      "primary_candidate_groups": 0,
+      "run_id": "1754860369992",
+      "strict_gps_groups": 0
+    },
+    {
+      "collection_candidate_groups": 0,
+      "groups": 189,
+      "past_only_gps_groups": 165,
+      "primary_candidate_groups": 165,
+      "run_id": "1754860722565",
+      "strict_gps_groups": 139
+    },
+    {
+      "collection_candidate_groups": 50,
+      "groups": 188,
+      "past_only_gps_groups": 89,
+      "primary_candidate_groups": 89,
+      "run_id": "1754861075153",
+      "strict_gps_groups": 1
+    },
+    {
+      "collection_candidate_groups": 46,
+      "groups": 179,
+      "past_only_gps_groups": 179,
+      "primary_candidate_groups": 179,
+      "run_id": "1754861427747",
+      "strict_gps_groups": 179
+    },
+    {
+      "collection_candidate_groups": 57,
+      "groups": 180,
+      "past_only_gps_groups": 178,
+      "primary_candidate_groups": 178,
+      "run_id": "1754861898303",
+      "strict_gps_groups": 178
+    },
+    {
+      "collection_candidate_groups": 70,
+      "groups": 191,
+      "past_only_gps_groups": 191,
+      "primary_candidate_groups": 191,
+      "run_id": "1754862250798",
+      "strict_gps_groups": 191
+    },
+    {
+      "collection_candidate_groups": 24,
+      "groups": 194,
+      "past_only_gps_groups": 193,
+      "primary_candidate_groups": 193,
+      "run_id": "1754862603371",
+      "strict_gps_groups": 193
+    },
+    {
+      "collection_candidate_groups": 68,
+      "groups": 187,
+      "past_only_gps_groups": 185,
+      "primary_candidate_groups": 185,
+      "run_id": "1754862956072",
+      "strict_gps_groups": 185
+    },
+    {
+      "collection_candidate_groups": 23,
+      "groups": 183,
+      "past_only_gps_groups": 145,
+      "primary_candidate_groups": 145,
+      "run_id": "1754863684076",
+      "strict_gps_groups": 108
+    },
+    {
+      "collection_candidate_groups": 136,
+      "groups": 187,
+      "past_only_gps_groups": 186,
+      "primary_candidate_groups": 186,
+      "run_id": "1754864036639",
+      "strict_gps_groups": 186
+    },
+    {
+      "collection_candidate_groups": 67,
+      "groups": 194,
+      "past_only_gps_groups": 135,
+      "primary_candidate_groups": 134,
+      "run_id": "1754864389227",
+      "strict_gps_groups": 79
+    },
+    {
+      "collection_candidate_groups": 42,
+      "groups": 188,
+      "past_only_gps_groups": 85,
+      "primary_candidate_groups": 85,
+      "run_id": "1754864741916",
+      "strict_gps_groups": 0
+    },
+    {
+      "collection_candidate_groups": 39,
+      "groups": 177,
+      "past_only_gps_groups": 66,
+      "primary_candidate_groups": 66,
+      "run_id": "1754865220822",
+      "strict_gps_groups": 1
+    },
+    {
+      "collection_candidate_groups": 98,
+      "groups": 179,
+      "past_only_gps_groups": 178,
+      "primary_candidate_groups": 178,
+      "run_id": "1754865573340",
+      "strict_gps_groups": 178
+    },
+    {
+      "collection_candidate_groups": 115,
+      "groups": 190,
+      "past_only_gps_groups": 189,
+      "primary_candidate_groups": 186,
+      "run_id": "1754865925930",
+      "strict_gps_groups": 189
+    },
+    {
+      "collection_candidate_groups": 70,
+      "groups": 190,
+      "past_only_gps_groups": 189,
+      "primary_candidate_groups": 189,
+      "run_id": "1754866278472",
+      "strict_gps_groups": 189
+    },
+    {
+      "collection_candidate_groups": 77,
+      "groups": 193,
+      "past_only_gps_groups": 192,
+      "primary_candidate_groups": 191,
+      "run_id": "1754867745335",
+      "strict_gps_groups": 192
+    },
+    {
+      "collection_candidate_groups": 70,
+      "groups": 188,
+      "past_only_gps_groups": 106,
+      "primary_candidate_groups": 103,
+      "run_id": "1754868097880",
+      "strict_gps_groups": 1
+    },
+    {
+      "collection_candidate_groups": 46,
+      "groups": 188,
+      "past_only_gps_groups": 169,
+      "primary_candidate_groups": 113,
+      "run_id": "1754868450451",
+      "strict_gps_groups": 150
+    },
+    {
+      "collection_candidate_groups": 68,
+      "groups": 182,
+      "past_only_gps_groups": 181,
+      "primary_candidate_groups": 181,
+      "run_id": "1754868803040",
+      "strict_gps_groups": 181
+    },
+    {
+      "collection_candidate_groups": 52,
+      "groups": 180,
+      "past_only_gps_groups": 81,
+      "primary_candidate_groups": 81,
+      "run_id": "1754869206698",
+      "strict_gps_groups": 1
+    },
+    {
+      "collection_candidate_groups": 59,
+      "groups": 187,
+      "past_only_gps_groups": 113,
+      "primary_candidate_groups": 101,
+      "run_id": "1754869559251",
+      "strict_gps_groups": 28
+    },
+    {
+      "collection_candidate_groups": 64,
+      "groups": 184,
+      "past_only_gps_groups": 97,
+      "primary_candidate_groups": 96,
+      "run_id": "1754869911886",
+      "strict_gps_groups": 7
+    },
+    {
+      "collection_candidate_groups": 33,
+      "groups": 182,
+      "past_only_gps_groups": 89,
+      "primary_candidate_groups": 89,
+      "run_id": "1754870264470",
+      "strict_gps_groups": 12
+    },
+    {
+      "collection_candidate_groups": 0,
+      "groups": 173,
+      "past_only_gps_groups": 76,
+      "primary_candidate_groups": 76,
+      "run_id": "1754870848273",
+      "strict_gps_groups": 0
+    },
+    {
+      "collection_candidate_groups": 0,
+      "groups": 194,
+      "past_only_gps_groups": 108,
+      "primary_candidate_groups": 108,
+      "run_id": "1754871200838",
+      "strict_gps_groups": 2
+    },
+    {
+      "collection_candidate_groups": 0,
+      "groups": 185,
+      "past_only_gps_groups": 90,
+      "primary_candidate_groups": 90,
+      "run_id": "1754871553482",
+      "strict_gps_groups": 3
+    },
+    {
+      "collection_candidate_groups": 0,
+      "groups": 185,
+      "past_only_gps_groups": 82,
+      "primary_candidate_groups": 82,
+      "run_id": "1754871906035",
+      "strict_gps_groups": 2
+    },
+    {
+      "collection_candidate_groups": 0,
+      "groups": 140,
+      "past_only_gps_groups": 118,
+      "primary_candidate_groups": 118,
+      "run_id": "1754872928116",
+      "strict_gps_groups": 99
+    },
+    {
+      "collection_candidate_groups": 0,
+      "groups": 190,
+      "past_only_gps_groups": 98,
+      "primary_candidate_groups": 98,
+      "run_id": "1754873280627",
+      "strict_gps_groups": 0
+    },
+    {
+      "collection_candidate_groups": 0,
+      "groups": 188,
+      "past_only_gps_groups": 143,
+      "primary_candidate_groups": 142,
+      "run_id": "1754873633195",
+      "strict_gps_groups": 94
+    },
+    {
+      "collection_candidate_groups": 0,
+      "groups": 187,
+      "past_only_gps_groups": 105,
+      "primary_candidate_groups": 105,
+      "run_id": "1754873985841",
+      "strict_gps_groups": 5
+    },
+    {
+      "collection_candidate_groups": 0,
+      "groups": 141,
+      "past_only_gps_groups": 58,
+      "primary_candidate_groups": 58,
+      "run_id": "1754874709749",
+      "strict_gps_groups": 1
+    },
+    {
+      "collection_candidate_groups": 0,
+      "groups": 188,
+      "past_only_gps_groups": 118,
+      "primary_candidate_groups": 118,
+      "run_id": "1754875062339",
+      "strict_gps_groups": 26
+    },
+    {
+      "collection_candidate_groups": 0,
+      "groups": 186,
+      "past_only_gps_groups": 166,
+      "primary_candidate_groups": 165,
+      "run_id": "1754875414843",
+      "strict_gps_groups": 141
+    },
+    {
+      "collection_candidate_groups": 0,
+      "groups": 176,
+      "past_only_gps_groups": 150,
+      "primary_candidate_groups": 150,
+      "run_id": "1754875767431",
+      "strict_gps_groups": 129
+    },
+    {
+      "collection_candidate_groups": 0,
+      "groups": 176,
+      "past_only_gps_groups": 156,
+      "primary_candidate_groups": 154,
+      "run_id": "1754876324652",
+      "strict_gps_groups": 138
+    },
+    {
+      "collection_candidate_groups": 0,
+      "groups": 189,
+      "past_only_gps_groups": 171,
+      "primary_candidate_groups": 169,
+      "run_id": "1754876677127",
+      "strict_gps_groups": 151
+    },
+    {
+      "collection_candidate_groups": 0,
+      "groups": 42,
+      "past_only_gps_groups": 40,
+      "primary_candidate_groups": 40,
+      "run_id": "1754877029637",
+      "strict_gps_groups": 40
+    },
+    {
+      "collection_candidate_groups": 0,
+      "groups": 185,
+      "past_only_gps_groups": 184,
+      "primary_candidate_groups": 183,
+      "run_id": "1754877382249",
+      "strict_gps_groups": 184
+    },
+    {
+      "collection_candidate_groups": 0,
+      "groups": 181,
+      "past_only_gps_groups": 180,
+      "primary_candidate_groups": 158,
+      "run_id": "1754930589843",
+      "strict_gps_groups": 180
+    },
+    {
+      "collection_candidate_groups": 0,
+      "groups": 177,
+      "past_only_gps_groups": 176,
+      "primary_candidate_groups": 162,
+      "run_id": "1754930942342",
+      "strict_gps_groups": 176
+    },
+    {
+      "collection_candidate_groups": 0,
+      "groups": 161,
+      "past_only_gps_groups": 160,
+      "primary_candidate_groups": 160,
+      "run_id": "1754931295021",
+      "strict_gps_groups": 160
+    },
+    {
+      "collection_candidate_groups": 0,
+      "groups": 184,
+      "past_only_gps_groups": 182,
+      "primary_candidate_groups": 182,
+      "run_id": "1754931743268",
+      "strict_gps_groups": 182
+    },
+    {
+      "collection_candidate_groups": 0,
+      "groups": 186,
+      "past_only_gps_groups": 185,
+      "primary_candidate_groups": 185,
+      "run_id": "1754932095794",
+      "strict_gps_groups": 185
+    },
+    {
+      "collection_candidate_groups": 0,
+      "groups": 184,
+      "past_only_gps_groups": 183,
+      "primary_candidate_groups": 156,
+      "run_id": "1754932448414",
+      "strict_gps_groups": 183
+    },
+    {
+      "collection_candidate_groups": 0,
+      "groups": 177,
+      "past_only_gps_groups": 176,
+      "primary_candidate_groups": 176,
+      "run_id": "1754932800970",
+      "strict_gps_groups": 176
+    },
+    {
+      "collection_candidate_groups": 0,
+      "groups": 191,
+      "past_only_gps_groups": 190,
+      "primary_candidate_groups": 160,
+      "run_id": "1754933216943",
+      "strict_gps_groups": 190
+    },
+    {
+      "collection_candidate_groups": 0,
+      "groups": 189,
+      "past_only_gps_groups": 76,
+      "primary_candidate_groups": 72,
+      "run_id": "1754933569470",
+      "strict_gps_groups": 4
+    },
+    {
+      "collection_candidate_groups": 0,
+      "groups": 187,
+      "past_only_gps_groups": 85,
+      "primary_candidate_groups": 85,
+      "run_id": "1754933922144",
+      "strict_gps_groups": 0
+    },
+    {
+      "collection_candidate_groups": 0,
+      "groups": 182,
+      "past_only_gps_groups": 79,
+      "primary_candidate_groups": 64,
+      "run_id": "1754934274665",
+      "strict_gps_groups": 1
+    },
+    {
+      "collection_candidate_groups": 0,
+      "groups": 173,
+      "past_only_gps_groups": 86,
+      "primary_candidate_groups": 81,
+      "run_id": "1754934727213",
+      "strict_gps_groups": 17
+    },
+    {
+      "collection_candidate_groups": 2,
+      "groups": 187,
+      "past_only_gps_groups": 186,
+      "primary_candidate_groups": 186,
+      "run_id": "1754935079723",
+      "strict_gps_groups": 186
+    },
+    {
+      "collection_candidate_groups": 118,
+      "groups": 190,
+      "past_only_gps_groups": 189,
+      "primary_candidate_groups": 189,
+      "run_id": "1754935432306",
+      "strict_gps_groups": 189
+    },
+    {
+      "collection_candidate_groups": 7,
+      "groups": 189,
+      "past_only_gps_groups": 188,
+      "primary_candidate_groups": 188,
+      "run_id": "1754935784859",
+      "strict_gps_groups": 188
+    },
+    {
+      "collection_candidate_groups": 3,
+      "groups": 29,
+      "past_only_gps_groups": 12,
+      "primary_candidate_groups": 3,
+      "run_id": "1754938472461",
+      "strict_gps_groups": 0
+    },
+    {
+      "collection_candidate_groups": 38,
+      "groups": 185,
+      "past_only_gps_groups": 97,
+      "primary_candidate_groups": 96,
+      "run_id": "1754938825033",
+      "strict_gps_groups": 0
+    },
+    {
+      "collection_candidate_groups": 38,
+      "groups": 188,
+      "past_only_gps_groups": 99,
+      "primary_candidate_groups": 96,
+      "run_id": "1754939310354",
+      "strict_gps_groups": 18
+    },
+    {
+      "collection_candidate_groups": 49,
+      "groups": 186,
+      "past_only_gps_groups": 79,
+      "primary_candidate_groups": 79,
+      "run_id": "1754939662959",
+      "strict_gps_groups": 1
+    },
+    {
+      "collection_candidate_groups": 26,
+      "groups": 176,
+      "past_only_gps_groups": 83,
+      "primary_candidate_groups": 83,
+      "run_id": "1754940015505",
+      "strict_gps_groups": 1
+    },
+    {
+      "collection_candidate_groups": 26,
+      "groups": 193,
+      "past_only_gps_groups": 100,
+      "primary_candidate_groups": 100,
+      "run_id": "1754940501636",
+      "strict_gps_groups": 1
+    },
+    {
+      "collection_candidate_groups": 33,
+      "groups": 194,
+      "past_only_gps_groups": 104,
+      "primary_candidate_groups": 103,
+      "run_id": "1754940914056",
+      "strict_gps_groups": 1
+    },
+    {
+      "collection_candidate_groups": 17,
+      "groups": 191,
+      "past_only_gps_groups": 100,
+      "primary_candidate_groups": 100,
+      "run_id": "1754941266687",
+      "strict_gps_groups": 1
+    },
+    {
+      "collection_candidate_groups": 40,
+      "groups": 181,
+      "past_only_gps_groups": 79,
+      "primary_candidate_groups": 78,
+      "run_id": "1754941619237",
+      "strict_gps_groups": 1
+    },
+    {
+      "collection_candidate_groups": 21,
+      "groups": 183,
+      "past_only_gps_groups": 92,
+      "primary_candidate_groups": 92,
+      "run_id": "1754941971758",
+      "strict_gps_groups": 11
+    },
+    {
+      "collection_candidate_groups": 42,
+      "groups": 196,
+      "past_only_gps_groups": 102,
+      "primary_candidate_groups": 102,
+      "run_id": "1754942383822",
+      "strict_gps_groups": 10
+    },
+    {
+      "collection_candidate_groups": 118,
+      "groups": 189,
+      "past_only_gps_groups": 158,
+      "primary_candidate_groups": 158,
+      "run_id": "1754942736371",
+      "strict_gps_groups": 120
+    },
+    {
+      "collection_candidate_groups": 118,
+      "groups": 192,
+      "past_only_gps_groups": 190,
+      "primary_candidate_groups": 189,
+      "run_id": "1754943088883",
+      "strict_gps_groups": 190
+    },
+    {
+      "collection_candidate_groups": 97,
+      "groups": 190,
+      "past_only_gps_groups": 189,
+      "primary_candidate_groups": 168,
+      "run_id": "1754943441370",
+      "strict_gps_groups": 189
+    },
+    {
+      "collection_candidate_groups": 78,
+      "groups": 179,
+      "past_only_gps_groups": 91,
+      "primary_candidate_groups": 91,
+      "run_id": "1754943822199",
+      "strict_gps_groups": 0
+    },
+    {
+      "collection_candidate_groups": 66,
+      "groups": 189,
+      "past_only_gps_groups": 120,
+      "primary_candidate_groups": 118,
+      "run_id": "1754944174754",
+      "strict_gps_groups": 51
+    },
+    {
+      "collection_candidate_groups": 100,
+      "groups": 193,
+      "past_only_gps_groups": 120,
+      "primary_candidate_groups": 117,
+      "run_id": "1754944527350",
+      "strict_gps_groups": 48
+    },
+    {
+      "collection_candidate_groups": 0,
+      "groups": 195,
+      "past_only_gps_groups": 94,
+      "primary_candidate_groups": 94,
+      "run_id": "1754944879901",
+      "strict_gps_groups": 17
+    },
+    {
+      "collection_candidate_groups": 29,
+      "groups": 182,
+      "past_only_gps_groups": 98,
+      "primary_candidate_groups": 83,
+      "run_id": "1754945361015",
+      "strict_gps_groups": 1
+    },
+    {
+      "collection_candidate_groups": 11,
+      "groups": 44,
+      "past_only_gps_groups": 22,
+      "primary_candidate_groups": 11,
+      "run_id": "1754945713532",
+      "strict_gps_groups": 0
+    },
+    {
+      "collection_candidate_groups": 21,
+      "groups": 122,
+      "past_only_gps_groups": 61,
+      "primary_candidate_groups": 56,
+      "run_id": "1754947542907",
+      "strict_gps_groups": 1
+    },
+    {
+      "collection_candidate_groups": 75,
+      "groups": 195,
+      "past_only_gps_groups": 95,
+      "primary_candidate_groups": 95,
+      "run_id": "1754947895483",
+      "strict_gps_groups": 1
+    },
+    {
+      "collection_candidate_groups": 54,
+      "groups": 116,
+      "past_only_gps_groups": 85,
+      "primary_candidate_groups": 83,
+      "run_id": "1754948248040",
+      "strict_gps_groups": 44
+    },
+    {
+      "collection_candidate_groups": 122,
+      "groups": 181,
+      "past_only_gps_groups": 180,
+      "primary_candidate_groups": 180,
+      "run_id": "1754950594234",
+      "strict_gps_groups": 180
+    },
+    {
+      "collection_candidate_groups": 23,
+      "groups": 174,
+      "past_only_gps_groups": 91,
+      "primary_candidate_groups": 90,
+      "run_id": "1754950946841",
+      "strict_gps_groups": 0
+    },
+    {
+      "collection_candidate_groups": 23,
+      "groups": 191,
+      "past_only_gps_groups": 110,
+      "primary_candidate_groups": 107,
+      "run_id": "1754951300406",
+      "strict_gps_groups": 15
+    },
+    {
+      "collection_candidate_groups": 37,
+      "groups": 190,
+      "past_only_gps_groups": 93,
+      "primary_candidate_groups": 92,
+      "run_id": "1754951653025",
+      "strict_gps_groups": 1
+    },
+    {
+      "collection_candidate_groups": 33,
+      "groups": 186,
+      "past_only_gps_groups": 97,
+      "primary_candidate_groups": 60,
+      "run_id": "1754952211740",
+      "strict_gps_groups": 1
+    },
+    {
+      "collection_candidate_groups": 43,
+      "groups": 182,
+      "past_only_gps_groups": 98,
+      "primary_candidate_groups": 96,
+      "run_id": "1754952564290",
+      "strict_gps_groups": 23
+    },
+    {
+      "collection_candidate_groups": 32,
+      "groups": 144,
+      "past_only_gps_groups": 66,
+      "primary_candidate_groups": 61,
+      "run_id": "1754952916777",
+      "strict_gps_groups": 1
+    },
+    {
+      "collection_candidate_groups": 65,
+      "groups": 197,
+      "past_only_gps_groups": 109,
+      "primary_candidate_groups": 108,
+      "run_id": "1754953269435",
+      "strict_gps_groups": 35
+    },
+    {
+      "collection_candidate_groups": 46,
+      "groups": 195,
+      "past_only_gps_groups": 129,
+      "primary_candidate_groups": 129,
+      "run_id": "1754953668981",
+      "strict_gps_groups": 66
+    },
+    {
+      "collection_candidate_groups": 158,
+      "groups": 193,
+      "past_only_gps_groups": 184,
+      "primary_candidate_groups": 182,
+      "run_id": "1754954021621",
+      "strict_gps_groups": 175
+    },
+    {
+      "collection_candidate_groups": 67,
+      "groups": 184,
+      "past_only_gps_groups": 107,
+      "primary_candidate_groups": 107,
+      "run_id": "1754954374105",
+      "strict_gps_groups": 39
+    },
+    {
+      "collection_candidate_groups": 30,
+      "groups": 146,
+      "past_only_gps_groups": 82,
+      "primary_candidate_groups": 82,
+      "run_id": "1754954730774",
+      "strict_gps_groups": 11
+    },
+    {
+      "collection_candidate_groups": 106,
+      "groups": 188,
+      "past_only_gps_groups": 150,
+      "primary_candidate_groups": 130,
+      "run_id": "1754955168276",
+      "strict_gps_groups": 119
+    },
+    {
+      "collection_candidate_groups": 52,
+      "groups": 192,
+      "past_only_gps_groups": 108,
+      "primary_candidate_groups": 98,
+      "run_id": "1754955520867",
+      "strict_gps_groups": 38
+    },
+    {
+      "collection_candidate_groups": 22,
+      "groups": 188,
+      "past_only_gps_groups": 90,
+      "primary_candidate_groups": 90,
+      "run_id": "1754955873315",
+      "strict_gps_groups": 0
+    },
+    {
+      "collection_candidate_groups": 156,
+      "groups": 182,
+      "past_only_gps_groups": 180,
+      "primary_candidate_groups": 180,
+      "run_id": "1754956225875",
+      "strict_gps_groups": 180
+    },
+    {
+      "collection_candidate_groups": 0,
+      "groups": 190,
+      "past_only_gps_groups": 188,
+      "primary_candidate_groups": 186,
+      "run_id": "1754956891338",
+      "strict_gps_groups": 188
+    },
+    {
+      "collection_candidate_groups": 0,
+      "groups": 52,
+      "past_only_gps_groups": 26,
+      "primary_candidate_groups": 25,
+      "run_id": "1754957243817",
+      "strict_gps_groups": 2
+    },
+    {
+      "collection_candidate_groups": 0,
+      "groups": 85,
+      "past_only_gps_groups": 84,
+      "primary_candidate_groups": 77,
+      "run_id": "1754964467210",
+      "strict_gps_groups": 84
+    },
+    {
+      "collection_candidate_groups": 0,
+      "groups": 188,
+      "past_only_gps_groups": 186,
+      "primary_candidate_groups": 182,
+      "run_id": "1754964819754",
+      "strict_gps_groups": 186
+    },
+    {
+      "collection_candidate_groups": 0,
+      "groups": 195,
+      "past_only_gps_groups": 193,
+      "primary_candidate_groups": 186,
+      "run_id": "1754965172212",
+      "strict_gps_groups": 193
+    },
+    {
+      "collection_candidate_groups": 0,
+      "groups": 190,
+      "past_only_gps_groups": 187,
+      "primary_candidate_groups": 187,
+      "run_id": "1754965524819",
+      "strict_gps_groups": 187
+    },
+    {
+      "collection_candidate_groups": 89,
+      "groups": 194,
+      "past_only_gps_groups": 117,
+      "primary_candidate_groups": 117,
+      "run_id": "1755026587978",
+      "strict_gps_groups": 52
+    },
+    {
+      "collection_candidate_groups": 93,
+      "groups": 187,
+      "past_only_gps_groups": 154,
+      "primary_candidate_groups": 153,
+      "run_id": "1755026940560",
+      "strict_gps_groups": 111
+    },
+    {
+      "collection_candidate_groups": 45,
+      "groups": 183,
+      "past_only_gps_groups": 86,
+      "primary_candidate_groups": 86,
+      "run_id": "1755027293160",
+      "strict_gps_groups": 0
+    },
+    {
+      "collection_candidate_groups": 76,
+      "groups": 183,
+      "past_only_gps_groups": 122,
+      "primary_candidate_groups": 122,
+      "run_id": "1755027645659",
+      "strict_gps_groups": 60
+    },
+    {
+      "collection_candidate_groups": 76,
+      "groups": 169,
+      "past_only_gps_groups": 87,
+      "primary_candidate_groups": 87,
+      "run_id": "1755028068012",
+      "strict_gps_groups": 13
+    },
+    {
+      "collection_candidate_groups": 57,
+      "groups": 193,
+      "past_only_gps_groups": 107,
+      "primary_candidate_groups": 105,
+      "run_id": "1755028420594",
+      "strict_gps_groups": 8
+    },
+    {
+      "collection_candidate_groups": 80,
+      "groups": 191,
+      "past_only_gps_groups": 132,
+      "primary_candidate_groups": 132,
+      "run_id": "1755028773106",
+      "strict_gps_groups": 72
+    },
+    {
+      "collection_candidate_groups": 27,
+      "groups": 186,
+      "past_only_gps_groups": 126,
+      "primary_candidate_groups": 87,
+      "run_id": "1755029125671",
+      "strict_gps_groups": 74
+    },
+    {
+      "collection_candidate_groups": 91,
+      "groups": 181,
+      "past_only_gps_groups": 119,
+      "primary_candidate_groups": 105,
+      "run_id": "1755029592771",
+      "strict_gps_groups": 39
+    },
+    {
+      "collection_candidate_groups": 60,
+      "groups": 193,
+      "past_only_gps_groups": 104,
+      "primary_candidate_groups": 104,
+      "run_id": "1755029945311",
+      "strict_gps_groups": 3
+    },
+    {
+      "collection_candidate_groups": 44,
+      "groups": 193,
+      "past_only_gps_groups": 173,
+      "primary_candidate_groups": 170,
+      "run_id": "1755030297863",
+      "strict_gps_groups": 143
+    },
+    {
+      "collection_candidate_groups": 0,
+      "groups": 184,
+      "past_only_gps_groups": 86,
+      "primary_candidate_groups": 83,
+      "run_id": "1755030650352",
+      "strict_gps_groups": 0
+    },
+    {
+      "collection_candidate_groups": 92,
+      "groups": 187,
+      "past_only_gps_groups": 106,
+      "primary_candidate_groups": 106,
+      "run_id": "1755031187287",
+      "strict_gps_groups": 3
+    },
+    {
+      "collection_candidate_groups": 73,
+      "groups": 183,
+      "past_only_gps_groups": 130,
+      "primary_candidate_groups": 129,
+      "run_id": "1755031539848",
+      "strict_gps_groups": 65
+    },
+    {
+      "collection_candidate_groups": 81,
+      "groups": 194,
+      "past_only_gps_groups": 110,
+      "primary_candidate_groups": 110,
+      "run_id": "1755031892368",
+      "strict_gps_groups": 1
+    },
+    {
+      "collection_candidate_groups": 25,
+      "groups": 191,
+      "past_only_gps_groups": 99,
+      "primary_candidate_groups": 87,
+      "run_id": "1755032244934",
+      "strict_gps_groups": 0
+    },
+    {
+      "collection_candidate_groups": 9,
+      "groups": 189,
+      "past_only_gps_groups": 94,
+      "primary_candidate_groups": 94,
+      "run_id": "1755032654945",
+      "strict_gps_groups": 0
+    },
+    {
+      "collection_candidate_groups": 46,
+      "groups": 185,
+      "past_only_gps_groups": 183,
+      "primary_candidate_groups": 178,
+      "run_id": "1755033010554",
+      "strict_gps_groups": 183
+    },
+    {
+      "collection_candidate_groups": 37,
+      "groups": 182,
+      "past_only_gps_groups": 137,
+      "primary_candidate_groups": 136,
+      "run_id": "1755033362993",
+      "strict_gps_groups": 100
+    },
+    {
+      "collection_candidate_groups": 70,
+      "groups": 190,
+      "past_only_gps_groups": 189,
+      "primary_candidate_groups": 187,
+      "run_id": "1755033715522",
+      "strict_gps_groups": 189
+    },
+    {
+      "collection_candidate_groups": 19,
+      "groups": 180,
+      "past_only_gps_groups": 106,
+      "primary_candidate_groups": 105,
+      "run_id": "1755034782156",
+      "strict_gps_groups": 33
+    },
+    {
+      "collection_candidate_groups": 0,
+      "groups": 12,
+      "past_only_gps_groups": 6,
+      "primary_candidate_groups": 6,
+      "run_id": "1755035134592",
+      "strict_gps_groups": 1
+    },
+    {
+      "collection_candidate_groups": 77,
+      "groups": 112,
+      "past_only_gps_groups": 111,
+      "primary_candidate_groups": 110,
+      "run_id": "1755040656396",
+      "strict_gps_groups": 111
+    },
+    {
+      "collection_candidate_groups": 125,
+      "groups": 195,
+      "past_only_gps_groups": 191,
+      "primary_candidate_groups": 188,
+      "run_id": "1755041008902",
+      "strict_gps_groups": 191
+    },
+    {
+      "collection_candidate_groups": 52,
+      "groups": 188,
+      "past_only_gps_groups": 185,
+      "primary_candidate_groups": 175,
+      "run_id": "1755041361659",
+      "strict_gps_groups": 185
+    },
+    {
+      "collection_candidate_groups": 51,
+      "groups": 187,
+      "past_only_gps_groups": 185,
+      "primary_candidate_groups": 183,
+      "run_id": "1755041714151",
+      "strict_gps_groups": 185
+    }
+  ]
+}

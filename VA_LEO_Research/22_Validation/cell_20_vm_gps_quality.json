@@ -1,0 +1,155 @@
+{
+  "coordinate_invalid_rows": 0,
+  "delta_t_s": {
+    "max": 18.995,
+    "median": 0.2,
+    "min": 0.001,
+    "n": 163880,
+    "p25": 0.196,
+    "p75": 0.205,
+    "p95": 0.217,
+    "p99": 0.256
+  },
+  "displacement_m": {
+    "max": 365.703423810858,
+    "median": 0.0,
+    "min": 0.0,
+    "n": 163880,
+    "p25": 0.0,
+    "p75": 0.0,
+    "p95": 35.82684927336746,
+    "p99": 38.43900274553878
+  },
+  "gps_motion_states": {
+    "mobile_proxy": 5939,
+    "stationary_proxy": 78980,
+    "unclassified": 80090
+  },
+  "jump_edges": 26441,
+  "jump_endpoint_groups": 52882,
+  "long_gap_edges": 6,
+  "no_scientific_join": true,
+  "normalized_path": "06_Processed_Data/cell_19_vm_normalized.parquet",
+  "normalized_sha256": "52dae4d90c868a04c4c8229416e401874b7a40818fc405f3c90767adbffef3aa",
+  "past_only_edges": 111179,
+  "past_only_points": 138568,
+  "past_only_rows": 138622,
+  "position_conflict_groups": 0,
+  "position_conflict_rows": 0,
+  "raw_implied_speed_mps": {
+    "max": 1322.5335900900145,
+    "median": 0.0,
+    "min": 0.0,
+    "n": 163880,
+    "p25": 0.0,
+    "p75": 0.0,
+    "p95": 177.68057608371183,
+    "p99": 195.69125828523897
+  },
+  "raw_modified": false,
+  "recorded_motion_states": {
+    "mobile_proxy": 152909,
+    "stationary_proxy": 12100
+  },
+  "recorded_speed_high_rows": 0,
+  "recorded_speed_mps": {
+    "max": 44.611073947193596,
+    "median": 32.526053915097606,
+    "min": 0.0,
+    "n": 165069,
+    "p25": 22.310036981056,
+    "p75": 35.8360594017536,
+    "p95": 38.436063711513604,
+    "p99": 41.286068435673606
+  },
+  "recorded_speed_negative_rows": 0,
+  "recorded_speed_nonfinite_rows": 0,
+  "repeated_position_edges": 130663,
+  "repeated_timestamp_groups": 60,
+  "repeated_timestamp_rows": 120,
+  "row_quality": {
+    "bytes": 5973253,
+    "path": "06_Processed_Data/cell_20_vm_row_quality.parquet",
+    "readback": "PASS",
+    "rows": 165069,
+    "sha256": "6773ebae6c1d3aecbaf40537d2442042cfb1b9c4c09631bb9d89f95aff5f6dca"
+  },
+  "rows": 165069,
+  "run_report": "22_Validation/cell_20_vm_run_quality.json.gz",
+  "runs": 1129,
+  "segments": 27208,
+  "sensitivity": {
+    "gap_10s_speed_45mps": {
+      "comparable_edges": 163874,
+      "jump_edges": 27636
+    },
+    "gap_10s_speed_65mps": {
+      "comparable_edges": 163874,
+      "jump_edges": 26441
+    },
+    "gap_10s_speed_85mps": {
+      "comparable_edges": 163874,
+      "jump_edges": 25440
+    },
+    "gap_30s_speed_45mps": {
+      "comparable_edges": 163880,
+      "jump_edges": 27636
+    },
+    "gap_30s_speed_65mps": {
+      "comparable_edges": 163880,
+      "jump_edges": 26441
+    },
+    "gap_30s_speed_85mps": {
+      "comparable_edges": 163880,
+      "jump_edges": 25440
+    },
+    "gap_5s_speed_45mps": {
+      "comparable_edges": 163868,
+      "jump_edges": 27636
+    },
+    "gap_5s_speed_65mps": {
+      "comparable_edges": 163868,
+      "jump_edges": 26441
+    },
+    "gap_5s_speed_85mps": {
+      "comparable_edges": 163868,
+      "jump_edges": 25440
+    }
+  },
+  "source_order_decreases": 0,
+  "source_sha256": "71c6f1604654b50b552bf1f8c9f0d873a724ff31e7a26a9961955add2846a3db",
+  "speed_abs_difference_mps": {
+    "max": 55.091917203134116,
+    "median": 29.414048756646405,
+    "min": 0.0,
+    "n": 84919,
+    "p25": 6.8460113479296005,
+    "p75": 35.213058369068804,
+    "p95": 38.415063676704,
+    "p99": 42.465360526698205
+  },
+  "speed_disagreement_edges": 59348,
+  "strict_edges": 84919,
+  "strict_retrospective_points": 112127,
+  "strict_retrospective_rows": 112177,
+  "strict_speed_mps": {
+    "max": 64.99619881961397,
+    "median": 0.0,
+    "min": 0.0,
+    "n": 84919,
+    "p25": 0.0,
+    "p75": 0.0,
+    "p95": 3.800442355517834,
+    "p99": 49.97984510318454
+  },
+  "table": "vm",
+  "timestamp_groups": 165009,
+  "trajectory_points": {
+    "bytes": 5230268,
+    "path": "06_Processed_Data/cell_20_vm_trajectory_points.parquet",
+    "readback": "PASS",
+    "rows": 165009,
+    "sha256": "d9d7ffde6313a2a2458e68c6978cc57184625a6f9c50eb8edb8dd44e92898c96"
+  },
+  "unambiguous_position_groups": 165009
+}

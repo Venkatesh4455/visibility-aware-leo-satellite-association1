@@ -1,0 +1,10 @@
+{
+  "01_Configuration/cell_56_benchmark_policy.json": "670415bf3b27fbcd767da424b07f0406747c2fc05d9c8c5b61be7df6cec9ca88",
+  "03_Source_Registry/cell_56_benchmark_inventory.json": "2d6698295870dcac62be74f88f9417d8f3373e61c75550d1310d8596921846a2",
+  "06_Processed_Data/cell_56_existing_statistical_comparisons.parquet": "da49a2c791796ceeca30ac843d9905c50574b0f6294e10b865e5b1762ada2e8f",
+  "06_Processed_Data/cell_56_heldout_performance_summary.parquet": "d9ca1959be7abeb96a0169e4fc2e0bb7b8926dfa7bdd9439051c52ee177f7c8e",
+  "06_Processed_Data/cell_56_runtime_benchmark.parquet": "a2515774323de9fd4c07ffc3c9d0d890eacf0544ac66993bc63143f6e9e7167f",
+  "06_Processed_Data/cell_56_top1_reconciliation.parquet": "7a07cb8c13ec171c8e735d785698c837a2ae51b059476f9cedc1347c2cdf4a0c",
+  "22_Validation/cell_56_computational_validation.json": "dd8f3849533649750fcca1503732bc9e98fc0804b76497f8423bb1234e251935",
+  "22_Validation/cell_56_warning_assessment.json": "c57639f2d7f4180a08dde55d94793980a0846273add51038122bf7738e60932e"
+}

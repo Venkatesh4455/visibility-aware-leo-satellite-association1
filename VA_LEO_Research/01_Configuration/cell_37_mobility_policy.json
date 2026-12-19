@@ -1,0 +1,17 @@
+{
+  "directional_scope": "Group-level visible candidate direction metrics at 0 degrees / 72h from Cell 31; not observed satellite direction. Heading represented by sine and cosine; no linear raw-angle correlation.",
+  "gap_ms": 10000,
+  "purpose": "mobility_and_reconstructed_association_transition_relationships",
+  "restrictions": "No future measured GPS as predictor, no model fitting, no significance tests, no public redistribution.",
+  "revision": "1.0",
+  "scope": "Descriptive, not operator handover ground truth or causal inference. Origin-time mobility; next comparable same-run singleton label change is evaluation outcome. Strict GPS future-informed audit only. Missing remains explicit.",
+  "speed_band_mps": [
+    "0..0.5",
+    ">0.5..<10",
+    "10..<20",
+    "20..<30",
+    ">=30",
+    "MISSING"
+  ],
+  "weighting": "Pooled and equal-run-weighted descriptive summaries; no independent-row inference."
+}

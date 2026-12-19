@@ -1,0 +1,151 @@
+{
+  "baseline_readiness": {
+    "B01": "full eligible sets",
+    "B02": "elevation",
+    "B03": "slant range",
+    "B04": "decoded threshold-specific geometric dwell at 0/25 only",
+    "B05": "pending causal angular-rate derivation from frozen TLE and observer; range-rate proxy is not angular rate; no silent substitution",
+    "B06": "optional previous observed history / simulated history explicitly separate",
+    "B07": "geometry block",
+    "B08_B11_P01": "later training only"
+  },
+  "cell_id": "CELL_041",
+  "evaluation": {
+    "conditional": "hit sets only, group-level rank metrics",
+    "geometric_dwell_forecast_horizon_seconds": 900,
+    "gps_edge_lookback_seconds": 10,
+    "gps_matching_lookback_seconds": 1,
+    "history_lookback_max_seconds": 10,
+    "label_horizon_seconds": 0,
+    "purge_policy": "Conservative 900-second minimum boundary purge plus full run isolation and source-window checks; Cell 42 documents actual boundaries.",
+    "report": [
+      "candidate inclusion rate",
+      "top1",
+      "top3",
+      "top5",
+      "MRR",
+      "NDCG",
+      "conditional and unconditional metrics",
+      "run-weighted summaries",
+      "coverage by cohort",
+      "calibration only for defined conditional probabilities"
+    ],
+    "split": "Cell 42, run-disjoint chronological groups, 60/20/20 target, purge at least maximum actual history/label horizon; geography/PoP and satellite holdouts as feasible. No test tuning. Prior full-period descriptive/inferential exposure disclosed.",
+    "unconditional": "full GPS-single-label denominator including no-hit and zero-candidate sets"
+  },
+  "feature_blocks": {
+    "context_optional": [
+      "tle_age_hours",
+      "candidate_count"
+    ],
+    "dwell": [
+      "dwell0_seconds",
+      "dwell0_censored",
+      "dwell0_missing",
+      "dwell25_seconds",
+      "dwell25_censored",
+      "dwell25_missing",
+      "dwell25_initially_ineligible"
+    ],
+    "geometry": [
+      "elevation_deg",
+      "slant_range_km",
+      "elevation_rank",
+      "range_rank",
+      "elevation_relative",
+      "range_inverse_relative",
+      "azimuth_sin",
+      "azimuth_cos"
+    ],
+    "history_optional": [
+      "previous_match",
+      "previous_unavailable"
+    ],
+    "mobility": [
+      "heading_alignment_cos",
+      "heading_alignment_sin",
+      "observer_range_rate_proxy_mps",
+      "recorded_speed_mps",
+      "causal_speed_mps",
+      "heading_missing",
+      "causal_speed_missing",
+      "recorded_speed_missing"
+    ]
+  },
+  "forbidden_exact_columns": [
+    "group_id",
+    "run_id",
+    "utc_ts",
+    "orbit_track",
+    "norad_id",
+    "tle_audit_row",
+    "source_row_ordinal",
+    "observed_norad_id",
+    "target",
+    "single_label",
+    "gps_strict_retrospective",
+    "gps_past_only",
+    "gps_source_utc_ms",
+    "heading_prev_utc_ms",
+    "previous_observed_norad_id",
+    "previous_observed_utc_ms",
+    "observed_primary_member",
+    "observed_visibility_status",
+    "evaluation_eligible",
+    "positive_source_row_ordinal",
+    "next_transition",
+    "next_comparable",
+    "next_gap_ms",
+    "segment_id",
+    "observed_span_s",
+    "tcp_mbps_primary",
+    "gateway_rtt_mean_ms_1000ms",
+    "vehicle_lat_primary",
+    "vehicle_lon_primary",
+    "utc_date",
+    "dwell0_code",
+    "dwell25_code"
+  ],
+  "plan_version": "1.0",
+  "primary_configuration": {
+    "max_tle_age_hours": 72,
+    "threshold_deg": 0,
+    "track": "retrospective"
+  },
+  "prohibited_claims": [
+    "prospectively untouched test data",
+    "operator-confirmed selection or handover",
+    "counterfactual measured QoS",
+    "future-transition prediction based on next gap",
+    "fully operational real-time candidate universe"
+  ],
+  "revision": "1.0",
+  "scope": "Same-timestamp reconstruction of estimated observed satellite association, not future handover forecasting or operational selection ground truth. No model fitting or split selection in this cell.",
+  "sensitivity_configurations": {
+    "freshness_hours": [
+      24,
+      48,
+      72
+    ],
+    "thresholds_deg": [
+      0,
+      10,
+      20,
+      25,
+      30,
+      40
+    ],
+    "tracks": [
+      "retrospective",
+      "collection_screen"
+    ]
+  },
+  "target_rules": [
+    "Each single-label GPS-eligible timestamp group is one evaluation decision; one row per eligible candidate within track/threshold/age. Positive exactly when candidate identity matches estimated observed label and survives configuration. Conditional ranking training may use only covered groups; no-hit groups have undefined per-candidate classification labels, not all-negative training sets. Ambiguous labels or no GPS never become negatives. Keep full GPS-single-label denominator; for unconditional top-k, MRR and NDCG count eligible no-hit/empty groups as zero. Report GPS/single-label attrition separately.",
+    "No candidate subsampling here; retain complete eligible choice sets. Recompute ranks and within-choice-set normalization after target-independent threshold/freshness selection. Ties by NORAD ascending; constant normalization returns zero. Dwell forecast only at 0 and 25 degrees; other threshold configurations do not imply forecast at that threshold.",
+    "Default reader returns separate keys, explicit X, nullable y and audit metadata; only X is allowed as estimator input. No target-conditioned predictors. Group-level features alone cannot distinguish candidates in a conditional choice model. Model-specific feature subset, training-only imputation and transforms must be frozen later.",
+    "Previous observed identity only from immediately preceding same-run singleton observation at strictly earlier timestamp within 10s, never current target. Optional previous_match is teacher-forced history under availability assumption, not proof of real-time history access. Split must purge relevant history across boundaries; sequential replay uses its own simulated selections, not prior observed labels.",
+    "No use of next interval, segment span, current observed ID, strict retrospective GPS flag, native annotations, same/future measured QoS, observed membership or future orbital/GPS updates. Directional features only use prior GPS-based heading/speed. Missing values remain missing, decoded dwell censor lower bound distinguished from missing/ineligible.",
+    "Retrospective and collection-screened tracks are separate overlapping evaluations; screened historical publication availability unproven. Strict GPS only for evaluation sensitivity. No operator truth or alternative QoS."
+  ]
+}

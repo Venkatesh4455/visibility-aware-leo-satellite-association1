@@ -1,0 +1,131 @@
+{
+  "broad_unique_id_union": {
+    "collection_screen": 7133,
+    "retrospective": 7956
+  },
+  "cell_id": "CELL_027",
+  "completed_utc": "2026-12-16T09:43:26.762036+00:00",
+  "execution_seconds": 305.8,
+  "horizon_disagreement_groups": 24,
+  "identity_status_by_track": {
+    "collection_screen": {
+      "AFTER_METADATA_DESCENT_INTERVAL": 2,
+      "CATALOG_SUPPORTED_STARLINK_PAYLOAD": 27397,
+      "NO_NUMBERED_STARLINK_IDENTITY_EVIDENCE": 177968
+    },
+    "retrospective": {
+      "AFTER_METADATA_DESCENT_INTERVAL": 44,
+      "CATALOG_SUPPORTED_STARLINK_PAYLOAD": 173887,
+      "NO_NUMBERED_STARLINK_IDENTITY_EVIDENCE": 430825
+    }
+  },
+  "live_storage": {
+    "account_free_bytes": 5387364638,
+    "additional_headroom_bytes": 3737640893,
+    "files": 768,
+    "mount_free_bytes": 5405057024,
+    "project_bytes": 762359107,
+    "quota_basis": "account API refresh (<=90s) less charged writes; live mount and project cap",
+    "quota_charged_bytes_before_write": 0,
+    "quota_snapshot_age_seconds": 0.272,
+    "requested_bytes": 5000000,
+    "same_account_identity_independently_verified": false
+  },
+  "membership": {
+    "collection_screen": {
+      "broad_count_min_median_max": [
+        1,
+        2319.0,
+        5395
+      ],
+      "broad_members": 26592,
+      "groups": 96394,
+      "network_geometry_groups": 18031,
+      "network_geometry_primary_members": 18031,
+      "observed_membership_status": {
+        "AMBIGUOUS_LABEL": 1465,
+        "NO_SELECTED_TLE": 68337,
+        "PRIMARY_CANDIDATE_MEMBER": 26592
+      },
+      "past_gps_geometry_groups": 18408,
+      "past_gps_geometry_primary_members": 18408,
+      "primary_count_min_median_max": [
+        1,
+        2319.0,
+        5395
+      ],
+      "primary_members": 26592,
+      "selected_fresh_observed": 26592,
+      "single_label_groups": 94929,
+      "source_rows": 98234,
+      "zero_primary_groups": 0
+    },
+    "retrospective": {
+      "broad_count_min_median_max": [
+        7877,
+        7904.0,
+        7946
+      ],
+      "broad_members": 93146,
+      "groups": 96394,
+      "network_geometry_groups": 66906,
+      "network_geometry_primary_members": 66906,
+      "observed_membership_status": {
+        "AMBIGUOUS_LABEL": 1465,
+        "NO_SELECTED_TLE": 1783,
+        "PRIMARY_CANDIDATE_MEMBER": 93146
+      },
+      "past_gps_geometry_groups": 67870,
+      "past_gps_geometry_primary_members": 67870,
+      "primary_count_min_median_max": [
+        7877,
+        7904.0,
+        7946
+      ],
+      "primary_members": 93146,
+      "selected_fresh_observed": 93146,
+      "single_label_groups": 94929,
+      "source_rows": 98234,
+      "zero_primary_groups": 0
+    }
+  },
+  "operational_eligibility": "NOT_ESTABLISHED",
+  "plan_version": "1.0",
+  "primary_unique_id_union": {
+    "collection_screen": 7133,
+    "retrospective": 7956
+  },
+  "project": "VA-LEO",
+  "quota_api_evidence": {
+    "api_calls": 3,
+    "bulk_fallback": "NONE",
+    "cache_hits": 44,
+    "policy": "live mount every bulk write; bounded account quota age; charged writes deducted; final forced API refresh",
+    "retries": 0,
+    "successful_refreshes": 3,
+    "transient_failures": [],
+    "ttl_seconds": 90.0
+  },
+  "raw_snapshot_rows": 605693,
+  "scheduled_checks": "PASS",
+  "selected_rows_by_track": {
+    "collection_screen": 205367,
+    "retrospective": 604756
+  },
+  "status": "WARNING",
+  "supplementary_ids_recovered_separate": 59,
+  "supplementary_used": 0,
+  "visibility": "PENDING",
+  "warning_counts": {
+    "documented_scientific_limitations": 7,
+    "execution_errors": 0,
+    "execution_warnings": 0,
+    "historical_closed": 6,
+    "moved_to_documented_limitations": 1,
+    "new": 0,
+    "newly_closed": 0,
+    "partially_resolved": 2,
+    "previous_active": 5,
+    "remaining_active": 4
+  }
+}

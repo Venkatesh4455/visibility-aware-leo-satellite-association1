@@ -1,0 +1,133 @@
+{
+  "coordinates": {
+    "restriction": "Never substitute satellite coordinates for vehicle position.",
+    "satellite": [
+      "latitude",
+      "longitude",
+      "altitude_meters"
+    ],
+    "vehicle_pop": [
+      "lat",
+      "lon"
+    ],
+    "vehicle_tcp_vm": [
+      "gps_lat",
+      "gps_lon"
+    ]
+  },
+  "joins": [
+    {
+      "keys": [
+        "run_id",
+        "utc_ts"
+      ],
+      "rule": "Validate temporal tolerance, session compatibility and no future information in predictive features.",
+      "status": "PENDING_CELL_23",
+      "tables": [
+        "satellite",
+        "tcp"
+      ]
+    },
+    {
+      "keys": [
+        "run_id",
+        "utc_ts"
+      ],
+      "rule": "Validate within-run alignment and aggregate repeated pings without row multiplication.",
+      "status": "PENDING_CELL_23",
+      "tables": [
+        "satellite",
+        "gateway"
+      ]
+    },
+    {
+      "keys": [
+        "satellite_name"
+      ],
+      "rule": "Verify normalized name-to-NORAD mapping; no forced joins.",
+      "status": "PENDING_CELL_21",
+      "tables": [
+        "satellite",
+        "metadata"
+      ]
+    },
+    {
+      "keys": [],
+      "rule": "Zero shared run IDs; independent VM analysis unless independent evidence verifies co-measurement.",
+      "status": "BLOCKED_DIRECT_RUN_JOIN",
+      "tables": [
+        "satellite",
+        "vm"
+      ]
+    },
+    {
+      "keys": [
+        "utc_ts"
+      ],
+      "rule": "No run ID; time match only with validated context.",
+      "status": "PENDING_CELL_23",
+      "tables": [
+        "satellite",
+        "august_pop"
+      ]
+    }
+  ],
+  "july_pop_scope": "Supplementary only; not pooled with August association analysis.",
+  "keys": {
+    "august_pop": {
+      "candidate_fields": [
+        "utc_ts"
+      ],
+      "join_status": "NOT_VALIDATED",
+      "uniqueness": "PENDING_CELL_18"
+    },
+    "gateway": {
+      "candidate_fields": [
+        "run_id",
+        "ping_session_id",
+        "icmp_seq",
+        "utc_ts"
+      ],
+      "join_status": "NOT_VALIDATED",
+      "uniqueness": "PENDING_CELL_18"
+    },
+    "july_pop": {
+      "candidate_fields": [
+        "utc_ts"
+      ],
+      "join_status": "NOT_VALIDATED",
+      "uniqueness": "PENDING_CELL_18"
+    },
+    "metadata": {
+      "candidate_fields": [
+        "satellite_name"
+      ],
+      "join_status": "NOT_VALIDATED",
+      "uniqueness": "PENDING_CELL_18"
+    },
+    "satellite": {
+      "candidate_fields": [
+        "run_id",
+        "utc_ts"
+      ],
+      "join_status": "NOT_VALIDATED",
+      "uniqueness": "PENDING_CELL_18"
+    },
+    "tcp": {
+      "candidate_fields": [
+        "run_id",
+        "utc_ts"
+      ],
+      "join_status": "NOT_VALIDATED",
+      "uniqueness": "PENDING_CELL_18"
+    },
+    "vm": {
+      "candidate_fields": [
+        "run_id",
+        "utc_ts"
+      ],
+      "join_status": "NOT_VALIDATED",
+      "uniqueness": "PENDING_CELL_18"
+    }
+  }
+}

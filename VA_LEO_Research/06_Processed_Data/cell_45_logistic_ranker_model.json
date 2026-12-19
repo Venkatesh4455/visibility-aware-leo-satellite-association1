@@ -1,0 +1,51 @@
+{
+  "candidate_rows": 15671917,
+  "causal_claim": false,
+  "cell_id": "CELL_045",
+  "choice_sets": 41320,
+  "coefficients_standardized": [
+    0.8528215124762003,
+    -2.754371137737682,
+    0.6852764459603585,
+    0.1563574803395814,
+    -0.10434906867257251,
+    0.11321546925868951,
+    -0.2642532574707975
+  ],
+  "covariance_diagnostics": {
+    "cluster_covariance_available": true,
+    "finite_sample_correction": 1.0034379698819884,
+    "information_condition_number": 408.4290682158547,
+    "information_rank": 8,
+    "parameter_count": 8,
+    "run_clusters": 307
+  },
+  "covered_choice_sets_excluded_due_to_singleton_alternatives": 0,
+  "features": [
+    "elevation_deg",
+    "slant_range_km",
+    "dwell0_seconds",
+    "heading_alignment_cos",
+    "heading_alignment_sin",
+    "observer_range_rate_proxy_mps",
+    "tle_age_hours"
+  ],
+  "intended_use": "candidate scoring/ranking only; within-choice-set score differences are relevant, not the global binary probability level",
+  "intercept": -5.005967818622582,
+  "label_semantics": "same-timestamp observed association proxy; operator ground truth not established",
+  "model": "group_balanced_binary_logistic_candidate_ranker",
+  "optimizer": {
+    "function_evaluations": 33,
+    "iterations": 29,
+    "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+    "method": "L-BFGS-B",
+    "status": 0,
+    "success": true,
+    "weighted_negative_log_likelihood": 8701.981050758983
+  },
+  "probabilities_calibrated": false,
+  "project": "VA-LEO",
+  "run_cluster_robust_covariance": true,
+  "sample_weighting": "per choice set: total weight 1.0; positive 0.5; all negatives collectively 0.5",
+  "training_scope": "primary_chronological / TRAIN / retrospective / elevation >= 0 deg / TLE age <= 72 hours"
+}

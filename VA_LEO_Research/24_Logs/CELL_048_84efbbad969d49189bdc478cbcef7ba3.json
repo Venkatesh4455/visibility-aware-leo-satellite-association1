@@ -1,0 +1,37 @@
+{
+  "cell_id": "CELL_048",
+  "details": {
+    "batch_checkpoint": "23_Checkpoints/CELL_048__batch_preprocess_r1.json",
+    "checkpoint_sha256": "18b2005dac3cc93b97f95a20eeb9b91212ee09426093d511c6cba906d2ffce91",
+    "final_train_medians": {
+      "dwell0_seconds": 318.0,
+      "elevation_deg": 9.600749015808105,
+      "heading_alignment_cos": 0.011951334774494171,
+      "heading_alignment_sin": 0.039364948868751526,
+      "observer_range_rate_proxy_mps": -0.2387881577014923,
+      "slant_range_km": 1728.2384033203125,
+      "tle_age_hours": 7.194433689117432
+    },
+    "fit_groups": 33080,
+    "fit_only_medians": {
+      "dwell0_seconds": 317.0,
+      "elevation_deg": 9.614663124084473,
+      "heading_alignment_cos": 0.010724001564085484,
+      "heading_alignment_sin": 0.04622534662485123,
+      "observer_range_rate_proxy_mps": -0.2230176329612732,
+      "slant_range_km": 1727.32666015625,
+      "tle_age_hours": 7.173432350158691
+    },
+    "models_reused_from_base": {
+      "random_forest": true,
+      "xgboost": true
+    },
+    "revision": "R1_PREPROCESSING_CORRECTION",
+    "rf_configuration": "rf_regularized",
+    "tune_groups": 8240,
+    "xgboost_configuration": "xgb_regularized"
+  },
+  "event": "cell48_internal_tuning_preprocessing_corrected_and_revision_frozen",
+  "project": "VA-LEO",
+  "utc": "2026-12-17T14:08:27.284853+00:00"
+}

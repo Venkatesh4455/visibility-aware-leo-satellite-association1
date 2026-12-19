@@ -1,0 +1,228 @@
+{
+  "candidate_artifact": {
+    "bytes": 66586103,
+    "path": "06_Processed_Data/cell_28_snapshot_20_visible_candidates.parquet",
+    "readback": "PASS",
+    "rows": 2491298,
+    "sha256": "931c62aca3345112016814435133516e0d74c3915386b6fd5e0ce8be7354e22c"
+  },
+  "cell25_reference_agreement": {
+    "collection_screen": {
+      "comparisons": 2242,
+      "max_elevation_range_azimuth_difference": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "retrospective": {
+      "comparisons": 4386,
+      "max_elevation_range_azimuth_difference": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "group_artifact": {
+    "bytes": 370239,
+    "path": "06_Processed_Data/cell_28_snapshot_20_group_visibility.parquet",
+    "readback": "PASS",
+    "rows": 14364,
+    "sha256": "13566db6205b57d88568c70b98859697f8fdee23cc59a5a79962e6673bf8d3ea"
+  },
+  "membership": {
+    "collection_screen": {
+      "eligible_pair_attempts": 12153301,
+      "failed_pairs": 0,
+      "gps_groups": 4523,
+      "gps_single_label_denominator": 4488,
+      "groups": 7182,
+      "member_conditional_denominator": 2242,
+      "no_gps_groups": 2659,
+      "observed_status": {
+        "AMBIGUOUS_LABEL": 35,
+        "NO_ELIGIBLE_GPS": 2659,
+        "OBSERVED_ABOVE_HORIZON": 2242,
+        "OBSERVED_NOT_IN_CANDIDATE_SET": 2246
+      },
+      "source_rows": 7266,
+      "thresholds": {
+        "0": {
+          "candidate_rows": 775295,
+          "min_median_max": [
+            130,
+            170.0,
+            215
+          ],
+          "observed_hits": 2242,
+          "recall_all_gps_single_label": 0.49955436720142604,
+          "recall_member_conditional": 1.0,
+          "zero_visible_groups": 0
+        },
+        "10": {
+          "candidate_rows": 368882,
+          "min_median_max": [
+            59,
+            80.0,
+            111
+          ],
+          "observed_hits": 2242,
+          "recall_all_gps_single_label": 0.49955436720142604,
+          "recall_member_conditional": 1.0,
+          "zero_visible_groups": 0
+        },
+        "20": {
+          "candidate_rows": 180320,
+          "min_median_max": [
+            26,
+            40.0,
+            53
+          ],
+          "observed_hits": 2242,
+          "recall_all_gps_single_label": 0.49955436720142604,
+          "recall_member_conditional": 1.0,
+          "zero_visible_groups": 0
+        },
+        "25": {
+          "candidate_rows": 132898,
+          "min_median_max": [
+            19,
+            30.0,
+            40
+          ],
+          "observed_hits": 2169,
+          "recall_all_gps_single_label": 0.4832887700534759,
+          "recall_member_conditional": 0.9674397859054416,
+          "zero_visible_groups": 0
+        },
+        "30": {
+          "candidate_rows": 99563,
+          "min_median_max": [
+            14,
+            22.0,
+            31
+          ],
+          "observed_hits": 2113,
+          "recall_all_gps_single_label": 0.47081105169340465,
+          "recall_member_conditional": 0.9424620874219447,
+          "zero_visible_groups": 0
+        },
+        "40": {
+          "candidate_rows": 53108,
+          "min_median_max": [
+            4,
+            12.0,
+            18
+          ],
+          "observed_hits": 1803,
+          "recall_all_gps_single_label": 0.4017379679144385,
+          "recall_member_conditional": 0.804192685102587,
+          "zero_visible_groups": 0
+        }
+      },
+      "valid_pairs": 12153301
+    },
+    "retrospective": {
+      "eligible_pair_attempts": 35813114,
+      "failed_pairs": 0,
+      "gps_groups": 4523,
+      "gps_single_label_denominator": 4488,
+      "groups": 7182,
+      "member_conditional_denominator": 4386,
+      "no_gps_groups": 2659,
+      "observed_status": {
+        "AMBIGUOUS_LABEL": 35,
+        "NO_ELIGIBLE_GPS": 2659,
+        "OBSERVED_ABOVE_HORIZON": 4386,
+        "OBSERVED_NOT_IN_CANDIDATE_SET": 102
+      },
+      "source_rows": 7266,
+      "thresholds": {
+        "0": {
+          "candidate_rows": 1716003,
+          "min_median_max": [
+            352,
+            379.0,
+            409
+          ],
+          "observed_hits": 4386,
+          "recall_all_gps_single_label": 0.9772727272727273,
+          "recall_member_conditional": 1.0,
+          "zero_visible_groups": 0
+        },
+        "10": {
+          "candidate_rows": 782397,
+          "min_median_max": [
+            138,
+            175.0,
+            196
+          ],
+          "observed_hits": 4386,
+          "recall_all_gps_single_label": 0.9772727272727273,
+          "recall_member_conditional": 1.0,
+          "zero_visible_groups": 0
+        },
+        "20": {
+          "candidate_rows": 371667,
+          "min_median_max": [
+            67,
+            82.0,
+            98
+          ],
+          "observed_hits": 4386,
+          "recall_all_gps_single_label": 0.9772727272727273,
+          "recall_member_conditional": 1.0,
+          "zero_visible_groups": 0
+        },
+        "25": {
+          "candidate_rows": 268163,
+          "min_median_max": [
+            46,
+            60.0,
+            72
+          ],
+          "observed_hits": 4282,
+          "recall_all_gps_single_label": 0.9540998217468806,
+          "recall_member_conditional": 0.9762881896944824,
+          "zero_visible_groups": 0
+        },
+        "30": {
+          "candidate_rows": 196736,
+          "min_median_max": [
+            31,
+            44.0,
+            55
+          ],
+          "observed_hits": 4177,
+          "recall_all_gps_single_label": 0.9307040998217468,
+          "recall_member_conditional": 0.9523483812129503,
+          "zero_visible_groups": 0
+        },
+        "40": {
+          "candidate_rows": 105323,
+          "min_median_max": [
+            14,
+            23.0,
+            35
+          ],
+          "observed_hits": 3554,
+          "recall_all_gps_single_label": 0.7918894830659536,
+          "recall_member_conditional": 0.8103055175558596,
+          "zero_visible_groups": 0
+        }
+      },
+      "valid_pairs": 35813114
+    }
+  },
+  "sgp4_error_codes_eligible_pairs": {
+    "collection_screen": {
+      "0": 12153301
+    },
+    "retrospective": {
+      "0": 35813114
+    }
+  },
+  "snapshot_utc": "2025-08-11T18:00:00Z",
+  "visible_rows": 2491298
+}

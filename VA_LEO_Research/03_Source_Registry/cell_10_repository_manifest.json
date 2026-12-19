@@ -1,0 +1,862 @@
+{
+  "all_lfs_payload_bytes": 153243687,
+  "auxiliary_catalog_files": [
+    {
+      "git_blob_bytes": 18494807,
+      "git_blob_oid": "3b2a82de7bd7fd16530b4c1d93b9ac4a3106bb89",
+      "is_lfs": false,
+      "lfs_sha256": null,
+      "mode": "100644",
+      "path": "datasets/cross_us_trip_202508/starlink/jonathon-space-archive-2026-03-19/data/satcat.tsv",
+      "payload_bytes": 18494807
+    }
+  ],
+  "commit": "9a50f2fa7620b27c629b721bdde25924a17b5ba1",
+  "documentation": {
+    "gitattributes_sha256": "7b89b28b352ae24e03436e0f6539da8eb7a43ad5ccbd6195b885b5ffa3706e86",
+    "license_paths": [],
+    "readme_license_mentions": [
+      "**Sizhe Wang**¹, **Jinwei Zhao**², **Yufei Feng**¹, **Zhekun Yu**¹, **Jianping Pan**², **Dimitrios Koutsonikolas**¹",
+      "author = {Wang, Sizhe and Zhao, Jinwei and Feng, Yufei and Yu, Zhekun and Pan, Jianping and Koutsonikolas, Dimitrios},",
+      "## License",
+      "- **Dataset** (everything under `datasets/`) — [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/). See [LICENSE-DATA](LICENSE-DATA).",
+      "- **Software** (everything under `scripts/`, `plotting/`, `utilities/`) — MIT License. See [LICENSE-CODE](LICENSE-CODE)."
+    ],
+    "readme_sha256": "57cfe97f497017683ee4e64c734cb783b6b52f7b9094a3225295e5705907cbd5"
+  },
+  "expected_measurement_bytes": 153243687,
+  "expected_measurement_paths": [
+    "datasets/cross_us_trip_202508/measurements/starlink_pop_codes.parquet",
+    "datasets/cross_us_trip_202508/measurements/tcp_downlink.parquet",
+    "datasets/cross_us_trip_202508/measurements/icmp_ping_to_sl_gateway.parquet",
+    "datasets/cross_us_trip_202508/measurements/icmp_ping_to_vm.parquet",
+    "datasets/cross_us_trip_202508/measurements/starlink_satellite.parquet",
+    "datasets/cross_us_trip_202508/measurements/satellite_metadata_lookup.parquet",
+    "datasets/lax_mia_trip_202507/measurements/starlink_pop_codes.parquet"
+  ],
+  "integrity_scope": "LFS SHA-256 and declared sizes from pinned Git pointers; actual payload bytes not verified",
+  "lfs_payload_downloaded": false,
+  "measurement_files": [
+    {
+      "git_blob_bytes": 134,
+      "git_blob_oid": "90633fd2e75f17733e285cb5f26739d59cd3f00e",
+      "is_lfs": true,
+      "lfs_sha256": "63c54be806b4ad1c5c2c36be9d7b471ecc13c9d986fb744e107450f68181507d",
+      "mode": "100644",
+      "path": "datasets/cross_us_trip_202508/measurements/icmp_ping_to_sl_gateway.parquet",
+      "payload_bytes": 137617178
+    },
+    {
+      "git_blob_bytes": 132,
+      "git_blob_oid": "376e46c52311a29f2e49e7bc1e95a299719765ef",
+      "is_lfs": true,
+      "lfs_sha256": "71c6f1604654b50b552bf1f8c9f0d873a724ff31e7a26a9961955add2846a3db",
+      "mode": "100644",
+      "path": "datasets/cross_us_trip_202508/measurements/icmp_ping_to_vm.parquet",
+      "payload_bytes": 2784924
+    },
+    {
+      "git_blob_bytes": 130,
+      "git_blob_oid": "c099ff7b56da7c06c0d74fd240cb2d5520b222b5",
+      "is_lfs": true,
+      "lfs_sha256": "fe2c2bf1eb9860f6bf8cf64ff2126d5492842a607add303596b7e5eadd35f722",
+      "mode": "100644",
+      "path": "datasets/cross_us_trip_202508/measurements/satellite_metadata_lookup.parquet",
+      "payload_bytes": 91735
+    },
+    {
+      "git_blob_bytes": 131,
+      "git_blob_oid": "24c11c9266fd7ce1ae28669f65841eb974b7a03e",
+      "is_lfs": true,
+      "lfs_sha256": "7b4f9277fcbca95b92872feaab3b03775ef7e992e5d4e81ca4dd63f4f0043957",
+      "mode": "100644",
+      "path": "datasets/cross_us_trip_202508/measurements/starlink_pop_codes.parquet",
+      "payload_bytes": 187928
+    },
+    {
+      "git_blob_bytes": 132,
+      "git_blob_oid": "c8a82526f80b7d9a2f3ec0c52f9366ebfe6f7b2b",
+      "is_lfs": true,
+      "lfs_sha256": "ad89d3a7f347c1f8f05e6621a7b26fc3066fb87e11ce8b35a0d9f59100b06803",
+      "mode": "100644",
+      "path": "datasets/cross_us_trip_202508/measurements/starlink_satellite.parquet",
+      "payload_bytes": 8260582
+    },
+    {
+      "git_blob_bytes": 132,
+      "git_blob_oid": "c2088dda1594e8424f7e0bae8e9db9895b10e916",
+      "is_lfs": true,
+      "lfs_sha256": "14d57044db39b949d3a29f10fe884672af4284acc71ba4320f9cb6954af42353",
+      "mode": "100644",
+      "path": "datasets/cross_us_trip_202508/measurements/tcp_downlink.parquet",
+      "payload_bytes": 4291277
+    },
+    {
+      "git_blob_bytes": 130,
+      "git_blob_oid": "af3b70feb4823d404e2e7a66886a6fe1f020faeb",
+      "is_lfs": true,
+      "lfs_sha256": "684a1ba7ed701daa54ae2416442f7430c9f6b8ecc782775b7277f5c8f35c2160",
+      "mode": "100644",
+      "path": "datasets/lax_mia_trip_202507/measurements/starlink_pop_codes.parquet",
+      "payload_bytes": 10063
+    }
+  ],
+  "pin_sha256": "f4950b43bfcd0caccd6cd1ecbd870efe37df079515ee1b971ec1a65e328547eb",
+  "plan_version": "1.0",
+  "project": "VA-LEO",
+  "remote": "https://github.com/NUWiNS/LEONET26-A-Cross-US-View-of-Starlink-PoP-and-Satellite-Assignment-Strategy-to-Mobile-Users.git",
+  "repository_files": [
+    {
+      "git_blob_bytes": 58,
+      "git_blob_oid": "443bb34889e13660c24202b26ffe680a79ee790d",
+      "is_lfs": false,
+      "lfs_sha256": null,
+      "mode": "100644",
+      "path": ".gitattributes",
+      "payload_bytes": 58
+    },
+    {
+      "git_blob_bytes": 337,
+      "git_blob_oid": "baa515741448e20cb7f4a0710d19f7f9b189aabe",
+      "is_lfs": false,
+      "lfs_sha256": null,
+      "mode": "100644",
+      "path": ".gitignore",
+      "payload_bytes": 337
+    },
+    {
+      "git_blob_bytes": 7783,
+      "git_blob_oid": "960e92957a58cd03ab724334626689bf90644781",
+      "is_lfs": false,
+      "lfs_sha256": null,
+      "mode": "100644",
+      "path": "README.md",
+      "payload_bytes": 7783
+    },
+    {
+      "git_blob_bytes": 134,
+      "git_blob_oid": "90633fd2e75f17733e285cb5f26739d59cd3f00e",
+      "is_lfs": true,
+      "lfs_sha256": "63c54be806b4ad1c5c2c36be9d7b471ecc13c9d986fb744e107450f68181507d",
+      "mode": "100644",
+      "path": "datasets/cross_us_trip_202508/measurements/icmp_ping_to_sl_gateway.parquet",
+      "payload_bytes": 137617178
+    },
+    {
+      "git_blob_bytes": 132,
+      "git_blob_oid": "376e46c52311a29f2e49e7bc1e95a299719765ef",
+      "is_lfs": true,
+      "lfs_sha256": "71c6f1604654b50b552bf1f8c9f0d873a724ff31e7a26a9961955add2846a3db",
+      "mode": "100644",
+      "path": "datasets/cross_us_trip_202508/measurements/icmp_ping_to_vm.parquet",
+      "payload_bytes": 2784924
+    },
+    {
+      "git_blob_bytes": 130,
+      "git_blob_oid": "c099ff7b56da7c06c0d74fd240cb2d5520b222b5",
+      "is_lfs": true,
+      "lfs_sha256": "fe2c2bf1eb9860f6bf8cf64ff2126d5492842a607add303596b7e5eadd35f722",
+      "mode": "100644",
+      "path": "datasets/cross_us_trip_202508/measurements/satellite_metadata_lookup.parquet",
+      "payload_bytes": 91735
+    },
+    {
+      "git_blob_bytes": 131,
+      "git_blob_oid": "24c11c9266fd7ce1ae28669f65841eb974b7a03e",
+      "is_lfs": true,
+      "lfs_sha256": "7b4f9277fcbca95b92872feaab3b03775ef7e992e5d4e81ca4dd63f4f0043957",
+      "mode": "100644",
+      "path": "datasets/cross_us_trip_202508/measurements/starlink_pop_codes.parquet",
+      "payload_bytes": 187928
+    },
+    {
+      "git_blob_bytes": 132,
+      "git_blob_oid": "c8a82526f80b7d9a2f3ec0c52f9366ebfe6f7b2b",
+      "is_lfs": true,
+      "lfs_sha256": "ad89d3a7f347c1f8f05e6621a7b26fc3066fb87e11ce8b35a0d9f59100b06803",
+      "mode": "100644",
+      "path": "datasets/cross_us_trip_202508/measurements/starlink_satellite.parquet",
+      "payload_bytes": 8260582
+    },
+    {
+      "git_blob_bytes": 132,
+      "git_blob_oid": "c2088dda1594e8424f7e0bae8e9db9895b10e916",
+      "is_lfs": true,
+      "lfs_sha256": "14d57044db39b949d3a29f10fe884672af4284acc71ba4320f9cb6954af42353",
+      "mode": "100644",
+      "path": "datasets/cross_us_trip_202508/measurements/tcp_downlink.parquet",
+      "payload_bytes": 4291277
+    },
+    {
+      "git_blob_bytes": 1114,
+      "git_blob_oid": "4dadba870b81702c0a10196b25c48a1f141ff60d",
+      "is_lfs": false,
+      "lfs_sha256": null,
+      "mode": "100644",
+      "path": "datasets/cross_us_trip_202508/others/census_population_2024/us_state_populations_2024.csv",
+      "payload_bytes": 1114
+    },
+    {
+      "git_blob_bytes": 18494807,
+      "git_blob_oid": "3b2a82de7bd7fd16530b4c1d93b9ac4a3106bb89",
+      "is_lfs": false,
+      "lfs_sha256": null,
+      "mode": "100644",
+      "path": "datasets/cross_us_trip_202508/starlink/jonathon-space-archive-2026-03-19/data/satcat.tsv",
+      "payload_bytes": 18494807
+    },
+    {
+      "git_blob_bytes": 130,
+      "git_blob_oid": "af3b70feb4823d404e2e7a66886a6fe1f020faeb",
+      "is_lfs": true,
+      "lfs_sha256": "684a1ba7ed701daa54ae2416442f7430c9f6b8ecc782775b7277f5c8f35c2160",
+      "mode": "100644",
+      "path": "datasets/lax_mia_trip_202507/measurements/starlink_pop_codes.parquet",
+      "payload_bytes": 10063
+    },
+    {
+      "git_blob_bytes": 1710,
+      "git_blob_oid": "536c695154a633e26de5ebb469eb9077d2d3fa97",
+      "is_lfs": false,
+      "lfs_sha256": null,
+      "mode": "100644",
+      "path": "plotting/fig02_voronoi/data/active_ipv6_56prefix.json",
+      "payload_bytes": 1710
+    },
+    {
+      "git_blob_bytes": 39906,
+      "git_blob_oid": "fd26ba4d366be466aa413ff6c0af43d767c0fc90",
+      "is_lfs": false,
+      "lfs_sha256": null,
+      "mode": "100644",
+      "path": "plotting/fig02_voronoi/data/ne_110m_admin_1_states_provinces.README.html",
+      "payload_bytes": 39906
+    },
+    {
+      "git_blob_bytes": 6,
+      "git_blob_oid": "ac14c3dfaa865ea332c62348d1bca867bdbbd1cf",
+      "is_lfs": false,
+      "lfs_sha256": null,
+      "mode": "100644",
+      "path": "plotting/fig02_voronoi/data/ne_110m_admin_1_states_provinces.VERSION.txt",
+      "payload_bytes": 6
+    },
+    {
+      "git_blob_bytes": 5,
+      "git_blob_oid": "3ad133c048f2189041151425a73485649e6c32c0",
+      "is_lfs": false,
+      "lfs_sha256": null,
+      "mode": "100644",
+      "path": "plotting/fig02_voronoi/data/ne_110m_admin_1_states_provinces.cpg",
+      "payload_bytes": 5
+    },
+    {
+      "git_blob_bytes": 63219,
+      "git_blob_oid": "8c6870eb2980efd1dcdca5c32f13f1773e4421bf",
+      "is_lfs": false,
+      "lfs_sha256": null,
+      "mode": "100755",
+      "path": "plotting/fig02_voronoi/data/ne_110m_admin_1_states_provinces.dbf",
+      "payload_bytes": 63219
+    },
+    {
+      "git_blob_bytes": 147,
+      "git_blob_oid": "b13a71791932a9ecb82a81800e49b3d5b307a195",
+      "is_lfs": false,
+      "lfs_sha256": null,
+      "mode": "100755",
+      "path": "plotting/fig02_voronoi/data/ne_110m_admin_1_states_provinces.prj",
+      "payload_bytes": 147
+    },
+    {
+      "git_blob_bytes": 596,
+      "git_blob_oid": "7e8970ae98d4763b2ee83b7fe9374b743d26e7b9",
+      "is_lfs": false,
+      "lfs_sha256": null,
+      "mode": "100644",
+      "path": "plotting/fig02_voronoi/data/ne_110m_admin_1_states_provinces.sbn",
+      "payload_bytes": 596
+    },
+    {
+      "git_blob_bytes": 148,
+      "git_blob_oid": "e915ffee8b17ed93d547661b5492ef8547ae59bd",
+      "is_lfs": false,
+      "lfs_sha256": null,
+      "mode": "100644",
+      "path": "plotting/fig02_voronoi/data/ne_110m_admin_1_states_provinces.sbx",
+      "payload_bytes": 148
+    },
+    {
+      "git_blob_bytes": 40844,
+      "git_blob_oid": "83d3576b33b56eeae25259f998f913edec783fb5",
+      "is_lfs": false,
+      "lfs_sha256": null,
+      "mode": "100755",
+      "path": "plotting/fig02_voronoi/data/ne_110m_admin_1_states_provinces.shp",
+      "payload_bytes": 40844
+    },
+    {
+      "git_blob_bytes": 508,
+      "git_blob_oid": "2d20b54c821a2d74ae687111aff67b99e4c9d399",
+      "is_lfs": false,
+      "lfs_sha256": null,
+      "mode": "100755",
+      "path": "plotting/fig02_voronoi/data/ne_110m_admin_1_states_provinces.shx",
+      "payload_bytes": 508
+    },
+    {
+      "git_blob_bytes": 49304,
+      "git_blob_oid": "4a4ddee8da88c2e748e1fa48c37133c6a715801c",
+      "is_lfs": false,
+      "lfs_sha256": null,
+      "mode": "100644",
+      "path": "plotting/fig02_voronoi/data/ne_110m_admin_1_states_provinces.zip",
+      "payload_bytes": 49304
+    },
+    {
+      "git_blob_bytes": 40396,
+      "git_blob_oid": "953d7daeda379a17c0fc8c77dc69bab7438d9923",
+      "is_lfs": false,
+      "lfs_sha256": null,
+      "mode": "100644",
+      "path": "plotting/fig02_voronoi/data/ne_50m_admin_1_states_provinces.README.html",
+      "payload_bytes": 40396
+    },
+    {
+      "git_blob_bytes": 6,
+      "git_blob_oid": "ac14c3dfaa865ea332c62348d1bca867bdbbd1cf",
+      "is_lfs": false,
+      "lfs_sha256": null,
+      "mode": "100644",
+      "path": "plotting/fig02_voronoi/data/ne_50m_admin_1_states_provinces.VERSION.txt",
+      "payload_bytes": 6
+    },
+    {
+      "git_blob_bytes": 5,
+      "git_blob_oid": "3ad133c048f2189041151425a73485649e6c32c0",
+      "is_lfs": false,
+      "lfs_sha256": null,
+      "mode": "100644",
+      "path": "plotting/fig02_voronoi/data/ne_50m_admin_1_states_provinces.cpg",
+      "payload_bytes": 5
+    },
+    {
+      "git_blob_bytes": 682458,
+      "git_blob_oid": "195f734315dab57f325782d3aeb65400da6918e1",
+      "is_lfs": false,
+      "lfs_sha256": null,
+      "mode": "100755",
+      "path": "plotting/fig02_voronoi/data/ne_50m_admin_1_states_provinces.dbf",
+      "payload_bytes": 682458
+    },
+    {
+      "git_blob_bytes": 143,
+      "git_blob_oid": "a30c00a55de19be195abf9e942f6cff93bf0a825",
+      "is_lfs": false,
+      "lfs_sha256": null,
+      "mode": "100755",
+      "path": "plotting/fig02_voronoi/data/ne_50m_admin_1_states_provinces.prj",
+      "payload_bytes": 143
+    },
+    {
+      "git_blob_bytes": 1113348,
+      "git_blob_oid": "a63fd4ac9bcf30c80c5267cc697d21d891816f8a",
+      "is_lfs": false,
+      "lfs_sha256": null,
+      "mode": "100755",
+      "path": "plotting/fig02_voronoi/data/ne_50m_admin_1_states_provinces.shp",
+      "payload_bytes": 1113348
+    },
+    {
+      "git_blob_bytes": 2452,
+      "git_blob_oid": "76a8839e79296acafda48996b150e834b6b3e3ee",
+      "is_lfs": false,
+      "lfs_sha256": null,
+      "mode": "100755",
+      "path": "plotting/fig02_voronoi/data/ne_50m_admin_1_states_provinces.shx",
+      "payload_bytes": 2452
+    },
+    {
+      "git_blob_bytes": 911408,
+      "git_blob_oid": "0850c7f9e4cbade928a2d8c19ac8cb7078723348",
+      "is_lfs": false,
+      "lfs_sha256": null,
+      "mode": "100644",
+      "path": "plotting/fig02_voronoi/data/ne_50m_admin_1_states_provinces.zip",
+      "payload_bytes": 911408
+    },
+    {
+      "git_blob_bytes": 29043,
+      "git_blob_oid": "cb6b3770419e7d88cbece99913e919e3a5ffed96",
+      "is_lfs": false,
+      "lfs_sha256": null,
+      "mode": "100644",
+      "path": "plotting/fig02_voronoi/data/pop.json",
+      "payload_bytes": 29043
+    },
+    {
+      "git_blob_bytes": 1454,
+      "git_blob_oid": "f9310e50aa4d8de3e904d1ca01c470d48decccf2",
+      "is_lfs": false,
+      "lfs_sha256": null,
+      "mode": "100644",
+      "path": "plotting/fig02_voronoi/data/pop_capacity_per_prefix.tex",
+      "payload_bytes": 1454
+    },
+    {
+      "git_blob_bytes": 10147308,
+      "git_blob_oid": "4e8644ca19893c64eab6823ef6caaa994b464090",
+      "is_lfs": false,
+      "lfs_sha256": null,
+      "mode": "100644",
+      "path": "plotting/fig02_voronoi/outputs/pop_coverage_map.html",
+      "payload_bytes": 10147308
+    },
+    {
+      "git_blob_bytes": 326415,
+      "git_blob_oid": "0a03dfd92f93e38f0db19d3fe3104cdc1a1e724f",
+      "is_lfs": false,
+      "lfs_sha256": null,
+      "mode": "100644",
+      "path": "plotting/fig02_voronoi/outputs/pop_coverage_map.png",
+      "payload_bytes": 326415
+    },
+    {
+      "git_blob_bytes": 634605,
+      "git_blob_oid": "a6facbe46c6221a6ca94485536f9260926ecb888",
+      "is_lfs": false,
+      "lfs_sha256": null,
+      "mode": "100644",
+      "path": "plotting/fig02_voronoi/outputs/pop_voronoi_routes_dual.png",
+      "payload_bytes": 634605
+    },
+    {
+      "git_blob_bytes": 12140,
+      "git_blob_oid": "eac7b76bce01715b78ea4aee3ae88adc53718c0d",
+      "is_lfs": false,
+      "lfs_sha256": null,
+      "mode": "100644",
+      "path": "plotting/fig02_voronoi/plot_pop_coverage.py",
+      "payload_bytes": 12140
+    },
+    {
+      "git_blob_bytes": 13746,
+      "git_blob_oid": "35513b81cfe0dd5d74937d68ecd349cee87c4d14",
+      "is_lfs": false,
+      "lfs_sha256": null,
+      "mode": "100644",
+      "path": "plotting/fig02_voronoi/voronoi_dual_routes.py",
+      "payload_bytes": 13746
+    },
+    {
+      "git_blob_bytes": 768,
+      "git_blob_oid": "9015e998f2a1df32a15941265a4019bde824c550",
+      "is_lfs": false,
+      "lfs_sha256": null,
+      "mode": "100644",
+      "path": "plotting/fig03_pop_tcp_dl_tput_rtt/matplotlibrc",
+      "payload_bytes": 768
+    },
+    {
+      "git_blob_bytes": 25881,
+      "git_blob_oid": "939d48ac7c1c22bd7deba7f4cdcd9da2d4bc8cf2",
+      "is_lfs": false,
+      "lfs_sha256": null,
+      "mode": "100644",
+      "path": "plotting/fig03_pop_tcp_dl_tput_rtt/outputs/boxplot_tput_rtt.by_pop.starlink.pdf",
+      "payload_bytes": 25881
+    },
+    {
+      "git_blob_bytes": 16590,
+      "git_blob_oid": "7c85a0cb960943b9222b656e5f8fc9684770d39d",
+      "is_lfs": false,
+      "lfs_sha256": null,
+      "mode": "100644",
+      "path": "plotting/fig03_pop_tcp_dl_tput_rtt/outputs/boxplot_tput_rtt.by_pop.starlink.stats.json",
+      "payload_bytes": 16590
+    },
+    {
+      "git_blob_bytes": 11686,
+      "git_blob_oid": "ad181dc0c3cd52dfbbb9ae3873c752279c2c6262",
+      "is_lfs": false,
+      "lfs_sha256": null,
+      "mode": "100644",
+      "path": "plotting/fig03_pop_tcp_dl_tput_rtt/perf_by_pop.py",
+      "payload_bytes": 11686
+    },
+    {
+      "git_blob_bytes": 768,
+      "git_blob_oid": "9015e998f2a1df32a15941265a4019bde824c550",
+      "is_lfs": false,
+      "lfs_sha256": null,
+      "mode": "100644",
+      "path": "plotting/fig04_satellite_tcp_dl_by_pop/matplotlibrc",
+      "payload_bytes": 768
+    },
+    {
+      "git_blob_bytes": 19408,
+      "git_blob_oid": "15849a60a071a065a34857dcec5894c69afb1bdf",
+      "is_lfs": false,
+      "lfs_sha256": null,
+      "mode": "100644",
+      "path": "plotting/fig04_satellite_tcp_dl_by_pop/outputs/boxplot_tcp_dl.by_pop_and_generation.starlink.pdf",
+      "payload_bytes": 19408
+    },
+    {
+      "git_blob_bytes": 24263,
+      "git_blob_oid": "7171aca1612f957b0303a1088ac62ad9366864be",
+      "is_lfs": false,
+      "lfs_sha256": null,
+      "mode": "100644",
+      "path": "plotting/fig04_satellite_tcp_dl_by_pop/outputs/boxplot_tcp_dl.by_pop_and_generation.starlink.stats.json",
+      "payload_bytes": 24263
+    },
+    {
+      "git_blob_bytes": 9129,
+      "git_blob_oid": "33cd3d5feeb9696cb735466518720484bfb3cf13",
+      "is_lfs": false,
+      "lfs_sha256": null,
+      "mode": "100644",
+      "path": "plotting/fig04_satellite_tcp_dl_by_pop/tcp_dl_by_pop_and_gen.py",
+      "payload_bytes": 9129
+    },
+    {
+      "git_blob_bytes": 9333,
+      "git_blob_oid": "ec8ca1c2d2241bd65f7fb21407c9de69faad2208",
+      "is_lfs": false,
+      "lfs_sha256": null,
+      "mode": "100644",
+      "path": "plotting/fig05_satellite_rtt_per_pop/gw_rtt_by_pop_and_gen.py",
+      "payload_bytes": 9333
+    },
+    {
+      "git_blob_bytes": 768,
+      "git_blob_oid": "9015e998f2a1df32a15941265a4019bde824c550",
+      "is_lfs": false,
+      "lfs_sha256": null,
+      "mode": "100644",
+      "path": "plotting/fig05_satellite_rtt_per_pop/matplotlibrc",
+      "payload_bytes": 768
+    },
+    {
+      "git_blob_bytes": 19074,
+      "git_blob_oid": "b952bd8907c19d60a4515f92eefe7301b5a1ca31",
+      "is_lfs": false,
+      "lfs_sha256": null,
+      "mode": "100644",
+      "path": "plotting/fig05_satellite_rtt_per_pop/outputs/boxplot_gw_rtt.by_pop_and_generation.starlink.pdf",
+      "payload_bytes": 19074
+    },
+    {
+      "git_blob_bytes": 21912,
+      "git_blob_oid": "50aeedf9817dace1117b26ca4ae44db48394122e",
+      "is_lfs": false,
+      "lfs_sha256": null,
+      "mode": "100644",
+      "path": "plotting/fig05_satellite_rtt_per_pop/outputs/boxplot_gw_rtt.by_pop_and_generation.starlink.stats.json",
+      "payload_bytes": 21912
+    },
+    {
+      "git_blob_bytes": 3426,
+      "git_blob_oid": "b0a6fe956e3e3791d61c5e2b4eef20b77ab9bd35",
+      "is_lfs": false,
+      "lfs_sha256": null,
+      "mode": "100644",
+      "path": "plotting/table01_satellite_count_per_pop/outputs/satellite_dist_by_pop.tex",
+      "payload_bytes": 3426
+    },
+    {
+      "git_blob_bytes": 9823,
+      "git_blob_oid": "973c7b47b605c98a0d47d15d75efcbf62b0dccb7",
+      "is_lfs": false,
+      "lfs_sha256": null,
+      "mode": "100644",
+      "path": "plotting/table01_satellite_count_per_pop/satellite_dist_table.py",
+      "payload_bytes": 9823
+    },
+    {
+      "git_blob_bytes": 747,
+      "git_blob_oid": "6fe6de01c5fb05d68e07d4c2dd1d4676817a99ee",
+      "is_lfs": false,
+      "lfs_sha256": null,
+      "mode": "100644",
+      "path": "requirements.txt",
+      "payload_bytes": 747
+    },
+    {
+      "git_blob_bytes": 12234,
+      "git_blob_oid": "b63c097b1cf2e70e424b841fcbd7cdef581ce025",
+      "is_lfs": false,
+      "lfs_sha256": null,
+      "mode": "100644",
+      "path": "scripts/cross_us_trip_202508/data_analysis/parquet_loaders.py",
+      "payload_bytes": 12234
+    },
+    {
+      "git_blob_bytes": 1986,
+      "git_blob_oid": "0c4a37021835d6adc76c0b1f57bb306b1ec0bd08",
+      "is_lfs": false,
+      "lfs_sha256": null,
+      "mode": "100644",
+      "path": "scripts/cross_us_trip_202508/data_analysis/tests/test_parquet_loaders.py",
+      "payload_bytes": 1986
+    },
+    {
+      "git_blob_bytes": 13164,
+      "git_blob_oid": "5833cfb869c55abd0c77b682ca33f28e3e4145d0",
+      "is_lfs": false,
+      "lfs_sha256": null,
+      "mode": "100644",
+      "path": "scripts/cross_us_trip_202508/data_processing/satellite/parse_johnathon_space_satcat.py",
+      "payload_bytes": 13164
+    },
+    {
+      "git_blob_bytes": 2893,
+      "git_blob_oid": "2e555fb273f0db673bb894a368e6d495beffb6c6",
+      "is_lfs": false,
+      "lfs_sha256": null,
+      "mode": "100644",
+      "path": "scripts/cross_us_trip_202508/data_processing/shared/configs.py",
+      "payload_bytes": 2893
+    },
+    {
+      "git_blob_bytes": 20296,
+      "git_blob_oid": "d7c275c5bf75310dd86d4e7238f980eaea5938f8",
+      "is_lfs": false,
+      "lfs_sha256": null,
+      "mode": "100644",
+      "path": "scripts/cross_us_trip_202508/plotting/maps/plot_pop_map.py",
+      "payload_bytes": 20296
+    },
+    {
+      "git_blob_bytes": 2468,
+      "git_blob_oid": "f5807469199460df1936f93afee74d410279bdea",
+      "is_lfs": false,
+      "lfs_sha256": null,
+      "mode": "100644",
+      "path": "scripts/logging_utils.py",
+      "payload_bytes": 2468
+    },
+    {
+      "git_blob_bytes": 0,
+      "git_blob_oid": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "is_lfs": false,
+      "lfs_sha256": null,
+      "mode": "100644",
+      "path": "scripts/utilities/__init__.py",
+      "payload_bytes": 0
+    },
+    {
+      "git_blob_bytes": 9275,
+      "git_blob_oid": "908decbc5b89dbe3534795db7b0e3ac89399d578",
+      "is_lfs": false,
+      "lfs_sha256": null,
+      "mode": "100644",
+      "path": "scripts/utilities/clickhouse_client.py",
+      "payload_bytes": 9275
+    },
+    {
+      "git_blob_bytes": 4171,
+      "git_blob_oid": "19828ddbc11b53b288463a9087d4c9bbb9b3e2e1",
+      "is_lfs": false,
+      "lfs_sha256": null,
+      "mode": "100644",
+      "path": "scripts/utilities/data_collection/CdfStatCollector.py",
+      "payload_bytes": 4171
+    },
+    {
+      "git_blob_bytes": 2395,
+      "git_blob_oid": "2d10fffd3352909bf332e5487a00b6ee83a6878e",
+      "is_lfs": false,
+      "lfs_sha256": null,
+      "mode": "100644",
+      "path": "scripts/utilities/data_collection/TputCdfStatCollector.py",
+      "payload_bytes": 2395
+    },
+    {
+      "git_blob_bytes": 261,
+      "git_blob_oid": "6d5143bee0d9fc83552ade0e5a084f439586e162",
+      "is_lfs": false,
+      "lfs_sha256": null,
+      "mode": "100644",
+      "path": "scripts/utilities/data_collection/__init__.py",
+      "payload_bytes": 261
+    },
+    {
+      "git_blob_bytes": 1108,
+      "git_blob_oid": "8106c1570ad76f362178f8b133c37ea37815fccc",
+      "is_lfs": false,
+      "lfs_sha256": null,
+      "mode": "100644",
+      "path": "scripts/utilities/io/JsonDataManager.py",
+      "payload_bytes": 1108
+    },
+    {
+      "git_blob_bytes": 75,
+      "git_blob_oid": "d963675ff547acf809cea34a564ad34bd2527c7f",
+      "is_lfs": false,
+      "lfs_sha256": null,
+      "mode": "100644",
+      "path": "scripts/utilities/io/__init__.py",
+      "payload_bytes": 75
+    },
+    {
+      "git_blob_bytes": 544,
+      "git_blob_oid": "0df3accfaa106d195f1d7e859870bb73b8d310b4",
+      "is_lfs": false,
+      "lfs_sha256": null,
+      "mode": "100644",
+      "path": "scripts/utilities/math_utils.py",
+      "payload_bytes": 544
+    },
+    {
+      "git_blob_bytes": 10372,
+      "git_blob_oid": "0de2ddc596abcdf0b2c0c19c83a90508d241c3bc",
+      "is_lfs": false,
+      "lfs_sha256": null,
+      "mode": "100644",
+      "path": "scripts/utilities/ping_processors/RttPostProcessor.py",
+      "payload_bytes": 10372
+    },
+    {
+      "git_blob_bytes": 7219,
+      "git_blob_oid": "7200380d749d47e34ed6dae363620159578ca735",
+      "is_lfs": false,
+      "lfs_sha256": null,
+      "mode": "100644",
+      "path": "utilities/perf_by_pop/dl_loss_boxplot.py",
+      "payload_bytes": 7219
+    },
+    {
+      "git_blob_bytes": 6816,
+      "git_blob_oid": "0cf92271f11f28a550f19765536a6d4c70e09c59",
+      "is_lfs": false,
+      "lfs_sha256": null,
+      "mode": "100644",
+      "path": "utilities/perf_by_pop/perf_latex_tables.py",
+      "payload_bytes": 6816
+    },
+    {
+      "git_blob_bytes": 5975,
+      "git_blob_oid": "12b4cb61778a97e58166b5b5589b8cd5ddac50f1",
+      "is_lfs": false,
+      "lfs_sha256": null,
+      "mode": "100644",
+      "path": "utilities/satellite/combo_distribution.py",
+      "payload_bytes": 5975
+    },
+    {
+      "git_blob_bytes": 11119,
+      "git_blob_oid": "46569f3a7732312e90a6d0d31cd710cb70322b5f",
+      "is_lfs": false,
+      "lfs_sha256": null,
+      "mode": "100644",
+      "path": "utilities/satellite/dist_analytics.py",
+      "payload_bytes": 11119
+    },
+    {
+      "git_blob_bytes": 5180,
+      "git_blob_oid": "014711b9444482c7e390b4ec9b045422716e93cf",
+      "is_lfs": false,
+      "lfs_sha256": null,
+      "mode": "100644",
+      "path": "utilities/satellite/perf_pop_aggregated.py",
+      "payload_bytes": 5180
+    },
+    {
+      "git_blob_bytes": 2614,
+      "git_blob_oid": "6283788b4e33a7b13850aeeb462dc535707f41a7",
+      "is_lfs": false,
+      "lfs_sha256": null,
+      "mode": "100644",
+      "path": "utilities/voronoi/voronoi_primary_route.py",
+      "payload_bytes": 2614
+    },
+    {
+      "git_blob_bytes": 2237,
+      "git_blob_oid": "1800b553f8c28a7e74d1813efeb366ddeb3abafb",
+      "is_lfs": false,
+      "lfs_sha256": null,
+      "mode": "100644",
+      "path": "utilities/voronoi/voronoi_with_new_pop.py",
+      "payload_bytes": 2237
+    }
+  ],
+  "schema_version": "1.0",
+  "selected_acquisition_files": [
+    {
+      "git_blob_bytes": 131,
+      "git_blob_oid": "24c11c9266fd7ce1ae28669f65841eb974b7a03e",
+      "is_lfs": true,
+      "lfs_sha256": "7b4f9277fcbca95b92872feaab3b03775ef7e992e5d4e81ca4dd63f4f0043957",
+      "mode": "100644",
+      "path": "datasets/cross_us_trip_202508/measurements/starlink_pop_codes.parquet",
+      "payload_bytes": 187928
+    },
+    {
+      "git_blob_bytes": 132,
+      "git_blob_oid": "c2088dda1594e8424f7e0bae8e9db9895b10e916",
+      "is_lfs": true,
+      "lfs_sha256": "14d57044db39b949d3a29f10fe884672af4284acc71ba4320f9cb6954af42353",
+      "mode": "100644",
+      "path": "datasets/cross_us_trip_202508/measurements/tcp_downlink.parquet",
+      "payload_bytes": 4291277
+    },
+    {
+      "git_blob_bytes": 134,
+      "git_blob_oid": "90633fd2e75f17733e285cb5f26739d59cd3f00e",
+      "is_lfs": true,
+      "lfs_sha256": "63c54be806b4ad1c5c2c36be9d7b471ecc13c9d986fb744e107450f68181507d",
+      "mode": "100644",
+      "path": "datasets/cross_us_trip_202508/measurements/icmp_ping_to_sl_gateway.parquet",
+      "payload_bytes": 137617178
+    },
+    {
+      "git_blob_bytes": 132,
+      "git_blob_oid": "376e46c52311a29f2e49e7bc1e95a299719765ef",
+      "is_lfs": true,
+      "lfs_sha256": "71c6f1604654b50b552bf1f8c9f0d873a724ff31e7a26a9961955add2846a3db",
+      "mode": "100644",
+      "path": "datasets/cross_us_trip_202508/measurements/icmp_ping_to_vm.parquet",
+      "payload_bytes": 2784924
+    },
+    {
+      "git_blob_bytes": 132,
+      "git_blob_oid": "c8a82526f80b7d9a2f3ec0c52f9366ebfe6f7b2b",
+      "is_lfs": true,
+      "lfs_sha256": "ad89d3a7f347c1f8f05e6621a7b26fc3066fb87e11ce8b35a0d9f59100b06803",
+      "mode": "100644",
+      "path": "datasets/cross_us_trip_202508/measurements/starlink_satellite.parquet",
+      "payload_bytes": 8260582
+    },
+    {
+      "git_blob_bytes": 130,
+      "git_blob_oid": "c099ff7b56da7c06c0d74fd240cb2d5520b222b5",
+      "is_lfs": true,
+      "lfs_sha256": "fe2c2bf1eb9860f6bf8cf64ff2126d5492842a607add303596b7e5eadd35f722",
+      "mode": "100644",
+      "path": "datasets/cross_us_trip_202508/measurements/satellite_metadata_lookup.parquet",
+      "payload_bytes": 91735
+    },
+    {
+      "git_blob_bytes": 130,
+      "git_blob_oid": "af3b70feb4823d404e2e7a66886a6fe1f020faeb",
+      "is_lfs": true,
+      "lfs_sha256": "684a1ba7ed701daa54ae2416442f7430c9f6b8ecc782775b7277f5c8f35c2160",
+      "mode": "100644",
+      "path": "datasets/lax_mia_trip_202507/measurements/starlink_pop_codes.parquet",
+      "payload_bytes": 10063
+    },
+    {
+      "git_blob_bytes": 18494807,
+      "git_blob_oid": "3b2a82de7bd7fd16530b4c1d93b9ac4a3106bb89",
+      "is_lfs": false,
+      "lfs_sha256": null,
+      "mode": "100644",
+      "path": "datasets/cross_us_trip_202508/starlink/jonathon-space-archive-2026-03-19/data/satcat.tsv",
+      "payload_bytes": 18494807
+    }
+  ],
+  "selected_payload_bytes": 171738494,
+  "unexpected_measurement_paths": []
+}

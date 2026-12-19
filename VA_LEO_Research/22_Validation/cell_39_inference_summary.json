@@ -1,0 +1,534 @@
+{
+  "all_model_status": [
+    {
+      "level": "PRIMARY",
+      "model_id": "H1_choice_elevation",
+      "status": "ESTIMATED"
+    },
+    {
+      "level": "SENSITIVITY",
+      "model_id": "H1_choice_elevation_uniform_score",
+      "status": "ESTIMATED"
+    },
+    {
+      "level": "SENSITIVITY",
+      "model_id": "H1_choice_elevation_strict",
+      "status": "ESTIMATED"
+    },
+    {
+      "level": "PRIMARY",
+      "model_id": "H2_choice_range",
+      "status": "ESTIMATED"
+    },
+    {
+      "level": "SENSITIVITY",
+      "model_id": "H2_choice_range_uniform_score",
+      "status": "ESTIMATED"
+    },
+    {
+      "level": "SENSITIVITY",
+      "model_id": "H2_choice_range_strict",
+      "status": "ESTIMATED"
+    },
+    {
+      "level": "PRIMARY",
+      "model_id": "H3_stability",
+      "status": "ESTIMATED"
+    },
+    {
+      "level": "PRIMARY",
+      "model_id": "H6_tcp",
+      "status": "ESTIMATED"
+    },
+    {
+      "level": "PRIMARY",
+      "model_id": "H6_gateway",
+      "status": "ESTIMATED"
+    },
+    {
+      "level": "SENSITIVITY",
+      "model_id": "H6_tcp_strict",
+      "status": "ESTIMATED"
+    },
+    {
+      "level": "SENSITIVITY",
+      "model_id": "H6_gateway_strict",
+      "status": "ESTIMATED"
+    },
+    {
+      "level": "SENSITIVITY",
+      "model_id": "H6_tcp_joint_qos",
+      "status": "ESTIMATED"
+    },
+    {
+      "level": "SENSITIVITY",
+      "model_id": "H6_gateway_joint_qos",
+      "status": "ESTIMATED"
+    },
+    {
+      "level": "SENSITIVITY",
+      "model_id": "H3_stability_strict",
+      "status": "ESTIMATED"
+    },
+    {
+      "level": "SENSITIVITY",
+      "model_id": "H3_bracketed_span",
+      "status": "ESTIMATED"
+    },
+    {
+      "level": "SENSITIVITY",
+      "model_id": "H1_choice_elevation_retrospective_25",
+      "status": "ESTIMATED"
+    },
+    {
+      "level": "SENSITIVITY",
+      "model_id": "H2_choice_range_retrospective_25",
+      "status": "ESTIMATED"
+    },
+    {
+      "level": "SENSITIVITY",
+      "model_id": "H3_stability_retrospective_25",
+      "status": "ESTIMATED"
+    },
+    {
+      "level": "SENSITIVITY",
+      "model_id": "H6_tcp_retrospective_25",
+      "status": "ESTIMATED"
+    },
+    {
+      "level": "SENSITIVITY",
+      "model_id": "H6_gateway_retrospective_25",
+      "status": "ESTIMATED"
+    },
+    {
+      "level": "SENSITIVITY",
+      "model_id": "H1_choice_elevation_collection_screen_0",
+      "status": "ESTIMATED"
+    },
+    {
+      "level": "SENSITIVITY",
+      "model_id": "H2_choice_range_collection_screen_0",
+      "status": "ESTIMATED"
+    },
+    {
+      "level": "SENSITIVITY",
+      "model_id": "H3_stability_collection_screen_0",
+      "status": "ESTIMATED"
+    },
+    {
+      "level": "SENSITIVITY",
+      "model_id": "H6_tcp_collection_screen_0",
+      "status": "ESTIMATED"
+    },
+    {
+      "level": "SENSITIVITY",
+      "model_id": "H6_gateway_collection_screen_0",
+      "status": "ESTIMATED"
+    },
+    {
+      "level": "SENSITIVITY",
+      "model_id": "H1_choice_elevation_collection_screen_25",
+      "status": "ESTIMATED"
+    },
+    {
+      "level": "SENSITIVITY",
+      "model_id": "H2_choice_range_collection_screen_25",
+      "status": "ESTIMATED"
+    },
+    {
+      "level": "SENSITIVITY",
+      "model_id": "H3_stability_collection_screen_25",
+      "status": "ESTIMATED"
+    },
+    {
+      "level": "SENSITIVITY",
+      "model_id": "H6_tcp_collection_screen_25",
+      "status": "ESTIMATED"
+    },
+    {
+      "level": "SENSITIVITY",
+      "model_id": "H6_gateway_collection_screen_25",
+      "status": "ESTIMATED"
+    },
+    {
+      "level": "PRIMARY",
+      "model_id": "H4_mobility",
+      "status": "ESTIMATED"
+    },
+    {
+      "level": "SENSITIVITY",
+      "model_id": "H4_mobility_strict",
+      "status": "ESTIMATED"
+    },
+    {
+      "level": "SENSITIVITY",
+      "model_id": "H4_mobility_paired_speed",
+      "status": "ESTIMATED"
+    },
+    {
+      "level": "SENSITIVITY",
+      "model_id": "H4_derived_speed",
+      "status": "ESTIMATED"
+    },
+    {
+      "level": "SENSITIVITY",
+      "model_id": "H4_heading",
+      "status": "ESTIMATED"
+    },
+    {
+      "level": "EXPLORATORY",
+      "model_id": "edge_tcp",
+      "status": "ESTIMATED"
+    },
+    {
+      "level": "EXPLORATORY",
+      "model_id": "edge_tcp_baseline_adjusted",
+      "status": "ESTIMATED"
+    },
+    {
+      "level": "EXPLORATORY",
+      "model_id": "edge_tcp_joint",
+      "status": "ESTIMATED"
+    },
+    {
+      "level": "EXPLORATORY",
+      "model_id": "edge_gateway",
+      "status": "ESTIMATED"
+    },
+    {
+      "level": "EXPLORATORY",
+      "model_id": "edge_gateway_baseline_adjusted",
+      "status": "ESTIMATED"
+    },
+    {
+      "level": "EXPLORATORY",
+      "model_id": "edge_gateway_joint",
+      "status": "ESTIMATED"
+    },
+    {
+      "level": "EXPLORATORY",
+      "model_id": "edge_tcp_distinct",
+      "status": "ESTIMATED"
+    },
+    {
+      "level": "EXPLORATORY",
+      "model_id": "edge_gateway_nonoverlap",
+      "status": "ESTIMATED"
+    }
+  ],
+  "hypotheses": [
+    {
+      "hypothesis": "H1",
+      "primary_model_ids": "H1_choice_elevation",
+      "restriction": "Conditional observational evidence; multiplicity and uncertainty Cell 40.",
+      "statement": "Satellite elevation significantly influences satellite association.",
+      "status": "RAW_TESTS_ESTIMATED_ADJUSTMENT_PENDING"
+    },
+    {
+      "hypothesis": "H2",
+      "primary_model_ids": "H2_choice_range",
+      "restriction": "Conditional observational evidence; multiplicity and uncertainty Cell 40.",
+      "statement": "Satellite slant range is associated with satellite selection probability.",
+      "status": "RAW_TESTS_ESTIMATED_ADJUSTMENT_PENDING"
+    },
+    {
+      "hypothesis": "H3",
+      "primary_model_ids": "H3_stability",
+      "restriction": "Conditional observational evidence; multiplicity and uncertainty Cell 40.",
+      "statement": "Predicted remaining visibility duration improves association stability.",
+      "status": "RAW_TESTS_ESTIMATED_ADJUSTMENT_PENDING"
+    },
+    {
+      "hypothesis": "H4",
+      "primary_model_ids": "H4_mobility",
+      "restriction": "Conditional observational evidence; multiplicity and uncertainty Cell 40.",
+      "statement": "Vehicular mobility characteristics are associated with handover frequency.",
+      "status": "RAW_TESTS_ESTIMATED_ADJUSTMENT_PENDING"
+    },
+    {
+      "hypothesis": "H5",
+      "primary_model_ids": "",
+      "restriction": "Held-out multi-feature baseline comparison",
+      "statement": "Combining multiple visibility features improves association prediction compared with individual-feature baselines.",
+      "status": "DEFERRED"
+    },
+    {
+      "hypothesis": "H6",
+      "primary_model_ids": "H6_tcp|H6_gateway",
+      "restriction": "Conditional observational evidence; multiplicity and uncertainty Cell 40.",
+      "statement": "Satellite visibility characteristics are associated with observed throughput and latency.",
+      "status": "RAW_TESTS_ESTIMATED_ADJUSTMENT_PENDING"
+    },
+    {
+      "hypothesis": "H7",
+      "primary_model_ids": "",
+      "restriction": "Held-out temporal/geographical evaluation",
+      "statement": "The proposed visibility-aware framework generalizes to held-out temporal and geographical segments.",
+      "status": "DEFERRED"
+    },
+    {
+      "hypothesis": "H8",
+      "primary_model_ids": "",
+      "restriction": "Sequential simulation",
+      "statement": "Incorporating association stability reduces simulated unnecessary satellite transitions.",
+      "status": "DEFERRED"
+    }
+  ],
+  "interpretation": "Retrospective 0deg, 72h primary. 25deg, screened and strict cohorts sensitivities; strict uses future-aware audit only. No operator ground truth, causal claims, held-out model fitting or counterfactual QoS.",
+  "primary_diagnostics": [
+    {
+      "condition_scaled": null,
+      "design_rank": null,
+      "df_resid": 523,
+      "event_n": null,
+      "family": "choice",
+      "hypothesis": "H1",
+      "level": "PRIMARY",
+      "lpm_outside_fraction": null,
+      "max_cluster_share": 0.0029331132,
+      "max_vif": null,
+      "method": "paired_equal_run_t",
+      "model_id": "H1_choice_elevation",
+      "n_complete": 67846,
+      "n_runs": 524,
+      "n_scope": 67846,
+      "n_used": 67846,
+      "outcome": "alternative_mean_minus_observed_elevation_deg",
+      "outcome_mean": null,
+      "outcome_sd": null,
+      "pooled_effect": 43.2727820361,
+      "residual_sd": null,
+      "status": "ESTIMATED",
+      "terms": "contrast",
+      "vif_by_term": null,
+      "within_r2": null
+    },
+    {
+      "condition_scaled": null,
+      "design_rank": null,
+      "df_resid": 523,
+      "event_n": null,
+      "family": "choice",
+      "hypothesis": "H2",
+      "level": "PRIMARY",
+      "lpm_outside_fraction": null,
+      "max_cluster_share": 0.0029331132,
+      "max_vif": null,
+      "method": "paired_equal_run_t",
+      "model_id": "H2_choice_range",
+      "n_complete": 67846,
+      "n_runs": 524,
+      "n_scope": 67846,
+      "n_used": 67846,
+      "outcome": "alternative_mean_minus_observed_slant_range_km",
+      "outcome_mean": null,
+      "outcome_sd": null,
+      "pooled_effect": -1049.8843398839,
+      "residual_sd": null,
+      "status": "ESTIMATED",
+      "terms": "contrast",
+      "vif_by_term": null,
+      "within_r2": null
+    },
+    {
+      "condition_scaled": 3.4498907731,
+      "design_rank": 7.0,
+      "df_resid": 66591,
+      "event_n": 3066.0,
+      "family": "stability",
+      "hypothesis": "H3",
+      "level": "PRIMARY",
+      "lpm_outside_fraction": 0.3474419713,
+      "max_cluster_share": 0.0029498525,
+      "max_vif": 3.4782706315,
+      "method": "run_FE_LPM_CR1",
+      "model_id": "H3_stability",
+      "n_complete": 67122,
+      "n_runs": 524,
+      "n_scope": 67122,
+      "n_used": 67122,
+      "outcome": "next_transition",
+      "outcome_mean": 0.0456780191,
+      "outcome_sd": 0.2087874209,
+      "pooled_effect": null,
+      "residual_sd": 0.1707569004,
+      "status": "ESTIMATED",
+      "terms": "elevation_10deg|range_100km|dwell_60s|speed_10mps|speed_10mps_sq|log_gap|log_gap_sq",
+      "vif_by_term": "{\"dwell_60s\": 1.0718692967622172, \"elevation_10deg\": 3.3589874228743817, \"log_gap\": 1.3696256258327002, \"log_gap_sq\": 1.3693672607086853, \"range_100km\": 3.4782706315166, \"speed_10mps\": 1.0808871440566987, \"speed_10mps_sq\": 1.0814497594891437}",
+      "within_r2": 0.3317515459
+    },
+    {
+      "condition_scaled": 3.4509614465,
+      "design_rank": 5.0,
+      "df_resid": 67317,
+      "event_n": null,
+      "family": "network",
+      "hypothesis": "H6",
+      "level": "PRIMARY",
+      "lpm_outside_fraction": null,
+      "max_cluster_share": 0.0029331132,
+      "max_vif": 3.4805571789,
+      "method": "run_FE_OLS_CR1",
+      "model_id": "H6_tcp",
+      "n_complete": 67846,
+      "n_runs": 524,
+      "n_scope": 67846,
+      "n_used": 67846,
+      "outcome": "tcp_mbps_primary",
+      "outcome_mean": 204.3772025381,
+      "outcome_sd": 116.9948323381,
+      "pooled_effect": null,
+      "residual_sd": 91.0613919585,
+      "status": "ESTIMATED",
+      "terms": "elevation_10deg|range_100km|dwell_60s|speed_10mps|speed_10mps_sq",
+      "vif_by_term": "{\"dwell_60s\": 1.0708504147832456, \"elevation_10deg\": 3.3615695597600586, \"range_100km\": 3.48055717892985, \"speed_10mps\": 1.0799282698262826, \"speed_10mps_sq\": 1.0804796696105143}",
+      "within_r2": 0.0030794727
+    },
+    {
+      "condition_scaled": 3.4391920264,
+      "design_rank": 5.0,
+      "df_resid": 66356,
+      "event_n": null,
+      "family": "network",
+      "hypothesis": "H6",
+      "level": "PRIMARY",
+      "lpm_outside_fraction": null,
+      "max_cluster_share": 0.0029753895,
+      "max_vif": 3.458545927,
+      "method": "run_FE_OLS_CR1",
+      "model_id": "H6_gateway",
+      "n_complete": 66882,
+      "n_runs": 521,
+      "n_scope": 67846,
+      "n_used": 66882,
+      "outcome": "gateway_rtt_mean_ms_1000ms",
+      "outcome_mean": 27.7585791386,
+      "outcome_sd": 13.6993714328,
+      "pooled_effect": null,
+      "residual_sd": 12.5518306635,
+      "status": "ESTIMATED",
+      "terms": "elevation_10deg|range_100km|dwell_60s|speed_10mps|speed_10mps_sq",
+      "vif_by_term": "{\"dwell_60s\": 1.0745077355458161, \"elevation_10deg\": 3.3328133976759373, \"range_100km\": 3.4585459269576257, \"speed_10mps\": 1.07865693839798, \"speed_10mps_sq\": 1.079398376558917}",
+      "within_r2": 0.0059352378
+    },
+    {
+      "condition_scaled": 1.7691894144,
+      "design_rank": 4.0,
+      "df_resid": 67863,
+      "event_n": 3125.0,
+      "family": "stability",
+      "hypothesis": "H4",
+      "level": "PRIMARY",
+      "lpm_outside_fraction": 0.3497097571,
+      "max_cluster_share": 0.0028951178,
+      "max_vif": 1.3623774614,
+      "method": "run_FE_LPM_CR1",
+      "model_id": "H4_mobility",
+      "n_complete": 68391,
+      "n_runs": 524,
+      "n_scope": 93745,
+      "n_used": 68391,
+      "outcome": "next_transition",
+      "outcome_mean": 0.0456931468,
+      "outcome_sd": 0.2088203072,
+      "pooled_effect": null,
+      "residual_sd": 0.1707474248,
+      "status": "ESTIMATED",
+      "terms": "speed_10mps|speed_10mps_sq|log_gap|log_gap_sq",
+      "vif_by_term": "{\"log_gap\": 1.3623774614143482, \"log_gap_sq\": 1.3623622940135776, \"speed_10mps\": 1.0798801649577983, \"speed_10mps_sq\": 1.079872201310328}",
+      "within_r2": 0.3318665307
+    }
+  ],
+  "primary_tests": [
+    {
+      "df_den": 523,
+      "df_num": 1,
+      "effect": 43.2953733249,
+      "family": "choice",
+      "hypothesis": "H1",
+      "level": "PRIMARY",
+      "method": "run-mean t squared",
+      "model_id": "H1_choice_elevation",
+      "p_raw": 0.0,
+      "se": 0.3317222737,
+      "statistic_f": 17034.6694497046,
+      "status": "ESTIMATED",
+      "terms": "contrast"
+    },
+    {
+      "df_den": 523,
+      "df_num": 1,
+      "effect": -1049.1547435248,
+      "family": "choice",
+      "hypothesis": "H2",
+      "level": "PRIMARY",
+      "method": "run-mean t squared",
+      "model_id": "H2_choice_range",
+      "p_raw": 0.0,
+      "se": 2.8721712526,
+      "statistic_f": 133431.5204943974,
+      "status": "ESTIMATED",
+      "terms": "contrast"
+    },
+    {
+      "df_den": 523,
+      "df_num": 1,
+      "effect": -0.0084573099,
+      "family": "stability",
+      "hypothesis": "H3",
+      "level": "PRIMARY",
+      "method": "cluster robust Wald F",
+      "model_id": "H3_stability",
+      "p_raw": 1.977491365e-16,
+      "se": 0.0009948779,
+      "statistic_f": 72.2644813984,
+      "status": "ESTIMATED",
+      "terms": "dwell_60s"
+    },
+    {
+      "df_den": 523,
+      "df_num": 3,
+      "effect": null,
+      "family": "network",
+      "hypothesis": "H6",
+      "level": "PRIMARY",
+      "method": "cluster robust Wald F",
+      "model_id": "H6_tcp",
+      "p_raw": 0.0002596541,
+      "se": null,
+      "statistic_f": 6.4809444887,
+      "status": "ESTIMATED",
+      "terms": "elevation_10deg|range_100km|dwell_60s"
+    },
+    {
+      "df_den": 520,
+      "df_num": 3,
+      "effect": null,
+      "family": "network",
+      "hypothesis": "H6",
+      "level": "PRIMARY",
+      "method": "cluster robust Wald F",
+      "model_id": "H6_gateway",
+      "p_raw": 5.9e-09,
+      "se": null,
+      "statistic_f": 14.2843189956,
+      "status": "ESTIMATED",
+      "terms": "elevation_10deg|range_100km|dwell_60s"
+    },
+    {
+      "df_den": 523,
+      "df_num": 2,
+      "effect": null,
+      "family": "stability",
+      "hypothesis": "H4",
+      "level": "PRIMARY",
+      "method": "cluster robust Wald F",
+      "model_id": "H4_mobility",
+      "p_raw": 0.1951267854,
+      "se": null,
+      "statistic_f": 1.6392221413,
+      "status": "ESTIMATED",
+      "terms": "speed_10mps|speed_10mps_sq"
+    }
+  ]
+}

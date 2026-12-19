@@ -1,0 +1,21 @@
+{
+  "cell_id": "CELL_061",
+  "expected_formats": [
+    "CSV",
+    "Excel XLSX",
+    "LaTeX"
+  ],
+  "feature_explanation_policy": "SHAP/PDP are sample-scoped model diagnostics; do not compare raw magnitudes across different score scales. Elevation and slant range are strongly correlated.",
+  "full_pinned_environment_verified": false,
+  "inference_policy": "Reuse Cell 50/56 statistical results. No new p-values, confidence intervals, hypothesis tests, or causal estimates are calculated.",
+  "metric_convention": "Conditional ranking metrics apply to covered choice sets; coverage-adjusted metrics use the eligible denominator. These are not interchangeable.",
+  "model_refit": false,
+  "predictions_rescored": false,
+  "primary_title": "Visibility-Aware Satellite Association for Mobile LEO Networks: An Empirical Study Using Real-World Satellite and Vehicular Measurements",
+  "roadmap_task": "Generate manuscript-ready tables and numerical results",
+  "splits_modified": false,
+  "target": "SAME_TIMESTAMP_OBSERVED_ASSOCIATION_PROXY; not actual operator decision ground truth",
+  "test_interpretation": "Frozen held-out diagnostic, not pristine prospective confirmation because exploratory Cells 33-40 preceded split freeze.",
+  "test_used_for_model_selection": false,
+  "transition_policy": "Observed association-transition proxy, not confirmed operator handover ground truth."
+}

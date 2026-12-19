@@ -1,0 +1,72 @@
+{
+  "baselines": "B02 max elevation; B03 min slant range; B04 max remaining dwell0 visibility (same timestamp proxy).",
+  "batch_groups": 48,
+  "bootstrap_replicates": 1000,
+  "bootstrap_seed": 53026,
+  "candidate_reader_supported_values": {
+    "elevation_thresholds_deg": [
+      0,
+      10,
+      20,
+      25,
+      30,
+      40
+    ],
+    "max_tle_age_hours": [
+      24,
+      48,
+      72
+    ]
+  },
+  "causal_claim": false,
+  "elevation_thresholds_deg": [
+    0,
+    10,
+    20,
+    25,
+    30,
+    40
+  ],
+  "horizon_method": "clip candidate dwell0_seconds to cap in [60,180,300,600,900] seconds; transform frozen TRAIN median by same cap; keep frozen standardization parameters and frozen statistical rankers unchanged. Tree rankers and RRF are not recomputed in Cell 53.",
+  "inference": "Paired run-cluster bootstrap with the pooled ratio recomputed within each replicate; confidence intervals target the displayed pooled estimate.",
+  "limitations": [
+    "One-factor-at-a-time design; interactions among elevation, TLE age and horizon are not identified.",
+    "Horizon results are capped dwell-feature sensitivity, not orbit-propagation forecast-accuracy validation.",
+    "Tree models retain Cell 46 negative-candidate sampling limitations.",
+    "Observed association is a proxy, not operator-selected satellite ground truth."
+  ],
+  "metrics": "Conditional metrics among covered eligible choice sets; unconditional metrics divide the same ranking hit sums by all eligible choice sets, treating coverage misses as zero.",
+  "model_revision": "CELL_048_R1",
+  "no_model_refit": true,
+  "no_model_retuning": true,
+  "orbit_track": "retrospective",
+  "p01_free": "Reconstruct original Cell 49 P01_FREE score using frozen Cell 44 weights; visibility utility is normalized to the tested cap.",
+  "protocol": "primary_chronological",
+  "rankers": [
+    "conditional_logit",
+    "logistic_ranker",
+    "P01_FREE",
+    "B02_MAX_ELEVATION",
+    "B03_MIN_SLANT_RANGE",
+    "B04_MAX_REMAINING_VISIBILITY"
+  ],
+  "sensitivity_design": "one_factor_at_a_time; thresholds at age72; ages at threshold0; horizon caps at threshold0_age72",
+  "splits": [
+    "VALIDATION",
+    "TEST"
+  ],
+  "strict_gps_subgroup": true,
+  "test_used_for_model_selection": false,
+  "tle_age_limits_hours": [
+    24,
+    48,
+    72
+  ],
+  "visibility_horizon_caps_seconds": [
+    60,
+    180,
+    300,
+    600,
+    900
+  ]
+}

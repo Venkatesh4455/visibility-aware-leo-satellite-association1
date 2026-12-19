@@ -1,0 +1,471 @@
+{
+  "artifacts": {
+    "comparison_coverage": {
+      "bytes": 6730,
+      "path": "06_Processed_Data/cell_35_comparison_coverage.parquet",
+      "readback": "PASS",
+      "rows": 4,
+      "sha256": "4553efac1e86e9dd16132986782f8ddae32e02bece9177f54b89df255c218ea8"
+    },
+    "comparison_statistics": {
+      "bytes": 35633,
+      "path": "06_Processed_Data/cell_35_comparison_statistics.parquet",
+      "readback": "PASS",
+      "rows": 300,
+      "sha256": "399dbe4fd6c1348b8b7cf376ff78a6dd706aa97f3855111e0ba9bb3cdbcf2852"
+    },
+    "run_comparison_summary": {
+      "bytes": 224578,
+      "path": "06_Processed_Data/cell_35_run_comparison_summary.parquet",
+      "readback": "PASS",
+      "rows": 2116,
+      "sha256": "33ac3dce683bc1c18e7663f350d8b6d0d4983ac06922279dc35762cb3364765e"
+    }
+  },
+  "cell_id": "CELL_035",
+  "parts": [
+    {
+      "artifact": {
+        "bytes": 707165,
+        "path": "06_Processed_Data/cell_35_snapshot_01_paired_comparisons.parquet",
+        "readback": "PASS",
+        "rows": 7356,
+        "sha256": "6f5b904a4050fca1d15a27cccb36abbb9d3c06148aafce3560f23c1c858075eb"
+      },
+      "candidate_rows": 642222,
+      "checks": "PASS",
+      "comparison_rows": 7356,
+      "group_track_rows": 3678,
+      "snapshot_utc": "2025-08-04T12:00:00Z",
+      "source_artifacts": {
+        "06_Processed_Data/cell_28_snapshot_01_group_visibility.parquet": "2a44af1d08225aad0b99dc5941d1b5943e6a51f0c4202325de34ab6254515fea",
+        "06_Processed_Data/cell_28_snapshot_01_visible_candidates.parquet": "31d82b36253617b9dde4013b872f342f58f730b8d41061ea40de848a741d734f",
+        "06_Processed_Data/cell_29_snapshot_01_candidate_ranks.parquet": "9edd6416ab181ffaab9b5283874321c95463f7f8bde3b2feb59e87fe4e4ba02a",
+        "06_Processed_Data/cell_30_snapshot_01_candidate_dwell.parquet": "5ffae864dbd99d243cee0a00e2913df60b4710187ebfccfd0dd0ce14fad5c5e7"
+      }
+    },
+    {
+      "artifact": {
+        "bytes": 3375910,
+        "path": "06_Processed_Data/cell_35_snapshot_02_paired_comparisons.parquet",
+        "readback": "PASS",
+        "rows": 31404,
+        "sha256": "578ee3980d9a398b950afbcc5bb902e4cc374afe25cd55ff401f54585f0ed752"
+      },
+      "candidate_rows": 2592129,
+      "checks": "PASS",
+      "comparison_rows": 31404,
+      "group_track_rows": 15702,
+      "snapshot_utc": "2025-08-04T18:00:00Z",
+      "source_artifacts": {
+        "06_Processed_Data/cell_28_snapshot_02_group_visibility.parquet": "79f331099ec512a3d393c288b5341fd488b709cde62edebe9de91ce448da3fc9",
+        "06_Processed_Data/cell_28_snapshot_02_visible_candidates.parquet": "eaadfde742bc9621218f11637361828b4268d7848d6f6b66b0bccf2e748202d5",
+        "06_Processed_Data/cell_29_snapshot_02_candidate_ranks.parquet": "1401d554afbc21d1f825be59a14ebb05dd08167be968275a16f7db5860b72e54",
+        "06_Processed_Data/cell_30_snapshot_02_candidate_dwell.parquet": "4d1c06b354b3296ee27e88f429bfbebf98e94e846c1e47efff6d9da019d58202"
+      }
+    },
+    {
+      "artifact": {
+        "bytes": 950312,
+        "path": "06_Processed_Data/cell_35_snapshot_03_paired_comparisons.parquet",
+        "readback": "PASS",
+        "rows": 11924,
+        "sha256": "b3caea243dd55861a1543294b78b416f213639a554291a8965c4900e2c7763a8"
+      },
+      "candidate_rows": 904847,
+      "checks": "PASS",
+      "comparison_rows": 11924,
+      "group_track_rows": 5962,
+      "snapshot_utc": "2025-08-05T12:00:00Z",
+      "source_artifacts": {
+        "06_Processed_Data/cell_28_snapshot_03_group_visibility.parquet": "8afe61a81d58f62cdea1cae5bc1781943911282d94569a17a3e19d874c51824f",
+        "06_Processed_Data/cell_28_snapshot_03_visible_candidates.parquet": "e7967b2dcdac5e9c8bd8e5c5c3c25297dcbbf3bf893650ee7b663cf95e74f0be",
+        "06_Processed_Data/cell_29_snapshot_03_candidate_ranks.parquet": "0cd8c56ba75e6e72a56cc199d5c0f0e8fe92d45513532ee12dbb186d377d98f4",
+        "06_Processed_Data/cell_30_snapshot_03_candidate_dwell.parquet": "710c46d4fcdd60b8067e90b97df5d7f47596683c102516ad19530200a7caf7e2"
+      }
+    },
+    {
+      "artifact": {
+        "bytes": 3853940,
+        "path": "06_Processed_Data/cell_35_snapshot_04_paired_comparisons.parquet",
+        "readback": "PASS",
+        "rows": 30992,
+        "sha256": "314d1851c750be12abdcadc835bcff69a2381945d0021f4a5e19a524bda432ad"
+      },
+      "candidate_rows": 3041902,
+      "checks": "PASS",
+      "comparison_rows": 30992,
+      "group_track_rows": 15496,
+      "snapshot_utc": "2025-08-05T18:00:00Z",
+      "source_artifacts": {
+        "06_Processed_Data/cell_28_snapshot_04_group_visibility.parquet": "6c243003dd5e6c894fb6812e9fb16d147b863e4842a6ebb382d6648d4a0dadf1",
+        "06_Processed_Data/cell_28_snapshot_04_visible_candidates.parquet": "e5e16013887a8b21e16c35f3a299161924178b14d5be26e6e853b44d12ac3ec7",
+        "06_Processed_Data/cell_29_snapshot_04_candidate_ranks.parquet": "ef203141701d2fdc4abce0e1091d66b1feb0c9826c3633771e39ffe9c4782844",
+        "06_Processed_Data/cell_30_snapshot_04_candidate_dwell.parquet": "b5d45bee9e07bef7521f694e489030d847d33181bde8fadf50fbd9080f047d1a"
+      }
+    },
+    {
+      "artifact": {
+        "bytes": 2416749,
+        "path": "06_Processed_Data/cell_35_snapshot_05_paired_comparisons.parquet",
+        "readback": "PASS",
+        "rows": 26980,
+        "sha256": "8d986650c44ef5a7b8dcdd32a47b0ffdd1d279876c6abdf40a7f2ac9d7a4f585"
+      },
+      "candidate_rows": 2028933,
+      "checks": "PASS",
+      "comparison_rows": 26980,
+      "group_track_rows": 13490,
+      "snapshot_utc": "2025-08-06T12:00:00Z",
+      "source_artifacts": {
+        "06_Processed_Data/cell_28_snapshot_05_group_visibility.parquet": "414fa0a3a9ee3193cd80bbe4857eb350f36100d85cc0702606df4812f87ab4f3",
+        "06_Processed_Data/cell_28_snapshot_05_visible_candidates.parquet": "97da7eb910d691e4202cfc9d4bf03b739613c13a3f8e7b0b0a731c23379f14ba",
+        "06_Processed_Data/cell_29_snapshot_05_candidate_ranks.parquet": "2c6960a518c644ea5154aac4e75ba6896c5597498d3e746b81108936aca754f6",
+        "06_Processed_Data/cell_30_snapshot_05_candidate_dwell.parquet": "9ced0fee46bb0165e677332bb407564fdac0b6de7346f2487f342707faae3c06"
+      }
+    },
+    {
+      "artifact": {
+        "bytes": 1897663,
+        "path": "06_Processed_Data/cell_35_snapshot_06_paired_comparisons.parquet",
+        "readback": "PASS",
+        "rows": 16468,
+        "sha256": "73eb1b0887ab16dc00caf43defee6ae94e3efb43ff008e8a72a54369580a7b7b"
+      },
+      "candidate_rows": 2282118,
+      "checks": "PASS",
+      "comparison_rows": 16468,
+      "group_track_rows": 8234,
+      "snapshot_utc": "2025-08-06T18:00:00Z",
+      "source_artifacts": {
+        "06_Processed_Data/cell_28_snapshot_06_group_visibility.parquet": "8baa55db7b4e27cd45baeab3ca1607bd9a1f50495a334d4ff529fc9c3536fb79",
+        "06_Processed_Data/cell_28_snapshot_06_visible_candidates.parquet": "530842351afb8af3323a990ba9b4b6706fcfea3fd35982746285f3a0c3a0c177",
+        "06_Processed_Data/cell_29_snapshot_06_candidate_ranks.parquet": "1b013dab13aae251ecac81b5add91e984e63d64a2a1deb4a27806c6030d96baf",
+        "06_Processed_Data/cell_30_snapshot_06_candidate_dwell.parquet": "c1ee0bc0438218d62126ca9dec55d19ec5210442fd9f437a43a07b6ae97ae6c0"
+      }
+    },
+    {
+      "artifact": {
+        "bytes": 823193,
+        "path": "06_Processed_Data/cell_35_snapshot_07_paired_comparisons.parquet",
+        "readback": "PASS",
+        "rows": 9724,
+        "sha256": "fb1fb13c1d714493afbb20c85fcd4494ebce8f64a2937b450729791315ff6474"
+      },
+      "candidate_rows": 779321,
+      "checks": "PASS",
+      "comparison_rows": 9724,
+      "group_track_rows": 4862,
+      "snapshot_utc": "2025-08-07T12:00:00Z",
+      "source_artifacts": {
+        "06_Processed_Data/cell_28_snapshot_07_group_visibility.parquet": "f449414c935e0dfed512241beddcd7016105df8ca82a57648685627a15c00a86",
+        "06_Processed_Data/cell_28_snapshot_07_visible_candidates.parquet": "766605d92aa567842a3e0c62e7844f3356fc7c30c20b25e5a05557a56315a6fc",
+        "06_Processed_Data/cell_29_snapshot_07_candidate_ranks.parquet": "0ee9d0d6a4a5c426bac5205fefb8ee87a9a5b192ab02cfa379bf460aea053589",
+        "06_Processed_Data/cell_30_snapshot_07_candidate_dwell.parquet": "a71d281683e9a3015a1a0785e27abd7e8de11d9acc1291765f5e9487a62c12ff"
+      }
+    },
+    {
+      "artifact": {
+        "bytes": 4187790,
+        "path": "06_Processed_Data/cell_35_snapshot_08_paired_comparisons.parquet",
+        "readback": "PASS",
+        "rows": 33676,
+        "sha256": "d9bdb6fa14ace61ab0cbc3c36d9083bb1e789512970fe4a904fe315f738660f5"
+      },
+      "candidate_rows": 3186809,
+      "checks": "PASS",
+      "comparison_rows": 33676,
+      "group_track_rows": 16838,
+      "snapshot_utc": "2025-08-07T18:00:00Z",
+      "source_artifacts": {
+        "06_Processed_Data/cell_28_snapshot_08_group_visibility.parquet": "3905822d208d3b054e9f2ecd900d7e5a8ae80b5a19f0d8dbd46ba25ddc75c852",
+        "06_Processed_Data/cell_28_snapshot_08_visible_candidates.parquet": "9fdc1f5d471d7b986c8b628fa03e605c5dfc5ac1d212f2883a0c6fc8d6b1de2c",
+        "06_Processed_Data/cell_29_snapshot_08_candidate_ranks.parquet": "6b43fe7d8fcbfa2a6eef0f69a6001870b19a51f16c5f2ed8caf64f681147229d",
+        "06_Processed_Data/cell_30_snapshot_08_candidate_dwell.parquet": "346a42050170acf50444467250b7b31fea1f4b95dcc6900a697dfb85a59990d8"
+      }
+    },
+    {
+      "artifact": {
+        "bytes": 114794,
+        "path": "06_Processed_Data/cell_35_snapshot_09_paired_comparisons.parquet",
+        "readback": "PASS",
+        "rows": 720,
+        "sha256": "c3d2091f1520e17e80146a178af850d0572bba2785b6d921c0e2a8b8646de63a"
+      },
+      "candidate_rows": 63167,
+      "checks": "PASS",
+      "comparison_rows": 720,
+      "group_track_rows": 360,
+      "snapshot_utc": "2025-08-08T00:00:00Z",
+      "source_artifacts": {
+        "06_Processed_Data/cell_28_snapshot_09_group_visibility.parquet": "28a172f9c342bb8bbd7fbd40311858cb6aad1229f56ffdb67a3772ff05ca7080",
+        "06_Processed_Data/cell_28_snapshot_09_visible_candidates.parquet": "2cfd5a6d3c01ef9871632227107246a3670e44f60ce84bc605f89cfbeba41c80",
+        "06_Processed_Data/cell_29_snapshot_09_candidate_ranks.parquet": "1d41f5bd9a86b2a3a0ebef47222083dfb92e01caf6467743167823ff62116b6d",
+        "06_Processed_Data/cell_30_snapshot_09_candidate_dwell.parquet": "05ad6e1f841bbc666a1db7554d6faa9f58f97ca81fca8e66b27507798b718f4a"
+      }
+    },
+    {
+      "artifact": {
+        "bytes": 537318,
+        "path": "06_Processed_Data/cell_35_snapshot_10_paired_comparisons.parquet",
+        "readback": "PASS",
+        "rows": 5408,
+        "sha256": "0b2c77314c554483d072e21b55c9178cfe54440b7cd8fecae34560e3d9fe8c4d"
+      },
+      "candidate_rows": 521810,
+      "checks": "PASS",
+      "comparison_rows": 5408,
+      "group_track_rows": 2704,
+      "snapshot_utc": "2025-08-08T12:00:00Z",
+      "source_artifacts": {
+        "06_Processed_Data/cell_28_snapshot_10_group_visibility.parquet": "9f33edee965e79ec91d000946802421c732da202d38f9fb10fa6f5cd263204ff",
+        "06_Processed_Data/cell_28_snapshot_10_visible_candidates.parquet": "ff398471149aac889747e91909150dfab522ae0709afe7dc11eff94af50355e9",
+        "06_Processed_Data/cell_29_snapshot_10_candidate_ranks.parquet": "288a01fa967de6659bd9ce20b37f1b01a46455f1ba0dbca637ec78efa0030219",
+        "06_Processed_Data/cell_30_snapshot_10_candidate_dwell.parquet": "d836e1e664cc3823b0b871f1ba309b5223b77a1870b4ea54aa3e9992f3956e01"
+      }
+    },
+    {
+      "artifact": {
+        "bytes": 3911390,
+        "path": "06_Processed_Data/cell_35_snapshot_11_paired_comparisons.parquet",
+        "readback": "PASS",
+        "rows": 34476,
+        "sha256": "bb138a507e5093a113076ffca3dc97a65e37f63976cd900f0b98c7f811db7658"
+      },
+      "candidate_rows": 2868106,
+      "checks": "PASS",
+      "comparison_rows": 34476,
+      "group_track_rows": 17238,
+      "snapshot_utc": "2025-08-08T18:00:00Z",
+      "source_artifacts": {
+        "06_Processed_Data/cell_28_snapshot_11_group_visibility.parquet": "47ecf57333391638438a37addfa5eae36ca93aa573d3242ad8642a06cf1a53e3",
+        "06_Processed_Data/cell_28_snapshot_11_visible_candidates.parquet": "10af7361527eda7e4a6c08e6b3ffbc821ead7adc226aa1b9100c6ea70295a1b8",
+        "06_Processed_Data/cell_29_snapshot_11_candidate_ranks.parquet": "b138db25128b5296395217f818ec97e2c30602029139695254a70084ab5247e5",
+        "06_Processed_Data/cell_30_snapshot_11_candidate_dwell.parquet": "138dc98da0eaa15d3e29279c5ac6d3922e736cc0d63a37ce949ade80472a2026"
+      }
+    },
+    {
+      "artifact": {
+        "bytes": 123389,
+        "path": "06_Processed_Data/cell_35_snapshot_12_paired_comparisons.parquet",
+        "readback": "PASS",
+        "rows": 768,
+        "sha256": "92e6bb0845284195b6fc66b84b0cf4a41ab0ab20500b85674bef045dd6fc6602"
+      },
+      "candidate_rows": 74103,
+      "checks": "PASS",
+      "comparison_rows": 768,
+      "group_track_rows": 384,
+      "snapshot_utc": "2025-08-09T00:00:00Z",
+      "source_artifacts": {
+        "06_Processed_Data/cell_28_snapshot_12_group_visibility.parquet": "4b5c93d906da44590cda78174c793b1ec41f12a54567afaaacf2d0991f91c3cf",
+        "06_Processed_Data/cell_28_snapshot_12_visible_candidates.parquet": "0556369af81af99e8fcf8a2730133d5c01d196289568f42b06e90db47b14cddc",
+        "06_Processed_Data/cell_29_snapshot_12_candidate_ranks.parquet": "8b0bce50098552cae8da57c2f27854760e6491e127c1ea4de2a88cc83928b279",
+        "06_Processed_Data/cell_30_snapshot_12_candidate_dwell.parquet": "ee5ac6bd539b9f43cf090549e8476b361374a70f9b1e29f70675d8cb526b0cad"
+      }
+    },
+    {
+      "artifact": {
+        "bytes": 1171029,
+        "path": "06_Processed_Data/cell_35_snapshot_13_paired_comparisons.parquet",
+        "readback": "PASS",
+        "rows": 17028,
+        "sha256": "01eccffa5d01ac08c98b0597409e8e815d180761464d12e3df4c1d18170d670f"
+      },
+      "candidate_rows": 1078146,
+      "checks": "PASS",
+      "comparison_rows": 17028,
+      "group_track_rows": 8514,
+      "snapshot_utc": "2025-08-09T12:00:00Z",
+      "source_artifacts": {
+        "06_Processed_Data/cell_28_snapshot_13_group_visibility.parquet": "03ccac5cf02da1d4005a5a3ab073e7841edb1e9d9db1130b372a54b486203baf",
+        "06_Processed_Data/cell_28_snapshot_13_visible_candidates.parquet": "f42c3fbb0e469388c383ad531e137b0a61645948e55902f479b99bf0eb65adda",
+        "06_Processed_Data/cell_29_snapshot_13_candidate_ranks.parquet": "d45d9cbb5c365d6284ed2ded320e675f5d68711faafbb08160dcbf0ce236c16b",
+        "06_Processed_Data/cell_30_snapshot_13_candidate_dwell.parquet": "2b750b1da8c8411c1eaaa619082d8ca37b002bb700f142d2b71fa966618d513a"
+      }
+    },
+    {
+      "artifact": {
+        "bytes": 3847635,
+        "path": "06_Processed_Data/cell_35_snapshot_14_paired_comparisons.parquet",
+        "readback": "PASS",
+        "rows": 34904,
+        "sha256": "114b9d6fa19dc228cb4ccedf555b1b84f8806bc778f57917ab12d2146651918d"
+      },
+      "candidate_rows": 3010059,
+      "checks": "PASS",
+      "comparison_rows": 34904,
+      "group_track_rows": 17452,
+      "snapshot_utc": "2025-08-09T18:00:00Z",
+      "source_artifacts": {
+        "06_Processed_Data/cell_28_snapshot_14_group_visibility.parquet": "8e4bea89a6c8b09abb5e8a405c0d929b184b6aac75bed71dd47e958f0f6545af",
+        "06_Processed_Data/cell_28_snapshot_14_visible_candidates.parquet": "6c10ae94cc74e3316a036666db50efed04aa6878243ed95bec98713bd87523cf",
+        "06_Processed_Data/cell_29_snapshot_14_candidate_ranks.parquet": "9f8de326b676a5f134e887d10403ab67656cecafbc6bdc10b0425df1d32fbcb2",
+        "06_Processed_Data/cell_30_snapshot_14_candidate_dwell.parquet": "95c985e0ee420cfe2b34e65d850349903f9b7d5e37043e184cde24ab46b35c71"
+      }
+    },
+    {
+      "artifact": {
+        "bytes": 296478,
+        "path": "06_Processed_Data/cell_35_snapshot_15_paired_comparisons.parquet",
+        "readback": "PASS",
+        "rows": 2524,
+        "sha256": "d6ba9a054173683303056b5e004568d4d5e81b80dcb412e0c3eeb4063c72a145"
+      },
+      "candidate_rows": 245993,
+      "checks": "PASS",
+      "comparison_rows": 2524,
+      "group_track_rows": 1262,
+      "snapshot_utc": "2025-08-10T00:00:00Z",
+      "source_artifacts": {
+        "06_Processed_Data/cell_28_snapshot_15_group_visibility.parquet": "24cdaf01e38f13cf4cddb05fa209b37f2c9fe144526e76eeb26aae565de3d5ac",
+        "06_Processed_Data/cell_28_snapshot_15_visible_candidates.parquet": "5999440b026dbaeb87ee3262db0e072c42bf38f600a189016100c4ab7a4d9da4",
+        "06_Processed_Data/cell_29_snapshot_15_candidate_ranks.parquet": "1264c26824a5eaa219daf62dca467167f42c2a7e831a49cbf247bc922dd64c2e",
+        "06_Processed_Data/cell_30_snapshot_15_candidate_dwell.parquet": "21fa35af397df0f8dc1e79ea053e21ad68ec0400c8e4b4ed1855ef6b0dc21395"
+      }
+    },
+    {
+      "artifact": {
+        "bytes": 1318496,
+        "path": "06_Processed_Data/cell_35_snapshot_16_paired_comparisons.parquet",
+        "readback": "PASS",
+        "rows": 16608,
+        "sha256": "ff825a3f2f68273cd5488d7f258de891b6cff8762e328a3ab528197d221f1dcc"
+      },
+      "candidate_rows": 1346982,
+      "checks": "PASS",
+      "comparison_rows": 16608,
+      "group_track_rows": 8304,
+      "snapshot_utc": "2025-08-10T12:00:00Z",
+      "source_artifacts": {
+        "06_Processed_Data/cell_28_snapshot_16_group_visibility.parquet": "6668ae789f5546f1c2f937429fa5e2984a20c9a8137f47c3da7f296c8450d8dc",
+        "06_Processed_Data/cell_28_snapshot_16_visible_candidates.parquet": "7a2003a03853939c10cfd9bafdb72f6c9f372c1c85fcd2f05299dceb098b023e",
+        "06_Processed_Data/cell_29_snapshot_16_candidate_ranks.parquet": "a5f0d4c7f3f76ae694cde5c38b3bb307d65e742d3cef906af512090861c1a9d2",
+        "06_Processed_Data/cell_30_snapshot_16_candidate_dwell.parquet": "62aa39ddf5d8cf9ee793e7f75379eb07f82f9121696baff506610c53b9495d2d"
+      }
+    },
+    {
+      "artifact": {
+        "bytes": 3984812,
+        "path": "06_Processed_Data/cell_35_snapshot_17_paired_comparisons.parquet",
+        "readback": "PASS",
+        "rows": 33512,
+        "sha256": "b0e19f336e3750bd75ba5c91e5f91511eae894a7bdfed76287a5f965512dd75b"
+      },
+      "candidate_rows": 3090165,
+      "checks": "PASS",
+      "comparison_rows": 33512,
+      "group_track_rows": 16756,
+      "snapshot_utc": "2025-08-10T18:00:00Z",
+      "source_artifacts": {
+        "06_Processed_Data/cell_28_snapshot_17_group_visibility.parquet": "ff4ee39aaa9069b072c2c98b9b83c32548933d940781c07cc6f77029effbd37a",
+        "06_Processed_Data/cell_28_snapshot_17_visible_candidates.parquet": "ccd585b9374f8bf070c46621d045553d88f80ccffb0aaac8d7335b5c1974a8f5",
+        "06_Processed_Data/cell_29_snapshot_17_candidate_ranks.parquet": "4184ab895ce48dca914faae038cceb681f1a1605321a9ed095e6c959882d3c96",
+        "06_Processed_Data/cell_30_snapshot_17_candidate_dwell.parquet": "ce2c7ef74182ff8a04b5d22a330c75c8790dc20ae06ffdcf3b36b0f7241a84d4"
+      }
+    },
+    {
+      "artifact": {
+        "bytes": 788312,
+        "path": "06_Processed_Data/cell_35_snapshot_18_paired_comparisons.parquet",
+        "readback": "PASS",
+        "rows": 10900,
+        "sha256": "d7445fa9d44253e8c2b8d8ff7658b2f2fbf8f99c498cd461b794c6b884ad2997"
+      },
+      "candidate_rows": 730825,
+      "checks": "PASS",
+      "comparison_rows": 10900,
+      "group_track_rows": 5450,
+      "snapshot_utc": "2025-08-11T00:00:00Z",
+      "source_artifacts": {
+        "06_Processed_Data/cell_28_snapshot_18_group_visibility.parquet": "68893ec394ac5a28dcff148ee6e97a74351d28a15556e81f41a72447d0853faa",
+        "06_Processed_Data/cell_28_snapshot_18_visible_candidates.parquet": "dda91e46eaba711e69fbb768465ab5c94a9a81dc84010fd517c729941e432c98",
+        "06_Processed_Data/cell_29_snapshot_18_candidate_ranks.parquet": "cf80ab4c9f3277fc052f53c595f894bfc2f7cc4c49cacc91aed05e588b08b605",
+        "06_Processed_Data/cell_30_snapshot_18_candidate_dwell.parquet": "879e77d3f47824ce6174158bde64f91cd42893e0bc90697dbdcae55173e8bd13"
+      }
+    },
+    {
+      "artifact": {
+        "bytes": 804092,
+        "path": "06_Processed_Data/cell_35_snapshot_19_paired_comparisons.parquet",
+        "readback": "PASS",
+        "rows": 9428,
+        "sha256": "e1873d26764b79a81cb7eaa61431996f21de96fa170cf460ce0545cf6c4ccaea"
+      },
+      "candidate_rows": 792549,
+      "checks": "PASS",
+      "comparison_rows": 9428,
+      "group_track_rows": 4714,
+      "snapshot_utc": "2025-08-11T12:00:00Z",
+      "source_artifacts": {
+        "06_Processed_Data/cell_28_snapshot_19_group_visibility.parquet": "45c0143625bdc5ac2911e92a8308a744ea777740f83eb2a9bf338e815bc65b5a",
+        "06_Processed_Data/cell_28_snapshot_19_visible_candidates.parquet": "d9b2700058d4344aea3e45555309684068bccfcdffce405ccc81f3ccef525a76",
+        "06_Processed_Data/cell_29_snapshot_19_candidate_ranks.parquet": "7f457af75d31c4c77b55de0e064a63a4df1218d11031d380b9b6b816a2e5c6c9",
+        "06_Processed_Data/cell_30_snapshot_19_candidate_dwell.parquet": "e2fd7c13a424276797f1d30fc5a0e1c2f74dfb1795ba808e0ae8600fee7cd899"
+      }
+    },
+    {
+      "artifact": {
+        "bytes": 3115527,
+        "path": "06_Processed_Data/cell_35_snapshot_20_paired_comparisons.parquet",
+        "readback": "PASS",
+        "rows": 28728,
+        "sha256": "6a6b61916ba17a0a16849a064eed59d68f9f0d0fa31d73dc0f9caac69486e878"
+      },
+      "candidate_rows": 2491298,
+      "checks": "PASS",
+      "comparison_rows": 28728,
+      "group_track_rows": 14364,
+      "snapshot_utc": "2025-08-11T18:00:00Z",
+      "source_artifacts": {
+        "06_Processed_Data/cell_28_snapshot_20_group_visibility.parquet": "13566db6205b57d88568c70b98859697f8fdee23cc59a5a79962e6673bf8d3ea",
+        "06_Processed_Data/cell_28_snapshot_20_visible_candidates.parquet": "931c62aca3345112016814435133516e0d74c3915386b6fd5e0ce8be7354e22c",
+        "06_Processed_Data/cell_29_snapshot_20_candidate_ranks.parquet": "6c6f894e3359cf6905dd66bd3dc7955f18e8ed7fc4633166ee0e435ebbd0b14a",
+        "06_Processed_Data/cell_30_snapshot_20_candidate_dwell.parquet": "649680ff2d6a2f28007773b7dc252bd84ed4b7c6c52ac4d88ef8fe0ac11b471f"
+      }
+    },
+    {
+      "artifact": {
+        "bytes": 381719,
+        "path": "06_Processed_Data/cell_35_snapshot_21_paired_comparisons.parquet",
+        "readback": "PASS",
+        "rows": 3600,
+        "sha256": "493428ae166e0fe59e4a929f5090de77565dfeeff62d6510085337d679ea3e4a"
+      },
+      "candidate_rows": 335396,
+      "checks": "PASS",
+      "comparison_rows": 3600,
+      "group_track_rows": 1800,
+      "snapshot_utc": "2025-08-12T00:00:00Z",
+      "source_artifacts": {
+        "06_Processed_Data/cell_28_snapshot_21_group_visibility.parquet": "7c1a7d0f51cd985f0ea6d2177a1ea9dcae9f10feff57f233f7aed0e1ee38eec0",
+        "06_Processed_Data/cell_28_snapshot_21_visible_candidates.parquet": "fdc4c1f01cb2556edd3f9d03d08e3311a65c193ef9595f305bc68e48c8a13574",
+        "06_Processed_Data/cell_29_snapshot_21_candidate_ranks.parquet": "53a41a685a2b52413528a6582641e53af98e723ef4f326747b189ec18540f4cd",
+        "06_Processed_Data/cell_30_snapshot_21_candidate_dwell.parquet": "99ea1c329a25b4652200ddeba4c02401cd816988df95056e3d9a2a4cf664cb26"
+      }
+    },
+    {
+      "artifact": {
+        "bytes": 1858689,
+        "path": "06_Processed_Data/cell_35_snapshot_22_paired_comparisons.parquet",
+        "readback": "PASS",
+        "rows": 18448,
+        "sha256": "b47379a279257a147883feb30b4882f3c54a6f82802ca1eae340b60ed06d39b4"
+      },
+      "candidate_rows": 1771796,
+      "checks": "PASS",
+      "comparison_rows": 18448,
+      "group_track_rows": 9224,
+      "snapshot_utc": "2025-08-12T18:00:00Z",
+      "source_artifacts": {
+        "06_Processed_Data/cell_28_snapshot_22_group_visibility.parquet": "13bc9352cbbd56d63e54ee3ead87aae9f083f67dfbc4886ebd41940e71caf1cc",
+        "06_Processed_Data/cell_28_snapshot_22_visible_candidates.parquet": "b8092d788f47d5f6a20c7813cc8c336a937db7c0f6f626105d558c53ed268061",
+        "06_Processed_Data/cell_29_snapshot_22_candidate_ranks.parquet": "63126b680dbed8d55ec7d68a21d4d4c4f2f38378b2b6dd6167a5dd8b9be79f12",
+        "06_Processed_Data/cell_30_snapshot_22_candidate_dwell.parquet": "c462e63c10a4ffdf27344f25608885f90990094453f9b23a4875aa84649d9999"
+      }
+    }
+  ],
+  "plan_version": "1.0",
+  "project": "VA-LEO",
+  "scope": "Evaluation only; do not use target-dependent columns as model predictors. Snapshot tables are the canonical group comparisons."
+}

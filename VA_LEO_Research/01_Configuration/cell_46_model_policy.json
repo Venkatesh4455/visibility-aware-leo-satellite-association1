@@ -1,0 +1,57 @@
+{
+  "cell_id": "CELL_046",
+  "configuration": {
+    "group_weighting": "per choice set: total 1.0; positive 0.5; sampled negatives collectively 0.5",
+    "include_history": false,
+    "max_negative_candidates_per_choice_set": 48,
+    "max_tle_age_hours": 72,
+    "negative_sampling_seed": 2026,
+    "orbit_track": "retrospective",
+    "protocol": "primary_chronological",
+    "split": "TRAIN",
+    "threshold_deg": 0,
+    "tree_models": {
+      "random_forest": {
+        "bootstrap": true,
+        "max_depth": 16,
+        "max_features": "sqrt",
+        "max_samples": 0.8,
+        "min_samples_leaf": 20,
+        "n_estimators": 120
+      },
+      "xgboost_gradient_boosted": {
+        "colsample_bytree": 0.9,
+        "learning_rate": 0.06,
+        "max_bin": 256,
+        "max_depth": 6,
+        "min_child_weight": 20,
+        "n_estimators": 140,
+        "reg_alpha": 0.05,
+        "reg_lambda": 2.0,
+        "subsample": 0.8,
+        "tree_method": "hist"
+      }
+    }
+  },
+  "feature_contract_sha256": "a7b48d172a9fafc4008b8907818056ef003f909aece5c3e61d1f01610220d6dd",
+  "feature_contract_source": "06_Processed_Data/cell_45_preprocessing.json",
+  "plan_version": "1.0",
+  "restrictions": [
+    "Only primary_chronological TRAIN group IDs were fitted.",
+    "All covered choice sets and all positive candidates were retained.",
+    "At most 48 negatives per group were sampled deterministically without replacement.",
+    "Negative sampling is used only to make tree-model training tractable; Cells 49–50 must evaluate complete candidate sets.",
+    "Per-group sample weights sum to one with positive and sampled-negative mass each equal to 0.5.",
+    "Cell 45 TRAIN-only imputation medians were reused; no VALIDATION/TEST preprocessing occurred.",
+    "No scaling was fitted; tree models use native feature units.",
+    "No Cell 44 heuristic scores/ranks, teacher-forced history, future measurements or outcome variables were used.",
+    "Recorded/causal speed features remain excluded under W20; strict-subset mobility robustness remains pending Cell 55.",
+    "Tree feature importances are exploratory only; formal explainability is reserved for Cell 57.",
+    "Candidate scores are not calibrated operator-selection probabilities and do not establish causal effects.",
+    "Models remain provisional until training-only optimization and freeze in Cell 48."
+  ],
+  "split_manifest_sha256": "123783774f059af2c3eac412ae1e1ee003d6f5b227c6877cc905545a448819a3",
+  "split_manifest_source": "06_Processed_Data/cell_42_group_split_manifest.parquet",
+  "virtual_reader_sha256": "878e0dc2ed248cfafbc6ce76a94d6ae87631ce35fce939dce88ccace452233df",
+  "virtual_reader_source": "06_Processed_Data/cell_41_virtual_dataset.py"
+}

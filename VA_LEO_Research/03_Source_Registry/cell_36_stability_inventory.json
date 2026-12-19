@@ -1,0 +1,52 @@
+{
+  "artifacts": {
+    "origin_stability_outcomes": {
+      "bytes": 2877877,
+      "path": "06_Processed_Data/cell_36_origin_stability_outcomes.parquet",
+      "readback": "PASS",
+      "rows": 96394,
+      "sha256": "11ff31df13124d9808afb863a191fdcec13ea68cab8717ee7d76d8a2a958e0c8"
+    },
+    "run_stability_summary": {
+      "bytes": 40048,
+      "path": "06_Processed_Data/cell_36_run_stability_summary.parquet",
+      "readback": "PASS",
+      "rows": 2116,
+      "sha256": "d16bf565868258d8af961b000e7e4c1d85af89bed91f65dc1aa47fc2f7f8eef1"
+    },
+    "segment_stability_statistics": {
+      "bytes": 34335,
+      "path": "06_Processed_Data/cell_36_segment_stability_statistics.parquet",
+      "readback": "PASS",
+      "rows": 600,
+      "sha256": "363324001abfa23a3ef968f725fb7902d724d2ad27397bc6f1b32274a0b5468e"
+    },
+    "stability_coverage": {
+      "bytes": 10358,
+      "path": "06_Processed_Data/cell_36_stability_coverage.parquet",
+      "readback": "PASS",
+      "rows": 4,
+      "sha256": "4a1445f38400cba971688bccdddbcc76ae997da9888a89db0d435c3e4eff9e77"
+    },
+    "visibility_stability_relationships": {
+      "bytes": 26883,
+      "path": "06_Processed_Data/cell_36_visibility_stability_relationships.parquet",
+      "readback": "PASS",
+      "rows": 480,
+      "sha256": "e509f54b0ba702632e6bbc5bc72a7854cfdc426eac09c582ebb16ea93dc61d7d"
+    },
+    "visibility_transition_strata": {
+      "bytes": 27385,
+      "path": "06_Processed_Data/cell_36_visibility_transition_strata.parquet",
+      "readback": "PASS",
+      "rows": 465,
+      "sha256": "f7586e84563898a381e0cd2604c1c4f718781cca6120cc10149a3f5e9e972173"
+    }
+  },
+  "cell_id": "CELL_036",
+  "comparison_source": "03_Source_Registry/cell_35_comparison_inventory.json",
+  "join_key": "group_id; Cell 35 also orbit_track and elevation_threshold_deg",
+  "plan_version": "1.0",
+  "project": "VA-LEO",
+  "scope": "Evaluation only; never predictors. No actual operator dwell, causal or counterfactual QoS claim."
+}

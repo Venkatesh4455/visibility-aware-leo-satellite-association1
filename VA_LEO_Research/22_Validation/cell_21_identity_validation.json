@@ -1,0 +1,108 @@
+{
+  "association": {
+    "artifact": {
+      "bytes": 1905554,
+      "path": "06_Processed_Data/cell_21_association_identity.parquet",
+      "readback": "PASS",
+      "rows": 98234,
+      "sha256": "6ddfb54f1d297b6b77e6c859cbfed3161d434d72a97b30b138751ecc06d74055"
+    },
+    "catalog_match_counts": {
+      "CANONICAL_ID_MATCH": 98234
+    },
+    "catalog_phase_counts": {
+      "NO_DAY_CONTRADICTION_NOT_OPERATIONAL_PROOF": 98234
+    },
+    "collection_screen_72h": 27375,
+    "collection_selected_ids_union": 2605,
+    "mapping_counts": {
+      "UNIQUE": 98234
+    },
+    "metadata_lifecycle_counts": {
+      "NO_DAY_CONTRADICTION_NOT_OPERATIONAL_PROOF": 98234
+    },
+    "multi_label_timestamp_groups": 1465,
+    "observations_with_supplementary_history": 1846,
+    "operational_eligibility": "NOT_ESTABLISHED",
+    "raw_observed_ids_union": 2803,
+    "retro_selected_ids_union": 2803,
+    "retrospective_72h": 96388,
+    "rows": 98234,
+    "rows_in_multi_label_groups": 3208,
+    "source_sha256": "ad89d3a7f347c1f8f05e6621a7b26fc3066fb87e11ce8b35a0d9f59100b06803",
+    "supplementary_ids": 59,
+    "unique_ids": 2862,
+    "unique_run_timestamp_groups": 96394
+  },
+  "candidate_eligibility": "PENDING",
+  "cell_id": "CELL_021",
+  "completed_utc": "2026-12-16T08:21:54.597259+00:00",
+  "execution_seconds": 124.06,
+  "live_storage": {
+    "account_free_bytes": 5526907872,
+    "additional_headroom_bytes": 3884300627,
+    "files": 542,
+    "mount_free_bytes": 5529079808,
+    "project_bytes": 615699373,
+    "quota_basis": "account API refresh (<=90s) less charged writes; live mount and project cap",
+    "quota_charged_bytes_before_write": 0,
+    "quota_snapshot_age_seconds": 0.24,
+    "requested_bytes": 5000000,
+    "same_account_identity_independently_verified": false
+  },
+  "metadata": {
+    "artifact": {
+      "bytes": 197817,
+      "path": "06_Processed_Data/cell_21_metadata_identity.parquet",
+      "readback": "PASS",
+      "rows": 4858,
+      "sha256": "25711fddf1d42139a64fcdccbfb753b65de909b8f92a6356f68ee0fbfe44c019"
+    },
+    "catalog_match_counts": {
+      "CANONICAL_ID_MATCH": 4858
+    },
+    "catalog_numeric_id_count": 67590,
+    "catalog_repeated_numeric_ids": 4,
+    "catalog_rows": 68260,
+    "catalog_sha256": "0636e7d08517568a279e946e29431810e5a0d88c08379aa9aa4c30b02edfcfee",
+    "date_unparsed_counts": {
+      "catalog_end_unparsed": 106,
+      "catalog_launch_unparsed": 0,
+      "metadata_descent_unparsed": 0,
+      "metadata_launch_unparsed": 0
+    },
+    "end_day_disagreement_counts": {
+      "False": 37,
+      "None": 4821
+    },
+    "launch_day_disagreement_counts": {
+      "False": 4858
+    },
+    "metadata_descent_nulls": 4715,
+    "metadata_rows": 4858,
+    "name_agreement_counts": {
+      "True": 4858
+    },
+    "operational_eligibility": "PENDING_CELL_27",
+    "source_sha256": "fe2c2bf1eb9860f6bf8cf64ff2126d5492842a607add303596b7e5eadd35f722"
+  },
+  "plan_version": "1.0",
+  "project": "VA-LEO",
+  "quota_api_evidence": {
+    "api_calls": 2,
+    "bulk_fallback": "NONE",
+    "cache_hits": 2,
+    "policy": "live mount every bulk write; bounded account quota age; charged writes deducted; final forced API refresh",
+    "retries": 0,
+    "successful_refreshes": 2,
+    "transient_failures": [],
+    "ttl_seconds": 90.0
+  },
+  "raw_preserved": true,
+  "reused_batches": 0,
+  "scheduled_checks": "PASS",
+  "scientific_join": "PENDING",
+  "status": "WARNING",
+  "warnings_assessed": 14,
+  "warnings_total": 15
+}

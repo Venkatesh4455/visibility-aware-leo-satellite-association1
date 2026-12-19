@@ -1,0 +1,30 @@
+{
+  "age_hours": [
+    24,
+    48,
+    72
+  ],
+  "block_size": 64,
+  "compression": "zstd",
+  "eligibility": "Cell 27 snapshot-specific catalog/lifecycle eligibility plus epoch <= measurement and 72h freshness inclusive; collection-screened collection <= snapshot; supplementary histories excluded",
+  "geometry": "SGP4 WGS72 TEME, GMST82 using built-in Skyfield UT1, WGS84 observer 0 km assumed; no terrain/RF/refraction or operational availability",
+  "nonvisible_storage": "Only counts and observed-label audit for below-horizon candidates; full orbit universe retained in Cell 27 for deterministic recomputation.",
+  "purpose": "geometric_visibility",
+  "raw_immutable": true,
+  "recall_denominator": "All past-only GPS single-label groups, including missing observed TLE and below-horizon; conditional on membership separately; ambiguous and no GPS explicitly excluded from label metric, not candidate generation.",
+  "revision": "1.0",
+  "scope": "All primary candidate objects from Cell 27 at every past-only GPS-eligible timestamp group, including ambiguous or missing observed label; no top-K, no temporal subsampling; primary and broad universes verified identical",
+  "threshold_deg": [
+    0,
+    10,
+    20,
+    25,
+    30,
+    40
+  ],
+  "threshold_policy": "All >=0 degrees saved at full float64 precision; 10/20/25/30/40 degrees are sensitivity thresholds, not service rules. No final model cutoff frozen here.",
+  "tracks": [
+    "retrospective",
+    "collection_screen"
+  ]
+}

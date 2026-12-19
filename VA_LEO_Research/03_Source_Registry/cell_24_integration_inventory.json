@@ -1,0 +1,116 @@
+{
+  "artifact": {
+    "bytes": 4097912,
+    "path": "06_Processed_Data/cell_24_validated_integration_cohorts.parquet",
+    "readback": "PASS",
+    "rows": 96394,
+    "sha256": "22526b94211c2d4b5cf3bda659f074278fd0134cbae7a5e8a9695945d55d8dcf"
+  },
+  "cohort_counts": {
+    "geometry_candidate_past_collection72": {
+      "groups": 18408,
+      "runs": 305,
+      "source_rows": 18427
+    },
+    "geometry_candidate_past_retro72": {
+      "groups": 67870,
+      "runs": 524,
+      "source_rows": 67951
+    },
+    "geometry_candidate_strict_collection72": {
+      "groups": 10659,
+      "runs": 234,
+      "source_rows": 10671
+    },
+    "geometry_candidate_strict_retro72": {
+      "groups": 44792,
+      "runs": 473,
+      "source_rows": 44850
+    },
+    "gps_past_only": {
+      "groups": 70298,
+      "runs": 524,
+      "source_rows": 71793
+    },
+    "gps_strict_retrospective": {
+      "groups": 46473,
+      "runs": 477,
+      "source_rows": 47616
+    },
+    "network_available": {
+      "groups": 93204,
+      "runs": 521,
+      "source_rows": 94681
+    },
+    "network_geometry_candidate_past_collection72": {
+      "groups": 18031,
+      "runs": 301,
+      "source_rows": 18048
+    },
+    "network_geometry_candidate_past_retro72": {
+      "groups": 66906,
+      "runs": 521,
+      "source_rows": 66968
+    },
+    "network_geometry_candidate_strict_collection72": {
+      "groups": 10445,
+      "runs": 230,
+      "source_rows": 10455
+    },
+    "network_geometry_candidate_strict_retro72": {
+      "groups": 44125,
+      "runs": 470,
+      "source_rows": 44164
+    },
+    "observed_pop_consensus_available": {
+      "groups": 96323,
+      "runs": 528,
+      "source_rows": 98163
+    },
+    "orbital_collection_all_labels_72h": {
+      "groups": 26802,
+      "runs": 307,
+      "source_rows": 27059
+    },
+    "orbital_retro_all_labels_72h": {
+      "groups": 94553,
+      "runs": 529,
+      "source_rows": 96307
+    },
+    "pop_specific_network_geometry_candidate": {
+      "groups": 66906,
+      "runs": 521,
+      "source_rows": 66968
+    },
+    "single_label": {
+      "groups": 94929,
+      "runs": 529,
+      "source_rows": 95026
+    }
+  },
+  "commit": "9a50f2fa7620b27c629b721bdde25924a17b5ba1",
+  "exclusive_attrition": {
+    "AMBIGUOUS_LABEL": {
+      "groups": 1465,
+      "source_rows": 3208
+    },
+    "NO_NETWORK_MATCH": {
+      "groups": 964,
+      "source_rows": 983
+    },
+    "NO_OBSERVED_RETRO_ORBIT_72H": {
+      "groups": 1259,
+      "source_rows": 1259
+    },
+    "NO_PAST_ONLY_GPS": {
+      "groups": 25800,
+      "source_rows": 25816
+    },
+    "PRELIMINARY_NETWORK_GEOMETRY_CANDIDATE": {
+      "groups": 66906,
+      "source_rows": 66968
+    }
+  },
+  "source_groups": "06_Processed_Data/cell_23_synchronized_groups.parquet",
+  "source_row_lineage": "06_Processed_Data/cell_22_association_row_quality.parquet"
+}

@@ -1,0 +1,154 @@
+{
+  "cell_id": "CELL_023",
+  "completed_utc": "2026-12-16T08:52:59.703851+00:00",
+  "coverage_groups": {
+    "gateway_primary_match": 94022,
+    "gps_primary_past_only": 70298,
+    "gps_primary_strict_retrospective": 46473,
+    "primary_single_label_gps_candidate": 69129,
+    "primary_single_label_network_gps_candidate": 68156,
+    "tcp_primary_match": 94758
+  },
+  "coverage_source_rows": {
+    "gateway_primary_match": 95507,
+    "gps_primary_past_only": 71793,
+    "gps_primary_strict_retrospective": 47616,
+    "primary_single_label_gps_candidate": 69210,
+    "primary_single_label_network_gps_candidate": 68218,
+    "tcp_primary_match": 96571
+  },
+  "execution_seconds": 194.19,
+  "gateway": {
+    "artifact": {
+      "bytes": 2444640,
+      "path": "06_Processed_Data/cell_23_gateway_window_sidecar.parquet",
+      "readback": "PASS",
+      "rows": 96394,
+      "sha256": "e9f6da90b4cca841392c4284c4dff335e3e657f0df897dd0fcda28f409a29443"
+    },
+    "finite_rtt_rows": 13114287,
+    "membership_note": "Overlapping windows can reuse a ping; not independent observations or unique ping counts.",
+    "negative_rtt_rows": 0,
+    "nonfinite_rtt_rows": 0,
+    "shared_run_count": 521,
+    "source_rows": 13114287,
+    "source_run_count": 1131,
+    "window_coverage": {
+      "1000": 94022,
+      "2000": 94215,
+      "500": 93700
+    },
+    "window_memberships_1000ms": 9153573,
+    "within_run_decreases": 414
+  },
+  "live_storage": {
+    "account_free_bytes": 5517434903,
+    "additional_headroom_bytes": 3862988335,
+    "files": 571,
+    "mount_free_bytes": 5522874368,
+    "project_bytes": 637011665,
+    "quota_basis": "account API refresh (<=90s) less charged writes; live mount and project cap",
+    "quota_charged_bytes_before_write": 0,
+    "quota_snapshot_age_seconds": 0.193,
+    "requested_bytes": 5000000,
+    "same_account_identity_independently_verified": false
+  },
+  "multi_label_groups": 1465,
+  "plan_version": "1.0",
+  "project": "VA-LEO",
+  "quota_api_evidence": {
+    "api_calls": 3,
+    "bulk_fallback": "NONE",
+    "cache_hits": 2,
+    "policy": "live mount every bulk write; bounded account quota age; charged writes deducted; final forced API refresh",
+    "retries": 0,
+    "successful_refreshes": 3,
+    "transient_failures": [],
+    "ttl_seconds": 90.0
+  },
+  "raw_preserved": true,
+  "reused_batches": 0,
+  "scheduled_checks": "PASS",
+  "scientific_join": "PROVISIONAL_CELL24_VALIDATION_PENDING",
+  "source_association_rows": 98234,
+  "source_order_decreases": {
+    "gateway": 414,
+    "satellite": 0,
+    "tcp": 0,
+    "vm": 0
+  },
+  "status": "WARNING",
+  "synchronized_artifact": {
+    "bytes": 9514909,
+    "path": "06_Processed_Data/cell_23_synchronized_groups.parquet",
+    "readback": "PASS",
+    "rows": 96394,
+    "sha256": "35ef762a5a1e9ab3aa7a41a813c836420783c81f9ac69f2faef172ee6b2ab5ab"
+  },
+  "tcp_pop_vm": {
+    "artifact": {
+      "bytes": 5426114,
+      "path": "06_Processed_Data/cell_23_tcp_gps_pop_vm_sidecar.parquet",
+      "readback": "PASS",
+      "rows": 96394,
+      "sha256": "fbcd6fb51b2438e3cb5411372e3585821dbb433bbd9163487490aec4a512e27c"
+    },
+    "pop_known_consensus_candidate_disagreement_groups": 0,
+    "pop_missing_groups": 71,
+    "pop_missing_groups_with_corroborated_candidate": 0,
+    "pop_missing_source_rows": 71,
+    "pop_missing_source_rows_with_corroborated_candidate": 0,
+    "pop_nonnull_conflicting_groups": 0,
+    "pop_policy": "No authoritative fill; candidate only; August context only; no July cross-join.",
+    "primary_tcp_gps_past_only_groups": 70298,
+    "primary_tcp_gps_strict_groups": 46473,
+    "primary_tcp_valid_mbps_groups": 94758,
+    "satellite_order_decreases": 0,
+    "tcp_coverage": {
+      "1000": 94758,
+      "2000": 95037,
+      "500": 94567
+    },
+    "tcp_numeric": {
+      "finite": 137150,
+      "negative": 0,
+      "nonfinite": 0
+    },
+    "tcp_order_decreases": 0,
+    "tcp_rows": 137150,
+    "tcp_run_count": 568,
+    "tcp_shared_run_count": 524,
+    "vm_alignment": {
+      "ambiguous_candidate_run_target_groups": 0,
+      "candidate_pair_counts_top20": [],
+      "candidate_run_pairs": 0,
+      "decision": "VM_EXCLUDED_FROM_SCIENTIFIC_JOIN; candidate co-location does not establish common measurement session or QoS attribution",
+      "position_code_candidate_target_groups": 0,
+      "shared_run_ids": 0,
+      "temporal_candidate_target_groups": 0,
+      "unique_candidate_run_target_groups": 0,
+      "vm_source_rows": 165069,
+      "vm_timestamp_groups": 165009
+    },
+    "vm_numeric": {
+      "finite": 165069,
+      "negative": 0,
+      "nonfinite": 0
+    },
+    "vm_order_decreases": 0,
+    "vm_rows": 165069
+  },
+  "timestamp_groups": 96394,
+  "vm_QoS_join": "EXCLUDED",
+  "warning_counts": {
+    "documented_scientific_limitations": 2,
+    "execution_errors": 0,
+    "execution_warnings": 0,
+    "fully_addressed_mitigations": 1,
+    "historical_closed": 3,
+    "new": 0,
+    "partially_addressed": 6,
+    "previous_active": 12,
+    "remaining_active": 10
+  }
+}

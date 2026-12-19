@@ -1,0 +1,110 @@
+{
+  "artifact": {
+    "bytes": 886047,
+    "path": "06_Processed_Data/cell_25_snapshot_22_geometry.parquet",
+    "readback": "PASS",
+    "rows": 9224,
+    "sha256": "559b0be67e6a90c4e62c51b3d68bef42efda01d0286bf334425c39aa9419f79f"
+  },
+  "reference_checks": [
+    {
+      "azimuth_difference_deg": 6.974477742005547e-07,
+      "elevation_difference_deg": 3.6263708125261473e-07,
+      "fixed_reference_difference_km": 7.681782789257286e-06,
+      "group_id": "1755031539848|1755031541787",
+      "mode": "retrospective",
+      "range_difference_km": 3.2069197004602756e-06
+    },
+    {
+      "azimuth_difference_deg": 6.974477742005547e-07,
+      "elevation_difference_deg": 3.6263708125261473e-07,
+      "fixed_reference_difference_km": 7.681782789257286e-06,
+      "group_id": "1755031539848|1755031541787",
+      "mode": "collection_screen",
+      "range_difference_km": 3.2069197004602756e-06
+    }
+  ],
+  "snapshot_utc": "2025-08-12T18:00:00Z",
+  "track_counts": {
+    "collection_screen": {
+      "above_horizon": 1498,
+      "altitude_outside_provisional_0_2000km": 0,
+      "azimuth_undefined": 0,
+      "elevation_deg_min_max": [
+        24.352696006396684,
+        88.474140192351
+      ],
+      "geometry_candidates": 1498,
+      "geometry_computed": 1498,
+      "geometry_status": {
+        "AMBIGUOUS_LABEL": 36,
+        "GEOMETRY_COMPUTED": 1498,
+        "NO_ELIGIBLE_GPS": 621,
+        "NO_VALID_ORBIT": 2457
+      },
+      "groups": 4612,
+      "height_km_min_max": [
+        443.46435740048855,
+        562.4953431165786
+      ],
+      "max_height_sensitivity_elevation_deg": 0.062340463378212974,
+      "max_height_sensitivity_range_km": 0.9996446769532668,
+      "network_geometry_computed": 1495,
+      "orbit_status": {
+        "AMBIGUOUS_LABEL": 36,
+        "NO_SELECTED_TLE": 2457,
+        "PROPAGATED": 2119
+      },
+      "propagated": 2119,
+      "selected_72h": 2119,
+      "sgp4_codes": {
+        "0": 2119
+      },
+      "slant_range_km_min_max": [
+        451.10592723015606,
+        1163.785967586842
+      ],
+      "strict_geometry_computed": 804
+    },
+    "retrospective": {
+      "above_horizon": 3151,
+      "altitude_outside_provisional_0_2000km": 0,
+      "azimuth_undefined": 0,
+      "elevation_deg_min_max": [
+        16.986874377115157,
+        89.10735038290031
+      ],
+      "geometry_candidates": 3151,
+      "geometry_computed": 3151,
+      "geometry_status": {
+        "AMBIGUOUS_LABEL": 36,
+        "GEOMETRY_COMPUTED": 3151,
+        "NO_ELIGIBLE_GPS": 1327,
+        "NO_VALID_ORBIT": 98
+      },
+      "groups": 4612,
+      "height_km_min_max": [
+        404.97623931557246,
+        578.0815789700873
+      ],
+      "max_height_sensitivity_elevation_deg": 0.07290596293717755,
+      "max_height_sensitivity_range_km": 0.9998784148976938,
+      "network_geometry_computed": 3145,
+      "orbit_status": {
+        "AMBIGUOUS_LABEL": 36,
+        "NO_SELECTED_TLE": 98,
+        "PROPAGATED": 4478
+      },
+      "propagated": 4478,
+      "selected_72h": 4478,
+      "sgp4_codes": {
+        "0": 4478
+      },
+      "slant_range_km_min_max": [
+        438.58492194716837,
+        1400.0133993709285
+      ],
+      "strict_geometry_computed": 1773
+    }
+  }
+}

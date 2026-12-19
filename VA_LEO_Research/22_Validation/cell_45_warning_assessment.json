@@ -1,0 +1,59 @@
+{
+  "cell45_resolution_and_disposition": {
+    "W16-LICENSE": {
+      "action": "Write research outputs only to the private Google Drive project workspace; no public redistribution.",
+      "follow_up": "Reassess dataset and artifact redistribution permissions before any external release in Cell 64.",
+      "status": "OPEN_NOT_CLOSED_BY_CELL45"
+    },
+    "W20-TRAJECTORY": {
+      "action": "Use only Cell 41 past-only mobility-derived candidate features; no future trajectory information added.",
+      "follow_up": "Complete strict-subset mobility robustness audit in Cell 55; do not claim robustness is already established.",
+      "status": "OPEN_NOT_CLOSED_BY_CELL45"
+    },
+    "W41-HOLDOUT": {
+      "action": "Cells 33-40 included full-period descriptive/inferential exposure; run-disjoint held-out evaluation is not untouched prospective confirmation.",
+      "status": "DOCUMENTED_LIMITATION_RETAINED"
+    },
+    "W42-HOLDOUT-SCOPE": {
+      "action": "Known-metadata holdout and conservative purge scope do not prove independence across all dates, regions or satellite identities.",
+      "status": "DOCUMENTED_LIMITATION_RETAINED"
+    },
+    "W43-ANGULAR": {
+      "action": "Cell 45 uses the Cell 41 observer range-rate proxy, not Cell 43 angular rate; no silent substitution is made.",
+      "status": "DOCUMENTED_LIMITATION_RETAINED"
+    },
+    "W44-SCORE": {
+      "action": "Cell 44 heuristic scores/ranks are not used as Cell 45 predictors or labels; P01_HISTORY remains teacher-forced.",
+      "status": "DOCUMENTED_LIMITATION_RETAINED"
+    },
+    "W45-HOLDOUT-IO": {
+      "action": "Cell 41 virtual reader reads complete snapshot-level Parquet artifacts before filtering to the explicit TRAIN group IDs. Non-TRAIN rows are not yielded into the Cell 45 model matrix, objective, imputation or scaling, but their bytes may be scanned/materialized by the upstream reader.",
+      "status": "DOCUMENTED_IMPLEMENTATION_LIMITATION"
+    },
+    "W45-INPUT-DISCOVERY": {
+      "cause": "Earlier Cell 45 implementation incorrectly expected a complete in-memory candidate DataFrame.",
+      "resolution": "Reconstruct covered TRAIN choice sets directly through the checksum-verified Cell 41 virtual reader and the frozen Cell 42 group split manifest.",
+      "status": "RESOLVED_BY_VIRTUAL_READER_INTEGRATION",
+      "upstream_data_changed": false
+    }
+  },
+  "cell_id": "CELL_045",
+  "documented_limitation_ids_retained": [
+    "W41-HOLDOUT",
+    "W42-HOLDOUT-SCOPE",
+    "W43-ANGULAR",
+    "W44-SCORE",
+    "W45-HOLDOUT-IO"
+  ],
+  "newly_closed_mitigation_ids": [],
+  "no_upstream_warning_silently_closed": true,
+  "previous_active_warning_ids": [
+    "W16-LICENSE",
+    "W20-TRAJECTORY"
+  ],
+  "project": "VA-LEO",
+  "remaining_active_ids": [
+    "W16-LICENSE",
+    "W20-TRAJECTORY"
+  ]
+}

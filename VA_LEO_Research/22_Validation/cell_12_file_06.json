@@ -1,0 +1,86 @@
+{
+  "all_rows_decoded": true,
+  "batches_read": 1,
+  "bytes": 91735,
+  "columns": 9,
+  "created_by": "parquet-cpp-arrow version 19.0.0",
+  "drive_relative_path": "04_Raw_Primary_Data/datasets/cross_us_trip_202508/measurements/satellite_metadata_lookup.parquet",
+  "format_version": "2.6",
+  "kind": "parquet",
+  "max_decoded_batch_bytes": 647143,
+  "preliminary_column_name_matches": {
+    "handover": [],
+    "latency": [],
+    "pointing_geometry": [],
+    "pop": [],
+    "satellite_identifier": [
+      "norad_id",
+      "satellite_name"
+    ],
+    "throughput": [],
+    "timestamp": [],
+    "vehicle_latitude": [],
+    "vehicle_longitude": [],
+    "vehicle_speed": []
+  },
+  "row_group_count": 1,
+  "row_groups": [
+    {
+      "index": 0,
+      "rows": 4858,
+      "uncompressed_bytes": 309029
+    }
+  ],
+  "rows": 4858,
+  "schema": [
+    {
+      "arrow_type": "string",
+      "name": "satellite_name",
+      "nullable": true
+    },
+    {
+      "arrow_type": "string",
+      "name": "generation",
+      "nullable": true
+    },
+    {
+      "arrow_type": "double",
+      "name": "inclination_deg",
+      "nullable": true
+    },
+    {
+      "arrow_type": "string",
+      "name": "satcat_name",
+      "nullable": true
+    },
+    {
+      "arrow_type": "string",
+      "name": "jcat",
+      "nullable": true
+    },
+    {
+      "arrow_type": "string",
+      "name": "norad_id",
+      "nullable": true
+    },
+    {
+      "arrow_type": "string",
+      "name": "type",
+      "nullable": true
+    },
+    {
+      "arrow_type": "string",
+      "name": "launch_date",
+      "nullable": true
+    },
+    {
+      "arrow_type": "string",
+      "name": "descent_date",
+      "nullable": true
+    }
+  ],
+  "sha256": "fe2c2bf1eb9860f6bf8cf64ff2126d5492842a607add303596b7e5eadd35f722",
+  "source_path": "datasets/cross_us_trip_202508/measurements/satellite_metadata_lookup.parquet",
+  "status": "PASS",
+  "warnings": []
+}

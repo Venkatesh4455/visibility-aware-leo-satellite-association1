@@ -1,0 +1,82 @@
+{
+  "artifact": {
+    "bytes": 61117,
+    "path": "06_Processed_Data/cell_25_snapshot_12_geometry.parquet",
+    "readback": "PASS",
+    "rows": 384,
+    "sha256": "8870dc7c1778d9b8d67dd6b22dc6bd59359b29007acc7438c8bab57521cad9cf"
+  },
+  "reference_checks": [
+    {
+      "azimuth_difference_deg": 3.1659382671023195e-07,
+      "elevation_difference_deg": 2.71567003551354e-07,
+      "fixed_reference_difference_km": 4.265809125821174e-06,
+      "group_id": "1754697696335|1754697697270",
+      "mode": "retrospective",
+      "range_difference_km": 2.312769311174634e-06
+    }
+  ],
+  "snapshot_utc": "2025-08-09T00:00:00Z",
+  "track_counts": {
+    "collection_screen": {
+      "above_horizon": 0,
+      "altitude_outside_provisional_0_2000km": 0,
+      "azimuth_undefined": 0,
+      "elevation_deg_min_max": null,
+      "geometry_candidates": 0,
+      "geometry_computed": 0,
+      "geometry_status": {
+        "NO_VALID_ORBIT": 192
+      },
+      "groups": 192,
+      "height_km_min_max": null,
+      "max_height_sensitivity_elevation_deg": null,
+      "max_height_sensitivity_range_km": null,
+      "network_geometry_computed": 0,
+      "orbit_status": {
+        "NO_SELECTED_TLE": 192
+      },
+      "propagated": 0,
+      "selected_72h": 0,
+      "sgp4_codes": {},
+      "slant_range_km_min_max": null,
+      "strict_geometry_computed": 0
+    },
+    "retrospective": {
+      "above_horizon": 190,
+      "altitude_outside_provisional_0_2000km": 0,
+      "azimuth_undefined": 0,
+      "elevation_deg_min_max": [
+        46.56590906228226,
+        72.20130897298719
+      ],
+      "geometry_candidates": 190,
+      "geometry_computed": 190,
+      "geometry_status": {
+        "GEOMETRY_COMPUTED": 190,
+        "NO_ELIGIBLE_GPS": 2
+      },
+      "groups": 192,
+      "height_km_min_max": [
+        446.35656302205825,
+        562.4449581269182
+      ],
+      "max_height_sensitivity_elevation_deg": 0.06583540849575087,
+      "max_height_sensitivity_range_km": 0.9520568317362859,
+      "network_geometry_computed": 190,
+      "orbit_status": {
+        "PROPAGATED": 192
+      },
+      "propagated": 192,
+      "selected_72h": 192,
+      "sgp4_codes": {
+        "0": 192
+      },
+      "slant_range_km_min_max": [
+        522.2674584037962,
+        723.2073740283331
+      ],
+      "strict_geometry_computed": 190
+    }
+  }
+}

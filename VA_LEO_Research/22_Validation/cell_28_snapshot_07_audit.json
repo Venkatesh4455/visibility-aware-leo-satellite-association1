@@ -1,0 +1,223 @@
+{
+  "candidate_artifact": {
+    "bytes": 19999622,
+    "path": "06_Processed_Data/cell_28_snapshot_07_visible_candidates.parquet",
+    "readback": "PASS",
+    "rows": 779321,
+    "sha256": "766605d92aa567842a3e0c62e7844f3356fc7c30c20b25e5a05557a56315a6fc"
+  },
+  "cell25_reference_agreement": {
+    "collection_screen": {
+      "comparisons": 0,
+      "max_elevation_range_azimuth_difference": null
+    },
+    "retrospective": {
+      "comparisons": 1913,
+      "max_elevation_range_azimuth_difference": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "group_artifact": {
+    "bytes": 144027,
+    "path": "06_Processed_Data/cell_28_snapshot_07_group_visibility.parquet",
+    "readback": "PASS",
+    "rows": 4862,
+    "sha256": "f449414c935e0dfed512241beddcd7016105df8ca82a57648685627a15c00a86"
+  },
+  "membership": {
+    "collection_screen": {
+      "eligible_pair_attempts": 345135,
+      "failed_pairs": 0,
+      "gps_groups": 1995,
+      "gps_single_label_denominator": 1948,
+      "groups": 2431,
+      "member_conditional_denominator": 0,
+      "no_gps_groups": 436,
+      "observed_status": {
+        "AMBIGUOUS_LABEL": 47,
+        "NO_ELIGIBLE_GPS": 436,
+        "OBSERVED_NOT_IN_CANDIDATE_SET": 1948
+      },
+      "source_rows": 2509,
+      "thresholds": {
+        "0": {
+          "candidate_rows": 16653,
+          "min_median_max": [
+            5,
+            8.0,
+            12
+          ],
+          "observed_hits": 0,
+          "recall_all_gps_single_label": 0.0,
+          "recall_member_conditional": null,
+          "zero_visible_groups": 0
+        },
+        "10": {
+          "candidate_rows": 7311,
+          "min_median_max": [
+            0,
+            4.0,
+            6
+          ],
+          "observed_hits": 0,
+          "recall_all_gps_single_label": 0.0,
+          "recall_member_conditional": null,
+          "zero_visible_groups": 15
+        },
+        "20": {
+          "candidate_rows": 3200,
+          "min_median_max": [
+            0,
+            2.0,
+            4
+          ],
+          "observed_hits": 0,
+          "recall_all_gps_single_label": 0.0,
+          "recall_member_conditional": null,
+          "zero_visible_groups": 188
+        },
+        "25": {
+          "candidate_rows": 2094,
+          "min_median_max": [
+            0,
+            1.0,
+            3
+          ],
+          "observed_hits": 0,
+          "recall_all_gps_single_label": 0.0,
+          "recall_member_conditional": null,
+          "zero_visible_groups": 520
+        },
+        "30": {
+          "candidate_rows": 1467,
+          "min_median_max": [
+            0,
+            1.0,
+            3
+          ],
+          "observed_hits": 0,
+          "recall_all_gps_single_label": 0.0,
+          "recall_member_conditional": null,
+          "zero_visible_groups": 908
+        },
+        "40": {
+          "candidate_rows": 839,
+          "min_median_max": [
+            0,
+            0.0,
+            3
+          ],
+          "observed_hits": 0,
+          "recall_all_gps_single_label": 0.0,
+          "recall_member_conditional": null,
+          "zero_visible_groups": 1239
+        }
+      },
+      "valid_pairs": 345135
+    },
+    "retrospective": {
+      "eligible_pair_attempts": 15718605,
+      "failed_pairs": 0,
+      "gps_groups": 1995,
+      "gps_single_label_denominator": 1948,
+      "groups": 2431,
+      "member_conditional_denominator": 1913,
+      "no_gps_groups": 436,
+      "observed_status": {
+        "AMBIGUOUS_LABEL": 47,
+        "NO_ELIGIBLE_GPS": 436,
+        "OBSERVED_ABOVE_HORIZON": 1913,
+        "OBSERVED_NOT_IN_CANDIDATE_SET": 35
+      },
+      "source_rows": 2509,
+      "thresholds": {
+        "0": {
+          "candidate_rows": 762668,
+          "min_median_max": [
+            360,
+            382.0,
+            402
+          ],
+          "observed_hits": 1913,
+          "recall_all_gps_single_label": 0.9820328542094456,
+          "recall_member_conditional": 1.0,
+          "zero_visible_groups": 0
+        },
+        "10": {
+          "candidate_rows": 376521,
+          "min_median_max": [
+            170,
+            188.0,
+            207
+          ],
+          "observed_hits": 1913,
+          "recall_all_gps_single_label": 0.9820328542094456,
+          "recall_member_conditional": 1.0,
+          "zero_visible_groups": 0
+        },
+        "20": {
+          "candidate_rows": 173802,
+          "min_median_max": [
+            74,
+            86.0,
+            104
+          ],
+          "observed_hits": 1912,
+          "recall_all_gps_single_label": 0.9815195071868583,
+          "recall_member_conditional": 0.9994772608468374,
+          "zero_visible_groups": 0
+        },
+        "25": {
+          "candidate_rows": 124701,
+          "min_median_max": [
+            49,
+            62.0,
+            80
+          ],
+          "observed_hits": 1909,
+          "recall_all_gps_single_label": 0.9799794661190965,
+          "recall_member_conditional": 0.9979090433873498,
+          "zero_visible_groups": 0
+        },
+        "30": {
+          "candidate_rows": 93770,
+          "min_median_max": [
+            39,
+            47.0,
+            58
+          ],
+          "observed_hits": 1886,
+          "recall_all_gps_single_label": 0.9681724845995893,
+          "recall_member_conditional": 0.9858860428646106,
+          "zero_visible_groups": 0
+        },
+        "40": {
+          "candidate_rows": 54330,
+          "min_median_max": [
+            20,
+            27.0,
+            37
+          ],
+          "observed_hits": 1757,
+          "recall_all_gps_single_label": 0.9019507186858317,
+          "recall_member_conditional": 0.9184526921066388,
+          "zero_visible_groups": 0
+        }
+      },
+      "valid_pairs": 15718605
+    }
+  },
+  "sgp4_error_codes_eligible_pairs": {
+    "collection_screen": {
+      "0": 345135
+    },
+    "retrospective": {
+      "0": 15718605
+    }
+  },
+  "snapshot_utc": "2025-08-07T12:00:00Z",
+  "visible_rows": 779321
+}

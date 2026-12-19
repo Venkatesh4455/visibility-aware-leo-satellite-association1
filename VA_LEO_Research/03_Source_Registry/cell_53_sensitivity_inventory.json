@@ -1,0 +1,47 @@
+{
+  "cell_id": "CELL_053",
+  "completed_utc": "2026-12-17T17:34:43.332111+00:00",
+  "models_refit": false,
+  "outputs": {
+    "06_Processed_Data/cell_52_pooled_estimand_ci_correction.parquet": {
+      "path": "06_Processed_Data/cell_52_pooled_estimand_ci_correction.parquet"
+    },
+    "06_Processed_Data/cell_53_sensitivity_paired_comparisons.parquet": {
+      "path": "06_Processed_Data/cell_53_sensitivity_paired_comparisons.parquet"
+    },
+    "06_Processed_Data/cell_53_sensitivity_run_metrics.parquet": {
+      "path": "06_Processed_Data/cell_53_sensitivity_run_metrics.parquet"
+    },
+    "06_Processed_Data/cell_53_sensitivity_summary.parquet": {
+      "path": "06_Processed_Data/cell_53_sensitivity_summary.parquet"
+    },
+    "06_Processed_Data/cell_53_strict_gps_cohort_audit.parquet": {
+      "path": "06_Processed_Data/cell_53_strict_gps_cohort_audit.parquet"
+    }
+  },
+  "plan_version": "1.0",
+  "project": "VA-LEO",
+  "reader_source": {
+    "path": "06_Processed_Data/cell_41_virtual_dataset.py",
+    "sha256": "878e0dc2ed248cfafbc6ce76a94d6ae87631ce35fce939dce88ccace452233df"
+  },
+  "scenario_design": "one_factor_at_a_time; thresholds at age72; ages at threshold0; horizon caps at threshold0_age72",
+  "source_checkpoints": [
+    "CELL_041",
+    "CELL_042",
+    "CELL_043",
+    "CELL_044",
+    "CELL_045",
+    "CELL_046",
+    "CELL_047",
+    "CELL_048",
+    "CELL_049",
+    "CELL_050",
+    "CELL_051",
+    "CELL_052",
+    "CELL_048_R1"
+  ],
+  "source_prediction_artifact": "06_Processed_Data/cell_49_holdout_group_predictions.parquet",
+  "test_used_for_model_selection": false,
+  "tree_models_sensitivity_recomputed": false
+}

@@ -1,0 +1,190 @@
+{
+  "base_cell48_checkpoint_preserved": "9b21af9b808d1eeae5c0a3dec7a4521d40b20ec448bf22ba0d1f6f66dafa2f37",
+  "causal_claim": false,
+  "cell45_train_only_imputation_medians": {
+    "dwell0_seconds": 318.0,
+    "elevation_deg": 9.600749015808105,
+    "heading_alignment_cos": 0.011951334774494171,
+    "heading_alignment_sin": 0.039364948868751526,
+    "observer_range_rate_proxy_mps": -0.2387881577014923,
+    "slant_range_km": 1728.2384033203125,
+    "tle_age_hours": 7.194433689117432
+  },
+  "cell45_train_only_standardization_mean": {
+    "dwell0_seconds": 328.2544425803174,
+    "elevation_deg": 14.065462661148748,
+    "heading_alignment_cos": 0.009532046284187473,
+    "heading_alignment_sin": 0.03259063606377337,
+    "observer_range_rate_proxy_mps": -0.2608572654729628,
+    "slant_range_km": 1697.6957723725657,
+    "tle_age_hours": 8.03754554711001
+  },
+  "cell45_train_only_standardization_scale": {
+    "dwell0_seconds": 199.89167534116888,
+    "elevation_deg": 14.334307454378553,
+    "heading_alignment_cos": 0.3926728223357863,
+    "heading_alignment_sin": 0.3827902917200043,
+    "observer_range_rate_proxy_mps": 18.64266050916677,
+    "slant_range_km": 580.2928772815541,
+    "tle_age_hours": 4.741074558712742
+  },
+  "cell_id": "CELL_048",
+  "created_utc": "2026-12-17T14:08:11.123447+00:00",
+  "features": [
+    "elevation_deg",
+    "slant_range_km",
+    "dwell0_seconds",
+    "heading_alignment_cos",
+    "heading_alignment_sin",
+    "observer_range_rate_proxy_mps",
+    "tle_age_hours"
+  ],
+  "final_model_freeze": true,
+  "freeze_status": "FROZEN_FOR_CELLS_49_64_R1",
+  "frozen_tree_models": {
+    "random_forest": {
+      "bytes": 5072726,
+      "parameters": {
+        "bootstrap": true,
+        "max_depth": 12,
+        "max_features": 0.8,
+        "max_samples": 0.8,
+        "min_samples_leaf": 40,
+        "n_estimators": 160
+      },
+      "path": "06_Processed_Data/cell_48_r1_frozen_models/random_forest.joblib",
+      "readback": "PASS",
+      "selected_configuration": "rf_regularized",
+      "sha256": "5368f97d15409f6aa54b692607164308f5cade1fda015babc105d2da26f9c7a0",
+      "trees": 160
+    },
+    "xgboost": {
+      "boosting_rounds": 180,
+      "bytes": 244306,
+      "parameters": {
+        "colsample_bytree": 0.8,
+        "learning_rate": 0.05,
+        "max_depth": 4,
+        "min_child_weight": 40,
+        "n_estimators": 180,
+        "reg_alpha": 0.1,
+        "reg_lambda": 5.0,
+        "subsample": 0.8
+      },
+      "path": "06_Processed_Data/cell_48_r1_frozen_models/xgboost_gradient_boosted.json",
+      "readback": "PASS",
+      "selected_configuration": "xgb_regularized",
+      "sha256": "9c3a57adf00164662fd49eae751077220851306dfb45c9f01705c6eaf743d6ed"
+    }
+  },
+  "internal_tuning_fit_only_imputation_medians": {
+    "dwell0_seconds": 317.0,
+    "elevation_deg": 9.614663124084473,
+    "heading_alignment_cos": 0.010724001564085484,
+    "heading_alignment_sin": 0.04622534662485123,
+    "observer_range_rate_proxy_mps": -0.2230176329612732,
+    "slant_range_km": 1727.32666015625,
+    "tle_age_hours": 7.173432350158691
+  },
+  "model_reuse_from_base_cell48": {
+    "random_forest": true,
+    "xgboost": true
+  },
+  "model_selection": {
+    "final_refit": "SELECTED_TREE_CONFIGURATIONS_REFIT_ON_ALL_COVERED_TRAIN_GROUPS_USING_CELL46_SAMPLING_POLICY",
+    "fit_partition": "REMAINING_COVERED_TRAIN_RUNS; CELL46_DETERMINISTIC_1_POSITIVE_PLUS_UP_TO_48_NEGATIVES",
+    "internal_tuning_partition": "20_PERCENT_OF_COVERED_TRAIN_RUNS; RUN_DISJOINT; FULL_CANDIDATE_SETS",
+    "method": "COMPACT_PRESPECIFIED_TWO_CONFIGURATION_SEARCH_PER_TREE_FAMILY",
+    "primary_metric": "macro_mean_reciprocal_rank_full_candidate_sets",
+    "search_space": {
+      "random_forest": {
+        "rf_cell46_reference": {
+          "bootstrap": true,
+          "max_depth": 16,
+          "max_features": "sqrt",
+          "max_samples": 0.8,
+          "min_samples_leaf": 20,
+          "n_estimators": 120
+        },
+        "rf_regularized": {
+          "bootstrap": true,
+          "max_depth": 12,
+          "max_features": 0.8,
+          "max_samples": 0.8,
+          "min_samples_leaf": 40,
+          "n_estimators": 160
+        }
+      },
+      "xgboost": {
+        "xgb_cell46_reference": {
+          "colsample_bytree": 0.9,
+          "learning_rate": 0.06,
+          "max_depth": 6,
+          "min_child_weight": 20,
+          "n_estimators": 140,
+          "reg_alpha": 0.05,
+          "reg_lambda": 2.0,
+          "subsample": 0.8
+        },
+        "xgb_regularized": {
+          "colsample_bytree": 0.8,
+          "learning_rate": 0.05,
+          "max_depth": 4,
+          "min_child_weight": 40,
+          "n_estimators": 180,
+          "reg_alpha": 0.1,
+          "reg_lambda": 5.0,
+          "subsample": 0.8
+        }
+      }
+    },
+    "secondary_metric": "macro_mean_ndcg_at_5_full_candidate_sets",
+    "statistical_models": "CELL45_CONVERGED_PRE_SPECIFIED_REFERENCES_RETAINED_UNCHANGED"
+  },
+  "official_split_scope": "TRAIN_ONLY",
+  "operator_ground_truth": "NOT_ESTABLISHED",
+  "plan_version": "1.0",
+  "preprocessing_report_path": "06_Processed_Data/cell_48_r1_preprocessing.json",
+  "preprocessing_revision": "R1_CORRECTED_FIT_ONLY_INTERNAL_TUNING",
+  "probabilities_calibrated": false,
+  "project": "VA-LEO",
+  "protocol": "primary_chronological",
+  "ranking_ensemble_policy": {
+    "constant": 60,
+    "contribution": "EQUAL_RANKER_CONTRIBUTION",
+    "method": "RECIPROCAL_RANK_FUSION",
+    "rankers": [
+      "conditional_logit",
+      "logistic_ranker",
+      "random_forest",
+      "xgboost"
+    ],
+    "source": "CELL_047_PRE_SPECIFIED_RANK_FUSION_POLICY",
+    "tuned_in_cell48": false
+  },
+  "revision": "R1_PREPROCESSING_CORRECTION",
+  "statistical_reference_models": {
+    "conditional_logit": {
+      "path": "06_Processed_Data/cell_45_conditional_logit_model.json",
+      "sha256": "ac43102eaf6e1ab6c2d99fc5ececa776fbceb793d441308c588659f2b6785d16",
+      "source": "CELL_045_PRE_SPECIFIED_REFERENCE_MODEL"
+    },
+    "logistic_ranker": {
+      "path": "06_Processed_Data/cell_45_logistic_ranker_model.json",
+      "sha256": "47487fc9733725c8384547fe09bf66d12ac561b7e74b52bbe29863cd63579be7",
+      "source": "CELL_045_PRE_SPECIFIED_REFERENCE_MODEL"
+    }
+  },
+  "target_type": "SAME_TIMESTAMP_OBSERVED_ASSOCIATION_PROXY",
+  "test_scored": false,
+  "training_sample": {
+    "covered_choice_sets": 41320,
+    "full_candidate_rows_reconstructed": 15671917,
+    "full_candidate_sets_used_for_internal_tune_metrics": true,
+    "negative_sampling_cap": 48,
+    "negative_sampling_seed": 2026,
+    "per_choice_set_weighting": "per choice set: total 1.0; positive 0.5; sampled negatives collectively 0.5",
+    "sampled_training_rows": 2024680
+  },
+  "validation_scored": false
+}

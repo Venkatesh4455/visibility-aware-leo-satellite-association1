@@ -1,0 +1,48 @@
+{
+  "payload": {
+    "batch_id": null,
+    "cell_id": "CELL_007",
+    "completed_utc": "2026-12-16T06:15:36.149909+00:00",
+    "config_sha256": "51b8380b899a1bc94dd441299946152dc4fc1ad39ffcadb5f4b351930c5afefc",
+    "details": {},
+    "elapsed_seconds": 10.33,
+    "fingerprint": "3eeeb55445505ba043feda9dda38b54e445cea0e59515ab980f74c1b417bdfb7",
+    "inputs": {
+      "00_Master_Plan/VA_LEO_Master_Plan_v1.0.json": "54c3cdb1182db8463f1ff77776939704def2d691929d2552c06a29988d45299b",
+      "01_Configuration/cell_05_resource_policy.json": "2a41508059586342efb4c387516fe5e594448a41b333899d1a7d3128b84931cc",
+      "01_Configuration/cell_06_master_configuration.json": "51b8380b899a1bc94dd441299946152dc4fc1ad39ffcadb5f4b351930c5afefc",
+      "02_Environment/cell_03_dependencies.json": "9ff7bba31c6ef07dd438fd5ea9eb2eff7999bad181b63b39d86280f8c024d09f",
+      "02_Environment/cell_03_requirements_verified.txt": "6005cb95cb03cadcb27b9d1f07ca82e63d708a45f7edd7965e7f7ea6a0666b23",
+      "02_Environment/cell_04_environment.json": "453fc2764cdda9e934158e20bfa3c6f35c72395522176ed24a74f8a6f804d92a",
+      "02_Environment/cell_04_installed_distributions.txt": "365d0e71752e122645de18e474d4b7e711f0246ab7d90697d30bb4bcdc108ae9",
+      "02_Environment/cell_04_sha256.json": "d679df6ae047946f94698b31ec672c4ba1cbed15cfdafb653b78a194dddb33d9",
+      "02_Environment/cell_05_resource_validation.json": "f87a1e8049270b4b5dbe5a1d68bfed9143b509c0560928637140ba9337a9e6d0",
+      "02_Environment/cell_05_sha256.json": "4c04dbdb3180dbf427d032db2fe70e39c1efca1c4d3c2001ed80758278f230dd",
+      "22_Validation/cell_02_directory_validation.json": "267ab807e5019130db4df2aa8ed62fb47c168dce23e5eda496f2e73a14e06309",
+      "22_Validation/cell_06_configuration_validation.json": "728cc98295f562059228a84ca1996f4419ba59538b8fc41b3f2ea2c5e6739122",
+      "22_Validation/cell_06_sha256.json": "84d9fd27f3e74da8bfe742d2ba0e9f94071b8d1f5cbabe24db9d16b09ed5422e",
+      "23_Checkpoints/CELL_002.json": "a7c5c13581f727af7fb41931e880f7c27124589d8a5bc1de0e5652f6152903a9",
+      "23_Checkpoints/CELL_003.json": "18136e331bc21e416e67373cdc55590da28603f46b34b8c5a054ac1a37bdbb76",
+      "23_Checkpoints/CELL_004.json": "d169dca2a369878dd4c23c52e3d481567dbcf7bbd28901827eaa69800013be3c",
+      "23_Checkpoints/CELL_005.json": "18c3bdb1ace998c76c18fa6f1685a385cd531457088dd6766477e1015f4b3a20",
+      "23_Checkpoints/CELL_006.json": "39c31290fcb67971124fd48ab7368daff9a35c84588fd32bba44fe1ba7acc8a5"
+    },
+    "module_sha256": "c78233a718f5ed5adc46044734daa66cdfabf67bfe1a48394f56c37070c5cda8",
+    "outputs": {
+      "22_Validation/cell_07_recovery_validation.json": "5f73bc664df26b5364130555d1b54de4bb0ebd707049c8dab886624c26345860",
+      "22_Validation/cell_07_sha256.json": "6ff8cdcde380281fffbe453e77cbc2279b3c568d14f06426c8a082f926959458",
+      "23_Checkpoints/cell_07_recovery_registry.json": "3b4871221fa27d509824816fd263dd4eed60c13648c861385fe4fd85c5e62d3c",
+      "23_Checkpoints/va_leo_recovery_v1.py": "c78233a718f5ed5adc46044734daa66cdfabf67bfe1a48394f56c37070c5cda8"
+    },
+    "parameters": {
+      "framework_version": "1.0",
+      "purpose": "recovery implementation"
+    },
+    "project": "VA-LEO",
+    "required_batch_records": {},
+    "schema_version": "1.0",
+    "status": "PASS",
+    "warnings": []
+  },
+  "payload_sha256": "b2e6bf0e4ceeca585256003c04e823be69f963d21963421111084c94ecdb6e8b"
+}

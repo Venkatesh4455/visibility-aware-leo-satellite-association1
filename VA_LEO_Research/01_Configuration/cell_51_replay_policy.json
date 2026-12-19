@@ -1,0 +1,49 @@
+{
+  "B04_exact_audit": "Full Cell 41 candidate choice sets; exact Cell 49 score direction, missing-dwell rule, elevation fallback, and NORAD_ID tie-break reproduced.",
+  "b04_full_candidate_audit": true,
+  "b04_rule": "Cell 49 exact score rule: max finite dwell0_seconds; missing=-1 when any finite dwell exists; elevation fallback if all dwell missing; descending score then ascending NORAD_ID",
+  "causal_claim": false,
+  "comparable_gap_ms": 10000,
+  "conditional_scope": "Both edge endpoints evaluation-eligible and observed_covered.",
+  "coverage_adjusted_scope": "Both edge endpoints evaluation-eligible; candidate-coverage misses remain in the denominator where a predicted top-1 exists.",
+  "edge_definition": "Adjacent run-local timestamp groups; both labels single-satellite; strictly positive gap <= 10 seconds; both endpoint groups remain in the same frozen held-out split.",
+  "inference": "Descriptive and run-macro summaries only; no new p-values or confidence intervals.",
+  "model_revision": "CELL_048_R1",
+  "no_model_refit": true,
+  "no_model_tuning": true,
+  "no_probability_calibration": true,
+  "observed_transition_definition": "NORAD_ID changes between adjacent same-run singleton association labels; inherited from Cell 22/37 reconstruction.",
+  "prediction_definition": "Cell 49 per-epoch predicted_top1_norad_id for each frozen ranker; sequence transitions are changes between adjacent predictions.",
+  "prediction_source": "CELL_049_FROZEN_HELDOUT_TOP1",
+  "primary_scope": "both endpoints evaluation-eligible and observed-covered",
+  "prohibited_interpretation": "Do not call the reconstructed outcome a verified Starlink operator handover or interpret replay as a deployable operational controller.",
+  "protocol": "primary_chronological",
+  "rankers": [
+    "conditional_logit",
+    "logistic_ranker",
+    "random_forest",
+    "xgboost",
+    "rrf_consensus",
+    "P01_FREE",
+    "B02_MAX_ELEVATION",
+    "B03_MIN_SLANT_RANGE",
+    "B04_MAX_REMAINING_VISIBILITY"
+  ],
+  "rate_denominator": "Sum of comparable inter-observation gaps; handover rates are per comparable exposure hour, not continuous real-world operating hours.",
+  "replay_unit": "independent per-epoch top-1 sequence; no hysteresis or handover optimization",
+  "secondary_scope": "both endpoints evaluation-eligible; candidate-coverage misses retained",
+  "source_cells": [
+    22,
+    37,
+    41,
+    42,
+    49,
+    50
+  ],
+  "splits": [
+    "VALIDATION",
+    "TEST"
+  ],
+  "strict_scope": "Both endpoints in Cell 37 STRICT_RETROSPECTIVE GPS cohort and both observed-covered; evaluation restriction only, not a model feature.",
+  "test_used_for_model_selection": false
+}

@@ -1,0 +1,21 @@
+{
+  "archive_path": "05_Raw_Orbital_Data/cell_15_history_44717.json.gz",
+  "archive_sha256": "27219b690db0568516b0b2614bc46026635b08038e85bf8207327da703ccf0bf",
+  "http_status": 200,
+  "issues": {
+    "collected_after_cutoff": 5,
+    "older_than_336h": 40
+  },
+  "norad_id": 44717,
+  "raw_response_sha256": "7c041aed658f28d6ef76de8c25733a9c2b1f947693d7bba7d023760a93acb0f9",
+  "raw_rows": 138,
+  "request": {
+    "end_date_jd": "2460900.484213",
+    "id": "44717",
+    "id_type": "catalog",
+    "start_date_jd": "2460878.2015437"
+  },
+  "retrieved_utc": "2026-12-16T07:12:27.445170+00:00",
+  "scope": "supplementary history only; not evidence of per-observation eligibility",
+  "semantic_valid_matching_id_rows": 138
+}

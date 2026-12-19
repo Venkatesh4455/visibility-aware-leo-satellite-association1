@@ -1,0 +1,11 @@
+﻿metric_id,value,unit,source_artifact,interpretation_note
+VALIDATION_candidate_coverage,0.9781972265023112,proportion,Cell 59 ranker_error_metrics,Coverage denominator is eligible choice sets.
+VALIDATION_conditional_top1,0.09821217610459164,proportion,Cell 59 ranker_error_metrics,Conditional on candidate-set coverage.
+VALIDATION_conditional_top5,0.33094431755532805,proportion,Cell 59 ranker_error_metrics,Conditional on candidate-set coverage.
+VALIDATION_conditional_mrr,0.2304190073477722,MRR,Cell 59 ranker_error_metrics,Conditional on candidate-set coverage.
+VALIDATION_candidate_coverage_misses,283.0,groups,Cell 59 ranker_error_metrics,Observed proxy candidate was not present in generated candidate set.
+TEST_candidate_coverage,0.9818468231940589,proportion,Cell 59 ranker_error_metrics,Coverage denominator is eligible choice sets.
+TEST_conditional_top1,0.1206356482542593,proportion,Cell 59 ranker_error_metrics,Conditional on candidate-set coverage.
+TEST_conditional_top5,0.412560165024066,proportion,Cell 59 ranker_error_metrics,Conditional on candidate-set coverage.
+TEST_conditional_mrr,0.268077919597477,MRR,Cell 59 ranker_error_metrics,Conditional on candidate-set coverage.
+TEST_candidate_coverage_misses,242.0,groups,Cell 59 ranker_error_metrics,Observed proxy candidate was not present in generated candidate set.

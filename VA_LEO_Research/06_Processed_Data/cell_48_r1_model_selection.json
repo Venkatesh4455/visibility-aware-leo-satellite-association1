@@ -1,0 +1,141 @@
+{
+  "cell_id": "CELL_048",
+  "created_utc": "2026-12-17T14:08:11.123447+00:00",
+  "final_all_covered_train_imputation_medians": {
+    "dwell0_seconds": 318.0,
+    "elevation_deg": 9.600749015808105,
+    "heading_alignment_cos": 0.011951334774494171,
+    "heading_alignment_sin": 0.039364948868751526,
+    "observer_range_rate_proxy_mps": -0.2387881577014923,
+    "slant_range_km": 1728.2384033203125,
+    "tle_age_hours": 7.194433689117432
+  },
+  "final_refit_groups": 41320,
+  "final_refit_sample_rows": 2024680,
+  "internal_fit_only_imputation_medians": {
+    "dwell0_seconds": 317.0,
+    "elevation_deg": 9.614663124084473,
+    "heading_alignment_cos": 0.010724001564085484,
+    "heading_alignment_sin": 0.04622534662485123,
+    "observer_range_rate_proxy_mps": -0.2230176329612732,
+    "slant_range_km": 1727.32666015625,
+    "tle_age_hours": 7.173432350158691
+  },
+  "internal_tune_partition": {
+    "fit_groups": 33080,
+    "fit_runs": 245,
+    "not_official_validation_or_test": true,
+    "official_split": "TRAIN",
+    "run_overlap": 0,
+    "tune_candidate_rows_full": 3134177,
+    "tune_groups": 8240,
+    "tune_runs": 62
+  },
+  "max_abs_difference_from_cell45_full_train_medians": 0.0,
+  "model_reuse_from_original_cell48": {
+    "random_forest": true,
+    "xgboost": true
+  },
+  "project": "VA-LEO",
+  "rrf_constant_60_equal_contribution_preserved": true,
+  "search_results": [
+    {
+      "configuration": "rf_cell46_reference",
+      "fit_groups": 33080,
+      "fit_sample_rows": 1620920,
+      "fit_warnings": "[\"datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).\"]",
+      "model_family": "random_forest",
+      "parameters": "{\"bootstrap\": true, \"max_depth\": 16, \"max_features\": \"sqrt\", \"max_samples\": 0.8, \"min_samples_leaf\": 20, \"n_estimators\": 120}",
+      "probabilities_calibrated": false,
+      "selection_scope": "INTERNAL_RUN_DISJOINT_TRAIN_ONLY_FULL_CANDIDATE_TUNING_FOLD",
+      "tuning_candidate_rows": 3134177,
+      "tuning_groups": 8240,
+      "tuning_mean_mrr_full_candidates": 0.22204001524623476,
+      "tuning_mean_ndcg5_full_candidates": 0.2096791788418826,
+      "tuning_top1_full_candidates": 0.08956310679611651,
+      "tuning_top3_full_candidates": 0.21759708737864078,
+      "tuning_top5_full_candidates": 0.3338592233009709
+    },
+    {
+      "configuration": "rf_regularized",
+      "fit_groups": 33080,
+      "fit_sample_rows": 1620920,
+      "fit_warnings": "[]",
+      "model_family": "random_forest",
+      "parameters": "{\"bootstrap\": true, \"max_depth\": 12, \"max_features\": 0.8, \"max_samples\": 0.8, \"min_samples_leaf\": 40, \"n_estimators\": 160}",
+      "probabilities_calibrated": false,
+      "selection_scope": "INTERNAL_RUN_DISJOINT_TRAIN_ONLY_FULL_CANDIDATE_TUNING_FOLD",
+      "tuning_candidate_rows": 3134177,
+      "tuning_groups": 8240,
+      "tuning_mean_mrr_full_candidates": 0.22650646390219234,
+      "tuning_mean_ndcg5_full_candidates": 0.2148870013079907,
+      "tuning_top1_full_candidates": 0.08786407766990291,
+      "tuning_top3_full_candidates": 0.2395631067961165,
+      "tuning_top5_full_candidates": 0.33944174757281553
+    },
+    {
+      "configuration": "xgb_cell46_reference",
+      "fit_groups": 33080,
+      "fit_sample_rows": 1620920,
+      "fit_warnings": "[]",
+      "model_family": "xgboost",
+      "parameters": "{\"colsample_bytree\": 0.9, \"learning_rate\": 0.06, \"max_depth\": 6, \"min_child_weight\": 20, \"n_estimators\": 140, \"reg_alpha\": 0.05, \"reg_lambda\": 2.0, \"subsample\": 0.8}",
+      "probabilities_calibrated": false,
+      "selection_scope": "INTERNAL_RUN_DISJOINT_TRAIN_ONLY_FULL_CANDIDATE_TUNING_FOLD",
+      "tuning_candidate_rows": 3134177,
+      "tuning_groups": 8240,
+      "tuning_mean_mrr_full_candidates": 0.22836435870614083,
+      "tuning_mean_ndcg5_full_candidates": 0.2158030445726403,
+      "tuning_top1_full_candidates": 0.09162621359223301,
+      "tuning_top3_full_candidates": 0.22900485436893203,
+      "tuning_top5_full_candidates": 0.33944174757281553
+    },
+    {
+      "configuration": "xgb_regularized",
+      "fit_groups": 33080,
+      "fit_sample_rows": 1620920,
+      "fit_warnings": "[]",
+      "model_family": "xgboost",
+      "parameters": "{\"colsample_bytree\": 0.8, \"learning_rate\": 0.05, \"max_depth\": 4, \"min_child_weight\": 40, \"n_estimators\": 180, \"reg_alpha\": 0.1, \"reg_lambda\": 5.0, \"subsample\": 0.8}",
+      "probabilities_calibrated": false,
+      "selection_scope": "INTERNAL_RUN_DISJOINT_TRAIN_ONLY_FULL_CANDIDATE_TUNING_FOLD",
+      "tuning_candidate_rows": 3134177,
+      "tuning_groups": 8240,
+      "tuning_mean_mrr_full_candidates": 0.2337325299412562,
+      "tuning_mean_ndcg5_full_candidates": 0.22231176091965196,
+      "tuning_top1_full_candidates": 0.09745145631067961,
+      "tuning_top3_full_candidates": 0.24138349514563107,
+      "tuning_top5_full_candidates": 0.3466019417475728
+    }
+  ],
+  "selected_configurations": {
+    "random_forest": "rf_regularized",
+    "xgboost": "xgb_regularized"
+  },
+  "selected_parameters": {
+    "random_forest": {
+      "bootstrap": true,
+      "max_depth": 12,
+      "max_features": 0.8,
+      "max_samples": 0.8,
+      "min_samples_leaf": 40,
+      "n_estimators": 160
+    },
+    "xgboost": {
+      "colsample_bytree": 0.8,
+      "learning_rate": 0.05,
+      "max_depth": 4,
+      "min_child_weight": 40,
+      "n_estimators": 180,
+      "reg_alpha": 0.1,
+      "reg_lambda": 5.0,
+      "subsample": 0.8
+    }
+  },
+  "selection_metric": "macro_mean_reciprocal_rank_full_candidate_sets",
+  "statistical_models_retained_unchanged": [
+    "conditional_logit",
+    "logistic_ranker"
+  ],
+  "tie_break_metric": "macro_mean_ndcg_at_5_full_candidate_sets"
+}

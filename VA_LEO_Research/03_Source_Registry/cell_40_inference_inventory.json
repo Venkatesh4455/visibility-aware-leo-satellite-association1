@@ -1,0 +1,92 @@
+{
+  "artifacts": {
+    "adjusted_tests": {
+      "bytes": 19143,
+      "path": "06_Processed_Data/cell_40_adjusted_tests.parquet",
+      "readback": "PASS",
+      "rows": 43,
+      "sha256": "89ed3657976711c0f85128e7bf3e7069f9461139098d0c2495ad732f95fb631e"
+    },
+    "binary_robustness_coefficients": {
+      "bytes": 7373,
+      "path": "06_Processed_Data/cell_40_binary_robustness_coefficients.parquet",
+      "readback": "PASS",
+      "rows": 20,
+      "sha256": "e8141494690236739342d30cce136538b86ce7cfe193fee0f3ecc551209d9b98"
+    },
+    "binary_robustness_diagnostics": {
+      "bytes": 8791,
+      "path": "06_Processed_Data/cell_40_binary_robustness_diagnostics.parquet",
+      "readback": "PASS",
+      "rows": 4,
+      "sha256": "118a7d834c7f38442f7f37fdcc6fd02b97342afdd6bf39b8bf9ac6784b075da2"
+    },
+    "date_omission_summary": {
+      "bytes": 6447,
+      "path": "06_Processed_Data/cell_40_date_omission_summary.parquet",
+      "readback": "PASS",
+      "rows": 23,
+      "sha256": "1604e673b578cacdcfe99dd33069ca02f68f6c485d0cfcbbfffaa45fbabfe166"
+    },
+    "diagnostic_review": {
+      "bytes": 23587,
+      "path": "06_Processed_Data/cell_40_diagnostic_review.parquet",
+      "readback": "PASS",
+      "rows": 43,
+      "sha256": "cf460e123ad33e0e8c804b94b975926fc2b1c41161ab1234d566a7e9e6dd426e"
+    },
+    "effect_sizes_ci": {
+      "bytes": 35843,
+      "path": "06_Processed_Data/cell_40_effect_sizes_ci.parquet",
+      "readback": "PASS",
+      "rows": 158,
+      "sha256": "c42744eb33637ac82e13ef735eac95c1f55cd79574c68cd48a9553c4984781a8"
+    },
+    "hypothesis_decisions": {
+      "bytes": 6029,
+      "path": "06_Processed_Data/cell_40_hypothesis_decisions.parquet",
+      "readback": "PASS",
+      "rows": 8,
+      "sha256": "13e08a4a301fc44045af146f546b8a9e0102ae057129da12b5ac9970b9003893"
+    },
+    "interval_support": {
+      "bytes": 4091,
+      "path": "06_Processed_Data/cell_40_interval_support.parquet",
+      "readback": "PASS",
+      "rows": 8,
+      "sha256": "fcec735d7c93a7dccceb4f2e63bf76dd813a5b99beaf8e58dc2d54968e3d18eb"
+    },
+    "robustness_coefficients": {
+      "bytes": 22809,
+      "path": "06_Processed_Data/cell_40_robustness_coefficients.parquet",
+      "readback": "PASS",
+      "rows": 216,
+      "sha256": "b8cc0f9cfcd27177bd395ece650b02fcc45589ce40877bee0188118874855bc7"
+    },
+    "robustness_diagnostics": {
+      "bytes": 22352,
+      "path": "06_Processed_Data/cell_40_robustness_diagnostics.parquet",
+      "readback": "PASS",
+      "rows": 56,
+      "sha256": "4a09aa04fd5a9d15836ddd0ecdaa5c1b283a210c1327007ec7da7abf4833af09"
+    },
+    "robustness_tests": {
+      "bytes": 12010,
+      "path": "06_Processed_Data/cell_40_robustness_tests.parquet",
+      "readback": "PASS",
+      "rows": 56,
+      "sha256": "421ca1f46b60076e49c3327b2e3b6c4266d2c1f858728a8d2c2d10a763ade62e"
+    },
+    "sensitivity_tests": {
+      "bytes": 19440,
+      "path": "06_Processed_Data/cell_40_sensitivity_tests.parquet",
+      "readback": "PASS",
+      "rows": 37,
+      "sha256": "838740a0168beb35fef97698d3f94c91a1ec6c51d96aac1114ed658e0ef5c7ba"
+    }
+  },
+  "cell_id": "CELL_040",
+  "plan_version": "1.0",
+  "project": "VA-LEO",
+  "scope": "Evaluation-only uncertainty and descriptive robustness; no new predictors; Cell 39 artifacts unchanged."
+}

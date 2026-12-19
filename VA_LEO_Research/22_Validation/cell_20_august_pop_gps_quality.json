@@ -1,0 +1,16 @@
+{
+  "coordinate_invalid_rows": 0,
+  "coordinate_pairs": 8473,
+  "coordinate_valid_rows": 9087,
+  "no_scientific_join": true,
+  "normalized_path": "06_Processed_Data/cell_19_august_pop_normalized.parquet",
+  "normalized_sha256": "1d2966650f05c10f98e780a9823c2b17044c642d5f19a894f84d03bb925c1cf8",
+  "raw_modified": false,
+  "reason": "No run ID; separate sparse PoP context; no cross-session movement or vehicle-position substitution.",
+  "rows": 9087,
+  "source_order_decreases": 0,
+  "source_sha256": "7b4f9277fcbca95b92872feaab3b03775ef7e992e5d4e81ca4dd63f4f0043957",
+  "table": "august_pop",
+  "trajectory_constructed": false,
+  "unique_timestamps": 9087
+}

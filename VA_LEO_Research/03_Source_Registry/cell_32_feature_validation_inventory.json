@@ -1,0 +1,110 @@
+{
+  "candidate_feature_source": "03_Source_Registry/cell_28_visible_candidate_inventory.json",
+  "candidate_rows": 33878676,
+  "cell_id": "CELL_032",
+  "dwell_feature_source": "03_Source_Registry/cell_30_dwell_feature_inventory.json",
+  "group_coverage_audit": {
+    "bytes": 2986963,
+    "path": "06_Processed_Data/cell_32_group_coverage_audit.parquet",
+    "readback": "PASS",
+    "rows": 192788,
+    "sha256": "dd218c5efcd5daac766035e457e4da9ca74a37db8dcafbe5b9b3c7c3205dd3fd"
+  },
+  "group_track_rows": 192788,
+  "mobility_feature_source": "03_Source_Registry/cell_31_mobility_feature_inventory.json",
+  "parts": [
+    {
+      "audit_path": "22_Validation/cell_32_snapshot_01_audit.json",
+      "snapshot_utc": "2025-08-04T12:00:00Z"
+    },
+    {
+      "audit_path": "22_Validation/cell_32_snapshot_02_audit.json",
+      "snapshot_utc": "2025-08-04T18:00:00Z"
+    },
+    {
+      "audit_path": "22_Validation/cell_32_snapshot_03_audit.json",
+      "snapshot_utc": "2025-08-05T12:00:00Z"
+    },
+    {
+      "audit_path": "22_Validation/cell_32_snapshot_04_audit.json",
+      "snapshot_utc": "2025-08-05T18:00:00Z"
+    },
+    {
+      "audit_path": "22_Validation/cell_32_snapshot_05_audit.json",
+      "snapshot_utc": "2025-08-06T12:00:00Z"
+    },
+    {
+      "audit_path": "22_Validation/cell_32_snapshot_06_audit.json",
+      "snapshot_utc": "2025-08-06T18:00:00Z"
+    },
+    {
+      "audit_path": "22_Validation/cell_32_snapshot_07_audit.json",
+      "snapshot_utc": "2025-08-07T12:00:00Z"
+    },
+    {
+      "audit_path": "22_Validation/cell_32_snapshot_08_audit.json",
+      "snapshot_utc": "2025-08-07T18:00:00Z"
+    },
+    {
+      "audit_path": "22_Validation/cell_32_snapshot_09_audit.json",
+      "snapshot_utc": "2025-08-08T00:00:00Z"
+    },
+    {
+      "audit_path": "22_Validation/cell_32_snapshot_10_audit.json",
+      "snapshot_utc": "2025-08-08T12:00:00Z"
+    },
+    {
+      "audit_path": "22_Validation/cell_32_snapshot_11_audit.json",
+      "snapshot_utc": "2025-08-08T18:00:00Z"
+    },
+    {
+      "audit_path": "22_Validation/cell_32_snapshot_12_audit.json",
+      "snapshot_utc": "2025-08-09T00:00:00Z"
+    },
+    {
+      "audit_path": "22_Validation/cell_32_snapshot_13_audit.json",
+      "snapshot_utc": "2025-08-09T12:00:00Z"
+    },
+    {
+      "audit_path": "22_Validation/cell_32_snapshot_14_audit.json",
+      "snapshot_utc": "2025-08-09T18:00:00Z"
+    },
+    {
+      "audit_path": "22_Validation/cell_32_snapshot_15_audit.json",
+      "snapshot_utc": "2025-08-10T00:00:00Z"
+    },
+    {
+      "audit_path": "22_Validation/cell_32_snapshot_16_audit.json",
+      "snapshot_utc": "2025-08-10T12:00:00Z"
+    },
+    {
+      "audit_path": "22_Validation/cell_32_snapshot_17_audit.json",
+      "snapshot_utc": "2025-08-10T18:00:00Z"
+    },
+    {
+      "audit_path": "22_Validation/cell_32_snapshot_18_audit.json",
+      "snapshot_utc": "2025-08-11T00:00:00Z"
+    },
+    {
+      "audit_path": "22_Validation/cell_32_snapshot_19_audit.json",
+      "snapshot_utc": "2025-08-11T12:00:00Z"
+    },
+    {
+      "audit_path": "22_Validation/cell_32_snapshot_20_audit.json",
+      "snapshot_utc": "2025-08-11T18:00:00Z"
+    },
+    {
+      "audit_path": "22_Validation/cell_32_snapshot_21_audit.json",
+      "snapshot_utc": "2025-08-12T00:00:00Z"
+    },
+    {
+      "audit_path": "22_Validation/cell_32_snapshot_22_audit.json",
+      "snapshot_utc": "2025-08-12T18:00:00Z"
+    }
+  ],
+  "plan_version": "1.0",
+  "predictor_contract": "01_Configuration/cell_32_predictor_eligibility_policy.json",
+  "project": "VA-LEO",
+  "rank_feature_source": "03_Source_Registry/cell_29_geometric_feature_inventory.json",
+  "scope": "Internal research. No duplicated full candidate table."
+}

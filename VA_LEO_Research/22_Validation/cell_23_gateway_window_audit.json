@@ -1,0 +1,23 @@
+{
+  "artifact": {
+    "bytes": 2444640,
+    "path": "06_Processed_Data/cell_23_gateway_window_sidecar.parquet",
+    "readback": "PASS",
+    "rows": 96394,
+    "sha256": "e9f6da90b4cca841392c4284c4dff335e3e657f0df897dd0fcda28f409a29443"
+  },
+  "finite_rtt_rows": 13114287,
+  "membership_note": "Overlapping windows can reuse a ping; not independent observations or unique ping counts.",
+  "negative_rtt_rows": 0,
+  "nonfinite_rtt_rows": 0,
+  "shared_run_count": 521,
+  "source_rows": 13114287,
+  "source_run_count": 1131,
+  "window_coverage": {
+    "1000": 94022,
+    "2000": 94215,
+    "500": 93700
+  },
+  "window_memberships_1000ms": 9153573,
+  "within_run_decreases": 414
+}

@@ -1,0 +1,93 @@
+{
+  "artifacts": {
+    "association_row_quality": {
+      "bytes": 1827780,
+      "path": "06_Processed_Data/cell_22_association_row_quality.parquet",
+      "readback": "PASS",
+      "rows": 98234,
+      "sha256": "ca48c2f8dcd75b701b6d2f6d69d64d1df7a6c4ddf07dbf7b649433003622744c"
+    },
+    "association_segments": {
+      "bytes": 152434,
+      "path": "06_Processed_Data/cell_22_association_segments.parquet",
+      "readback": "PASS",
+      "rows": 5364,
+      "sha256": "357054f4c7450cd04e106209e552cd2e05bde95818eb4ecf576f220a54590ac0"
+    },
+    "native_handover_events": {
+      "bytes": 199040,
+      "path": "06_Processed_Data/cell_22_native_handover_events.parquet",
+      "readback": "PASS",
+      "rows": 7163,
+      "sha256": "b692fb819ecf84073c4b761c298235ca8ed079692c263f6fada16a5b1f7b8fa7"
+    },
+    "timestamp_groups": {
+      "bytes": 1584984,
+      "path": "06_Processed_Data/cell_22_timestamp_groups.parquet",
+      "readback": "PASS",
+      "rows": 96394,
+      "sha256": "39bb16f4f9d56d03bb0d1c431198682099f1713328d11bc8f2cbffd9d0f1ffca"
+    }
+  },
+  "chronological_group_order": "PASS",
+  "distinct_reconstructed_edges_matched_by_native": 4180,
+  "edge_status_counts": {
+    "ambiguous_current": 1465,
+    "ambiguous_predecessor": 640,
+    "label_change": 4180,
+    "long_gap": 24,
+    "run_start": 520,
+    "same_label": 89565
+  },
+  "gap_sensitivity": {
+    "10": {
+      "comparable_edges": 93745,
+      "long_gap_edges": 25,
+      "reconstructed_transitions": 4180
+    },
+    "2": {
+      "comparable_edges": 93384,
+      "long_gap_edges": 398,
+      "reconstructed_transitions": 3875
+    },
+    "30": {
+      "comparable_edges": 93758,
+      "long_gap_edges": 11,
+      "reconstructed_transitions": 4191
+    },
+    "5": {
+      "comparable_edges": 93738,
+      "long_gap_edges": 35,
+      "reconstructed_transitions": 4176
+    }
+  },
+  "ground_truth_handover": "NOT_ESTABLISHED",
+  "left_censored_segments": 1184,
+  "multi_label_groups": 1465,
+  "multi_label_rows": 3208,
+  "native_event_endpoint_annotation_rows": 11901,
+  "native_event_status_counts": {
+    "endpoint_not_verified_in_run": 94,
+    "matches_reconstructed_edge": 4180,
+    "multilabel_endpoint_ambiguous": 1238,
+    "same_timestamp_order_ambiguous": 1651
+  },
+  "native_nonnull_rows": 11901,
+  "native_null_rows": 86333,
+  "raw_preserved": true,
+  "reconstructed_edges_without_native_match": 0,
+  "reconstructed_transition_edges": 4180,
+  "repeated_annotation_extra_rows": 4738,
+  "right_censored_segments": 1184,
+  "rows": 98234,
+  "runs": 529,
+  "segments": 5364,
+  "single_point_segments": 435,
+  "source_order_decreases": 0,
+  "source_sha256": "ad89d3a7f347c1f8f05e6621a7b26fc3066fb87e11ce8b35a0d9f59100b06803",
+  "timestamp_groups": 96394,
+  "unique_ids": 2862,
+  "unique_native_global_strings": 7163,
+  "unique_native_run_identifiers": 7163,
+  "unparsed_annotation_rows": 0
+}

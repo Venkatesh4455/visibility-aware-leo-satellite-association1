@@ -1,0 +1,110 @@
+{
+  "acquisition_policy": {
+    "batch_checkpoints": true,
+    "bulk_download_cell": 11,
+    "concurrent_satchecker_requests": 1,
+    "connect_timeout_seconds": 15,
+    "hash_verify_before_reuse": true,
+    "local_staging": "/content/va_leo_staging",
+    "manual_upload": false,
+    "max_attempts": 3,
+    "minimum_request_spacing_seconds": 2,
+    "no_silent_coverage_reduction": true,
+    "no_unverified_mirror": true,
+    "orbital_download_cell": 14,
+    "persistent_cap_bytes": 4500000000,
+    "read_timeout_seconds": 90,
+    "reserve_bytes": 1220000000,
+    "retry_after_policy": "Honor server Retry-After; defer rather than retry early if wait exceeds 120 seconds.",
+    "retry_http_status": [
+      429,
+      500,
+      502,
+      503,
+      504
+    ],
+    "tls_verification": true
+  },
+  "cell_id": "CELL_009",
+  "limitations": [
+    "Actual sizes, license files and coverage not verified by source configuration.",
+    "Single example epoch is a connectivity probe, not the research acquisition schedule.",
+    "Alternative satellite measured QoS is not implied."
+  ],
+  "plan_version": "1.0",
+  "primary": {
+    "auxiliary_catalog": "Inspect repository inventory for satcat.tsv in Cell 10",
+    "campaign_main": "cross_us_trip_202508",
+    "campaign_supplementary": "lax_mia_trip_202507",
+    "expected_main_files": [
+      "datasets/cross_us_trip_202508/measurements/starlink_pop_codes.parquet",
+      "datasets/cross_us_trip_202508/measurements/tcp_downlink.parquet",
+      "datasets/cross_us_trip_202508/measurements/icmp_ping_to_sl_gateway.parquet",
+      "datasets/cross_us_trip_202508/measurements/icmp_ping_to_vm.parquet",
+      "datasets/cross_us_trip_202508/measurements/starlink_satellite.parquet",
+      "datasets/cross_us_trip_202508/measurements/satellite_metadata_lookup.parquet"
+    ],
+    "expected_supplementary_files": [
+      "datasets/lax_mia_trip_202507/measurements/starlink_pop_codes.parquet"
+    ],
+    "git_remote": "https://github.com/NUWiNS/LEONET26-A-Cross-US-View-of-Starlink-PoP-and-Satellite-Assignment-Strategy-to-Mobile-Users.git",
+    "label_scope": "Estimated serving satellite during TCP downlink; not verified operator association logs",
+    "license_claim_readme": "CC-BY-4.0 data; MIT code; verify license materials in Cell 16",
+    "measurement_scope": "Documented non-transition single-operator rows; verify actual file schema and coverage.",
+    "paper_doi": "10.1145/3789240.3827596",
+    "repository": "https://github.com/NUWiNS/LEONET26-A-Cross-US-View-of-Starlink-PoP-and-Satellite-Assignment-Strategy-to-Mobile-Users",
+    "transport": "Git LFS; pointer-only inventory before full download",
+    "version_policy": "Resolve and freeze commit and LFS manifest in Cell 10; do not use moving branch for acquisition."
+  },
+  "project": "VA-LEO",
+  "support": {
+    "availability_policy": "Geometric candidates are not confirmed operationally available; publication availability not guaranteed by epoch alone.",
+    "base_url": "https://satchecker.cps.iau.org/tools/",
+    "documentation": "https://satchecker.readthedocs.io/en/latest/tools_data_access.html",
+    "epoch_policy": "derive actual measurement coverage in Cell 13; use before_only=true for causal snapshot requests; verify epoch <= decision time, age thresholds, and collection timestamps separately",
+    "example_url": "https://satchecker.cps.iau.org/tools/tles-at-epoch/?epoch=2460888.5&format=zip",
+    "history": {
+      "id_type": "catalog",
+      "parameters": [
+        "id",
+        "id_type",
+        "start_date_jd",
+        "end_date_jd"
+      ],
+      "url": "https://satchecker.cps.iau.org/tools/get-tle-data/"
+    },
+    "nearest": {
+      "parameters": [
+        "id",
+        "id_type",
+        "epoch"
+      ],
+      "url": "https://satchecker.cps.iau.org/tools/get-nearest-tle/",
+      "use": "Retrospective diagnostic only unless explicit epoch and collection-time checks pass."
+    },
+    "provenance_fields": [
+      "request parameters",
+      "retrieval UTC",
+      "response version",
+      "data_source",
+      "date_collected",
+      "epoch",
+      "satellite_id",
+      "file SHA-256"
+    ],
+    "snapshot": {
+      "bulk_format": "zip",
+      "historical_window_days": 14,
+      "parameters": [
+        "epoch",
+        "page",
+        "per_page",
+        "format",
+        "before_only"
+      ],
+      "probe_format": "json",
+      "url": "https://satchecker.cps.iau.org/tools/tles-at-epoch/"
+    },
+    "time_basis": "UTC / Julian Date"
+  }
+}

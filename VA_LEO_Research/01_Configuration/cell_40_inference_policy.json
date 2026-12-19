@@ -1,0 +1,27 @@
+{
+  "alpha": 0.05,
+  "confidence": 0.95,
+  "hypothesis_decision": "H1/H2 directional contrasts conditional on observed hit; H3 negative dwell slope under original LPM with diagnostic qualification; H4 joint speed terms; H6 both joint outcomes. Non-significance is insufficient evidence, not equivalence. H5/H7/H8 deferred.",
+  "intervals": "Nominal marginal two-sided t intervals from saved cluster covariance and G-1 df; not simultaneous intervals. Choice standardized effect = mean run contrast divided by SD of run means; other coefficients optionally divided by outcome SD, not fully standardized slopes.",
+  "multiplicity": "BH within the three original primary families; all-six primary BH sensitivity; separate BH within saved sensitivity/exploratory families; coefficient-wise BH by level is descriptive secondary, not a substitute for joint tests.",
+  "primary_families": {
+    "choice": [
+      "H1_choice_elevation",
+      "H2_choice_range"
+    ],
+    "network": [
+      "H6_tcp",
+      "H6_gateway"
+    ],
+    "stability": [
+      "H3_stability",
+      "H4_mobility"
+    ]
+  },
+  "purpose": "Effect sizes, confidence intervals, multiplicity and Phase 5 validation",
+  "revision": "1.1",
+  "robustness": "Analysis-informed additions: leave one UTC date out of each primary specification; narrow gap [0.45,0.55] s LPM with linear log-gap term; pooled logit with UTC-date fixed effects and run-cluster covariance, not run FE, full and narrow gap. These do not replace primary family; all results retained.",
+  "scope": "Retrospective geometry/association proxies only. Conditional contrasts, no operational eligibility or causal QoS. LPM not calibrated prediction. Next gap is evaluation-only, cross-run independence not established.",
+  "seed": 42,
+  "underflow": "Reconstruct log-tail probability from F statistic and df; use regularized incomplete beta log expression for extreme tails (p < 1e-280). Validate saved F and two-sided t probabilities using their original respective SciPy kernels before log-space reconstruction; tolerate representational underflow only for a verified extreme tail. Retain Cell 39 raw numeric value; use log p and scientific notation for tiny values."
+}

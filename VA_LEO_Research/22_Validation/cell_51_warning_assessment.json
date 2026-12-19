@@ -1,0 +1,46 @@
+{
+  "W20_assessment": "Strict-retrospective GPS subgroup is reported as an evaluation-only robustness stratum; trajectory reconstruction is still not fully resolved.",
+  "W46_assessment": "Cell 49 full candidate-set scoring is used in replay, but negative-sampled tree training remains; Cell 55 sensitivity is mandatory.",
+  "W49_DWELL_assessment": "Full candidate-level B04 scores, tie ordering, positive ranks, and top-1 identities were reconstructed from Cell 41 and compared with Cell 49. Exact agreement rules out a Cell 49 ranking-direction / tie-order implementation mismatch; it does not establish that dwell0 is an operationally valid handover policy.",
+  "W50_PANDAS_DTYPE_assessment": "Cell 51 explicitly converts nullable Boolean fields through Pandas BooleanDtype before filling nulls. This prevents repeating the object-Boolean fillna downcasting pattern; the historical Cell 50 warnings remain in its original log.",
+  "active_warnings": [
+    {
+      "action": "Preserve private-use restrictions; no public redistribution until source licensing and permissions are documented.",
+      "id": "W16-LICENSE",
+      "status": "ACTIVE"
+    },
+    {
+      "action": "Cell 51 reports a strict-retrospective GPS evaluation subgroup; it does not create or validate a complete past-only vehicle trajectory model. Retain further trajectory sensitivity in Cell 55.",
+      "id": "W20-TRAJECTORY",
+      "status": "ACTIVE_PARTIALLY_ASSESSED"
+    },
+    {
+      "action": "Sequential replay uses Cell 49 full candidate-set top-1 outputs, but tree-model fitting used sampled negatives. Cell 55 sampling sensitivity remains required.",
+      "id": "W46-NEGATIVE-SAMPLING",
+      "status": "ACTIVE_PARTIALLY_MITIGATED"
+    }
+  ],
+  "cell_id": "CELL_051",
+  "documented_limitations": [
+    "W41-HOLDOUT: Cells 33–40 inspected full data before frozen split; TEST is held out from model fitting/selection but not pristine confirmatory evidence.",
+    "W42-HOLDOUT-SCOPE: Chronological run/split protocol limits independent external generalization claims.",
+    "W49-TEST-INTERPRETATION: Cell 51 is diagnostic replay; no test-set model selection or retuning.",
+    "W49-PROBABILITY-CALIBRATION: Cell 51 evaluates top-1 sequences, not calibrated probabilities.",
+    "W50-CLUSTER-INFERENCE: Cell 51 provides descriptive/run-macro summaries only; no new inferential p-values.",
+    "W51-REPLAY-PROXY: Reconstructed same-run association transitions are a measurement proxy, not confirmed operator handovers.",
+    "W51-REPLAY-SCOPE: Only adjacent comparable groups within the same frozen held-out split and common prediction support are replayed; gaps over 10 seconds are not bridged.",
+    "W51-NO-HYSTERESIS: Each epoch uses independent Cell 49 top-1 predictions; no dwell timer, switching penalty, network load, gateway policy, or operational handover controller is simulated."
+  ],
+  "resolved_or_mitigated": [
+    {
+      "assessment": "Full candidate-level B04 scores, tie ordering, positive ranks, and top-1 identities were reconstructed from Cell 41 and compared with Cell 49. Exact agreement rules out a Cell 49 ranking-direction / tie-order implementation mismatch; it does not establish that dwell0 is an operationally valid handover policy.",
+      "id": "W49-DWELL-CENSOR-TIES",
+      "status": "RESOLVED_AS_IMPLEMENTATION_AUDIT"
+    },
+    {
+      "assessment": "Cell 51 explicitly converts nullable Boolean fields through Pandas BooleanDtype before filling nulls. This prevents repeating the object-Boolean fillna downcasting pattern; the historical Cell 50 warnings remain in its original log.",
+      "id": "W50-PANDAS-DTYPE",
+      "status": "MITIGATED_IN_CELL_51"
+    }
+  ]
+}

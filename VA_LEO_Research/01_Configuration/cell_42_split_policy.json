@@ -1,0 +1,113 @@
+{
+  "cell_id": "CELL_042",
+  "evaluation": "Conditional hit sets and unconditional GPS-single-label denominators both preserved; all zero-candidate and no-hit groups retained. Each protocol must fit preprocessing and models independently using its TRAIN only, tune on its VALIDATION only; no cross-protocol transfer of fitted parameters or test feedback. Non-primary protocols reserved until generalization evaluation.",
+  "fit_only_split": "TRAIN",
+  "footprint": {
+    "forward_ms": 900000,
+    "lookback_ms": 11000,
+    "reason": "GPS backward match 1s plus causal GPS edge 10s; observed history 10s; same-time target; geometric forecast 900s. Conservative closed intervals, no cross-partition overlap. TLE archive reuse is exogenous, not a fitted statistic."
+  },
+  "frozen_protocols": [
+    {
+      "cut1_ms": 1754764523811,
+      "cut2_ms": 1754866388866,
+      "focus_column": null,
+      "focus_value": null,
+      "kind": "PRIMARY",
+      "protocol": "primary_chronological"
+    },
+    {
+      "development_cut_ms": 1754863727549,
+      "focus_column": "geo_grid5",
+      "focus_value": "+40_-095",
+      "kind": "GEOGRAPHICAL",
+      "protocol": "geo_9006927475c0"
+    },
+    {
+      "development_cut_ms": 1754868841299,
+      "focus_column": "consensus_pop",
+      "focus_value": "dnvrcox1",
+      "kind": "POP",
+      "protocol": "pop_09d079157c85"
+    },
+    {
+      "development_cut_ms": 1754768749768,
+      "focus_column": "consensus_pop",
+      "focus_value": "sltyutx1",
+      "kind": "POP",
+      "protocol": "pop_ed2cf2a76aca"
+    },
+    {
+      "development_cut_ms": 1754870948390,
+      "focus_column": "consensus_pop",
+      "focus_value": "chcoilx1",
+      "kind": "POP",
+      "protocol": "pop_65135a336bad"
+    },
+    {
+      "development_cut_ms": 1754863039248,
+      "focus_column": "consensus_pop",
+      "focus_value": "ashnvax2",
+      "kind": "POP",
+      "protocol": "pop_0704f8af45b2"
+    },
+    {
+      "development_cut_ms": 1754860464908,
+      "focus_column": "consensus_pop",
+      "focus_value": "nwyynyx1",
+      "kind": "POP",
+      "protocol": "pop_84ca363f6363"
+    },
+    {
+      "development_cut_ms": 1754860742229,
+      "focus_column": "consensus_pop",
+      "focus_value": "mplsmnx1",
+      "kind": "POP",
+      "protocol": "pop_adc8a8f31b3d"
+    },
+    {
+      "development_cut_ms": 1754843152169,
+      "focus_column": "consensus_pop",
+      "focus_value": "lsancax1",
+      "kind": "POP",
+      "protocol": "pop_f7a4b252d4a2"
+    }
+  ],
+  "geography": {
+    "grid_deg": 5,
+    "rule": "floor latitude/longitude in 5-degree cells; select one adequate region nearest 20% of all groups in touching runs, deterministic lexical tie; whole touching runs reserved for TEST. Report only in-region groups as geographic test focus; outside/missing positions are test context. Exclude all touching runs from training/validation. Known coordinates only."
+  },
+  "holdout_development": {
+    "rule": "exclude any non-test run whose closed footprint intersects any test-run footprint; validation is last 25% of remaining groups by timestamp, whole-run purge at boundary; train earlier. Minimum 10 runs and 100 groups per partition plus focus >=100 groups in >=10 runs. Inadequate folds explicitly reported, no test-outcome-dependent reselection."
+  },
+  "plan_version": "1.0",
+  "pop": {
+    "rule": "all adequate observed consensus PoP categories, each its own independent leave-one-PoP-out protocol; whole touching runs reserved for TEST, focus only matching PoP groups; unknown or other PoP groups are context. Observed PoP metadata used for split audit only."
+  },
+  "primary": {
+    "boundary_rule": "60th and 80th percentiles of all timestamp groups (integer order statistics); never targets or performance",
+    "minimum_groups_per_partition": 100,
+    "minimum_runs_per_partition": 10,
+    "protocol": "chronological_run_disjoint",
+    "purge_rule": "entire run purged if its closed feature/forecast footprint crosses or touches a cut; otherwise assign entire run",
+    "target_fractions": [
+      0.6,
+      0.2,
+      0.2
+    ]
+  },
+  "restrictions": [
+    "No model fitting or preprocessing estimation here.",
+    "Prior full-period analysis disclosed; not untouched prospective confirmation.",
+    "Known location/PoP disjointness only, unknown metadata not inferred.",
+    "Run/date/region dependence may remain even when time footprints and run IDs are disjoint.",
+    "No target, candidate recall, class ratio or outcomes used for split choice. Post-freeze coverage is diagnostic only.",
+    "Previous-association feature uses earlier same-run observed identity; teacher-forced and simulated history separate."
+  ],
+  "revision": "1.0",
+  "seed": 42,
+  "source_contract_sha256": "3c3215c5efd238785af0f234e42cd80c7ab51b7ce975e571b4d92af99cebdbd3",
+  "test_scoring": "DEFERRED_UNTIL_MODEL_FREEZE",
+  "tune_only_split": "VALIDATION",
+  "unseen_satellite": "After freezing assignments, mark test targets absent among covered TRAIN observed labels per configuration; in primary retrospective 0/72 also audit training candidate identity exposure. Naturally unseen positives differ from unseen candidate identities; no forced label split or test-based tuning."
+}

@@ -1,0 +1,119 @@
+{
+  "cell_id": "CELL_054",
+  "domain_protocols": [
+    {
+      "cut1_ms": 1754764523811,
+      "cut2_ms": 1754866388866,
+      "focus_column": null,
+      "focus_value": null,
+      "kind": "PRIMARY",
+      "protocol": "primary_chronological"
+    },
+    {
+      "development_cut_ms": 1754863727549,
+      "focus_column": "geo_grid5",
+      "focus_value": "+40_-095",
+      "kind": "GEOGRAPHICAL",
+      "protocol": "geo_9006927475c0"
+    },
+    {
+      "development_cut_ms": 1754868841299,
+      "focus_column": "consensus_pop",
+      "focus_value": "dnvrcox1",
+      "kind": "POP",
+      "protocol": "pop_09d079157c85"
+    },
+    {
+      "development_cut_ms": 1754768749768,
+      "focus_column": "consensus_pop",
+      "focus_value": "sltyutx1",
+      "kind": "POP",
+      "protocol": "pop_ed2cf2a76aca"
+    },
+    {
+      "development_cut_ms": 1754870948390,
+      "focus_column": "consensus_pop",
+      "focus_value": "chcoilx1",
+      "kind": "POP",
+      "protocol": "pop_65135a336bad"
+    },
+    {
+      "development_cut_ms": 1754863039248,
+      "focus_column": "consensus_pop",
+      "focus_value": "ashnvax2",
+      "kind": "POP",
+      "protocol": "pop_0704f8af45b2"
+    },
+    {
+      "development_cut_ms": 1754860464908,
+      "focus_column": "consensus_pop",
+      "focus_value": "nwyynyx1",
+      "kind": "POP",
+      "protocol": "pop_84ca363f6363"
+    },
+    {
+      "development_cut_ms": 1754860742229,
+      "focus_column": "consensus_pop",
+      "focus_value": "mplsmnx1",
+      "kind": "POP",
+      "protocol": "pop_adc8a8f31b3d"
+    },
+    {
+      "development_cut_ms": 1754843152169,
+      "focus_column": "consensus_pop",
+      "focus_value": "lsancax1",
+      "kind": "POP",
+      "protocol": "pop_f7a4b252d4a2"
+    }
+  ],
+  "input_artifacts": {
+    "group_manifest": "06_Processed_Data/cell_42_group_split_manifest.parquet",
+    "predictions": "06_Processed_Data/cell_49_holdout_group_predictions.parquet",
+    "split_meta": "06_Processed_Data/cell_42_split_metadata.parquet",
+    "unseen_audit": "06_Processed_Data/cell_42_unseen_satellite_audit.parquet"
+  },
+  "outputs": {
+    "06_Processed_Data/cell_54_domain_protocol_audit.parquet": {
+      "rows": 36
+    },
+    "06_Processed_Data/cell_54_domain_status_generalization.parquet": {
+      "rows": 99
+    },
+    "06_Processed_Data/cell_54_generalization_summary.parquet": {
+      "rows": 333
+    },
+    "06_Processed_Data/cell_54_geographical_generalization.parquet": {
+      "rows": 108
+    },
+    "06_Processed_Data/cell_54_pop_generalization.parquet": {
+      "rows": 36
+    },
+    "06_Processed_Data/cell_54_temporal_generalization.parquet": {
+      "rows": 45
+    },
+    "06_Processed_Data/cell_54_unseen_satellite_generalization.parquet": {
+      "rows": 45
+    },
+    "06_Processed_Data/cell_54_unseen_satellite_group_audit.parquet": {
+      "rows": 13331
+    }
+  },
+  "plan_version": "1.0",
+  "project": "VA-LEO",
+  "source_checkpoints": [
+    "CELL_041",
+    "CELL_042",
+    "CELL_043",
+    "CELL_044",
+    "CELL_045",
+    "CELL_046",
+    "CELL_047",
+    "CELL_048",
+    "CELL_049",
+    "CELL_050",
+    "CELL_051",
+    "CELL_052",
+    "CELL_053",
+    "CELL_048_R1"
+  ]
+}

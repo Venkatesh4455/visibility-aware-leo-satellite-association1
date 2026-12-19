@@ -1,0 +1,242 @@
+{
+  "group_artifact": {
+    "bytes": 1020219,
+    "path": "06_Processed_Data/cell_29_snapshot_05_group_features.parquet",
+    "readback": "PASS",
+    "rows": 13490,
+    "sha256": "97b25a1b23c14840da06759f7fd4db50fee2d0c1ff6e9d4f0c2a706e45e8e778"
+  },
+  "groups": 13490,
+  "rank_artifact": {
+    "bytes": 13138947,
+    "path": "06_Processed_Data/cell_29_snapshot_05_candidate_ranks.parquet",
+    "readback": "PASS",
+    "rows": 2028933,
+    "sha256": "2c6960a518c644ea5154aac4e75ba6896c5597498d3e746b81108936aca754f6"
+  },
+  "rank_reference_groups": 11,
+  "rows": 2028933,
+  "snapshot_utc": "2025-08-06T12:00:00Z",
+  "source_candidate_artifact": {
+    "bytes": 51490798,
+    "path": "06_Processed_Data/cell_28_snapshot_05_visible_candidates.parquet",
+    "readback": "PASS",
+    "rows": 2028933,
+    "sha256": "97da7eb910d691e4202cfc9d4bf03b739613c13a3f8e7b0b0a731c23379f14ba"
+  },
+  "source_group_artifact": {
+    "bytes": 326840,
+    "path": "06_Processed_Data/cell_28_snapshot_05_group_visibility.parquet",
+    "readback": "PASS",
+    "rows": 13490,
+    "sha256": "414fa0a3a9ee3193cd80bbe4857eb350f36100d85cc0702606df4812f87ab4f3"
+  },
+  "summary": {
+    "collection_screen": {
+      "denominator": 4756,
+      "gps_groups": 4836,
+      "groups": 6745,
+      "member_denominator_72h": 0,
+      "thresholds": {
+        "visible_el0_age24": {
+          "hits": 0,
+          "rows": 8412,
+          "zero_groups": 2390
+        },
+        "visible_el0_age48": {
+          "hits": 0,
+          "rows": 117936,
+          "zero_groups": 0
+        },
+        "visible_el0_age72": {
+          "hits": 0,
+          "rows": 119054,
+          "zero_groups": 0
+        },
+        "visible_el10_age24": {
+          "hits": 0,
+          "rows": 2602,
+          "zero_groups": 3240
+        },
+        "visible_el10_age48": {
+          "hits": 0,
+          "rows": 47825,
+          "zero_groups": 0
+        },
+        "visible_el10_age72": {
+          "hits": 0,
+          "rows": 48166,
+          "zero_groups": 0
+        },
+        "visible_el20_age24": {
+          "hits": 0,
+          "rows": 1047,
+          "zero_groups": 3889
+        },
+        "visible_el20_age48": {
+          "hits": 0,
+          "rows": 22385,
+          "zero_groups": 0
+        },
+        "visible_el20_age72": {
+          "hits": 0,
+          "rows": 22524,
+          "zero_groups": 0
+        },
+        "visible_el25_age24": {
+          "hits": 0,
+          "rows": 735,
+          "zero_groups": 4159
+        },
+        "visible_el25_age48": {
+          "hits": 0,
+          "rows": 16118,
+          "zero_groups": 0
+        },
+        "visible_el25_age72": {
+          "hits": 0,
+          "rows": 16220,
+          "zero_groups": 0
+        },
+        "visible_el30_age24": {
+          "hits": 0,
+          "rows": 563,
+          "zero_groups": 4308
+        },
+        "visible_el30_age48": {
+          "hits": 0,
+          "rows": 12338,
+          "zero_groups": 0
+        },
+        "visible_el30_age72": {
+          "hits": 0,
+          "rows": 12417,
+          "zero_groups": 0
+        },
+        "visible_el40_age24": {
+          "hits": 0,
+          "rows": 360,
+          "zero_groups": 4476
+        },
+        "visible_el40_age48": {
+          "hits": 0,
+          "rows": 6894,
+          "zero_groups": 683
+        },
+        "visible_el40_age72": {
+          "hits": 0,
+          "rows": 6948,
+          "zero_groups": 648
+        }
+      },
+      "visible_rows": 119054
+    },
+    "retrospective": {
+      "denominator": 4756,
+      "gps_groups": 4836,
+      "groups": 6745,
+      "member_denominator_72h": 4706,
+      "thresholds": {
+        "visible_el0_age24": {
+          "hits": 4706,
+          "rows": 1799237,
+          "zero_groups": 0
+        },
+        "visible_el0_age48": {
+          "hits": 4706,
+          "rows": 1908761,
+          "zero_groups": 0
+        },
+        "visible_el0_age72": {
+          "hits": 4706,
+          "rows": 1909879,
+          "zero_groups": 0
+        },
+        "visible_el10_age24": {
+          "hits": 4706,
+          "rows": 875112,
+          "zero_groups": 0
+        },
+        "visible_el10_age48": {
+          "hits": 4706,
+          "rows": 920335,
+          "zero_groups": 0
+        },
+        "visible_el10_age72": {
+          "hits": 4706,
+          "rows": 920676,
+          "zero_groups": 0
+        },
+        "visible_el20_age24": {
+          "hits": 4701,
+          "rows": 401275,
+          "zero_groups": 0
+        },
+        "visible_el20_age48": {
+          "hits": 4701,
+          "rows": 422613,
+          "zero_groups": 0
+        },
+        "visible_el20_age72": {
+          "hits": 4701,
+          "rows": 422752,
+          "zero_groups": 0
+        },
+        "visible_el25_age24": {
+          "hits": 4681,
+          "rows": 289197,
+          "zero_groups": 0
+        },
+        "visible_el25_age48": {
+          "hits": 4681,
+          "rows": 304580,
+          "zero_groups": 0
+        },
+        "visible_el25_age72": {
+          "hits": 4681,
+          "rows": 304682,
+          "zero_groups": 0
+        },
+        "visible_el30_age24": {
+          "hits": 4618,
+          "rows": 214543,
+          "zero_groups": 0
+        },
+        "visible_el30_age48": {
+          "hits": 4618,
+          "rows": 226318,
+          "zero_groups": 0
+        },
+        "visible_el30_age72": {
+          "hits": 4618,
+          "rows": 226397,
+          "zero_groups": 0
+        },
+        "visible_el40_age24": {
+          "hits": 4044,
+          "rows": 122800,
+          "zero_groups": 0
+        },
+        "visible_el40_age48": {
+          "hits": 4044,
+          "rows": 129334,
+          "zero_groups": 0
+        },
+        "visible_el40_age72": {
+          "hits": 4044,
+          "rows": 129388,
+          "zero_groups": 0
+        }
+      },
+      "visible_rows": 1909879
+    }
+  },
+  "undefined_azimuth_rows": 0,
+  "universe_artifact": {
+    "bytes": 2920515,
+    "path": "06_Processed_Data/cell_27_snapshot_05_candidate_universe.parquet",
+    "readback": "PASS",
+    "rows": 43511,
+    "sha256": "58ad4a604e0e356b500c623e4cfc8f71895c3ecabe2cf53399c6cb14062c25fa"
+  }
+}

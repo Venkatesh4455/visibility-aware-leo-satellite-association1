@@ -1,0 +1,43 @@
+{
+  "artifact": {
+    "bytes": 9514909,
+    "path": "06_Processed_Data/cell_23_synchronized_groups.parquet",
+    "readback": "PASS",
+    "rows": 96394,
+    "sha256": "35ef762a5a1e9ab3aa7a41a813c836420783c81f9ac69f2faef172ee6b2ab5ab"
+  },
+  "commit": "9a50f2fa7620b27c629b721bdde25924a17b5ba1",
+  "coverage_groups": {
+    "gateway_primary_match": 94022,
+    "gps_primary_past_only": 70298,
+    "gps_primary_strict_retrospective": 46473,
+    "primary_single_label_gps_candidate": 69129,
+    "primary_single_label_network_gps_candidate": 68156,
+    "tcp_primary_match": 94758
+  },
+  "coverage_source_rows": {
+    "gateway_primary_match": 95507,
+    "gps_primary_past_only": 71793,
+    "gps_primary_strict_retrospective": 47616,
+    "primary_single_label_gps_candidate": 69210,
+    "primary_single_label_network_gps_candidate": 68218,
+    "tcp_primary_match": 96571
+  },
+  "group_link_source": "06_Processed_Data/cell_22_association_row_quality.parquet",
+  "sidecars": [
+    {
+      "bytes": 5426114,
+      "path": "06_Processed_Data/cell_23_tcp_gps_pop_vm_sidecar.parquet",
+      "readback": "PASS",
+      "rows": 96394,
+      "sha256": "fbcd6fb51b2438e3cb5411372e3585821dbb433bbd9163487490aec4a512e27c"
+    },
+    {
+      "bytes": 2444640,
+      "path": "06_Processed_Data/cell_23_gateway_window_sidecar.parquet",
+      "readback": "PASS",
+      "rows": 96394,
+      "sha256": "e9f6da90b4cca841392c4284c4dff335e3e657f0df897dd0fcda28f409a29443"
+    }
+  ]
+}

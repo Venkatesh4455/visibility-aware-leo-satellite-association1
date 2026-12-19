@@ -1,0 +1,78 @@
+{
+  "payload": {
+    "batch_id": "snapshot_11",
+    "cell_id": "CELL_043",
+    "completed_utc": "2026-12-16T14:29:38.013747+00:00",
+    "config_sha256": "51b8380b899a1bc94dd441299946152dc4fc1ad39ffcadb5f4b351930c5afefc",
+    "details": {},
+    "elapsed_seconds": null,
+    "fingerprint": "dead580706c820c74fa07c0ce07ce3fb0b9efaa10a9ceb38d2b2ec48e618a2c0",
+    "inputs": {
+      "00_Master_Plan/VA_LEO_Master_Plan_v1.0.json": "54c3cdb1182db8463f1ff77776939704def2d691929d2552c06a29988d45299b",
+      "01_Configuration/cell_05_resource_policy.json": "2a41508059586342efb4c387516fe5e594448a41b333899d1a7d3128b84931cc",
+      "01_Configuration/cell_06_master_configuration.json": "51b8380b899a1bc94dd441299946152dc4fc1ad39ffcadb5f4b351930c5afefc",
+      "01_Configuration/cell_42_split_policy.json": "5e91ef53861f56cdde6862bfaea746925ff4439b15dd20a3009ec23d08ea3748",
+      "02_Environment/cell_03_dependencies.json": "9ff7bba31c6ef07dd438fd5ea9eb2eff7999bad181b63b39d86280f8c024d09f",
+      "02_Environment/cell_03_requirements_verified.txt": "6005cb95cb03cadcb27b9d1f07ca82e63d708a45f7edd7965e7f7ea6a0666b23",
+      "02_Environment/cell_04_environment.json": "453fc2764cdda9e934158e20bfa3c6f35c72395522176ed24a74f8a6f804d92a",
+      "02_Environment/cell_04_installed_distributions.txt": "365d0e71752e122645de18e474d4b7e711f0246ab7d90697d30bb4bcdc108ae9",
+      "02_Environment/cell_04_sha256.json": "d679df6ae047946f94698b31ec672c4ba1cbed15cfdafb653b78a194dddb33d9",
+      "02_Environment/cell_05_resource_validation.json": "f87a1e8049270b4b5dbe5a1d68bfed9143b509c0560928637140ba9337a9e6d0",
+      "02_Environment/cell_05_sha256.json": "4c04dbdb3180dbf427d032db2fe70e39c1efca1c4d3c2001ed80758278f230dd",
+      "06_Processed_Data/cell_27_snapshot_11_candidate_universe.parquet": "5b9a99fcb026bfa2b192eca9c94d70167f2af8c9e2f66852caffff9b4b1b1d56",
+      "06_Processed_Data/cell_28_snapshot_11_visible_candidates.parquet": "10af7361527eda7e4a6c08e6b3ffbc821ead7adc226aa1b9100c6ea70295a1b8",
+      "06_Processed_Data/cell_30_snapshot_11_candidate_dwell.parquet": "138dc98da0eaa15d3e29279c5ac6d3922e736cc0d63a37ce949ade80472a2026",
+      "06_Processed_Data/cell_41_feature_context.parquet": "0be35d55bd9d717e747759b535edbd26ce2bf393d688db29bff9bb1c19dd67d7",
+      "06_Processed_Data/cell_41_split_context.parquet": "4c21baf302a86e5f50aeb301c3bc44040f1665ef376c864c1d5d0622d26aacab",
+      "06_Processed_Data/cell_41_target_groups.parquet": "2299dc56fa3c2a7171fe80d6f42ecc3633005ac6e4b2f94fb1b4eec33af1378e",
+      "06_Processed_Data/cell_42_group_split_manifest.parquet": "123783774f059af2c3eac412ae1e1ee003d6f5b227c6877cc905545a448819a3",
+      "22_Validation/cell_02_directory_validation.json": "267ab807e5019130db4df2aa8ed62fb47c168dce23e5eda496f2e73a14e06309",
+      "22_Validation/cell_06_configuration_validation.json": "728cc98295f562059228a84ca1996f4419ba59538b8fc41b3f2ea2c5e6739122",
+      "22_Validation/cell_06_sha256.json": "84d9fd27f3e74da8bfe742d2ba0e9f94071b8d1f5cbabe24db9d16b09ed5422e",
+      "23_Checkpoints/va_leo_recovery_v1.py": "c78233a718f5ed5adc46044734daa66cdfabf67bfe1a48394f56c37070c5cda8"
+    },
+    "module_sha256": "c78233a718f5ed5adc46044734daa66cdfabf67bfe1a48394f56c37070c5cda8",
+    "outputs": {
+      "06_Processed_Data/cell_43_snapshot_11_angular_rate.parquet": "025ffe93cc4e01cfa8f9cb41554b824c85550df0176060c2a4ff1c973d118598",
+      "06_Processed_Data/cell_43_snapshot_11_development_ranks.parquet": "e5f40da0e3ab2c1721bc01f9f6cf00463e265c2e3a60d4afafefb1a37f02c04e",
+      "22_Validation/cell_43_snapshot_11_audit.json": "62ebf6657b8c947ebc8ee1a1d185443f7be418fbaf923c38de565d9a14587f20"
+    },
+    "parameters": {
+      "angular_rate": "Instantaneous norm of LOS cross Earth-fixed satellite velocity / squared range, deg/s; GMST82 rotation with constant sidereal derivative, zero-height WGS84 stationary observer; origin selected TLE unchanged; float32 sidecar, source ordinal; sampled centered 1s finite-difference reference from same TLE; reference tolerance 0.002 deg/s + 1% reference",
+      "baseline_names": {
+        "B01": "Random visible satellite",
+        "B02": "Maximum elevation",
+        "B03": "Minimum slant range",
+        "B04": "Maximum predicted remaining visibility",
+        "B05": "Minimum angular rate",
+        "B06": "Previous-satellite persistence",
+        "B07": "Conventional geometry-only weighted scoring"
+      },
+      "cell_id": "CELL_043",
+      "metrics": "Top1/3/5, MRR, NDCG (single positive, full rank), group pooled and equal run, conditional and unconditional; uncovered and empty sets zero unconditional credit",
+      "plan_version": "1.0",
+      "preprocessing": "None fitted; no test tuning; fixed rules before scoring; no counterfactual QoS",
+      "primary_seed": 42,
+      "recovery": "Per-snapshot immutable lineage checkpoints; complete candidate audit; no reduced coverage",
+      "revision": "1.0",
+      "rules": {
+        "B01": "Seed42 deterministic SHA256 group salt and splitmix64 candidate ordering; uniform random expected metric separately",
+        "B02": "Descending elevation",
+        "B03": "Ascending slant range",
+        "B04": "Descending decoded threshold-specific dwell, censored=900s lower bound, missing last; all missing fallback maximum elevation",
+        "B05": "Ascending fixed-observer angular rate, missing last, all missing fallback elevation",
+        "B06": "Earlier observed same-run satellite match first, otherwise elevation; teacher-forced only; sequential simulated history must be supplied separately",
+        "B07": "Equal weights 0.5 normalized elevation and 0.5 normalized inverse range within eligible set, constant utility=0"
+      },
+      "scope": "Primary chronological TRAIN and VALIDATION; 0 and 25 degrees, 72h max TLE age, both tracks; full eligible denominators; no test scoring; alternative protocols deferred",
+      "snapshot_utc": "2025-08-08T18:00:00Z",
+      "ties": "NORAD ascending except B06 uses elevation before NORAD; identity only tie/history/randomization key, never numeric learned predictor"
+    },
+    "project": "VA-LEO",
+    "required_batch_records": {},
+    "schema_version": "1.0",
+    "status": "PASS",
+    "warnings": []
+  },
+  "payload_sha256": "557c1dabd347e996fb1bd9f9f9ec0f29c23c4875d3b9cd6c12a79ea723633c11"
+}

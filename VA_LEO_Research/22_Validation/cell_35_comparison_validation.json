@@ -1,0 +1,125 @@
+{
+  "candidate_rows_audited": 33878676,
+  "cell_id": "CELL_035",
+  "comparison_accounting_rows": 385576,
+  "comparison_coverage": [
+    {
+      "candidate_rows": 7196108,
+      "groups": 96394,
+      "observed_hits": 18408,
+      "paired_groups": 18408,
+      "paired_runs": 305,
+      "recall_denominator": 69129,
+      "status_counts": {
+        "AMBIGUOUS_LABEL": 1169,
+        "NO_GPS": 26096,
+        "OBSERVED_NOT_IN_UNIVERSE": 50721,
+        "PAIRED": 18408
+      },
+      "threshold_deg": 0,
+      "track": "collection_screen"
+    },
+    {
+      "candidate_rows": 1203898,
+      "groups": 96394,
+      "observed_hits": 18275,
+      "paired_groups": 18275,
+      "paired_runs": 305,
+      "recall_denominator": 69129,
+      "status_counts": {
+        "AMBIGUOUS_LABEL": 1169,
+        "NO_GPS": 26096,
+        "OBSERVED_BELOW_THRESHOLD": 133,
+        "OBSERVED_NOT_IN_UNIVERSE": 50721,
+        "PAIRED": 18275
+      },
+      "threshold_deg": 25,
+      "track": "collection_screen"
+    },
+    {
+      "candidate_rows": 26682568,
+      "groups": 96394,
+      "observed_hits": 67846,
+      "paired_groups": 67846,
+      "paired_runs": 524,
+      "recall_denominator": 69129,
+      "status_counts": {
+        "AMBIGUOUS_LABEL": 1169,
+        "NO_GPS": 26096,
+        "OBSERVED_BELOW_THRESHOLD": 24,
+        "OBSERVED_NOT_IN_UNIVERSE": 1259,
+        "PAIRED": 67846
+      },
+      "threshold_deg": 0,
+      "track": "retrospective"
+    },
+    {
+      "candidate_rows": 4327002,
+      "groups": 96394,
+      "observed_hits": 67132,
+      "paired_groups": 67132,
+      "paired_runs": 524,
+      "recall_denominator": 69129,
+      "status_counts": {
+        "AMBIGUOUS_LABEL": 1169,
+        "NO_GPS": 26096,
+        "OBSERVED_BELOW_THRESHOLD": 738,
+        "OBSERVED_NOT_IN_UNIVERSE": 1259,
+        "PAIRED": 67132
+      },
+      "threshold_deg": 25,
+      "track": "retrospective"
+    }
+  ],
+  "completed_utc": "2026-12-16T12:02:52.008432+00:00",
+  "counterfactual_qos": "NOT_MEASURED",
+  "execution_seconds": 525.72,
+  "formal_inference": "NOT_PERFORMED",
+  "group_track_rows": 192788,
+  "historical_snapshots": 22,
+  "horizon_disagreements_retained": 24,
+  "live_storage": {
+    "account_free_bytes": 3954205523,
+    "additional_headroom_bytes": 2312262706,
+    "files": 1337,
+    "mount_free_bytes": 3965169664,
+    "project_bytes": 2187737294,
+    "quota_basis": "account API refresh (<=90s) less charged writes; live mount and project cap",
+    "quota_charged_bytes_before_write": 0,
+    "quota_snapshot_age_seconds": 0.575,
+    "requested_bytes": 5000000,
+    "same_account_identity_independently_verified": false
+  },
+  "max_tle_age_h": 72,
+  "model_split": "PENDING",
+  "operator_ground_truth": "NOT_ESTABLISHED",
+  "plan_version": "1.0",
+  "project": "VA-LEO",
+  "quota_api_evidence": {
+    "api_calls": 4,
+    "bulk_fallback": "NONE",
+    "cache_hits": 45,
+    "policy": "live mount every bulk write; bounded account quota age; charged writes deducted; final forced API refresh",
+    "retries": 0,
+    "successful_refreshes": 4,
+    "transient_failures": [],
+    "ttl_seconds": 90.0
+  },
+  "reused_batches": 0,
+  "run_summary_rows": 2116,
+  "scheduled_checks": "PASS",
+  "statistical_rows": 300,
+  "status": "WARNING",
+  "thresholds_deg": [
+    0,
+    25
+  ],
+  "warning_counts": {
+    "documented_scientific_limitations": 9,
+    "execution_errors": 0,
+    "execution_warnings": 0,
+    "historical_closed": 7,
+    "new": 0,
+    "remaining_active": 2
+  }
+}

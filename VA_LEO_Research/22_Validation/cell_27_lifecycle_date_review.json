@@ -1,0 +1,859 @@
+{
+  "original_unparsed_catalog_end_dates": 106,
+  "precision_counts": {
+    "UNCERTAIN_MARKER": 22,
+    "UNPARSED_FORMAT": 84
+  },
+  "reviewed": 106,
+  "rows": [
+    {
+      "earliest_day": null,
+      "interpretation": "PHASE_END_ONLY_NOT_DECAY_OR_OPERATIONAL_PROOF",
+      "latest_day": null,
+      "norad_id": 44717,
+      "precision": "UNPARSED_FORMAT",
+      "raw": "2025 Dec  6 0401"
+    },
+    {
+      "earliest_day": null,
+      "interpretation": "PHASE_END_ONLY_NOT_DECAY_OR_OPERATIONAL_PROOF",
+      "latest_day": null,
+      "norad_id": 44735,
+      "precision": "UNPARSED_FORMAT",
+      "raw": "2025 Sep 19 1047"
+    },
+    {
+      "earliest_day": null,
+      "interpretation": "PHASE_END_ONLY_NOT_DECAY_OR_OPERATIONAL_PROOF",
+      "latest_day": null,
+      "norad_id": 44761,
+      "precision": "UNPARSED_FORMAT",
+      "raw": "2025 Nov  8 1828"
+    },
+    {
+      "earliest_day": null,
+      "interpretation": "PHASE_END_ONLY_NOT_DECAY_OR_OPERATIONAL_PROOF",
+      "latest_day": null,
+      "norad_id": 44762,
+      "precision": "UNPARSED_FORMAT",
+      "raw": "2025 Oct  4 0344"
+    },
+    {
+      "earliest_day": null,
+      "interpretation": "PHASE_END_ONLY_NOT_DECAY_OR_OPERATIONAL_PROOF",
+      "latest_day": null,
+      "norad_id": 44765,
+      "precision": "UNPARSED_FORMAT",
+      "raw": "2026 Feb 12 1211"
+    },
+    {
+      "earliest_day": null,
+      "interpretation": "PHASE_END_ONLY_NOT_DECAY_OR_OPERATIONAL_PROOF",
+      "latest_day": null,
+      "norad_id": 44954,
+      "precision": "UNCERTAIN_MARKER",
+      "raw": "2025 Sep 23 0600?"
+    },
+    {
+      "earliest_day": null,
+      "interpretation": "PHASE_END_ONLY_NOT_DECAY_OR_OPERATIONAL_PROOF",
+      "latest_day": null,
+      "norad_id": 44942,
+      "precision": "UNPARSED_FORMAT",
+      "raw": "2025 Nov 28 0349"
+    },
+    {
+      "earliest_day": null,
+      "interpretation": "PHASE_END_ONLY_NOT_DECAY_OR_OPERATIONAL_PROOF",
+      "latest_day": null,
+      "norad_id": 44972,
+      "precision": "UNCERTAIN_MARKER",
+      "raw": "2025 Dec 13 0600?"
+    },
+    {
+      "earliest_day": null,
+      "interpretation": "PHASE_END_ONLY_NOT_DECAY_OR_OPERATIONAL_PROOF",
+      "latest_day": null,
+      "norad_id": 44925,
+      "precision": "UNPARSED_FORMAT",
+      "raw": "2026 Mar 13 0103"
+    },
+    {
+      "earliest_day": null,
+      "interpretation": "PHASE_END_ONLY_NOT_DECAY_OR_OPERATIONAL_PROOF",
+      "latest_day": null,
+      "norad_id": 44933,
+      "precision": "UNPARSED_FORMAT",
+      "raw": "2026 Feb 14 0643"
+    },
+    {
+      "earliest_day": null,
+      "interpretation": "PHASE_END_ONLY_NOT_DECAY_OR_OPERATIONAL_PROOF",
+      "latest_day": null,
+      "norad_id": 45095,
+      "precision": "UNCERTAIN_MARKER",
+      "raw": "2025 Oct 16 0100?"
+    },
+    {
+      "earliest_day": null,
+      "interpretation": "PHASE_END_ONLY_NOT_DECAY_OR_OPERATIONAL_PROOF",
+      "latest_day": null,
+      "norad_id": 45067,
+      "precision": "UNPARSED_FORMAT",
+      "raw": "2025 Oct  6 1009"
+    },
+    {
+      "earliest_day": null,
+      "interpretation": "PHASE_END_ONLY_NOT_DECAY_OR_OPERATIONAL_PROOF",
+      "latest_day": null,
+      "norad_id": 45084,
+      "precision": "UNPARSED_FORMAT",
+      "raw": "2025 Oct 29 2329"
+    },
+    {
+      "earliest_day": null,
+      "interpretation": "PHASE_END_ONLY_NOT_DECAY_OR_OPERATIONAL_PROOF",
+      "latest_day": null,
+      "norad_id": 45381,
+      "precision": "UNCERTAIN_MARKER",
+      "raw": "2025 Oct  3 0130?"
+    },
+    {
+      "earliest_day": null,
+      "interpretation": "PHASE_END_ONLY_NOT_DECAY_OR_OPERATIONAL_PROOF",
+      "latest_day": null,
+      "norad_id": 45403,
+      "precision": "UNPARSED_FORMAT",
+      "raw": "2025 Oct 28 0416"
+    },
+    {
+      "earliest_day": null,
+      "interpretation": "PHASE_END_ONLY_NOT_DECAY_OR_OPERATIONAL_PROOF",
+      "latest_day": null,
+      "norad_id": 45394,
+      "precision": "UNPARSED_FORMAT",
+      "raw": "2025 Nov 18 2350"
+    },
+    {
+      "earliest_day": null,
+      "interpretation": "PHASE_END_ONLY_NOT_DECAY_OR_OPERATIONAL_PROOF",
+      "latest_day": null,
+      "norad_id": 45551,
+      "precision": "UNPARSED_FORMAT",
+      "raw": "2026 Mar  3 0541"
+    },
+    {
+      "earliest_day": null,
+      "interpretation": "PHASE_END_ONLY_NOT_DECAY_OR_OPERATIONAL_PROOF",
+      "latest_day": null,
+      "norad_id": 45362,
+      "precision": "UNPARSED_FORMAT",
+      "raw": "2026 Jan 14 1257"
+    },
+    {
+      "earliest_day": null,
+      "interpretation": "PHASE_END_ONLY_NOT_DECAY_OR_OPERATIONAL_PROOF",
+      "latest_day": null,
+      "norad_id": 45398,
+      "precision": "UNPARSED_FORMAT",
+      "raw": "2025 Nov 10 2050"
+    },
+    {
+      "earliest_day": null,
+      "interpretation": "PHASE_END_ONLY_NOT_DECAY_OR_OPERATIONAL_PROOF",
+      "latest_day": null,
+      "norad_id": 45416,
+      "precision": "UNPARSED_FORMAT",
+      "raw": "2026 Mar  1 1638"
+    },
+    {
+      "earliest_day": null,
+      "interpretation": "PHASE_END_ONLY_NOT_DECAY_OR_OPERATIONAL_PROOF",
+      "latest_day": null,
+      "norad_id": 45738,
+      "precision": "UNCERTAIN_MARKER",
+      "raw": "2026 Feb 23 1830?"
+    },
+    {
+      "earliest_day": null,
+      "interpretation": "PHASE_END_ONLY_NOT_DECAY_OR_OPERATIONAL_PROOF",
+      "latest_day": null,
+      "norad_id": 45739,
+      "precision": "UNPARSED_FORMAT",
+      "raw": "2025 Dec 14 0032"
+    },
+    {
+      "earliest_day": null,
+      "interpretation": "PHASE_END_ONLY_NOT_DECAY_OR_OPERATIONAL_PROOF",
+      "latest_day": null,
+      "norad_id": 45774,
+      "precision": "UNCERTAIN_MARKER",
+      "raw": "2025 Nov  4 0200?"
+    },
+    {
+      "earliest_day": null,
+      "interpretation": "PHASE_END_ONLY_NOT_DECAY_OR_OPERATIONAL_PROOF",
+      "latest_day": null,
+      "norad_id": 45781,
+      "precision": "UNPARSED_FORMAT",
+      "raw": "2026 Feb 12 1102"
+    },
+    {
+      "earliest_day": null,
+      "interpretation": "PHASE_END_ONLY_NOT_DECAY_OR_OPERATIONAL_PROOF",
+      "latest_day": null,
+      "norad_id": 45784,
+      "precision": "UNPARSED_FORMAT",
+      "raw": "2026 Jan  6 0705"
+    },
+    {
+      "earliest_day": null,
+      "interpretation": "PHASE_END_ONLY_NOT_DECAY_OR_OPERATIONAL_PROOF",
+      "latest_day": null,
+      "norad_id": 46123,
+      "precision": "UNPARSED_FORMAT",
+      "raw": "2026 Feb 11 2120"
+    },
+    {
+      "earliest_day": null,
+      "interpretation": "PHASE_END_ONLY_NOT_DECAY_OR_OPERATIONAL_PROOF",
+      "latest_day": null,
+      "norad_id": 46124,
+      "precision": "UNPARSED_FORMAT",
+      "raw": "2026 Feb  7 2139"
+    },
+    {
+      "earliest_day": null,
+      "interpretation": "PHASE_END_ONLY_NOT_DECAY_OR_OPERATIONAL_PROOF",
+      "latest_day": null,
+      "norad_id": 46169,
+      "precision": "UNPARSED_FORMAT",
+      "raw": "2025 Oct 29 2017"
+    },
+    {
+      "earliest_day": null,
+      "interpretation": "PHASE_END_ONLY_NOT_DECAY_OR_OPERATIONAL_PROOF",
+      "latest_day": null,
+      "norad_id": 46153,
+      "precision": "UNPARSED_FORMAT",
+      "raw": "2025 Sep 22 0131"
+    },
+    {
+      "earliest_day": null,
+      "interpretation": "PHASE_END_ONLY_NOT_DECAY_OR_OPERATIONAL_PROOF",
+      "latest_day": null,
+      "norad_id": 46136,
+      "precision": "UNCERTAIN_MARKER",
+      "raw": "2025 Dec  2 0900?"
+    },
+    {
+      "earliest_day": null,
+      "interpretation": "PHASE_END_ONLY_NOT_DECAY_OR_OPERATIONAL_PROOF",
+      "latest_day": null,
+      "norad_id": 46574,
+      "precision": "UNCERTAIN_MARKER",
+      "raw": "2025 Sep 16 0515?"
+    },
+    {
+      "earliest_day": null,
+      "interpretation": "PHASE_END_ONLY_NOT_DECAY_OR_OPERATIONAL_PROOF",
+      "latest_day": null,
+      "norad_id": 46575,
+      "precision": "UNPARSED_FORMAT",
+      "raw": "2025 Nov 27 0449"
+    },
+    {
+      "earliest_day": null,
+      "interpretation": "PHASE_END_ONLY_NOT_DECAY_OR_OPERATIONAL_PROOF",
+      "latest_day": null,
+      "norad_id": 46541,
+      "precision": "UNCERTAIN_MARKER",
+      "raw": "2026 Mar  6 0300?"
+    },
+    {
+      "earliest_day": null,
+      "interpretation": "PHASE_END_ONLY_NOT_DECAY_OR_OPERATIONAL_PROOF",
+      "latest_day": null,
+      "norad_id": 46542,
+      "precision": "UNPARSED_FORMAT",
+      "raw": "2025 Dec  8 1710"
+    },
+    {
+      "earliest_day": null,
+      "interpretation": "PHASE_END_ONLY_NOT_DECAY_OR_OPERATIONAL_PROOF",
+      "latest_day": null,
+      "norad_id": 46543,
+      "precision": "UNPARSED_FORMAT",
+      "raw": "2025 Aug 16 1018"
+    },
+    {
+      "earliest_day": null,
+      "interpretation": "PHASE_END_ONLY_NOT_DECAY_OR_OPERATIONAL_PROOF",
+      "latest_day": null,
+      "norad_id": 46549,
+      "precision": "UNPARSED_FORMAT",
+      "raw": "2026 Jan 26 0855"
+    },
+    {
+      "earliest_day": null,
+      "interpretation": "PHASE_END_ONLY_NOT_DECAY_OR_OPERATIONAL_PROOF",
+      "latest_day": null,
+      "norad_id": 46579,
+      "precision": "UNCERTAIN_MARKER",
+      "raw": "2026 Jan 23 2300?"
+    },
+    {
+      "earliest_day": null,
+      "interpretation": "PHASE_END_ONLY_NOT_DECAY_OR_OPERATIONAL_PROOF",
+      "latest_day": null,
+      "norad_id": 46325,
+      "precision": "UNPARSED_FORMAT",
+      "raw": "2025 Dec 25 0220"
+    },
+    {
+      "earliest_day": null,
+      "interpretation": "PHASE_END_ONLY_NOT_DECAY_OR_OPERATIONAL_PROOF",
+      "latest_day": null,
+      "norad_id": 46336,
+      "precision": "UNPARSED_FORMAT",
+      "raw": "2026 Mar 13 0245"
+    },
+    {
+      "earliest_day": null,
+      "interpretation": "PHASE_END_ONLY_NOT_DECAY_OR_OPERATIONAL_PROOF",
+      "latest_day": null,
+      "norad_id": 46566,
+      "precision": "UNCERTAIN_MARKER",
+      "raw": "2026 Jan 29 0530?"
+    },
+    {
+      "earliest_day": null,
+      "interpretation": "PHASE_END_ONLY_NOT_DECAY_OR_OPERATIONAL_PROOF",
+      "latest_day": null,
+      "norad_id": 46337,
+      "precision": "UNPARSED_FORMAT",
+      "raw": "2026 Mar  3 0733"
+    },
+    {
+      "earliest_day": null,
+      "interpretation": "PHASE_END_ONLY_NOT_DECAY_OR_OPERATIONAL_PROOF",
+      "latest_day": null,
+      "norad_id": 46690,
+      "precision": "UNPARSED_FORMAT",
+      "raw": "2026 Feb 24 1837"
+    },
+    {
+      "earliest_day": null,
+      "interpretation": "PHASE_END_ONLY_NOT_DECAY_OR_OPERATIONAL_PROOF",
+      "latest_day": null,
+      "norad_id": 47150,
+      "precision": "UNCERTAIN_MARKER",
+      "raw": "2025 Nov  1 0330?"
+    },
+    {
+      "earliest_day": null,
+      "interpretation": "PHASE_END_ONLY_NOT_DECAY_OR_OPERATIONAL_PROOF",
+      "latest_day": null,
+      "norad_id": 46764,
+      "precision": "UNPARSED_FORMAT",
+      "raw": "2025 Nov 14 2039"
+    },
+    {
+      "earliest_day": null,
+      "interpretation": "PHASE_END_ONLY_NOT_DECAY_OR_OPERATIONAL_PROOF",
+      "latest_day": null,
+      "norad_id": 48018,
+      "precision": "UNPARSED_FORMAT",
+      "raw": "2025 Oct  6 0932"
+    },
+    {
+      "earliest_day": null,
+      "interpretation": "PHASE_END_ONLY_NOT_DECAY_OR_OPERATIONAL_PROOF",
+      "latest_day": null,
+      "norad_id": 48021,
+      "precision": "UNPARSED_FORMAT",
+      "raw": "2025 Aug 15 1750"
+    },
+    {
+      "earliest_day": null,
+      "interpretation": "PHASE_END_ONLY_NOT_DECAY_OR_OPERATIONAL_PROOF",
+      "latest_day": null,
+      "norad_id": 47812,
+      "precision": "UNPARSED_FORMAT",
+      "raw": "2026 Jan  4 1457"
+    },
+    {
+      "earliest_day": null,
+      "interpretation": "PHASE_END_ONLY_NOT_DECAY_OR_OPERATIONAL_PROOF",
+      "latest_day": null,
+      "norad_id": 48102,
+      "precision": "UNPARSED_FORMAT",
+      "raw": "2025 Oct  4 0049"
+    },
+    {
+      "earliest_day": null,
+      "interpretation": "PHASE_END_ONLY_NOT_DECAY_OR_OPERATIONAL_PROOF",
+      "latest_day": null,
+      "norad_id": 48332,
+      "precision": "UNCERTAIN_MARKER",
+      "raw": "2025 Jan  8 1530?"
+    },
+    {
+      "earliest_day": null,
+      "interpretation": "PHASE_END_ONLY_NOT_DECAY_OR_OPERATIONAL_PROOF",
+      "latest_day": null,
+      "norad_id": 48290,
+      "precision": "UNPARSED_FORMAT",
+      "raw": "2026 Jan 13 1857"
+    },
+    {
+      "earliest_day": null,
+      "interpretation": "PHASE_END_ONLY_NOT_DECAY_OR_OPERATIONAL_PROOF",
+      "latest_day": null,
+      "norad_id": 48475,
+      "precision": "UNPARSED_FORMAT",
+      "raw": "2026 Jan 23 0204"
+    },
+    {
+      "earliest_day": null,
+      "interpretation": "PHASE_END_ONLY_NOT_DECAY_OR_OPERATIONAL_PROOF",
+      "latest_day": null,
+      "norad_id": 48654,
+      "precision": "UNPARSED_FORMAT",
+      "raw": "2025 Nov 19 0020"
+    },
+    {
+      "earliest_day": null,
+      "interpretation": "PHASE_END_ONLY_NOT_DECAY_OR_OPERATIONAL_PROOF",
+      "latest_day": null,
+      "norad_id": 48484,
+      "precision": "UNPARSED_FORMAT",
+      "raw": "2025 Oct 25 2034"
+    },
+    {
+      "earliest_day": null,
+      "interpretation": "PHASE_END_ONLY_NOT_DECAY_OR_OPERATIONAL_PROOF",
+      "latest_day": null,
+      "norad_id": 57474,
+      "precision": "UNPARSED_FORMAT",
+      "raw": "2026 Feb  5 1320"
+    },
+    {
+      "earliest_day": null,
+      "interpretation": "PHASE_END_ONLY_NOT_DECAY_OR_OPERATIONAL_PROOF",
+      "latest_day": null,
+      "norad_id": 57440,
+      "precision": "UNPARSED_FORMAT",
+      "raw": "2026 Jan 13 0959"
+    },
+    {
+      "earliest_day": null,
+      "interpretation": "PHASE_END_ONLY_NOT_DECAY_OR_OPERATIONAL_PROOF",
+      "latest_day": null,
+      "norad_id": 57459,
+      "precision": "UNPARSED_FORMAT",
+      "raw": "2026 Feb 12 1905"
+    },
+    {
+      "earliest_day": null,
+      "interpretation": "PHASE_END_ONLY_NOT_DECAY_OR_OPERATIONAL_PROOF",
+      "latest_day": null,
+      "norad_id": 57471,
+      "precision": "UNPARSED_FORMAT",
+      "raw": "2025 Dec 11 0138"
+    },
+    {
+      "earliest_day": null,
+      "interpretation": "PHASE_END_ONLY_NOT_DECAY_OR_OPERATIONAL_PROOF",
+      "latest_day": null,
+      "norad_id": 57502,
+      "precision": "UNPARSED_FORMAT",
+      "raw": "2026 Jan 29 1644"
+    },
+    {
+      "earliest_day": null,
+      "interpretation": "PHASE_END_ONLY_NOT_DECAY_OR_OPERATIONAL_PROOF",
+      "latest_day": null,
+      "norad_id": 57675,
+      "precision": "UNPARSED_FORMAT",
+      "raw": "2025 Nov 27 1150"
+    },
+    {
+      "earliest_day": null,
+      "interpretation": "PHASE_END_ONLY_NOT_DECAY_OR_OPERATIONAL_PROOF",
+      "latest_day": null,
+      "norad_id": 57905,
+      "precision": "UNPARSED_FORMAT",
+      "raw": "2026 Feb 14 0716"
+    },
+    {
+      "earliest_day": null,
+      "interpretation": "PHASE_END_ONLY_NOT_DECAY_OR_OPERATIONAL_PROOF",
+      "latest_day": null,
+      "norad_id": 49136,
+      "precision": "UNPARSED_FORMAT",
+      "raw": "2025 Oct  7 0915"
+    },
+    {
+      "earliest_day": null,
+      "interpretation": "PHASE_END_ONLY_NOT_DECAY_OR_OPERATIONAL_PROOF",
+      "latest_day": null,
+      "norad_id": 58474,
+      "precision": "UNPARSED_FORMAT",
+      "raw": "2026 Mar 16 0735"
+    },
+    {
+      "earliest_day": null,
+      "interpretation": "PHASE_END_ONLY_NOT_DECAY_OR_OPERATIONAL_PROOF",
+      "latest_day": null,
+      "norad_id": 58782,
+      "precision": "UNCERTAIN_MARKER",
+      "raw": "2025 Dec  7 0010?"
+    },
+    {
+      "earliest_day": null,
+      "interpretation": "PHASE_END_ONLY_NOT_DECAY_OR_OPERATIONAL_PROOF",
+      "latest_day": null,
+      "norad_id": 59026,
+      "precision": "UNCERTAIN_MARKER",
+      "raw": "2026 Jan 28 2226?"
+    },
+    {
+      "earliest_day": null,
+      "interpretation": "PHASE_END_ONLY_NOT_DECAY_OR_OPERATIONAL_PROOF",
+      "latest_day": null,
+      "norad_id": 59528,
+      "precision": "UNPARSED_FORMAT",
+      "raw": "2025 Dec  3 0251"
+    },
+    {
+      "earliest_day": null,
+      "interpretation": "PHASE_END_ONLY_NOT_DECAY_OR_OPERATIONAL_PROOF",
+      "latest_day": null,
+      "norad_id": 59532,
+      "precision": "UNPARSED_FORMAT",
+      "raw": "2025 Aug 22 0922"
+    },
+    {
+      "earliest_day": null,
+      "interpretation": "PHASE_END_ONLY_NOT_DECAY_OR_OPERATIONAL_PROOF",
+      "latest_day": null,
+      "norad_id": 59257,
+      "precision": "UNPARSED_FORMAT",
+      "raw": "2026 Feb  7 0703"
+    },
+    {
+      "earliest_day": null,
+      "interpretation": "PHASE_END_ONLY_NOT_DECAY_OR_OPERATIONAL_PROOF",
+      "latest_day": null,
+      "norad_id": 60025,
+      "precision": "UNPARSED_FORMAT",
+      "raw": "2025 Dec 28 0823"
+    },
+    {
+      "earliest_day": null,
+      "interpretation": "PHASE_END_ONLY_NOT_DECAY_OR_OPERATIONAL_PROOF",
+      "latest_day": null,
+      "norad_id": 50207,
+      "precision": "UNPARSED_FORMAT",
+      "raw": "2026 Feb 25 1458"
+    },
+    {
+      "earliest_day": null,
+      "interpretation": "PHASE_END_ONLY_NOT_DECAY_OR_OPERATIONAL_PROOF",
+      "latest_day": null,
+      "norad_id": 62827,
+      "precision": "UNPARSED_FORMAT",
+      "raw": "2026 Jan  5 1341"
+    },
+    {
+      "earliest_day": null,
+      "interpretation": "PHASE_END_ONLY_NOT_DECAY_OR_OPERATIONAL_PROOF",
+      "latest_day": null,
+      "norad_id": 50178,
+      "precision": "UNPARSED_FORMAT",
+      "raw": "2026 Feb  5 1506"
+    },
+    {
+      "earliest_day": null,
+      "interpretation": "PHASE_END_ONLY_NOT_DECAY_OR_OPERATIONAL_PROOF",
+      "latest_day": null,
+      "norad_id": 50158,
+      "precision": "UNPARSED_FORMAT",
+      "raw": "2025 Nov 23 0254"
+    },
+    {
+      "earliest_day": null,
+      "interpretation": "PHASE_END_ONLY_NOT_DECAY_OR_OPERATIONAL_PROOF",
+      "latest_day": null,
+      "norad_id": 50157,
+      "precision": "UNPARSED_FORMAT",
+      "raw": "2025 Nov  7 0923"
+    },
+    {
+      "earliest_day": null,
+      "interpretation": "PHASE_END_ONLY_NOT_DECAY_OR_OPERATIONAL_PROOF",
+      "latest_day": null,
+      "norad_id": 50156,
+      "precision": "UNPARSED_FORMAT",
+      "raw": "2025 Dec 31 0352"
+    },
+    {
+      "earliest_day": null,
+      "interpretation": "PHASE_END_ONLY_NOT_DECAY_OR_OPERATIONAL_PROOF",
+      "latest_day": null,
+      "norad_id": 63482,
+      "precision": "UNPARSED_FORMAT",
+      "raw": "2025 Nov 12 1942"
+    },
+    {
+      "earliest_day": null,
+      "interpretation": "PHASE_END_ONLY_NOT_DECAY_OR_OPERATIONAL_PROOF",
+      "latest_day": null,
+      "norad_id": 51976,
+      "precision": "UNPARSED_FORMAT",
+      "raw": "2025 Dec 18 0845"
+    },
+    {
+      "earliest_day": null,
+      "interpretation": "PHASE_END_ONLY_NOT_DECAY_OR_OPERATIONAL_PROOF",
+      "latest_day": null,
+      "norad_id": 52089,
+      "precision": "UNCERTAIN_MARKER",
+      "raw": "2025 Dec 13 0630?"
+    },
+    {
+      "earliest_day": null,
+      "interpretation": "PHASE_END_ONLY_NOT_DECAY_OR_OPERATIONAL_PROOF",
+      "latest_day": null,
+      "norad_id": 52360,
+      "precision": "UNCERTAIN_MARKER",
+      "raw": "2025 Aug  8?"
+    },
+    {
+      "earliest_day": null,
+      "interpretation": "PHASE_END_ONLY_NOT_DECAY_OR_OPERATIONAL_PROOF",
+      "latest_day": null,
+      "norad_id": 52647,
+      "precision": "UNPARSED_FORMAT",
+      "raw": "2025 Nov 14 1848"
+    },
+    {
+      "earliest_day": null,
+      "interpretation": "PHASE_END_ONLY_NOT_DECAY_OR_OPERATIONAL_PROOF",
+      "latest_day": null,
+      "norad_id": 52575,
+      "precision": "UNPARSED_FORMAT",
+      "raw": "2026 Feb 19 1534"
+    },
+    {
+      "earliest_day": null,
+      "interpretation": "PHASE_END_ONLY_NOT_DECAY_OR_OPERATIONAL_PROOF",
+      "latest_day": null,
+      "norad_id": 52616,
+      "precision": "UNPARSED_FORMAT",
+      "raw": "2026 Feb  2 0737"
+    },
+    {
+      "earliest_day": null,
+      "interpretation": "PHASE_END_ONLY_NOT_DECAY_OR_OPERATIONAL_PROOF",
+      "latest_day": null,
+      "norad_id": 52661,
+      "precision": "UNPARSED_FORMAT",
+      "raw": "2026 Feb 17 0333"
+    },
+    {
+      "earliest_day": null,
+      "interpretation": "PHASE_END_ONLY_NOT_DECAY_OR_OPERATIONAL_PROOF",
+      "latest_day": null,
+      "norad_id": 53132,
+      "precision": "UNPARSED_FORMAT",
+      "raw": "2025 Dec 30 2231"
+    },
+    {
+      "earliest_day": null,
+      "interpretation": "PHASE_END_ONLY_NOT_DECAY_OR_OPERATIONAL_PROOF",
+      "latest_day": null,
+      "norad_id": 53157,
+      "precision": "UNCERTAIN_MARKER",
+      "raw": "2025 Aug  8?"
+    },
+    {
+      "earliest_day": null,
+      "interpretation": "PHASE_END_ONLY_NOT_DECAY_OR_OPERATIONAL_PROOF",
+      "latest_day": null,
+      "norad_id": 53659,
+      "precision": "UNPARSED_FORMAT",
+      "raw": "2026 Feb  7 0758"
+    },
+    {
+      "earliest_day": null,
+      "interpretation": "PHASE_END_ONLY_NOT_DECAY_OR_OPERATIONAL_PROOF",
+      "latest_day": null,
+      "norad_id": 53550,
+      "precision": "UNCERTAIN_MARKER",
+      "raw": "2026 Feb  8 0830?"
+    },
+    {
+      "earliest_day": null,
+      "interpretation": "PHASE_END_ONLY_NOT_DECAY_OR_OPERATIONAL_PROOF",
+      "latest_day": null,
+      "norad_id": 53407,
+      "precision": "UNPARSED_FORMAT",
+      "raw": "2025 Nov 11 0928"
+    },
+    {
+      "earliest_day": null,
+      "interpretation": "PHASE_END_ONLY_NOT_DECAY_OR_OPERATIONAL_PROOF",
+      "latest_day": null,
+      "norad_id": 53635,
+      "precision": "UNPARSED_FORMAT",
+      "raw": "2026 Feb  3 0722"
+    },
+    {
+      "earliest_day": null,
+      "interpretation": "PHASE_END_ONLY_NOT_DECAY_OR_OPERATIONAL_PROOF",
+      "latest_day": null,
+      "norad_id": 53786,
+      "precision": "UNPARSED_FORMAT",
+      "raw": "2025 Aug 23 1212"
+    },
+    {
+      "earliest_day": null,
+      "interpretation": "PHASE_END_ONLY_NOT_DECAY_OR_OPERATIONAL_PROOF",
+      "latest_day": null,
+      "norad_id": 53971,
+      "precision": "UNPARSED_FORMAT",
+      "raw": "2026 Feb 12 1620"
+    },
+    {
+      "earliest_day": null,
+      "interpretation": "PHASE_END_ONLY_NOT_DECAY_OR_OPERATIONAL_PROOF",
+      "latest_day": null,
+      "norad_id": 53737,
+      "precision": "UNPARSED_FORMAT",
+      "raw": "2026 Feb 10 1416"
+    },
+    {
+      "earliest_day": null,
+      "interpretation": "PHASE_END_ONLY_NOT_DECAY_OR_OPERATIONAL_PROOF",
+      "latest_day": null,
+      "norad_id": 53821,
+      "precision": "UNPARSED_FORMAT",
+      "raw": "2025 Aug 18 0532"
+    },
+    {
+      "earliest_day": null,
+      "interpretation": "PHASE_END_ONLY_NOT_DECAY_OR_OPERATIONAL_PROOF",
+      "latest_day": null,
+      "norad_id": 53927,
+      "precision": "UNPARSED_FORMAT",
+      "raw": "2025 Nov 17 1508"
+    },
+    {
+      "earliest_day": null,
+      "interpretation": "PHASE_END_ONLY_NOT_DECAY_OR_OPERATIONAL_PROOF",
+      "latest_day": null,
+      "norad_id": 53910,
+      "precision": "UNPARSED_FORMAT",
+      "raw": "2025 Dec 31 1353"
+    },
+    {
+      "earliest_day": null,
+      "interpretation": "PHASE_END_ONLY_NOT_DECAY_OR_OPERATIONAL_PROOF",
+      "latest_day": null,
+      "norad_id": 53983,
+      "precision": "UNPARSED_FORMAT",
+      "raw": "2026 Feb  2 1828"
+    },
+    {
+      "earliest_day": null,
+      "interpretation": "PHASE_END_ONLY_NOT_DECAY_OR_OPERATIONAL_PROOF",
+      "latest_day": null,
+      "norad_id": 54063,
+      "precision": "UNPARSED_FORMAT",
+      "raw": "2026 Feb  8 1645"
+    },
+    {
+      "earliest_day": null,
+      "interpretation": "PHASE_END_ONLY_NOT_DECAY_OR_OPERATIONAL_PROOF",
+      "latest_day": null,
+      "norad_id": 55656,
+      "precision": "UNPARSED_FORMAT",
+      "raw": "2025 Dec  2 2107"
+    },
+    {
+      "earliest_day": null,
+      "interpretation": "PHASE_END_ONLY_NOT_DECAY_OR_OPERATIONAL_PROOF",
+      "latest_day": null,
+      "norad_id": 55613,
+      "precision": "UNPARSED_FORMAT",
+      "raw": "2025 Nov 27 0336"
+    },
+    {
+      "earliest_day": null,
+      "interpretation": "PHASE_END_ONLY_NOT_DECAY_OR_OPERATIONAL_PROOF",
+      "latest_day": null,
+      "norad_id": 55776,
+      "precision": "UNCERTAIN_MARKER",
+      "raw": "2025 Dec  1 1200?"
+    },
+    {
+      "earliest_day": null,
+      "interpretation": "PHASE_END_ONLY_NOT_DECAY_OR_OPERATIONAL_PROOF",
+      "latest_day": null,
+      "norad_id": 55917,
+      "precision": "UNPARSED_FORMAT",
+      "raw": "2025 Nov 23 1144"
+    },
+    {
+      "earliest_day": null,
+      "interpretation": "PHASE_END_ONLY_NOT_DECAY_OR_OPERATIONAL_PROOF",
+      "latest_day": null,
+      "norad_id": 57265,
+      "precision": "UNCERTAIN_MARKER",
+      "raw": "2026 Feb 18 1731?"
+    },
+    {
+      "earliest_day": null,
+      "interpretation": "PHASE_END_ONLY_NOT_DECAY_OR_OPERATIONAL_PROOF",
+      "latest_day": null,
+      "norad_id": 55995,
+      "precision": "UNPARSED_FORMAT",
+      "raw": "2025 Dec 26 2011"
+    },
+    {
+      "earliest_day": null,
+      "interpretation": "PHASE_END_ONLY_NOT_DECAY_OR_OPERATIONAL_PROOF",
+      "latest_day": null,
+      "norad_id": 56817,
+      "precision": "UNPARSED_FORMAT",
+      "raw": "2026 Feb 12 1152"
+    },
+    {
+      "earliest_day": null,
+      "interpretation": "PHASE_END_ONLY_NOT_DECAY_OR_OPERATIONAL_PROOF",
+      "latest_day": null,
+      "norad_id": 57118,
+      "precision": "UNPARSED_FORMAT",
+      "raw": "2026 Mar  7 1754"
+    },
+    {
+      "earliest_day": null,
+      "interpretation": "PHASE_END_ONLY_NOT_DECAY_OR_OPERATIONAL_PROOF",
+      "latest_day": null,
+      "norad_id": 57078,
+      "precision": "UNCERTAIN_MARKER",
+      "raw": "2026 Feb  2 1200?"
+    },
+    {
+      "earliest_day": null,
+      "interpretation": "PHASE_END_ONLY_NOT_DECAY_OR_OPERATIONAL_PROOF",
+      "latest_day": null,
+      "norad_id": 56789,
+      "precision": "UNPARSED_FORMAT",
+      "raw": "2025 Sep 17 0014"
+    }
+  ],
+  "rule": "Preserve unresolved and uncertain markers; explicit partial calendar dates yield bounds, never invented exact days. GCAT DDate is phase end, not automatically physical descent."
+}

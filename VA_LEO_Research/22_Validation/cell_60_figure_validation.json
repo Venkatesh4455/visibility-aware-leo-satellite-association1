@@ -1,0 +1,22 @@
+{
+  "cell_id": "CELL_060",
+  "checkpoint_bound_inputs": 12,
+  "created_utc": "2026-12-17T19:41:48.707856+00:00",
+  "expected_signature_checks": "PASS",
+  "figure_scope": "Publication-oriented visual summaries of previously completed analyses; no new statistical inference.",
+  "figures_created": 12,
+  "formats_created": 36,
+  "formats_per_figure": [
+    "pdf",
+    "png",
+    "svg"
+  ],
+  "full_pinned_environment_verified": false,
+  "models_refit": false,
+  "output_hashes_verified": 36,
+  "predictions_rescored": false,
+  "project": "VA-LEO",
+  "splits_modified": false,
+  "status": "PASS_WITH_WARNINGS",
+  "test_used_for_model_selection": false
+}

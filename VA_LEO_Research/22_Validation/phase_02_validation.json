@@ -1,0 +1,28 @@
+{
+  "acquisition_phase_completed": true,
+  "cell_14_original_status": "WARNING",
+  "cell_15_original_status": "WARNING",
+  "cell_16_status": "WARNING",
+  "cells": [
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16
+  ],
+  "eligibility_policy": "01_Configuration/cell_16_scientific_eligibility_policy.json",
+  "full_pipeline_storage_fit": "NOT_VERIFIED",
+  "license_audit": "03_Source_Registry/cell_16_license_audit.json",
+  "next_phase_readiness": "READY_FOR_PREPROCESSING_WITH_DOCUMENTED_LIMITATIONS",
+  "phase": 2,
+  "plan_version": "1.0",
+  "project": "VA-LEO",
+  "raw_evidence_preserved": true,
+  "scheduled_checks": "PASS",
+  "scientific_model_readiness": "NOT_ESTABLISHED",
+  "status": "WARNING",
+  "warning_register": "22_Validation/cell_16_scientific_limitation_register.json"
+}

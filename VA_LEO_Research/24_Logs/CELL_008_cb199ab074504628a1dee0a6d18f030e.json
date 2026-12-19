@@ -1,0 +1,12 @@
+{
+  "cell_id": "CELL_008",
+  "details": {
+    "checkpoint_sha256": "031d93a4149251f7d21f517a59007677fcd75cf956596a171cd8740104bda4ff",
+    "status": "PASS",
+    "tests_passed": 27,
+    "tests_total": 27
+  },
+  "event": "phase_01_recovery_validated",
+  "project": "VA-LEO",
+  "utc": "2026-12-16T06:18:40.462484+00:00"
+}

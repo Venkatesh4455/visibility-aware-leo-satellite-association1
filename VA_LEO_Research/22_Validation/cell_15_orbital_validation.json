@@ -1,0 +1,111 @@
+{
+  "cell_id": "CELL_015",
+  "completed_utc": "2026-12-16T07:14:39.324630+00:00",
+  "coverage_by_max_age_hours": {
+    "collection_screen": {
+      "24": 27375,
+      "336": 27375,
+      "48": 27375,
+      "72": 27375
+    },
+    "retrospective": {
+      "24": 96388,
+      "336": 96388,
+      "48": 96388,
+      "72": 96388
+    }
+  },
+  "duplicate_extra_rows": 816,
+  "environment": {
+    "fresh_imports": "PASS",
+    "fresh_worker_required": false,
+    "git": "git version 2.43.0",
+    "git_lfs": "git-lfs/3.4.1 (GitHub; linux amd64; go 1.22.2)",
+    "initial_drift": {},
+    "max_workers": 2,
+    "pip_check": {
+      "output": "No broken requirements found.",
+      "returncode": 0
+    },
+    "python": "3.13.18",
+    "pythonhashseed_child_process_only": true,
+    "repair_count": 0,
+    "status": "PASS",
+    "versions": {
+      "duckdb": "1.3.2",
+      "jedi": "0.20.2",
+      "joblib": "1.6.0",
+      "lifelines": "0.30.3",
+      "matplotlib": "3.10.0",
+      "numpy": "2.4.6",
+      "openpyxl": "3.1.5",
+      "pandas": "2.2.3",
+      "psutil": "5.9.5",
+      "pyarrow": "23.0.1",
+      "requests": "2.34.2",
+      "scikit-learn": "1.6.1",
+      "scikit-posthocs": "0.19.0",
+      "scipy": "1.16.3",
+      "seaborn": "0.13.2",
+      "sgp4": "2.27",
+      "shap": "0.54.1",
+      "skyfield": "1.55",
+      "statsmodels": "0.15.0",
+      "tqdm": "4.67.3",
+      "xgboost": "3.4.1"
+    }
+  },
+  "execution_seconds": 256.76,
+  "history_ids_queried_or_reused": 59,
+  "history_ids_with_valid_matching_records": 59,
+  "issue_counts": {
+    "collected_after_cutoff": 400089
+  },
+  "live_storage": {
+    "account_free_bytes": 5864583476,
+    "additional_headroom_bytes": 4221309193,
+    "files": 420,
+    "mount_free_bytes": 5864706048,
+    "project_bytes": 278690807,
+    "quota_basis": "account API refresh (<=90s) less charged writes; live mount and project cap",
+    "quota_charged_bytes_before_write": 0,
+    "quota_snapshot_age_seconds": 0.192,
+    "requested_bytes": 10000000,
+    "same_account_identity_independently_verified": false
+  },
+  "plan_version": "1.0",
+  "project": "VA-LEO",
+  "quota_api_evidence": {
+    "api_calls": 4,
+    "bulk_fallback": "NONE",
+    "cache_hits": 101,
+    "policy": "live mount every bulk write; bounded account quota age; charged writes deducted; final forced API refresh",
+    "retries": 0,
+    "successful_refreshes": 4,
+    "transient_failures": [],
+    "ttl_seconds": 90.0
+  },
+  "raw_rows": 605693,
+  "reused_batches": 0,
+  "selection_counts": {
+    "collection_conflicting_newest_elements": 33,
+    "collection_no_eligible_record": 399477,
+    "collection_selected": 205367,
+    "retro_conflicting_newest_elements": 121,
+    "retro_selected": 604756
+  },
+  "semantic_counts": {
+    "collection_screen_eligible_336h": 205604,
+    "retrospective_eligible_336h": 605693,
+    "semantic_valid": 605693
+  },
+  "snapshot_count": 22,
+  "status": "WARNING",
+  "warnings": [
+    "Unresolved equal-epoch conflicts excluded from respective selection tracks.",
+    "Primary snapshot coverage is incomplete for 59 original observed IDs; targeted histories are separate and not promoted into candidate sets.",
+    "Historical collection-time exceptions screened; predictive results cannot claim contemporaneous publication availability without independent evidence.",
+    "Observation coverage under 72-hour freshness is incomplete; coverage/exclusion and sensitivity analysis required.",
+    "Historical candidate membership/operational eligibility, scientific joins and licensing scope remain pending; no real-time performance claim."
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "batches": 1,
+  "candidate_key": [
+    "utc_ts"
+  ],
+  "candidate_key_audit": {
+    "complete_key_extra_rows": 0,
+    "conflicting_complete_key_groups": 0,
+    "distinct_complete_keys": 9087,
+    "distinct_full_rows": 9087,
+    "distinct_full_rows_in_conflicting_key_groups": 0,
+    "exact_duplicate_extra_rows": 0,
+    "exact_duplicate_groups": 0,
+    "incomplete_key_rows": 0,
+    "repeated_complete_key_groups": 0,
+    "rows": 9087,
+    "rows_in_conflicting_key_groups": 0
+  },
+  "candidate_key_unique_complete": true,
+  "columns": 4,
+  "critical_fields": [
+    "utc_ts",
+    "lat",
+    "lon",
+    "pop_code"
+  ],
+  "deduplication_performed": false,
+  "fields": {
+    "lat": {
+      "arrow_type": "double",
+      "conversion_feasibility": "native_numeric",
+      "empty_string": 0,
+      "nan": 0,
+      "negative_infinity": 0,
+      "null": 0,
+      "numeric_parse_failure": 0,
+      "numeric_parse_finite": 9087,
+      "numeric_parse_nonfinite": 0,
+      "positive_infinity": 0,
+      "text_placeholder_nonmissing": 0,
+      "unusable": 0,
+      "unusable_pct": 0.0,
+      "whitespace_only": 0
+    },
+    "lon": {
+      "arrow_type": "double",
+      "conversion_feasibility": "native_numeric",
+      "empty_string": 0,
+      "nan": 0,
+      "negative_infinity": 0,
+      "null": 0,
+      "numeric_parse_failure": 0,
+      "numeric_parse_finite": 9087,
+      "numeric_parse_nonfinite": 0,
+      "positive_infinity": 0,
+      "text_placeholder_nonmissing": 0,
+      "unusable": 0,
+      "unusable_pct": 0.0,
+      "whitespace_only": 0
+    },
+    "pop_code": {
+      "arrow_type": "string",
+      "conversion_feasibility": "preserve_source_type; semantic conversion deferred",
+      "empty_string": 0,
+      "nan": 0,
+      "negative_infinity": 0,
+      "null": 0,
+      "numeric_parse_failure": 0,
+      "numeric_parse_finite": 0,
+      "numeric_parse_nonfinite": 0,
+      "positive_infinity": 0,
+      "text_placeholder_nonmissing": 0,
+      "unusable": 0,
+      "unusable_pct": 0.0,
+      "whitespace_only": 0
+    },
+    "utc_ts": {
+      "arrow_type": "int64",
+      "conversion_feasibility": "native_numeric",
+      "empty_string": 0,
+      "nan": 0,
+      "negative_infinity": 0,
+      "null": 0,
+      "numeric_parse_failure": 0,
+      "numeric_parse_finite": 9087,
+      "numeric_parse_nonfinite": 0,
+      "positive_infinity": 0,
+      "text_placeholder_nonmissing": 0,
+      "unusable": 0,
+      "unusable_pct": 0.0,
+      "whitespace_only": 0
+    }
+  },
+  "peak_arrow_batch_bytes": 330540,
+  "raw_modified": false,
+  "rows": 9087,
+  "rows_with_unusable_critical": 0,
+  "run_count_including_missing_bucket": 0,
+  "run_report": null,
+  "scientific_join_validated": false,
+  "source_sha256": "7b4f9277fcbca95b92872feaab3b03775ef7e992e5d4e81ca4dd63f4f0043957",
+  "table": "august_pop"
+}

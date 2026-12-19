@@ -1,0 +1,17 @@
+{
+  "01_Configuration/cell_20_gps_quality_policy.json": "301aeee70f25c78a2a4affa32365c5a1d25658533dbdda870f54033cb7a7295e",
+  "03_Source_Registry/cell_20_gps_trajectory_inventory.json": "88ca091558b7f79161d5736dbf2f48aed24302c44a425dc180479c21dc0f6256",
+  "06_Processed_Data/cell_20_tcp_row_quality.parquet": "9416c5db1e4419516043a902958d56c5224e3edddce7edc89ede8c4d56757e3e",
+  "06_Processed_Data/cell_20_tcp_trajectory_points.parquet": "dffadc9268ed9b887382a3cdbad39014197667e4c608baab5975ec4136affe3b",
+  "06_Processed_Data/cell_20_vm_row_quality.parquet": "6773ebae6c1d3aecbaf40537d2442042cfb1b9c4c09631bb9d89f95aff5f6dca",
+  "06_Processed_Data/cell_20_vm_trajectory_points.parquet": "d9d7ffde6313a2a2458e68c6978cc57184625a6f9c50eb8edb8dd44e92898c96",
+  "22_Validation/cell_20_august_pop_gps_quality.json": "db6251a12b3ad8fd73dba0436614afc68f20724ce29a81380170ac41b7bf8d8f",
+  "22_Validation/cell_20_gps_validation.json": "9a2e635bb35dd5c3f3caffb0fcdd26fac104047a7a25e9e709425dd52d9015fa",
+  "22_Validation/cell_20_july_pop_gps_quality.json": "6bad04a691965a0995e94269c4112c3f1e6ce2962bea92759224b52bd7bb962d",
+  "22_Validation/cell_20_numeric_range_review.json": "8a769967565043a176820fc300b9a9d4bed52ec81bfdd82dad3d11ddeda890bd",
+  "22_Validation/cell_20_tcp_gps_quality.json": "b8990eb077927e68d42aa6fb8f3b1f8d1bcc2df214dd12275dcc7e1ef411e320",
+  "22_Validation/cell_20_tcp_run_quality.json.gz": "d6b9978706526c2604b521d9df35fb72d66386a166dddb44a9c3220afe6134de",
+  "22_Validation/cell_20_vm_gps_quality.json": "5b13576e807fcd24edeb4cbe8a10e631843a7207af8b51ead2c953cc42593a3c",
+  "22_Validation/cell_20_vm_run_quality.json.gz": "7281125a1244c17ff3f57bd37dca0d29bbb145ef99ef4286e2c0ec279369bf1c",
+  "22_Validation/cell_20_warning_assessment.json": "6c2220b7f865716ad243da60a8fc21b1d7ef60cee0c99a3c800be77f6a3986dd"
+}

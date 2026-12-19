@@ -1,0 +1,21 @@
+{
+  "cc_by_4_0_reference_detected": true,
+  "commit": "9a50f2fa7620b27c629b721bdde25924a17b5ba1",
+  "limitations": [
+    "README references are not independent confirmation of rights for every file.",
+    "Separate data, code and third-party catalog terms require assessment."
+  ],
+  "mit_reference_detected": true,
+  "policy": "Keep raw measurements in private research storage; do not publish raw or third-party data until license scope and attribution requirements are verified. No license inferred from public accessibility.",
+  "project": "VA-LEO",
+  "raw_data_redistribution_authorized_by_this_check": false,
+  "readme_license_related_lines": [
+    "## License",
+    "- **Dataset** (everything under `datasets/`) — [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/). See [LICENSE-DATA](LICENSE-DATA).",
+    "- **Software** (everything under `scripts/`, `plotting/`, `utilities/`) — MIT License. See [LICENSE-CODE](LICENSE-CODE)."
+  ],
+  "readme_sha256": "57cfe97f497017683ee4e64c734cb783b6b52f7b9094a3225295e5705907cbd5",
+  "repository_license_paths": [],
+  "source": "Pinned README and Cell 10 repository inventory",
+  "status": "DOCUMENTED_PENDING_SCOPE_AUDIT"
+}

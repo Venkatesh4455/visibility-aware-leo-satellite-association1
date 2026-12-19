@@ -1,0 +1,21 @@
+{
+  "candidate_rows_checked": 33878676,
+  "collection_cutoff": "PASS",
+  "dwell_forecast_reference_gate": "PASS",
+  "feature_contract": "01_Configuration/cell_32_predictor_eligibility_policy.json",
+  "feature_scope": "Explicit allowlist; identity, targets, cohort flags and future data excluded from predictors.",
+  "future_GPS_timestamp_audit": "PASS",
+  "gps_prefix_points": 136582,
+  "horizon_group_id_lineage": "PASS_CELL26_CELL27_CELL28",
+  "limitations": [
+    "Historical publication availability unproven.",
+    "Stationary observer forecast; no future measured GPS used.",
+    "No operator ground truth or counterfactual QoS.",
+    "Training/validation/test leakage and fitted transformation audit not performed yet; scheduled Cells 41–42 and later evaluation."
+  ],
+  "observed_label_used_for_evaluation_only": true,
+  "physical_rank_and_dwell_alignment": "PASS",
+  "status": "PASS_WITH_DOCUMENTED_RESTRICTIONS",
+  "strict_retrospective_predictor_exclusion": "PASS",
+  "time_specific_TLE_lineage": "PASS"
+}

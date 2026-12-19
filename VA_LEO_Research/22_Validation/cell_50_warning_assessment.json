@@ -1,0 +1,86 @@
+{
+  "W16_assessment": "Still open; cannot be resolved by ranking analysis; preserve private-use restrictions.",
+  "W20_assessment": "Still open; Cell 55 strict past-only mobility subset remains required.",
+  "W46_assessment": "Still open; Cell 49 full-set evaluation partly mitigates candidate-set scoring concern, but tree training used negative subsampling; Cell 55 sensitivity remains necessary.",
+  "W49_DWELL_assessment": "Top-5 score ties quantified from persisted rows; full candidate censoring and missingness distribution remains unresolved.",
+  "active_warnings": [
+    {
+      "action": "Maintain restricted research use; determine redistribution permissions before any external release.",
+      "id": "W16-LICENSE",
+      "status": "OPEN"
+    },
+    {
+      "action": "Past-only mobility retained; strict-subset robustness remains scheduled for Cell 55.",
+      "id": "W20-TRAJECTORY",
+      "status": "OPEN"
+    },
+    {
+      "action": "Cell 49 evaluates full candidate sets, but RF/XGBoost were fitted using sampled negatives; training-sampling sensitivity remains Cell 55.",
+      "id": "W46-NEGATIVE-SAMPLING",
+      "status": "OPEN_PARTIALLY_MITIGATED"
+    },
+    {
+      "action": "Cell 50 audits ties in saved B04 Top-5 rows; full candidate-level censoring/missingness distribution is not present in the saved Top-5 artifact and needs a source-level audit in Cell 53/55.",
+      "id": "W49-DWELL-CENSOR-TIES",
+      "status": "OPEN_PARTIALLY_AUDITED"
+    }
+  ],
+  "cell_id": "CELL_050",
+  "documented_limitations": [
+    {
+      "detail": "Cells 33–40 used full-period descriptive/inferential information before split freezing; TEST is not pristine prospective confirmation.",
+      "id": "W41-HOLDOUT",
+      "status": "DOCUMENTED_LIMITATION_RETAINED"
+    },
+    {
+      "detail": "Temporal/run split does not establish independence across every date, geography, PoP, and satellite identity.",
+      "id": "W42-HOLDOUT-SCOPE",
+      "status": "DOCUMENTED_LIMITATION_RETAINED"
+    },
+    {
+      "detail": "Cell 43 angular-rate comparator retains observer/orbital reconstruction assumptions.",
+      "id": "W43-ANGULAR",
+      "status": "DOCUMENTED_LIMITATION_RETAINED"
+    },
+    {
+      "detail": "P01_FREE remains a fixed heuristic, not a learned or causal policy.",
+      "id": "W44-SCORE",
+      "status": "DOCUMENTED_LIMITATION_RETAINED"
+    },
+    {
+      "detail": "The virtual reader accesses snapshot-level source artifacts then filters explicit held-out group IDs.",
+      "id": "W45-HOLDOUT-IO",
+      "status": "DOCUMENTED_IMPLEMENTATION_LIMITATION_RETAINED"
+    },
+    {
+      "detail": "Cell 47 metrics were TRAIN in-sample diagnostics only.",
+      "id": "W47-IN-SAMPLE-RANKING",
+      "status": "DOCUMENTED_LIMITATION_RETAINED"
+    },
+    {
+      "detail": "Cross-model rank agreement is not temporal association persistence; Cell 51 sequential replay remains necessary.",
+      "id": "W47-CROSS-MODEL-STABILITY",
+      "status": "DOCUMENTED_SCOPE_LIMITATION_RETAINED"
+    },
+    {
+      "detail": "Two configurations per tree family were compared; search is compact, not exhaustive.",
+      "id": "W48-COMPACT-SEARCH",
+      "status": "DOCUMENTED_LIMITATION_RETAINED"
+    },
+    {
+      "detail": "Held-out TEST results are split diagnostics, not untouched confirmatory evidence because of W41.",
+      "id": "W49-TEST-INTERPRETATION",
+      "status": "DOCUMENTED_LIMITATION_RETAINED"
+    },
+    {
+      "detail": "Ranking scores are not calibrated probabilities.",
+      "id": "W49-PROBABILITY-CALIBRATION",
+      "status": "DOCUMENTED_LIMITATION_RETAINED"
+    },
+    {
+      "detail": "Inference resamples runs as clusters and uses paired run-level sign flips; interpretation remains conditional on the run-cluster sampling design.",
+      "id": "W50-CLUSTER-INFERENCE",
+      "status": "DOCUMENTED_METHOD"
+    }
+  ]
+}

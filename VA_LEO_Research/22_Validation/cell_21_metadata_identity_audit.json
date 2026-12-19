@@ -1,0 +1,36 @@
+{
+  "artifact": {
+    "bytes": 197817,
+    "path": "06_Processed_Data/cell_21_metadata_identity.parquet",
+    "readback": "PASS",
+    "rows": 4858,
+    "sha256": "25711fddf1d42139a64fcdccbfb753b65de909b8f92a6356f68ee0fbfe44c019"
+  },
+  "catalog_match_counts": {
+    "CANONICAL_ID_MATCH": 4858
+  },
+  "catalog_numeric_id_count": 67590,
+  "catalog_repeated_numeric_ids": 4,
+  "catalog_rows": 68260,
+  "catalog_sha256": "0636e7d08517568a279e946e29431810e5a0d88c08379aa9aa4c30b02edfcfee",
+  "date_unparsed_counts": {
+    "catalog_end_unparsed": 106,
+    "catalog_launch_unparsed": 0,
+    "metadata_descent_unparsed": 0,
+    "metadata_launch_unparsed": 0
+  },
+  "end_day_disagreement_counts": {
+    "False": 37,
+    "None": 4821
+  },
+  "launch_day_disagreement_counts": {
+    "False": 4858
+  },
+  "metadata_descent_nulls": 4715,
+  "metadata_rows": 4858,
+  "name_agreement_counts": {
+    "True": 4858
+  },
+  "operational_eligibility": "PENDING_CELL_27",
+  "source_sha256": "fe2c2bf1eb9860f6bf8cf64ff2126d5492842a607add303596b7e5eadd35f722"
+}

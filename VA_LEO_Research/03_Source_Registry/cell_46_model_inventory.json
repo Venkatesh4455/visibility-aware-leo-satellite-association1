@@ -1,0 +1,62 @@
+{
+  "artifacts": {
+    "random_forest_model": {
+      "bytes": 7928196,
+      "path": "06_Processed_Data/cell_46_models/random_forest.joblib",
+      "readback": "PASS",
+      "sha256": "3a5fbc703f284c24bbb5de3d20e80a9890ea71bb971d76434aa2be264ee52fd9"
+    },
+    "training_sample_audit": {
+      "bytes": 1893137,
+      "path": "06_Processed_Data/cell_46_training_sample_audit.parquet",
+      "readback": "PASS",
+      "rows": 41320,
+      "sha256": "d693f52c64a0a81c854f9f7cc3285709c67c24e1d22290c8f156a0bc1051ab7b"
+    },
+    "tree_feature_importance": {
+      "bytes": 4068,
+      "path": "06_Processed_Data/cell_46_tree_feature_importance.parquet",
+      "readback": "PASS",
+      "rows": 28,
+      "sha256": "2646ddd4313b125d4063b61d2b3ecd5d12c652ee895df66bbebea06955ca285b"
+    },
+    "xgboost_gradient_boosted_model": {
+      "bytes": 357689,
+      "path": "06_Processed_Data/cell_46_models/xgboost_gradient_boosted.json",
+      "readback": "PASS",
+      "sha256": "610416fa8e39d8bc6cd75e1fce9086aad7906ad839d2d8c70903f57b05e9703f"
+    }
+  },
+  "cell_id": "CELL_046",
+  "completed_utc": "2026-12-17T11:34:13.930297+00:00",
+  "features": [
+    "elevation_deg",
+    "slant_range_km",
+    "dwell0_seconds",
+    "heading_alignment_cos",
+    "heading_alignment_sin",
+    "observer_range_rate_proxy_mps",
+    "tle_age_hours"
+  ],
+  "models": [
+    "RandomForestClassifier",
+    "XGBClassifier"
+  ],
+  "parent_checkpoint": "23_Checkpoints/CELL_045.json",
+  "plan_version": "1.0",
+  "project": "VA-LEO",
+  "representation": "TRAIN_ONLY_CANDIDATE_SCORERS_WITH_GROUP_STRATIFIED_NEGATIVE_SUBSAMPLING",
+  "source_scope": {
+    "covered_choice_sets": 41320,
+    "full_candidate_rows": 15671917,
+    "max_tle_age_hours": 72,
+    "orbit_track": "retrospective",
+    "protocol": "primary_chronological",
+    "sampled_training_rows": 2024680,
+    "split": "TRAIN",
+    "threshold_deg": 0,
+    "train_groups": 57483
+  },
+  "test_scored": false,
+  "validation_scored": false
+}

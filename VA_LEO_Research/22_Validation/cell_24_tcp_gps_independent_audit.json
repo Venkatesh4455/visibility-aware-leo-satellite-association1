@@ -1,0 +1,111 @@
+{
+  "gps": {
+    "tcp": {
+      "jump_edges": 33622,
+      "past_only_points": 103528,
+      "points": 137150,
+      "rows": 137150,
+      "sensitivity": {
+        "gap_10s_speed_45mps": {
+          "comparable_edges": 136582,
+          "jump_edges": 50593
+        },
+        "gap_10s_speed_65mps": {
+          "comparable_edges": 136582,
+          "jump_edges": 33622
+        },
+        "gap_10s_speed_85mps": {
+          "comparable_edges": 136582,
+          "jump_edges": 304
+        },
+        "gap_30s_speed_45mps": {
+          "comparable_edges": 136582,
+          "jump_edges": 50593
+        },
+        "gap_30s_speed_65mps": {
+          "comparable_edges": 136582,
+          "jump_edges": 33622
+        },
+        "gap_30s_speed_85mps": {
+          "comparable_edges": 136582,
+          "jump_edges": 304
+        },
+        "gap_5s_speed_45mps": {
+          "comparable_edges": 136582,
+          "jump_edges": 50593
+        },
+        "gap_5s_speed_65mps": {
+          "comparable_edges": 136582,
+          "jump_edges": 33622
+        },
+        "gap_5s_speed_85mps": {
+          "comparable_edges": 136582,
+          "jump_edges": 304
+        }
+      },
+      "speed_disagreement_edges": 43816,
+      "strict_points": 69914
+    },
+    "vm": {
+      "jump_edges": 26441,
+      "past_only_points": 138568,
+      "points": 165009,
+      "rows": 165069,
+      "sensitivity": {
+        "gap_10s_speed_45mps": {
+          "comparable_edges": 163874,
+          "jump_edges": 27636
+        },
+        "gap_10s_speed_65mps": {
+          "comparable_edges": 163874,
+          "jump_edges": 26441
+        },
+        "gap_10s_speed_85mps": {
+          "comparable_edges": 163874,
+          "jump_edges": 25440
+        },
+        "gap_30s_speed_45mps": {
+          "comparable_edges": 163880,
+          "jump_edges": 27636
+        },
+        "gap_30s_speed_65mps": {
+          "comparable_edges": 163880,
+          "jump_edges": 26441
+        },
+        "gap_30s_speed_85mps": {
+          "comparable_edges": 163880,
+          "jump_edges": 25440
+        },
+        "gap_5s_speed_45mps": {
+          "comparable_edges": 163868,
+          "jump_edges": 27636
+        },
+        "gap_5s_speed_65mps": {
+          "comparable_edges": 163868,
+          "jump_edges": 26441
+        },
+        "gap_5s_speed_85mps": {
+          "comparable_edges": 163868,
+          "jump_edges": 25440
+        }
+      },
+      "speed_disagreement_edges": 59348,
+      "strict_points": 112127
+    }
+  },
+  "gps_recomputation": "PASS",
+  "speed_separation": "PASS",
+  "tcp": {
+    "coverage": {
+      "1000": 94758,
+      "2000": 95037,
+      "500": 94567
+    },
+    "distinct_primary_tcp_rows": 94587,
+    "groups": 96394,
+    "source_reuse_groups": 171
+  },
+  "tcp_independent_asof": "PASS",
+  "vm_QoS_join": "EXCLUDED",
+  "vm_temporal_recheck": "PASS"
+}

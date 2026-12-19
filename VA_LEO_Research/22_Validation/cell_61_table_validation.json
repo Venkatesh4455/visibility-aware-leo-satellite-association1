@@ -1,0 +1,21 @@
+{
+  "cell_id": "CELL_061",
+  "conditional_vs_coverage_adjusted_metrics_distinguished": true,
+  "created_utc": "2026-12-17T19:50:47.593923+00:00",
+  "csv_count": 17,
+  "excel_workbooks": 1,
+  "full_pinned_environment_verified": false,
+  "latex_count": 16,
+  "models_refit": false,
+  "new_statistical_tests": false,
+  "observed_association_proxy_disclosed": true,
+  "output_files": 35,
+  "output_hashes_verified": 35,
+  "predictions_rescored": false,
+  "project": "VA-LEO",
+  "source_artifacts_hash_verified": 16,
+  "splits_modified": false,
+  "status": "PASS_WITH_WARNINGS",
+  "tables_exported": 17,
+  "test_used_for_model_selection": false
+}

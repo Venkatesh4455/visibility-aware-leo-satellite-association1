@@ -1,0 +1,18 @@
+{
+  "01_Configuration/cell_18_provisional_cleaning_policy.json": "676a024e4951efde01aa019725cf1016f34cb954f28b824eb0e9bf5e71a16381",
+  "22_Validation/cell_18_august_pop_quality.json": "caeda7f2a9bbf2abe93144d81740468e70408d33bc287e33bc3449f885bb288b",
+  "22_Validation/cell_18_duplicate_key_audit.json": "ea84cded667d32f1e11a56dc5c6e49489802dde97c0b007796ebd4a7400fb6b0",
+  "22_Validation/cell_18_gateway_quality.json": "dd7d682a87162213d82e7a3eb6544736bda9d14a95d1d7439a6a4673cd2afd96",
+  "22_Validation/cell_18_gateway_run_missingness.json.gz": "f4bac4ef45d1a0d4b7170ca691569e03b2b522b8010505f46dffa7e93f53e640",
+  "22_Validation/cell_18_july_pop_quality.json": "baccbb7fdaf88de40fad04c912625270df0fbe4e89f71f87beaefda36a022268",
+  "22_Validation/cell_18_metadata_quality.json": "b7e2c01c8c297a4a460242343863abac6b563573e9728cd22acc8941d55ca550",
+  "22_Validation/cell_18_missingness_inventory.json": "981846de433aace1c639cd3f552d73f385a4f89df449a169d1a1202829fc3117",
+  "22_Validation/cell_18_quality_validation.json": "781ced62bd16c9587d461be9ff0a32c3d7c9902262ddb6a0f08866e6f5143aca",
+  "22_Validation/cell_18_satellite_quality.json": "41de2f18034de4d7c2cb41815e449fae6138c5b9a1a9933e8b8adcaecc7ec3e5",
+  "22_Validation/cell_18_satellite_run_missingness.json.gz": "32ce2b609db7186cfe34d61ee7f017085019b1b0494034489ed9455011236b0f",
+  "22_Validation/cell_18_tcp_quality.json": "c13cb9656b67caa0eab20ecd18451252050468a8246dbd03d3cbf8aae9fdbf20",
+  "22_Validation/cell_18_tcp_run_missingness.json.gz": "d11b058f594507b27a3cb53aae280d94e9816dcaf644db2ae3c37046d12222e5",
+  "22_Validation/cell_18_vm_quality.json": "f5a4102b79355ec817babf1a1c0a929248e6484afccb1d2ae5d3d06089a22104",
+  "22_Validation/cell_18_vm_run_missingness.json.gz": "fd55f383ebf40bb944eba10afee9b34292a175368af0fddd24a48ecc370c0c95",
+  "22_Validation/cell_18_warning_assessment.json": "e219bc1fa010c2053947a2d70f96a63c0e4caa66b1767bd2c0a0bcf995a4d3e2"
+}

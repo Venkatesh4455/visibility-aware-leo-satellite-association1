@@ -1,0 +1,972 @@
+{
+  "acquisition_sha256": "b8d8802a93d25a1c3ec5b3dc3ee6d5de9547aff8333e67e9877bb32e22952dd5",
+  "catalog_rows": 68260,
+  "column_matching_method": "exact case-insensitive aliases; absence of match is not proof of absence",
+  "commit": "9a50f2fa7620b27c629b721bdde25924a17b5ba1",
+  "files": [
+    {
+      "all_rows_decoded": true,
+      "batches_read": 1,
+      "bytes": 187928,
+      "columns": 4,
+      "created_by": "parquet-cpp-arrow version 19.0.0",
+      "drive_relative_path": "04_Raw_Primary_Data/datasets/cross_us_trip_202508/measurements/starlink_pop_codes.parquet",
+      "format_version": "2.6",
+      "kind": "parquet",
+      "max_decoded_batch_bytes": 330540,
+      "preliminary_column_name_matches": {
+        "handover": [],
+        "latency": [],
+        "pointing_geometry": [],
+        "pop": [
+          "pop_code"
+        ],
+        "satellite_identifier": [],
+        "throughput": [],
+        "timestamp": [
+          "utc_ts"
+        ],
+        "vehicle_latitude": [
+          "lat"
+        ],
+        "vehicle_longitude": [
+          "lon"
+        ],
+        "vehicle_speed": []
+      },
+      "row_group_count": 1,
+      "row_groups": [
+        {
+          "index": 0,
+          "rows": 9087,
+          "uncompressed_bytes": 247979
+        }
+      ],
+      "rows": 9087,
+      "schema": [
+        {
+          "arrow_type": "string",
+          "name": "pop_code",
+          "nullable": true
+        },
+        {
+          "arrow_type": "double",
+          "name": "lat",
+          "nullable": true
+        },
+        {
+          "arrow_type": "double",
+          "name": "lon",
+          "nullable": true
+        },
+        {
+          "arrow_type": "int64",
+          "name": "utc_ts",
+          "nullable": true
+        }
+      ],
+      "sha256": "7b4f9277fcbca95b92872feaab3b03775ef7e992e5d4e81ca4dd63f4f0043957",
+      "source_path": "datasets/cross_us_trip_202508/measurements/starlink_pop_codes.parquet",
+      "status": "PASS",
+      "warnings": []
+    },
+    {
+      "all_rows_decoded": true,
+      "batches_read": 9,
+      "bytes": 4291277,
+      "columns": 14,
+      "created_by": "parquet-cpp-arrow version 19.0.0",
+      "drive_relative_path": "04_Raw_Primary_Data/datasets/cross_us_trip_202508/measurements/tcp_downlink.parquet",
+      "format_version": "2.6",
+      "kind": "parquet",
+      "max_decoded_batch_bytes": 2411465,
+      "preliminary_column_name_matches": {
+        "handover": [],
+        "latency": [],
+        "pointing_geometry": [],
+        "pop": [],
+        "satellite_identifier": [],
+        "throughput": [],
+        "timestamp": [
+          "utc_ts"
+        ],
+        "vehicle_latitude": [
+          "gps_lat"
+        ],
+        "vehicle_longitude": [
+          "gps_lon"
+        ],
+        "vehicle_speed": [
+          "speed_mph"
+        ]
+      },
+      "row_group_count": 1,
+      "row_groups": [
+        {
+          "index": 0,
+          "rows": 137150,
+          "uncompressed_bytes": 9734904
+        }
+      ],
+      "rows": 137150,
+      "schema": [
+        {
+          "arrow_type": "double",
+          "name": "utc_ts",
+          "nullable": true
+        },
+        {
+          "arrow_type": "string",
+          "name": "local_dt",
+          "nullable": true
+        },
+        {
+          "arrow_type": "double",
+          "name": "value",
+          "nullable": true
+        },
+        {
+          "arrow_type": "int64",
+          "name": "run_id",
+          "nullable": true
+        },
+        {
+          "arrow_type": "string",
+          "name": "starlink_pop_code",
+          "nullable": true
+        },
+        {
+          "arrow_type": "string",
+          "name": "operator",
+          "nullable": true
+        },
+        {
+          "arrow_type": "uint8",
+          "name": "has_pop_transition",
+          "nullable": true
+        },
+        {
+          "arrow_type": "int64",
+          "name": "retrans",
+          "nullable": true
+        },
+        {
+          "arrow_type": "int64",
+          "name": "cwnd_kb",
+          "nullable": true
+        },
+        {
+          "arrow_type": "double",
+          "name": "speed_mph",
+          "nullable": true
+        },
+        {
+          "arrow_type": "double",
+          "name": "gps_lat",
+          "nullable": true
+        },
+        {
+          "arrow_type": "double",
+          "name": "gps_lon",
+          "nullable": true
+        },
+        {
+          "arrow_type": "string",
+          "name": "area_census",
+          "nullable": true
+        },
+        {
+          "arrow_type": "string",
+          "name": "event_labels_str",
+          "nullable": true
+        }
+      ],
+      "sha256": "14d57044db39b949d3a29f10fe884672af4284acc71ba4320f9cb6954af42353",
+      "source_path": "datasets/cross_us_trip_202508/measurements/tcp_downlink.parquet",
+      "status": "PASS",
+      "warnings": []
+    },
+    {
+      "all_rows_decoded": true,
+      "batches_read": 801,
+      "bytes": 137617178,
+      "columns": 11,
+      "created_by": "parquet-cpp-arrow version 19.0.0",
+      "drive_relative_path": "04_Raw_Primary_Data/datasets/cross_us_trip_202508/measurements/icmp_ping_to_sl_gateway.parquet",
+      "format_version": "2.6",
+      "kind": "parquet",
+      "max_decoded_batch_bytes": 1996800,
+      "preliminary_column_name_matches": {
+        "handover": [],
+        "latency": [
+          "rtt_ms"
+        ],
+        "pointing_geometry": [],
+        "pop": [],
+        "satellite_identifier": [],
+        "throughput": [],
+        "timestamp": [
+          "utc_ts"
+        ],
+        "vehicle_latitude": [],
+        "vehicle_longitude": [],
+        "vehicle_speed": []
+      },
+      "row_group_count": 13,
+      "row_groups": [
+        {
+          "index": 0,
+          "rows": 1048576,
+          "uncompressed_bytes": 53266209
+        },
+        {
+          "index": 1,
+          "rows": 1048576,
+          "uncompressed_bytes": 53250338
+        },
+        {
+          "index": 2,
+          "rows": 1048576,
+          "uncompressed_bytes": 53260719
+        },
+        {
+          "index": 3,
+          "rows": 1048576,
+          "uncompressed_bytes": 53227217
+        },
+        {
+          "index": 4,
+          "rows": 1048576,
+          "uncompressed_bytes": 53247685
+        },
+        {
+          "index": 5,
+          "rows": 1048576,
+          "uncompressed_bytes": 53250436
+        },
+        {
+          "index": 6,
+          "rows": 1048576,
+          "uncompressed_bytes": 53248268
+        },
+        {
+          "index": 7,
+          "rows": 1048576,
+          "uncompressed_bytes": 53230676
+        },
+        {
+          "index": 8,
+          "rows": 1048576,
+          "uncompressed_bytes": 53246076
+        },
+        {
+          "index": 9,
+          "rows": 1048576,
+          "uncompressed_bytes": 53201337
+        },
+        {
+          "index": 10,
+          "rows": 1048576,
+          "uncompressed_bytes": 53229192
+        },
+        {
+          "index": 11,
+          "rows": 1048576,
+          "uncompressed_bytes": 53269300
+        },
+        {
+          "index": 12,
+          "rows": 531375,
+          "uncompressed_bytes": 27334708
+        }
+      ],
+      "rows": 13114287,
+      "schema": [
+        {
+          "arrow_type": "int64",
+          "name": "utc_ts",
+          "nullable": true
+        },
+        {
+          "arrow_type": "string",
+          "name": "local_dt",
+          "nullable": true
+        },
+        {
+          "arrow_type": "double",
+          "name": "rtt_ms",
+          "nullable": true
+        },
+        {
+          "arrow_type": "int64",
+          "name": "run_id",
+          "nullable": true
+        },
+        {
+          "arrow_type": "string",
+          "name": "starlink_pop_code",
+          "nullable": true
+        },
+        {
+          "arrow_type": "string",
+          "name": "measurement",
+          "nullable": true
+        },
+        {
+          "arrow_type": "uint8",
+          "name": "has_pop_transition",
+          "nullable": true
+        },
+        {
+          "arrow_type": "int64",
+          "name": "ping_session_id",
+          "nullable": true
+        },
+        {
+          "arrow_type": "int64",
+          "name": "icmp_seq",
+          "nullable": true
+        },
+        {
+          "arrow_type": "double",
+          "name": "jitter_ms",
+          "nullable": true
+        },
+        {
+          "arrow_type": "double",
+          "name": "response_interval_ms",
+          "nullable": true
+        }
+      ],
+      "sha256": "63c54be806b4ad1c5c2c36be9d7b471ecc13c9d986fb744e107450f68181507d",
+      "source_path": "datasets/cross_us_trip_202508/measurements/icmp_ping_to_sl_gateway.parquet",
+      "status": "PASS",
+      "warnings": []
+    },
+    {
+      "all_rows_decoded": true,
+      "batches_read": 11,
+      "bytes": 2784924,
+      "columns": 11,
+      "created_by": "parquet-cpp-arrow version 19.0.0",
+      "drive_relative_path": "04_Raw_Primary_Data/datasets/cross_us_trip_202508/measurements/icmp_ping_to_vm.parquet",
+      "format_version": "2.6",
+      "kind": "parquet",
+      "max_decoded_batch_bytes": 1948518,
+      "preliminary_column_name_matches": {
+        "handover": [],
+        "latency": [],
+        "pointing_geometry": [],
+        "pop": [],
+        "satellite_identifier": [],
+        "throughput": [],
+        "timestamp": [
+          "utc_ts"
+        ],
+        "vehicle_latitude": [
+          "gps_lat"
+        ],
+        "vehicle_longitude": [
+          "gps_lon"
+        ],
+        "vehicle_speed": [
+          "speed_mph"
+        ]
+      },
+      "row_group_count": 1,
+      "row_groups": [
+        {
+          "index": 0,
+          "rows": 165069,
+          "uncompressed_bytes": 9531096
+        }
+      ],
+      "rows": 165069,
+      "schema": [
+        {
+          "arrow_type": "double",
+          "name": "utc_ts",
+          "nullable": true
+        },
+        {
+          "arrow_type": "string",
+          "name": "local_dt",
+          "nullable": true
+        },
+        {
+          "arrow_type": "double",
+          "name": "value",
+          "nullable": true
+        },
+        {
+          "arrow_type": "int64",
+          "name": "run_id",
+          "nullable": true
+        },
+        {
+          "arrow_type": "string",
+          "name": "starlink_pop_code",
+          "nullable": true
+        },
+        {
+          "arrow_type": "uint8",
+          "name": "has_pop_transition",
+          "nullable": true
+        },
+        {
+          "arrow_type": "double",
+          "name": "gps_lat",
+          "nullable": true
+        },
+        {
+          "arrow_type": "double",
+          "name": "gps_lon",
+          "nullable": true
+        },
+        {
+          "arrow_type": "double",
+          "name": "speed_mph",
+          "nullable": true
+        },
+        {
+          "arrow_type": "string",
+          "name": "area_census",
+          "nullable": true
+        },
+        {
+          "arrow_type": "string",
+          "name": "event_labels_str",
+          "nullable": true
+        }
+      ],
+      "sha256": "71c6f1604654b50b552bf1f8c9f0d873a724ff31e7a26a9961955add2846a3db",
+      "source_path": "datasets/cross_us_trip_202508/measurements/icmp_ping_to_vm.parquet",
+      "status": "PASS",
+      "warnings": []
+    },
+    {
+      "all_rows_decoded": true,
+      "batches_read": 6,
+      "bytes": 8260582,
+      "columns": 22,
+      "created_by": "parquet-cpp-arrow version 19.0.0",
+      "drive_relative_path": "04_Raw_Primary_Data/datasets/cross_us_trip_202508/measurements/starlink_satellite.parquet",
+      "format_version": "2.6",
+      "kind": "parquet",
+      "max_decoded_batch_bytes": 3349943,
+      "preliminary_column_name_matches": {
+        "handover": [
+          "handover"
+        ],
+        "latency": [],
+        "pointing_geometry": [
+          "obs_el",
+          "obs_az",
+          "calc_el",
+          "calc_az",
+          "angular_sep"
+        ],
+        "pop": [],
+        "satellite_identifier": [
+          "satellite_name"
+        ],
+        "throughput": [],
+        "timestamp": [
+          "utc_ts"
+        ],
+        "vehicle_latitude": [
+          "latitude"
+        ],
+        "vehicle_longitude": [
+          "longitude"
+        ],
+        "vehicle_speed": []
+      },
+      "row_group_count": 1,
+      "row_groups": [
+        {
+          "index": 0,
+          "rows": 98234,
+          "uncompressed_bytes": 9879197
+        }
+      ],
+      "rows": 98234,
+      "schema": [
+        {
+          "arrow_type": "int64",
+          "name": "utc_ts",
+          "nullable": true
+        },
+        {
+          "arrow_type": "int64",
+          "name": "run_id",
+          "nullable": true
+        },
+        {
+          "arrow_type": "string",
+          "name": "satellite_name",
+          "nullable": true
+        },
+        {
+          "arrow_type": "string",
+          "name": "starlink_pop_code",
+          "nullable": true
+        },
+        {
+          "arrow_type": "string",
+          "name": "measurement",
+          "nullable": true
+        },
+        {
+          "arrow_type": "string",
+          "name": "handover",
+          "nullable": true
+        },
+        {
+          "arrow_type": "int64",
+          "name": "frame_earth_x",
+          "nullable": true
+        },
+        {
+          "arrow_type": "int64",
+          "name": "frame_earth_y",
+          "nullable": true
+        },
+        {
+          "arrow_type": "int64",
+          "name": "calc_frame_earth_x",
+          "nullable": true
+        },
+        {
+          "arrow_type": "int64",
+          "name": "calc_frame_earth_y",
+          "nullable": true
+        },
+        {
+          "arrow_type": "double",
+          "name": "pixel_diff_distance",
+          "nullable": true
+        },
+        {
+          "arrow_type": "double",
+          "name": "calc_el",
+          "nullable": true
+        },
+        {
+          "arrow_type": "double",
+          "name": "calc_az",
+          "nullable": true
+        },
+        {
+          "arrow_type": "double",
+          "name": "obs_az",
+          "nullable": true
+        },
+        {
+          "arrow_type": "double",
+          "name": "obs_el",
+          "nullable": true
+        },
+        {
+          "arrow_type": "double",
+          "name": "latitude",
+          "nullable": true
+        },
+        {
+          "arrow_type": "double",
+          "name": "longitude",
+          "nullable": true
+        },
+        {
+          "arrow_type": "double",
+          "name": "altitude_meters",
+          "nullable": true
+        },
+        {
+          "arrow_type": "double",
+          "name": "angular_sep",
+          "nullable": true
+        },
+        {
+          "arrow_type": "double",
+          "name": "az_diff",
+          "nullable": true
+        },
+        {
+          "arrow_type": "double",
+          "name": "el_diff",
+          "nullable": true
+        },
+        {
+          "arrow_type": "double",
+          "name": "total_difference",
+          "nullable": true
+        }
+      ],
+      "sha256": "ad89d3a7f347c1f8f05e6621a7b26fc3066fb87e11ce8b35a0d9f59100b06803",
+      "source_path": "datasets/cross_us_trip_202508/measurements/starlink_satellite.parquet",
+      "status": "PASS",
+      "warnings": []
+    },
+    {
+      "all_rows_decoded": true,
+      "batches_read": 1,
+      "bytes": 91735,
+      "columns": 9,
+      "created_by": "parquet-cpp-arrow version 19.0.0",
+      "drive_relative_path": "04_Raw_Primary_Data/datasets/cross_us_trip_202508/measurements/satellite_metadata_lookup.parquet",
+      "format_version": "2.6",
+      "kind": "parquet",
+      "max_decoded_batch_bytes": 647143,
+      "preliminary_column_name_matches": {
+        "handover": [],
+        "latency": [],
+        "pointing_geometry": [],
+        "pop": [],
+        "satellite_identifier": [
+          "norad_id",
+          "satellite_name"
+        ],
+        "throughput": [],
+        "timestamp": [],
+        "vehicle_latitude": [],
+        "vehicle_longitude": [],
+        "vehicle_speed": []
+      },
+      "row_group_count": 1,
+      "row_groups": [
+        {
+          "index": 0,
+          "rows": 4858,
+          "uncompressed_bytes": 309029
+        }
+      ],
+      "rows": 4858,
+      "schema": [
+        {
+          "arrow_type": "string",
+          "name": "satellite_name",
+          "nullable": true
+        },
+        {
+          "arrow_type": "string",
+          "name": "generation",
+          "nullable": true
+        },
+        {
+          "arrow_type": "double",
+          "name": "inclination_deg",
+          "nullable": true
+        },
+        {
+          "arrow_type": "string",
+          "name": "satcat_name",
+          "nullable": true
+        },
+        {
+          "arrow_type": "string",
+          "name": "jcat",
+          "nullable": true
+        },
+        {
+          "arrow_type": "string",
+          "name": "norad_id",
+          "nullable": true
+        },
+        {
+          "arrow_type": "string",
+          "name": "type",
+          "nullable": true
+        },
+        {
+          "arrow_type": "string",
+          "name": "launch_date",
+          "nullable": true
+        },
+        {
+          "arrow_type": "string",
+          "name": "descent_date",
+          "nullable": true
+        }
+      ],
+      "sha256": "fe2c2bf1eb9860f6bf8cf64ff2126d5492842a607add303596b7e5eadd35f722",
+      "source_path": "datasets/cross_us_trip_202508/measurements/satellite_metadata_lookup.parquet",
+      "status": "PASS",
+      "warnings": []
+    },
+    {
+      "all_rows_decoded": true,
+      "batches_read": 1,
+      "bytes": 10063,
+      "columns": 4,
+      "created_by": "parquet-cpp-arrow version 19.0.0",
+      "drive_relative_path": "04_Raw_Primary_Data/datasets/lax_mia_trip_202507/measurements/starlink_pop_codes.parquet",
+      "format_version": "2.6",
+      "kind": "parquet",
+      "max_decoded_batch_bytes": 13788,
+      "preliminary_column_name_matches": {
+        "handover": [],
+        "latency": [],
+        "pointing_geometry": [],
+        "pop": [
+          "pop_code"
+        ],
+        "satellite_identifier": [],
+        "throughput": [],
+        "timestamp": [
+          "utc_ts"
+        ],
+        "vehicle_latitude": [
+          "lat"
+        ],
+        "vehicle_longitude": [
+          "lon"
+        ],
+        "vehicle_speed": []
+      },
+      "row_group_count": 1,
+      "row_groups": [
+        {
+          "index": 0,
+          "rows": 379,
+          "uncompressed_bytes": 9985
+        }
+      ],
+      "rows": 379,
+      "schema": [
+        {
+          "arrow_type": "string",
+          "name": "pop_code",
+          "nullable": true
+        },
+        {
+          "arrow_type": "double",
+          "name": "lat",
+          "nullable": true
+        },
+        {
+          "arrow_type": "double",
+          "name": "lon",
+          "nullable": true
+        },
+        {
+          "arrow_type": "int64",
+          "name": "utc_ts",
+          "nullable": true
+        }
+      ],
+      "sha256": "684a1ba7ed701daa54ae2416442f7430c9f6b8ecc782775b7277f5c8f35c2160",
+      "source_path": "datasets/lax_mia_trip_202507/measurements/starlink_pop_codes.parquet",
+      "status": "PASS",
+      "warnings": []
+    },
+    {
+      "all_lines_decoded": true,
+      "blank_lines": 0,
+      "bytes": 18494807,
+      "columns": 42,
+      "comment_lines": 1,
+      "drive_relative_path": "04_Raw_Primary_Data/datasets/cross_us_trip_202508/starlink/jonathon-space-archive-2026-03-19/data/satcat.tsv",
+      "example_inconsistent_line_numbers": [],
+      "inconsistent_width_rows": 0,
+      "kind": "tsv",
+      "preliminary_column_name_matches": {
+        "handover": [],
+        "latency": [],
+        "pointing_geometry": [],
+        "pop": [],
+        "satellite_identifier": [
+          "Satcat"
+        ],
+        "throughput": [],
+        "timestamp": [],
+        "vehicle_latitude": [],
+        "vehicle_longitude": [],
+        "vehicle_speed": []
+      },
+      "rows": 68260,
+      "schema": [
+        {
+          "name": "JCAT",
+          "type": "text (raw TSV)"
+        },
+        {
+          "name": "Satcat",
+          "type": "text (raw TSV)"
+        },
+        {
+          "name": "Launch_Tag",
+          "type": "text (raw TSV)"
+        },
+        {
+          "name": "Piece",
+          "type": "text (raw TSV)"
+        },
+        {
+          "name": "Type",
+          "type": "text (raw TSV)"
+        },
+        {
+          "name": "Name",
+          "type": "text (raw TSV)"
+        },
+        {
+          "name": "PLName",
+          "type": "text (raw TSV)"
+        },
+        {
+          "name": "LDate",
+          "type": "text (raw TSV)"
+        },
+        {
+          "name": "Parent",
+          "type": "text (raw TSV)"
+        },
+        {
+          "name": "SDate",
+          "type": "text (raw TSV)"
+        },
+        {
+          "name": "Primary",
+          "type": "text (raw TSV)"
+        },
+        {
+          "name": "DDate",
+          "type": "text (raw TSV)"
+        },
+        {
+          "name": "Status",
+          "type": "text (raw TSV)"
+        },
+        {
+          "name": "Dest",
+          "type": "text (raw TSV)"
+        },
+        {
+          "name": "Owner",
+          "type": "text (raw TSV)"
+        },
+        {
+          "name": "State",
+          "type": "text (raw TSV)"
+        },
+        {
+          "name": "Manufacturer",
+          "type": "text (raw TSV)"
+        },
+        {
+          "name": "Bus",
+          "type": "text (raw TSV)"
+        },
+        {
+          "name": "Motor",
+          "type": "text (raw TSV)"
+        },
+        {
+          "name": "Mass",
+          "type": "text (raw TSV)"
+        },
+        {
+          "name": "MassFlag",
+          "type": "text (raw TSV)"
+        },
+        {
+          "name": "DryMass",
+          "type": "text (raw TSV)"
+        },
+        {
+          "name": "DryFlag",
+          "type": "text (raw TSV)"
+        },
+        {
+          "name": "TotMass",
+          "type": "text (raw TSV)"
+        },
+        {
+          "name": "TotFlag",
+          "type": "text (raw TSV)"
+        },
+        {
+          "name": "Length",
+          "type": "text (raw TSV)"
+        },
+        {
+          "name": "LFlag",
+          "type": "text (raw TSV)"
+        },
+        {
+          "name": "Diameter",
+          "type": "text (raw TSV)"
+        },
+        {
+          "name": "DFlag",
+          "type": "text (raw TSV)"
+        },
+        {
+          "name": "Span",
+          "type": "text (raw TSV)"
+        },
+        {
+          "name": "SpanFlag",
+          "type": "text (raw TSV)"
+        },
+        {
+          "name": "Shape",
+          "type": "text (raw TSV)"
+        },
+        {
+          "name": "ODate",
+          "type": "text (raw TSV)"
+        },
+        {
+          "name": "Perigee",
+          "type": "text (raw TSV)"
+        },
+        {
+          "name": "PF",
+          "type": "text (raw TSV)"
+        },
+        {
+          "name": "Apogee",
+          "type": "text (raw TSV)"
+        },
+        {
+          "name": "AF",
+          "type": "text (raw TSV)"
+        },
+        {
+          "name": "Inc",
+          "type": "text (raw TSV)"
+        },
+        {
+          "name": "IF",
+          "type": "text (raw TSV)"
+        },
+        {
+          "name": "OpOrbit",
+          "type": "text (raw TSV)"
+        },
+        {
+          "name": "OQUAL",
+          "type": "text (raw TSV)"
+        },
+        {
+          "name": "AltNames",
+          "type": "text (raw TSV)"
+        }
+      ],
+      "sha256": "0636e7d08517568a279e946e29431810e5a0d88c08379aa9aa4c30b02edfcfee",
+      "source_path": "datasets/cross_us_trip_202508/starlink/jonathon-space-archive-2026-03-19/data/satcat.tsv",
+      "status": "PASS",
+      "warnings": []
+    }
+  ],
+  "full_parquet_decode": "PASS",
+  "parquet_row_groups": 19,
+  "parquet_rows_sum_not_unique_observations": 13529064,
+  "parquet_table_count": 7,
+  "plan_version": "1.0",
+  "project": "VA-LEO",
+  "scientific_semantic_validation": "PENDING",
+  "time_coverage": "NOT_PERFORMED"
+}

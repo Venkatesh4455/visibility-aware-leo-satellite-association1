@@ -1,0 +1,31 @@
+{
+  "cell_id": "CELL_048",
+  "created_utc": "2026-12-17T14:08:11.123447+00:00",
+  "features": [
+    "elevation_deg",
+    "slant_range_km",
+    "dwell0_seconds",
+    "heading_alignment_cos",
+    "heading_alignment_sin",
+    "observer_range_rate_proxy_mps",
+    "tle_age_hours"
+  ],
+  "fit_warnings": [
+    "REUSED_VERIFIED_CELL48_ALL_TRAIN_REFIT; selected parameters and final TRAIN medians unchanged."
+  ],
+  "model": "RandomForestClassifier",
+  "operator_ground_truth": "NOT_ESTABLISHED",
+  "parameters": {
+    "bootstrap": true,
+    "max_depth": 12,
+    "max_features": 0.8,
+    "max_samples": 0.8,
+    "min_samples_leaf": 40,
+    "n_estimators": 160
+  },
+  "probabilities_calibrated": false,
+  "selected_configuration": "rf_regularized",
+  "target_type": "SAME_TIMESTAMP_OBSERVED_ASSOCIATION_PROXY",
+  "training_scope": "ALL_COVERED_PRIMARY_CHRONOLOGICAL_TRAIN_GROUPS",
+  "trees_fitted": 160
+}

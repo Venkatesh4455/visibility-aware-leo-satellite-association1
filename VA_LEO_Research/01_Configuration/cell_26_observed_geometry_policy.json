@@ -1,0 +1,36 @@
+{
+  "aggregation": "row-specific error sidecar; one group median per summary; no arbitrary source selection",
+  "candidate_scope": "Cell 27 independently constructs historical candidate universe; do not use observed-label errors to choose constellation or erase candidate-recall misses",
+  "commit": "9a50f2fa7620b27c629b721bdde25924a17b5ba1",
+  "coordinate_role": "UNCONFIRMED; source observer hypothesis diagnostic only; keep original TCP-derived observer in primary reconstruction",
+  "degree_arithmetic_supported": true,
+  "geometry_validation": "comparison against estimated/source-calculated angles, not independent serving-label or sensor ground truth",
+  "gps_policy": "strict and past-only reported separately; strict retrospective uses future adjacent data and not a predictor.",
+  "horizon_policy": "Retain as disagreement evidence; no forced label/TLE changes, no native-coordinate substitution. Candidate recall must include such failures in explicit denominator; operational truth not established.",
+  "horizon_reconciliation": "derive expected count from hash-verified Cell 25 track_counts; verify saved flags, elevation and exact group/row lineage",
+  "native_coordinate_role": "unconfirmed; diagnostic hypotheses only",
+  "native_field_restriction": "No nonnegative orbital-altitude bound applied to unconfirmed native coordinate fields; no 360-degree upper bound applied to unconfirmed composite metric. Original values untouched. These fields are quarantined from model features pending independent provenance.",
+  "purpose": "observed_geometry_source_validation",
+  "raw_immutable": true,
+  "reference_source": "Pinned README hash 57cfe97f497017683ee4e64c734cb783b6b52f7b9094a3225295e5705907cbd5",
+  "revision": "1.1",
+  "scope": "observed label audit, not candidate generation or predictive features",
+  "source_angles": "native degree hypothesis tested; circular azimuth difference; no calibration or truth claim",
+  "source_features": "No native or reconstructed observed-label-specific comparison metrics approved as predictor inputs. Audit-only. No future TLE epoch, no supplementary augmentation.",
+  "thresholds": {
+    "arithmetic_abs_tolerance": 0.001,
+    "arithmetic_evidence_fraction": 0.99,
+    "elevation_thresholds_deg": [
+      0,
+      10,
+      20,
+      25,
+      30,
+      40
+    ]
+  },
+  "tracks": [
+    "retrospective",
+    "collection_screen"
+  ]
+}

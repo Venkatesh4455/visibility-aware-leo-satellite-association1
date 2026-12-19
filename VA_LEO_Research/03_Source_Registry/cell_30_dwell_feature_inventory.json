@@ -1,0 +1,1015 @@
+{
+  "candidate_rows": 33878676,
+  "cell_id": "CELL_030",
+  "encoding": {
+    "0_to_900": "predicted crossing in seconds, rounded",
+    "65533": "initial elevation below threshold (not eligible)",
+    "65534": "no sampled crossing through 900s (right-censored lower bound)",
+    "65535": "invalid propagation or geometry before crossing (missing prediction)"
+  },
+  "group_dwell_artifact": {
+    "bytes": 2814805,
+    "path": "06_Processed_Data/cell_30_group_dwell_features.parquet",
+    "readback": "PASS",
+    "rows": 192788,
+    "sha256": "008504cb990cf38be1f5aa01b36acd5538b2001b898a22991ba52c48b7a68aa7"
+  },
+  "group_rows": 192788,
+  "join_contract": "Explicit zero-based source_row_ordinal, exact source SHA-256; no filtering/reordering before join",
+  "parts": [
+    {
+      "dwell_artifact": {
+        "bytes": 3551626,
+        "path": "06_Processed_Data/cell_30_snapshot_01_candidate_dwell.parquet",
+        "readback": "PASS",
+        "rows": 642222,
+        "sha256": "5ffae864dbd99d243cee0a00e2913df60b4710187ebfccfd0dd0ce14fad5c5e7"
+      },
+      "group_artifact": {
+        "bytes": 60768,
+        "path": "06_Processed_Data/cell_30_snapshot_01_group_dwell.parquet",
+        "readback": "PASS",
+        "rows": 3678,
+        "sha256": "5ad49819556a280aa2400e1a2ba40a785781f5e96781c0c1a32f0f2ee13d091a"
+      },
+      "rank_artifact": {
+        "bytes": 4133241,
+        "path": "06_Processed_Data/cell_29_snapshot_01_candidate_ranks.parquet",
+        "readback": "PASS",
+        "rows": 642222,
+        "sha256": "9edd6416ab181ffaab9b5283874321c95463f7f8bde3b2feb59e87fe4e4ba02a"
+      },
+      "snapshot_utc": "2025-08-04T12:00:00Z",
+      "source_candidate_artifact": {
+        "bytes": 16480948,
+        "path": "06_Processed_Data/cell_28_snapshot_01_visible_candidates.parquet",
+        "readback": "PASS",
+        "rows": 642222,
+        "sha256": "31d82b36253617b9dde4013b872f342f58f730b8d41061ea40de848a741d734f"
+      },
+      "source_group_artifact": {
+        "bytes": 120270,
+        "path": "06_Processed_Data/cell_28_snapshot_01_group_visibility.parquet",
+        "readback": "PASS",
+        "rows": 3678,
+        "sha256": "2a44af1d08225aad0b99dc5941d1b5943e6a51f0c4202325de34ab6254515fea"
+      },
+      "universe_artifact": {
+        "bytes": 2797255,
+        "path": "06_Processed_Data/cell_27_snapshot_01_candidate_universe.parquet",
+        "readback": "PASS",
+        "rows": 35382,
+        "sha256": "e47bb7ed31d151e0f8129d62dc5850b2f5b9075a084b73d72bde9e6124a7ac9f"
+      }
+    },
+    {
+      "dwell_artifact": {
+        "bytes": 14331747,
+        "path": "06_Processed_Data/cell_30_snapshot_02_candidate_dwell.parquet",
+        "readback": "PASS",
+        "rows": 2592129,
+        "sha256": "4d1c06b354b3296ee27e88f429bfbebf98e94e846c1e47efff6d9da019d58202"
+      },
+      "group_artifact": {
+        "bytes": 173662,
+        "path": "06_Processed_Data/cell_30_snapshot_02_group_dwell.parquet",
+        "readback": "PASS",
+        "rows": 15702,
+        "sha256": "b27cb1a96d8dbebbea5b5d5888828fd5f16fb267caccc7eb5e2a4b250fec3d5b"
+      },
+      "rank_artifact": {
+        "bytes": 16828872,
+        "path": "06_Processed_Data/cell_29_snapshot_02_candidate_ranks.parquet",
+        "readback": "PASS",
+        "rows": 2592129,
+        "sha256": "1401d554afbc21d1f825be59a14ebb05dd08167be968275a16f7db5860b72e54"
+      },
+      "snapshot_utc": "2025-08-04T18:00:00Z",
+      "source_candidate_artifact": {
+        "bytes": 72468954,
+        "path": "06_Processed_Data/cell_28_snapshot_02_visible_candidates.parquet",
+        "readback": "PASS",
+        "rows": 2592129,
+        "sha256": "eaadfde742bc9621218f11637361828b4268d7848d6f6b66b0bccf2e748202d5"
+      },
+      "source_group_artifact": {
+        "bytes": 390453,
+        "path": "06_Processed_Data/cell_28_snapshot_02_group_visibility.parquet",
+        "readback": "PASS",
+        "rows": 15702,
+        "sha256": "79f331099ec512a3d393c288b5341fd488b709cde62edebe9de91ce448da3fc9"
+      },
+      "universe_artifact": {
+        "bytes": 2767637,
+        "path": "06_Processed_Data/cell_27_snapshot_02_candidate_universe.parquet",
+        "readback": "PASS",
+        "rows": 29283,
+        "sha256": "7134e38ea0e0ddd76ee6c00e101b4a0972fa25f27f0881003034316645f3300a"
+      }
+    },
+    {
+      "dwell_artifact": {
+        "bytes": 5050862,
+        "path": "06_Processed_Data/cell_30_snapshot_03_candidate_dwell.parquet",
+        "readback": "PASS",
+        "rows": 904847,
+        "sha256": "710c46d4fcdd60b8067e90b97df5d7f47596683c102516ad19530200a7caf7e2"
+      },
+      "group_artifact": {
+        "bytes": 88123,
+        "path": "06_Processed_Data/cell_30_snapshot_03_group_dwell.parquet",
+        "readback": "PASS",
+        "rows": 5962,
+        "sha256": "9c193efa60858830f17b83aba479f55b3a9c9cb6f7162a9be463dcc2c356de31"
+      },
+      "rank_artifact": {
+        "bytes": 5873536,
+        "path": "06_Processed_Data/cell_29_snapshot_03_candidate_ranks.parquet",
+        "readback": "PASS",
+        "rows": 904847,
+        "sha256": "0cd8c56ba75e6e72a56cc199d5c0f0e8fe92d45513532ee12dbb186d377d98f4"
+      },
+      "snapshot_utc": "2025-08-05T12:00:00Z",
+      "source_candidate_artifact": {
+        "bytes": 23752989,
+        "path": "06_Processed_Data/cell_28_snapshot_03_visible_candidates.parquet",
+        "readback": "PASS",
+        "rows": 904847,
+        "sha256": "e7967b2dcdac5e9c8bd8e5c5c3c25297dcbbf3bf893650ee7b663cf95e74f0be"
+      },
+      "source_group_artifact": {
+        "bytes": 166932,
+        "path": "06_Processed_Data/cell_28_snapshot_03_group_visibility.parquet",
+        "readback": "PASS",
+        "rows": 5962,
+        "sha256": "8afe61a81d58f62cdea1cae5bc1781943911282d94569a17a3e19d874c51824f"
+      },
+      "universe_artifact": {
+        "bytes": 2844554,
+        "path": "06_Processed_Data/cell_27_snapshot_03_candidate_universe.parquet",
+        "readback": "PASS",
+        "rows": 36466,
+        "sha256": "3c6f18c21355edda060fce3477706ced0274378aa239a15db1827aef58e34a28"
+      }
+    },
+    {
+      "dwell_artifact": {
+        "bytes": 17065993,
+        "path": "06_Processed_Data/cell_30_snapshot_04_candidate_dwell.parquet",
+        "readback": "PASS",
+        "rows": 3041902,
+        "sha256": "b5d45bee9e07bef7521f694e489030d847d33181bde8fadf50fbd9080f047d1a"
+      },
+      "group_artifact": {
+        "bytes": 238397,
+        "path": "06_Processed_Data/cell_30_snapshot_04_group_dwell.parquet",
+        "readback": "PASS",
+        "rows": 15496,
+        "sha256": "117af2c71e6e71c9b62b456d4e96f8b869df2b7e3e4212a186d222973964d9f6"
+      },
+      "rank_artifact": {
+        "bytes": 19015332,
+        "path": "06_Processed_Data/cell_29_snapshot_04_candidate_ranks.parquet",
+        "readback": "PASS",
+        "rows": 3041902,
+        "sha256": "ef203141701d2fdc4abce0e1091d66b1feb0c9826c3633771e39ffe9c4782844"
+      },
+      "snapshot_utc": "2025-08-05T18:00:00Z",
+      "source_candidate_artifact": {
+        "bytes": 82501819,
+        "path": "06_Processed_Data/cell_28_snapshot_04_visible_candidates.parquet",
+        "readback": "PASS",
+        "rows": 3041902,
+        "sha256": "e5e16013887a8b21e16c35f3a299161924178b14d5be26e6e853b44d12ac3ec7"
+      },
+      "source_group_artifact": {
+        "bytes": 424684,
+        "path": "06_Processed_Data/cell_28_snapshot_04_group_visibility.parquet",
+        "readback": "PASS",
+        "rows": 15496,
+        "sha256": "6c243003dd5e6c894fb6812e9fb16d147b863e4842a6ebb382d6648d4a0dadf1"
+      },
+      "universe_artifact": {
+        "bytes": 2887992,
+        "path": "06_Processed_Data/cell_27_snapshot_04_candidate_universe.parquet",
+        "readback": "PASS",
+        "rows": 36856,
+        "sha256": "2f66bd57ea7f5a3e9efefafed055d85fd5e4e5fbce6da973298e2e9ba784dc89"
+      }
+    },
+    {
+      "dwell_artifact": {
+        "bytes": 11350190,
+        "path": "06_Processed_Data/cell_30_snapshot_05_candidate_dwell.parquet",
+        "readback": "PASS",
+        "rows": 2028933,
+        "sha256": "9ced0fee46bb0165e677332bb407564fdac0b6de7346f2487f342707faae3c06"
+      },
+      "group_artifact": {
+        "bytes": 182517,
+        "path": "06_Processed_Data/cell_30_snapshot_05_group_dwell.parquet",
+        "readback": "PASS",
+        "rows": 13490,
+        "sha256": "555b445dd03e153b65b22e8162fae80549ad2a25fbd24af5bfeea0784c083326"
+      },
+      "rank_artifact": {
+        "bytes": 13138947,
+        "path": "06_Processed_Data/cell_29_snapshot_05_candidate_ranks.parquet",
+        "readback": "PASS",
+        "rows": 2028933,
+        "sha256": "2c6960a518c644ea5154aac4e75ba6896c5597498d3e746b81108936aca754f6"
+      },
+      "snapshot_utc": "2025-08-06T12:00:00Z",
+      "source_candidate_artifact": {
+        "bytes": 51490798,
+        "path": "06_Processed_Data/cell_28_snapshot_05_visible_candidates.parquet",
+        "readback": "PASS",
+        "rows": 2028933,
+        "sha256": "97da7eb910d691e4202cfc9d4bf03b739613c13a3f8e7b0b0a731c23379f14ba"
+      },
+      "source_group_artifact": {
+        "bytes": 326840,
+        "path": "06_Processed_Data/cell_28_snapshot_05_group_visibility.parquet",
+        "readback": "PASS",
+        "rows": 13490,
+        "sha256": "414fa0a3a9ee3193cd80bbe4857eb350f36100d85cc0702606df4812f87ab4f3"
+      },
+      "universe_artifact": {
+        "bytes": 2920515,
+        "path": "06_Processed_Data/cell_27_snapshot_05_candidate_universe.parquet",
+        "readback": "PASS",
+        "rows": 43511,
+        "sha256": "58ad4a604e0e356b500c623e4cfc8f71895c3ecabe2cf53399c6cb14062c25fa"
+      }
+    },
+    {
+      "dwell_artifact": {
+        "bytes": 12731937,
+        "path": "06_Processed_Data/cell_30_snapshot_06_candidate_dwell.parquet",
+        "readback": "PASS",
+        "rows": 2282118,
+        "sha256": "c1ee0bc0438218d62126ca9dec55d19ec5210442fd9f437a43a07b6ae97ae6c0"
+      },
+      "group_artifact": {
+        "bytes": 145774,
+        "path": "06_Processed_Data/cell_30_snapshot_06_group_dwell.parquet",
+        "readback": "PASS",
+        "rows": 8234,
+        "sha256": "f52dbd4ae77a1fc2e4eacae38e4e1b08b057c63ad2d9799b83eb919c0fdf44bf"
+      },
+      "rank_artifact": {
+        "bytes": 14756510,
+        "path": "06_Processed_Data/cell_29_snapshot_06_candidate_ranks.parquet",
+        "readback": "PASS",
+        "rows": 2282118,
+        "sha256": "1b013dab13aae251ecac81b5add91e984e63d64a2a1deb4a27806c6030d96baf"
+      },
+      "snapshot_utc": "2025-08-06T18:00:00Z",
+      "source_candidate_artifact": {
+        "bytes": 58236749,
+        "path": "06_Processed_Data/cell_28_snapshot_06_visible_candidates.parquet",
+        "readback": "PASS",
+        "rows": 2282118,
+        "sha256": "530842351afb8af3323a990ba9b4b6706fcfea3fd35982746285f3a0c3a0c177"
+      },
+      "source_group_artifact": {
+        "bytes": 254337,
+        "path": "06_Processed_Data/cell_28_snapshot_06_group_visibility.parquet",
+        "readback": "PASS",
+        "rows": 8234,
+        "sha256": "8baa55db7b4e27cd45baeab3ca1607bd9a1f50495a334d4ff529fc9c3536fb79"
+      },
+      "universe_artifact": {
+        "bytes": 2969297,
+        "path": "06_Processed_Data/cell_27_snapshot_06_candidate_universe.parquet",
+        "readback": "PASS",
+        "rows": 43495,
+        "sha256": "03e5fd58774134893f468ffaa196f974d24b08e883a39029e7c453f4ae318658"
+      }
+    },
+    {
+      "dwell_artifact": {
+        "bytes": 4314408,
+        "path": "06_Processed_Data/cell_30_snapshot_07_candidate_dwell.parquet",
+        "readback": "PASS",
+        "rows": 779321,
+        "sha256": "a71d281683e9a3015a1a0785e27abd7e8de11d9acc1291765f5e9487a62c12ff"
+      },
+      "group_artifact": {
+        "bytes": 73423,
+        "path": "06_Processed_Data/cell_30_snapshot_07_group_dwell.parquet",
+        "readback": "PASS",
+        "rows": 4862,
+        "sha256": "38e8bb0cce14972c7c20958f778a79dfebd1d4de90521306aa39e7b8b2cd23d7"
+      },
+      "rank_artifact": {
+        "bytes": 5036337,
+        "path": "06_Processed_Data/cell_29_snapshot_07_candidate_ranks.parquet",
+        "readback": "PASS",
+        "rows": 779321,
+        "sha256": "0ee9d0d6a4a5c426bac5205fefb8ee87a9a5b192ab02cfa379bf460aea053589"
+      },
+      "snapshot_utc": "2025-08-07T12:00:00Z",
+      "source_candidate_artifact": {
+        "bytes": 19999622,
+        "path": "06_Processed_Data/cell_28_snapshot_07_visible_candidates.parquet",
+        "readback": "PASS",
+        "rows": 779321,
+        "sha256": "766605d92aa567842a3e0c62e7844f3356fc7c30c20b25e5a05557a56315a6fc"
+      },
+      "source_group_artifact": {
+        "bytes": 144027,
+        "path": "06_Processed_Data/cell_28_snapshot_07_group_visibility.parquet",
+        "readback": "PASS",
+        "rows": 4862,
+        "sha256": "f449414c935e0dfed512241beddcd7016105df8ca82a57648685627a15c00a86"
+      },
+      "universe_artifact": {
+        "bytes": 2855209,
+        "path": "06_Processed_Data/cell_27_snapshot_07_candidate_universe.parquet",
+        "readback": "PASS",
+        "rows": 38435,
+        "sha256": "506d83439a7d7e31e08dee8de624b09660ffb25553e0e59f224041c346128d71"
+      }
+    },
+    {
+      "dwell_artifact": {
+        "bytes": 18089344,
+        "path": "06_Processed_Data/cell_30_snapshot_08_candidate_dwell.parquet",
+        "readback": "PASS",
+        "rows": 3186809,
+        "sha256": "346a42050170acf50444467250b7b31fea1f4b95dcc6900a697dfb85a59990d8"
+      },
+      "group_artifact": {
+        "bytes": 253044,
+        "path": "06_Processed_Data/cell_30_snapshot_08_group_dwell.parquet",
+        "readback": "PASS",
+        "rows": 16838,
+        "sha256": "9df09beba87c1ae6ff4c7ff3f2468ef715b9a3f2d7f758a64909a0e23f7fcfd6"
+      },
+      "rank_artifact": {
+        "bytes": 20003644,
+        "path": "06_Processed_Data/cell_29_snapshot_08_candidate_ranks.parquet",
+        "readback": "PASS",
+        "rows": 3186809,
+        "sha256": "6b43fe7d8fcbfa2a6eef0f69a6001870b19a51f16c5f2ed8caf64f681147229d"
+      },
+      "snapshot_utc": "2025-08-07T18:00:00Z",
+      "source_candidate_artifact": {
+        "bytes": 83903177,
+        "path": "06_Processed_Data/cell_28_snapshot_08_visible_candidates.parquet",
+        "readback": "PASS",
+        "rows": 3186809,
+        "sha256": "9fdc1f5d471d7b986c8b628fa03e605c5dfc5ac1d212f2883a0c6fc8d6b1de2c"
+      },
+      "source_group_artifact": {
+        "bytes": 469676,
+        "path": "06_Processed_Data/cell_28_snapshot_08_group_visibility.parquet",
+        "readback": "PASS",
+        "rows": 16838,
+        "sha256": "3905822d208d3b054e9f2ecd900d7e5a8ae80b5a19f0d8dbd46ba25ddc75c852"
+      },
+      "universe_artifact": {
+        "bytes": 2855159,
+        "path": "06_Processed_Data/cell_27_snapshot_08_candidate_universe.parquet",
+        "readback": "PASS",
+        "rows": 35015,
+        "sha256": "81aff10876bf7af7514ee0647750020cf9010d4ce14f3fc9f2ae463344c9cce7"
+      }
+    },
+    {
+      "dwell_artifact": {
+        "bytes": 335422,
+        "path": "06_Processed_Data/cell_30_snapshot_09_candidate_dwell.parquet",
+        "readback": "PASS",
+        "rows": 63167,
+        "sha256": "05ad6e1f841bbc666a1db7554d6faa9f58f97ca81fca8e66b27507798b718f4a"
+      },
+      "group_artifact": {
+        "bytes": 14385,
+        "path": "06_Processed_Data/cell_30_snapshot_09_group_dwell.parquet",
+        "readback": "PASS",
+        "rows": 360,
+        "sha256": "8356404d01c195ac6dee56629cc7e2963f5c70bd2ae23cccafc5d72c57e7eb38"
+      },
+      "rank_artifact": {
+        "bytes": 391162,
+        "path": "06_Processed_Data/cell_29_snapshot_09_candidate_ranks.parquet",
+        "readback": "PASS",
+        "rows": 63167,
+        "sha256": "1d41f5bd9a86b2a3a0ebef47222083dfb92e01caf6467743167823ff62116b6d"
+      },
+      "snapshot_utc": "2025-08-08T00:00:00Z",
+      "source_candidate_artifact": {
+        "bytes": 1822260,
+        "path": "06_Processed_Data/cell_28_snapshot_09_visible_candidates.parquet",
+        "readback": "PASS",
+        "rows": 63167,
+        "sha256": "2cfd5a6d3c01ef9871632227107246a3670e44f60ce84bc605f89cfbeba41c80"
+      },
+      "source_group_artifact": {
+        "bytes": 41516,
+        "path": "06_Processed_Data/cell_28_snapshot_09_group_visibility.parquet",
+        "readback": "PASS",
+        "rows": 360,
+        "sha256": "28a172f9c342bb8bbd7fbd40311858cb6aad1229f56ffdb67a3772ff05ca7080"
+      },
+      "universe_artifact": {
+        "bytes": 2755092,
+        "path": "06_Processed_Data/cell_27_snapshot_09_candidate_universe.parquet",
+        "readback": "PASS",
+        "rows": 31014,
+        "sha256": "4aeb0df438b22aa32c3feb097e6c1f9456291a0a1b6a7c9aed6648e362356969"
+      }
+    },
+    {
+      "dwell_artifact": {
+        "bytes": 2855301,
+        "path": "06_Processed_Data/cell_30_snapshot_10_candidate_dwell.parquet",
+        "readback": "PASS",
+        "rows": 521810,
+        "sha256": "d836e1e664cc3823b0b871f1ba309b5223b77a1870b4ea54aa3e9992f3956e01"
+      },
+      "group_artifact": {
+        "bytes": 49328,
+        "path": "06_Processed_Data/cell_30_snapshot_10_group_dwell.parquet",
+        "readback": "PASS",
+        "rows": 2704,
+        "sha256": "33f39de3c62b6b0ba0eb1a05105b679ceca314ea42fff5b48fc0818855ab0b10"
+      },
+      "rank_artifact": {
+        "bytes": 3326271,
+        "path": "06_Processed_Data/cell_29_snapshot_10_candidate_ranks.parquet",
+        "readback": "PASS",
+        "rows": 521810,
+        "sha256": "288a01fa967de6659bd9ce20b37f1b01a46455f1ba0dbca637ec78efa0030219"
+      },
+      "snapshot_utc": "2025-08-08T12:00:00Z",
+      "source_candidate_artifact": {
+        "bytes": 13483443,
+        "path": "06_Processed_Data/cell_28_snapshot_10_visible_candidates.parquet",
+        "readback": "PASS",
+        "rows": 521810,
+        "sha256": "ff398471149aac889747e91909150dfab522ae0709afe7dc11eff94af50355e9"
+      },
+      "source_group_artifact": {
+        "bytes": 96439,
+        "path": "06_Processed_Data/cell_28_snapshot_10_group_visibility.parquet",
+        "readback": "PASS",
+        "rows": 2704,
+        "sha256": "9f33edee965e79ec91d000946802421c732da202d38f9fb10fa6f5cd263204ff"
+      },
+      "universe_artifact": {
+        "bytes": 2891574,
+        "path": "06_Processed_Data/cell_27_snapshot_10_candidate_universe.parquet",
+        "readback": "PASS",
+        "rows": 40504,
+        "sha256": "63fba573e715beca8ab1d508323e8389e07fcf8cb22d4c349e3019f621cc9a4c"
+      }
+    },
+    {
+      "dwell_artifact": {
+        "bytes": 16205636,
+        "path": "06_Processed_Data/cell_30_snapshot_11_candidate_dwell.parquet",
+        "readback": "PASS",
+        "rows": 2868106,
+        "sha256": "138dc98da0eaa15d3e29279c5ac6d3922e736cc0d63a37ce949ade80472a2026"
+      },
+      "group_artifact": {
+        "bytes": 252769,
+        "path": "06_Processed_Data/cell_30_snapshot_11_group_dwell.parquet",
+        "readback": "PASS",
+        "rows": 17238,
+        "sha256": "73136823b56f339f4c8e42f49896c48e10efebd25e0c1d6e1dd5284f10c07d09"
+      },
+      "rank_artifact": {
+        "bytes": 18021498,
+        "path": "06_Processed_Data/cell_29_snapshot_11_candidate_ranks.parquet",
+        "readback": "PASS",
+        "rows": 2868106,
+        "sha256": "b138db25128b5296395217f818ec97e2c30602029139695254a70084ab5247e5"
+      },
+      "snapshot_utc": "2025-08-08T18:00:00Z",
+      "source_candidate_artifact": {
+        "bytes": 78700505,
+        "path": "06_Processed_Data/cell_28_snapshot_11_visible_candidates.parquet",
+        "readback": "PASS",
+        "rows": 2868106,
+        "sha256": "10af7361527eda7e4a6c08e6b3ffbc821ead7adc226aa1b9100c6ea70295a1b8"
+      },
+      "source_group_artifact": {
+        "bytes": 471993,
+        "path": "06_Processed_Data/cell_28_snapshot_11_group_visibility.parquet",
+        "readback": "PASS",
+        "rows": 17238,
+        "sha256": "47ecf57333391638438a37addfa5eae36ca93aa573d3242ad8642a06cf1a53e3"
+      },
+      "universe_artifact": {
+        "bytes": 2916486,
+        "path": "06_Processed_Data/cell_27_snapshot_11_candidate_universe.parquet",
+        "readback": "PASS",
+        "rows": 37579,
+        "sha256": "5b9a99fcb026bfa2b192eca9c94d70167f2af8c9e2f66852caffff9b4b1b1d56"
+      }
+    },
+    {
+      "dwell_artifact": {
+        "bytes": 389134,
+        "path": "06_Processed_Data/cell_30_snapshot_12_candidate_dwell.parquet",
+        "readback": "PASS",
+        "rows": 74103,
+        "sha256": "ee5ac6bd539b9f43cf090549e8476b361374a70f9b1e29f70675d8cb526b0cad"
+      },
+      "group_artifact": {
+        "bytes": 15304,
+        "path": "06_Processed_Data/cell_30_snapshot_12_group_dwell.parquet",
+        "readback": "PASS",
+        "rows": 384,
+        "sha256": "26b6cec8b1e130ec544c184af78f5129362ca9ac996562db280268c975284aaa"
+      },
+      "rank_artifact": {
+        "bytes": 462636,
+        "path": "06_Processed_Data/cell_29_snapshot_12_candidate_ranks.parquet",
+        "readback": "PASS",
+        "rows": 74103,
+        "sha256": "8b0bce50098552cae8da57c2f27854760e6491e127c1ea4de2a88cc83928b279"
+      },
+      "snapshot_utc": "2025-08-09T00:00:00Z",
+      "source_candidate_artifact": {
+        "bytes": 2173630,
+        "path": "06_Processed_Data/cell_28_snapshot_12_visible_candidates.parquet",
+        "readback": "PASS",
+        "rows": 74103,
+        "sha256": "0556369af81af99e8fcf8a2730133d5c01d196289568f42b06e90db47b14cddc"
+      },
+      "source_group_artifact": {
+        "bytes": 41758,
+        "path": "06_Processed_Data/cell_28_snapshot_12_group_visibility.parquet",
+        "readback": "PASS",
+        "rows": 384,
+        "sha256": "4b5c93d906da44590cda78174c793b1ec41f12a54567afaaacf2d0991f91c3cf"
+      },
+      "universe_artifact": {
+        "bytes": 2819069,
+        "path": "06_Processed_Data/cell_27_snapshot_12_candidate_universe.parquet",
+        "readback": "PASS",
+        "rows": 32416,
+        "sha256": "39dcb89ed0e10d66543ae194c8c92575a9b1f879616e6929aae3b1de0ed5a2cf"
+      }
+    },
+    {
+      "dwell_artifact": {
+        "bytes": 6076884,
+        "path": "06_Processed_Data/cell_30_snapshot_13_candidate_dwell.parquet",
+        "readback": "PASS",
+        "rows": 1078146,
+        "sha256": "2b750b1da8c8411c1eaaa619082d8ca37b002bb700f142d2b71fa966618d513a"
+      },
+      "group_artifact": {
+        "bytes": 109172,
+        "path": "06_Processed_Data/cell_30_snapshot_13_group_dwell.parquet",
+        "readback": "PASS",
+        "rows": 8514,
+        "sha256": "933934cc72345383c8e8062da9816f71ebc2c61ecb8293d4ddf00448255015ef"
+      },
+      "rank_artifact": {
+        "bytes": 7059999,
+        "path": "06_Processed_Data/cell_29_snapshot_13_candidate_ranks.parquet",
+        "readback": "PASS",
+        "rows": 1078146,
+        "sha256": "d45d9cbb5c365d6284ed2ded320e675f5d68711faafbb08160dcbf0ce236c16b"
+      },
+      "snapshot_utc": "2025-08-09T12:00:00Z",
+      "source_candidate_artifact": {
+        "bytes": 27800588,
+        "path": "06_Processed_Data/cell_28_snapshot_13_visible_candidates.parquet",
+        "readback": "PASS",
+        "rows": 1078146,
+        "sha256": "f42c3fbb0e469388c383ad531e137b0a61645948e55902f479b99bf0eb65adda"
+      },
+      "source_group_artifact": {
+        "bytes": 203770,
+        "path": "06_Processed_Data/cell_28_snapshot_13_group_visibility.parquet",
+        "readback": "PASS",
+        "rows": 8514,
+        "sha256": "03ccac5cf02da1d4005a5a3ab073e7841edb1e9d9db1130b372a54b486203baf"
+      },
+      "universe_artifact": {
+        "bytes": 2897139,
+        "path": "06_Processed_Data/cell_27_snapshot_13_candidate_universe.parquet",
+        "readback": "PASS",
+        "rows": 39262,
+        "sha256": "98634ce369df34ca488c8941d42b2b39b96ff69706e244ce7555fd348f426737"
+      }
+    },
+    {
+      "dwell_artifact": {
+        "bytes": 17058376,
+        "path": "06_Processed_Data/cell_30_snapshot_14_candidate_dwell.parquet",
+        "readback": "PASS",
+        "rows": 3010059,
+        "sha256": "95c985e0ee420cfe2b34e65d850349903f9b7d5e37043e184cde24ab46b35c71"
+      },
+      "group_artifact": {
+        "bytes": 260131,
+        "path": "06_Processed_Data/cell_30_snapshot_14_group_dwell.parquet",
+        "readback": "PASS",
+        "rows": 17452,
+        "sha256": "95b8692159a72f23bc5de0dc525b752839438308c7f65e4375b1dcd67d7e373f"
+      },
+      "rank_artifact": {
+        "bytes": 18913560,
+        "path": "06_Processed_Data/cell_29_snapshot_14_candidate_ranks.parquet",
+        "readback": "PASS",
+        "rows": 3010059,
+        "sha256": "9f8de326b676a5f134e887d10403ab67656cecafbc6bdc10b0425df1d32fbcb2"
+      },
+      "snapshot_utc": "2025-08-09T18:00:00Z",
+      "source_candidate_artifact": {
+        "bytes": 80060571,
+        "path": "06_Processed_Data/cell_28_snapshot_14_visible_candidates.parquet",
+        "readback": "PASS",
+        "rows": 3010059,
+        "sha256": "6c10ae94cc74e3316a036666db50efed04aa6878243ed95bec98713bd87523cf"
+      },
+      "source_group_artifact": {
+        "bytes": 475287,
+        "path": "06_Processed_Data/cell_28_snapshot_14_group_visibility.parquet",
+        "readback": "PASS",
+        "rows": 17452,
+        "sha256": "8e4bea89a6c8b09abb5e8a405c0d929b184b6aac75bed71dd47e958f0f6545af"
+      },
+      "universe_artifact": {
+        "bytes": 2935274,
+        "path": "06_Processed_Data/cell_27_snapshot_14_candidate_universe.parquet",
+        "readback": "PASS",
+        "rows": 39588,
+        "sha256": "3793f39c21dc448e03ce977caa34ff9d9f67f3e87a42ba8f06282fee0b64ef53"
+      }
+    },
+    {
+      "dwell_artifact": {
+        "bytes": 1340503,
+        "path": "06_Processed_Data/cell_30_snapshot_15_candidate_dwell.parquet",
+        "readback": "PASS",
+        "rows": 245993,
+        "sha256": "21fa35af397df0f8dc1e79ea053e21ad68ec0400c8e4b4ed1855ef6b0dc21395"
+      },
+      "group_artifact": {
+        "bytes": 29386,
+        "path": "06_Processed_Data/cell_30_snapshot_15_group_dwell.parquet",
+        "readback": "PASS",
+        "rows": 1262,
+        "sha256": "2d02f94820581e8d1d0dc2e2f5befebc5eab83dd3e036d2087092017d1c6fc33"
+      },
+      "rank_artifact": {
+        "bytes": 1567995,
+        "path": "06_Processed_Data/cell_29_snapshot_15_candidate_ranks.parquet",
+        "readback": "PASS",
+        "rows": 245993,
+        "sha256": "1264c26824a5eaa219daf62dca467167f42c2a7e831a49cbf247bc922dd64c2e"
+      },
+      "snapshot_utc": "2025-08-10T00:00:00Z",
+      "source_candidate_artifact": {
+        "bytes": 6620624,
+        "path": "06_Processed_Data/cell_28_snapshot_15_visible_candidates.parquet",
+        "readback": "PASS",
+        "rows": 245993,
+        "sha256": "5999440b026dbaeb87ee3262db0e072c42bf38f600a189016100c4ab7a4d9da4"
+      },
+      "source_group_artifact": {
+        "bytes": 65503,
+        "path": "06_Processed_Data/cell_28_snapshot_15_group_visibility.parquet",
+        "readback": "PASS",
+        "rows": 1262,
+        "sha256": "24cdaf01e38f13cf4cddb05fa209b37f2c9fe144526e76eeb26aae565de3d5ac"
+      },
+      "universe_artifact": {
+        "bytes": 2821832,
+        "path": "06_Processed_Data/cell_27_snapshot_15_candidate_universe.parquet",
+        "readback": "PASS",
+        "rows": 34161,
+        "sha256": "297fbb0dceda875cd22740c91bba4f02b692f155e9cf5e74cb34d8bc39e30baf"
+      }
+    },
+    {
+      "dwell_artifact": {
+        "bytes": 7503558,
+        "path": "06_Processed_Data/cell_30_snapshot_16_candidate_dwell.parquet",
+        "readback": "PASS",
+        "rows": 1346982,
+        "sha256": "62aa39ddf5d8cf9ee793e7f75379eb07f82f9121696baff506610c53b9495d2d"
+      },
+      "group_artifact": {
+        "bytes": 114314,
+        "path": "06_Processed_Data/cell_30_snapshot_16_group_dwell.parquet",
+        "readback": "PASS",
+        "rows": 8304,
+        "sha256": "ca3452343b9ccc0b1e88547ac4fc2459057d622207e9e4a00723c1bfa6fc265b"
+      },
+      "rank_artifact": {
+        "bytes": 8739148,
+        "path": "06_Processed_Data/cell_29_snapshot_16_candidate_ranks.parquet",
+        "readback": "PASS",
+        "rows": 1346982,
+        "sha256": "a5f0d4c7f3f76ae694cde5c38b3bb307d65e742d3cef906af512090861c1a9d2"
+      },
+      "snapshot_utc": "2025-08-10T12:00:00Z",
+      "source_candidate_artifact": {
+        "bytes": 34922905,
+        "path": "06_Processed_Data/cell_28_snapshot_16_visible_candidates.parquet",
+        "readback": "PASS",
+        "rows": 1346982,
+        "sha256": "7a2003a03853939c10cfd9bafdb72f6c9f372c1c85fcd2f05299dceb098b023e"
+      },
+      "source_group_artifact": {
+        "bytes": 208780,
+        "path": "06_Processed_Data/cell_28_snapshot_16_group_visibility.parquet",
+        "readback": "PASS",
+        "rows": 8304,
+        "sha256": "6668ae789f5546f1c2f937429fa5e2984a20c9a8137f47c3da7f296c8450d8dc"
+      },
+      "universe_artifact": {
+        "bytes": 2908575,
+        "path": "06_Processed_Data/cell_27_snapshot_16_candidate_universe.parquet",
+        "readback": "PASS",
+        "rows": 39442,
+        "sha256": "8658051926ef82ee32a3a91a819e941d5362da6806ec575406c96168bc2112a8"
+      }
+    },
+    {
+      "dwell_artifact": {
+        "bytes": 17352011,
+        "path": "06_Processed_Data/cell_30_snapshot_17_candidate_dwell.parquet",
+        "readback": "PASS",
+        "rows": 3090165,
+        "sha256": "ce2c7ef74182ff8a04b5d22a330c75c8790dc20ae06ffdcf3b36b0f7241a84d4"
+      },
+      "group_artifact": {
+        "bytes": 253514,
+        "path": "06_Processed_Data/cell_30_snapshot_17_group_dwell.parquet",
+        "readback": "PASS",
+        "rows": 16756,
+        "sha256": "8dff92810164038a85f96680fd89a29e5668e165ee34b67b6b3cfd9c9775468b"
+      },
+      "rank_artifact": {
+        "bytes": 19270167,
+        "path": "06_Processed_Data/cell_29_snapshot_17_candidate_ranks.parquet",
+        "readback": "PASS",
+        "rows": 3090165,
+        "sha256": "4184ab895ce48dca914faae038cceb681f1a1605321a9ed095e6c959882d3c96"
+      },
+      "snapshot_utc": "2025-08-10T18:00:00Z",
+      "source_candidate_artifact": {
+        "bytes": 83495933,
+        "path": "06_Processed_Data/cell_28_snapshot_17_visible_candidates.parquet",
+        "readback": "PASS",
+        "rows": 3090165,
+        "sha256": "ccd585b9374f8bf070c46621d045553d88f80ccffb0aaac8d7335b5c1974a8f5"
+      },
+      "source_group_artifact": {
+        "bytes": 459829,
+        "path": "06_Processed_Data/cell_28_snapshot_17_group_visibility.parquet",
+        "readback": "PASS",
+        "rows": 16756,
+        "sha256": "ff4ee39aaa9069b072c2c98b9b83c32548933d940781c07cc6f77029effbd37a"
+      },
+      "universe_artifact": {
+        "bytes": 2931710,
+        "path": "06_Processed_Data/cell_27_snapshot_17_candidate_universe.parquet",
+        "readback": "PASS",
+        "rows": 38853,
+        "sha256": "7698e11b88360ee6d2289ac5077752748e1027e93eea9f90ba0d325db08a8a34"
+      }
+    },
+    {
+      "dwell_artifact": {
+        "bytes": 4122420,
+        "path": "06_Processed_Data/cell_30_snapshot_18_candidate_dwell.parquet",
+        "readback": "PASS",
+        "rows": 730825,
+        "sha256": "879e77d3f47824ce6174158bde64f91cd42893e0bc90697dbdcae55173e8bd13"
+      },
+      "group_artifact": {
+        "bytes": 79447,
+        "path": "06_Processed_Data/cell_30_snapshot_18_group_dwell.parquet",
+        "readback": "PASS",
+        "rows": 5450,
+        "sha256": "c60d772854b0282ead968781d6cc47c1b0e0a832b409add1710e5b19958a4674"
+      },
+      "rank_artifact": {
+        "bytes": 4775401,
+        "path": "06_Processed_Data/cell_29_snapshot_18_candidate_ranks.parquet",
+        "readback": "PASS",
+        "rows": 730825,
+        "sha256": "cf80ab4c9f3277fc052f53c595f894bfc2f7cc4c49cacc91aed05e588b08b605"
+      },
+      "snapshot_utc": "2025-08-11T00:00:00Z",
+      "source_candidate_artifact": {
+        "bytes": 20033891,
+        "path": "06_Processed_Data/cell_28_snapshot_18_visible_candidates.parquet",
+        "readback": "PASS",
+        "rows": 730825,
+        "sha256": "dda91e46eaba711e69fbb768465ab5c94a9a81dc84010fd517c729941e432c98"
+      },
+      "source_group_artifact": {
+        "bytes": 154311,
+        "path": "06_Processed_Data/cell_28_snapshot_18_group_visibility.parquet",
+        "readback": "PASS",
+        "rows": 5450,
+        "sha256": "68893ec394ac5a28dcff148ee6e97a74351d28a15556e81f41a72447d0853faa"
+      },
+      "universe_artifact": {
+        "bytes": 2817418,
+        "path": "06_Processed_Data/cell_27_snapshot_18_candidate_universe.parquet",
+        "readback": "PASS",
+        "rows": 33874,
+        "sha256": "0c1172c95a449b4deee7dcc9160c11a888da0b4d2f6bcfe1c01ec786109a88a1"
+      }
+    },
+    {
+      "dwell_artifact": {
+        "bytes": 4390156,
+        "path": "06_Processed_Data/cell_30_snapshot_19_candidate_dwell.parquet",
+        "readback": "PASS",
+        "rows": 792549,
+        "sha256": "e2fd7c13a424276797f1d30fc5a0e1c2f74dfb1795ba808e0ae8600fee7cd899"
+      },
+      "group_artifact": {
+        "bytes": 74513,
+        "path": "06_Processed_Data/cell_30_snapshot_19_group_dwell.parquet",
+        "readback": "PASS",
+        "rows": 4714,
+        "sha256": "d61c447a288aa140793c1086afe7e7b28856e284bc833cad378c80c04f33778c"
+      },
+      "rank_artifact": {
+        "bytes": 5130570,
+        "path": "06_Processed_Data/cell_29_snapshot_19_candidate_ranks.parquet",
+        "readback": "PASS",
+        "rows": 792549,
+        "sha256": "7f457af75d31c4c77b55de0e064a63a4df1218d11031d380b9b6b816a2e5c6c9"
+      },
+      "snapshot_utc": "2025-08-11T12:00:00Z",
+      "source_candidate_artifact": {
+        "bytes": 20516550,
+        "path": "06_Processed_Data/cell_28_snapshot_19_visible_candidates.parquet",
+        "readback": "PASS",
+        "rows": 792549,
+        "sha256": "d9b2700058d4344aea3e45555309684068bccfcdffce405ccc81f3ccef525a76"
+      },
+      "source_group_artifact": {
+        "bytes": 141715,
+        "path": "06_Processed_Data/cell_28_snapshot_19_group_visibility.parquet",
+        "readback": "PASS",
+        "rows": 4714,
+        "sha256": "45c0143625bdc5ac2911e92a8308a744ea777740f83eb2a9bf338e815bc65b5a"
+      },
+      "universe_artifact": {
+        "bytes": 2815222,
+        "path": "06_Processed_Data/cell_27_snapshot_19_candidate_universe.parquet",
+        "readback": "PASS",
+        "rows": 34767,
+        "sha256": "fff55d2875f4c3370e695bde873fc1fa5c4ed49ba33bacc29644cf229d37181f"
+      }
+    },
+    {
+      "dwell_artifact": {
+        "bytes": 14126311,
+        "path": "06_Processed_Data/cell_30_snapshot_20_candidate_dwell.parquet",
+        "readback": "PASS",
+        "rows": 2491298,
+        "sha256": "649680ff2d6a2f28007773b7dc252bd84ed4b7c6c52ac4d88ef8fe0ac11b471f"
+      },
+      "group_artifact": {
+        "bytes": 204030,
+        "path": "06_Processed_Data/cell_30_snapshot_20_group_dwell.parquet",
+        "readback": "PASS",
+        "rows": 14364,
+        "sha256": "b281fd7edac67c62199871c45d19083aa68703b2ce72dec0f56157a4e6c24088"
+      },
+      "rank_artifact": {
+        "bytes": 15648459,
+        "path": "06_Processed_Data/cell_29_snapshot_20_candidate_ranks.parquet",
+        "readback": "PASS",
+        "rows": 2491298,
+        "sha256": "6c6f894e3359cf6905dd66bd3dc7955f18e8ed7fc4633166ee0e435ebbd0b14a"
+      },
+      "snapshot_utc": "2025-08-11T18:00:00Z",
+      "source_candidate_artifact": {
+        "bytes": 66586103,
+        "path": "06_Processed_Data/cell_28_snapshot_20_visible_candidates.parquet",
+        "readback": "PASS",
+        "rows": 2491298,
+        "sha256": "931c62aca3345112016814435133516e0d74c3915386b6fd5e0ce8be7354e22c"
+      },
+      "source_group_artifact": {
+        "bytes": 370239,
+        "path": "06_Processed_Data/cell_28_snapshot_20_group_visibility.parquet",
+        "readback": "PASS",
+        "rows": 14364,
+        "sha256": "13566db6205b57d88568c70b98859697f8fdee23cc59a5a79962e6673bf8d3ea"
+      },
+      "universe_artifact": {
+        "bytes": 2954390,
+        "path": "06_Processed_Data/cell_27_snapshot_20_candidate_universe.parquet",
+        "readback": "PASS",
+        "rows": 40203,
+        "sha256": "f060045917a6f2d5d58ba069b48ebd663fc89d2439e637990756055237e6c418"
+      }
+    },
+    {
+      "dwell_artifact": {
+        "bytes": 1828117,
+        "path": "06_Processed_Data/cell_30_snapshot_21_candidate_dwell.parquet",
+        "readback": "PASS",
+        "rows": 335396,
+        "sha256": "99ea1c329a25b4652200ddeba4c02401cd816988df95056e3d9a2a4cf664cb26"
+      },
+      "group_artifact": {
+        "bytes": 35557,
+        "path": "06_Processed_Data/cell_30_snapshot_21_group_dwell.parquet",
+        "readback": "PASS",
+        "rows": 1800,
+        "sha256": "6e2abf3eb90aa269fd0233115d80559643ed71cc5345bffedf05ba9dd47434d9"
+      },
+      "rank_artifact": {
+        "bytes": 2130525,
+        "path": "06_Processed_Data/cell_29_snapshot_21_candidate_ranks.parquet",
+        "readback": "PASS",
+        "rows": 335396,
+        "sha256": "53a41a685a2b52413528a6582641e53af98e723ef4f326747b189ec18540f4cd"
+      },
+      "snapshot_utc": "2025-08-12T00:00:00Z",
+      "source_candidate_artifact": {
+        "bytes": 9406016,
+        "path": "06_Processed_Data/cell_28_snapshot_21_visible_candidates.parquet",
+        "readback": "PASS",
+        "rows": 335396,
+        "sha256": "fdc4c1f01cb2556edd3f9d03d08e3311a65c193ef9595f305bc68e48c8a13574"
+      },
+      "source_group_artifact": {
+        "bytes": 75937,
+        "path": "06_Processed_Data/cell_28_snapshot_21_group_visibility.parquet",
+        "readback": "PASS",
+        "rows": 1800,
+        "sha256": "7c1a7d0f51cd985f0ea6d2177a1ea9dcae9f10feff57f233f7aed0e1ee38eec0"
+      },
+      "universe_artifact": {
+        "bytes": 2836681,
+        "path": "06_Processed_Data/cell_27_snapshot_21_candidate_universe.parquet",
+        "readback": "PASS",
+        "rows": 33381,
+        "sha256": "eee2ce7e0b250d56972ad88b32ad45d2ea5cf95150ea10f51c1e6147e8455ee2"
+      }
+    },
+    {
+      "dwell_artifact": {
+        "bytes": 9929660,
+        "path": "06_Processed_Data/cell_30_snapshot_22_candidate_dwell.parquet",
+        "readback": "PASS",
+        "rows": 1771796,
+        "sha256": "c462e63c10a4ffdf27344f25608885f90990094453f9b23a4875aa84649d9999"
+      },
+      "group_artifact": {
+        "bytes": 145184,
+        "path": "06_Processed_Data/cell_30_snapshot_22_group_dwell.parquet",
+        "readback": "PASS",
+        "rows": 9224,
+        "sha256": "fe5f6f88b694cce17b984ec8e0c1b4d5bd0d58f1092db8954fa13e50d911ca9c"
+      },
+      "rank_artifact": {
+        "bytes": 11036045,
+        "path": "06_Processed_Data/cell_29_snapshot_22_candidate_ranks.parquet",
+        "readback": "PASS",
+        "rows": 1771796,
+        "sha256": "63126b680dbed8d55ec7d68a21d4d4c4f2f38378b2b6dd6167a5dd8b9be79f12"
+      },
+      "snapshot_utc": "2025-08-12T18:00:00Z",
+      "source_candidate_artifact": {
+        "bytes": 49257986,
+        "path": "06_Processed_Data/cell_28_snapshot_22_visible_candidates.parquet",
+        "readback": "PASS",
+        "rows": 1771796,
+        "sha256": "b8092d788f47d5f6a20c7813cc8c336a937db7c0f6f626105d558c53ed268061"
+      },
+      "source_group_artifact": {
+        "bytes": 261549,
+        "path": "06_Processed_Data/cell_28_snapshot_22_group_visibility.parquet",
+        "readback": "PASS",
+        "rows": 9224,
+        "sha256": "13bc9352cbbd56d63e54ee3ead87aae9f083f67dfbc4886ebd41940e71caf1cc"
+      },
+      "universe_artifact": {
+        "bytes": 2920960,
+        "path": "06_Processed_Data/cell_27_snapshot_22_candidate_universe.parquet",
+        "readback": "PASS",
+        "rows": 36636,
+        "sha256": "1abb54a91142d0ac8ce59ef18e39508f5c82d1c3e1c29feef6dd67b399896545"
+      }
+    }
+  ],
+  "plan_version": "1.0",
+  "project": "VA-LEO",
+  "quality_gate": "PASS",
+  "scope": "Geometric forecast only; no operational claim"
+}

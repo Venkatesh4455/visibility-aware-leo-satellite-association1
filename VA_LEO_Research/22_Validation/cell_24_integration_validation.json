@@ -1,0 +1,333 @@
+{
+  "artifact": {
+    "bytes": 4097912,
+    "path": "06_Processed_Data/cell_24_validated_integration_cohorts.parquet",
+    "readback": "PASS",
+    "rows": 96394,
+    "sha256": "22526b94211c2d4b5cf3bda659f074278fd0134cbae7a5e8a9695945d55d8dcf"
+  },
+  "backward_timing": "PASS",
+  "cell_id": "CELL_024",
+  "cohort_counts": {
+    "geometry_candidate_past_collection72": {
+      "groups": 18408,
+      "runs": 305,
+      "source_rows": 18427
+    },
+    "geometry_candidate_past_retro72": {
+      "groups": 67870,
+      "runs": 524,
+      "source_rows": 67951
+    },
+    "geometry_candidate_strict_collection72": {
+      "groups": 10659,
+      "runs": 234,
+      "source_rows": 10671
+    },
+    "geometry_candidate_strict_retro72": {
+      "groups": 44792,
+      "runs": 473,
+      "source_rows": 44850
+    },
+    "gps_past_only": {
+      "groups": 70298,
+      "runs": 524,
+      "source_rows": 71793
+    },
+    "gps_strict_retrospective": {
+      "groups": 46473,
+      "runs": 477,
+      "source_rows": 47616
+    },
+    "network_available": {
+      "groups": 93204,
+      "runs": 521,
+      "source_rows": 94681
+    },
+    "network_geometry_candidate_past_collection72": {
+      "groups": 18031,
+      "runs": 301,
+      "source_rows": 18048
+    },
+    "network_geometry_candidate_past_retro72": {
+      "groups": 66906,
+      "runs": 521,
+      "source_rows": 66968
+    },
+    "network_geometry_candidate_strict_collection72": {
+      "groups": 10445,
+      "runs": 230,
+      "source_rows": 10455
+    },
+    "network_geometry_candidate_strict_retro72": {
+      "groups": 44125,
+      "runs": 470,
+      "source_rows": 44164
+    },
+    "observed_pop_consensus_available": {
+      "groups": 96323,
+      "runs": 528,
+      "source_rows": 98163
+    },
+    "orbital_collection_all_labels_72h": {
+      "groups": 26802,
+      "runs": 307,
+      "source_rows": 27059
+    },
+    "orbital_retro_all_labels_72h": {
+      "groups": 94553,
+      "runs": 529,
+      "source_rows": 96307
+    },
+    "pop_specific_network_geometry_candidate": {
+      "groups": 66906,
+      "runs": 521,
+      "source_rows": 66968
+    },
+    "single_label": {
+      "groups": 94929,
+      "runs": 529,
+      "source_rows": 95026
+    }
+  },
+  "completed_utc": "2026-12-16T09:09:49.427695+00:00",
+  "daily_coverage": {
+    "2025-08-04": {
+      "groups": 9690,
+      "primary_candidate_groups": 7847
+    },
+    "2025-08-05": {
+      "groups": 10729,
+      "primary_candidate_groups": 7963
+    },
+    "2025-08-06": {
+      "groups": 10862,
+      "primary_candidate_groups": 7708
+    },
+    "2025-08-07": {
+      "groups": 10850,
+      "primary_candidate_groups": 6671
+    },
+    "2025-08-08": {
+      "groups": 10151,
+      "primary_candidate_groups": 6923
+    },
+    "2025-08-09": {
+      "groups": 13175,
+      "primary_candidate_groups": 8142
+    },
+    "2025-08-10": {
+      "groups": 13161,
+      "primary_candidate_groups": 9617
+    },
+    "2025-08-11": {
+      "groups": 12264,
+      "primary_candidate_groups": 8047
+    },
+    "2025-08-12": {
+      "groups": 5512,
+      "primary_candidate_groups": 3988
+    }
+  },
+  "exclusive_attrition": {
+    "AMBIGUOUS_LABEL": {
+      "groups": 1465,
+      "source_rows": 3208
+    },
+    "NO_NETWORK_MATCH": {
+      "groups": 964,
+      "source_rows": 983
+    },
+    "NO_OBSERVED_RETRO_ORBIT_72H": {
+      "groups": 1259,
+      "source_rows": 1259
+    },
+    "NO_PAST_ONLY_GPS": {
+      "groups": 25800,
+      "source_rows": 25816
+    },
+    "PRELIMINARY_NETWORK_GEOMETRY_CANDIDATE": {
+      "groups": 66906,
+      "source_rows": 66968
+    }
+  },
+  "execution_seconds": 187.61,
+  "final_modelling_sample": "PENDING",
+  "gateway_independent_audit": {
+    "coverage": {
+      "1000": 94022,
+      "2000": 94215,
+      "500": 93700
+    },
+    "maximum_absolute_mean_difference_ms": 1.1638690011750441e-11,
+    "mean_compare_atol_ms": 1e-07,
+    "mean_compare_rtol": 1e-09,
+    "memberships_1000ms": 9153573,
+    "negative_rtt": 0,
+    "nonfinite_rtt": 0,
+    "session_boundary_interval_nulls": 1536,
+    "session_boundary_recheck": "PASS",
+    "source_rows": 13114287,
+    "source_runs": 1131
+  },
+  "geometry": "PENDING",
+  "group_cardinality": "PASS",
+  "live_storage": {
+    "account_free_bytes": 5505329342,
+    "additional_headroom_bytes": 3858803554,
+    "files": 583,
+    "mount_free_bytes": 5505351680,
+    "project_bytes": 641196446,
+    "quota_basis": "account API refresh (<=90s) less charged writes; live mount and project cap",
+    "quota_charged_bytes_before_write": 0,
+    "quota_snapshot_age_seconds": 0.265,
+    "requested_bytes": 5000000,
+    "same_account_identity_independently_verified": false
+  },
+  "multi_label_groups": 1465,
+  "operational_eligibility": "NOT_ESTABLISHED",
+  "phase_03": "COMPLETE_WITH_DOCUMENTED_RESTRICTIONS",
+  "plan_version": "1.0",
+  "project": "VA-LEO",
+  "quota_api_evidence": {
+    "api_calls": 2,
+    "bulk_fallback": "NONE",
+    "cache_hits": 1,
+    "policy": "live mount every bulk write; bounded account quota age; charged writes deducted; final forced API refresh",
+    "retries": 0,
+    "successful_refreshes": 2,
+    "transient_failures": [],
+    "ttl_seconds": 90.0
+  },
+  "reused_batches": 0,
+  "runs": 529,
+  "scheduled_checks": "PASS",
+  "scientific_join": "VALIDATED_TIMESTAMP_COMPATIBILITY_ONLY",
+  "source_association_rows": 98234,
+  "source_integrity": "PASS",
+  "source_missingness": "PASS",
+  "status": "WARNING",
+  "tcp_gps_independent_audit": {
+    "gps": {
+      "tcp": {
+        "jump_edges": 33622,
+        "past_only_points": 103528,
+        "points": 137150,
+        "rows": 137150,
+        "sensitivity": {
+          "gap_10s_speed_45mps": {
+            "comparable_edges": 136582,
+            "jump_edges": 50593
+          },
+          "gap_10s_speed_65mps": {
+            "comparable_edges": 136582,
+            "jump_edges": 33622
+          },
+          "gap_10s_speed_85mps": {
+            "comparable_edges": 136582,
+            "jump_edges": 304
+          },
+          "gap_30s_speed_45mps": {
+            "comparable_edges": 136582,
+            "jump_edges": 50593
+          },
+          "gap_30s_speed_65mps": {
+            "comparable_edges": 136582,
+            "jump_edges": 33622
+          },
+          "gap_30s_speed_85mps": {
+            "comparable_edges": 136582,
+            "jump_edges": 304
+          },
+          "gap_5s_speed_45mps": {
+            "comparable_edges": 136582,
+            "jump_edges": 50593
+          },
+          "gap_5s_speed_65mps": {
+            "comparable_edges": 136582,
+            "jump_edges": 33622
+          },
+          "gap_5s_speed_85mps": {
+            "comparable_edges": 136582,
+            "jump_edges": 304
+          }
+        },
+        "speed_disagreement_edges": 43816,
+        "strict_points": 69914
+      },
+      "vm": {
+        "jump_edges": 26441,
+        "past_only_points": 138568,
+        "points": 165009,
+        "rows": 165069,
+        "sensitivity": {
+          "gap_10s_speed_45mps": {
+            "comparable_edges": 163874,
+            "jump_edges": 27636
+          },
+          "gap_10s_speed_65mps": {
+            "comparable_edges": 163874,
+            "jump_edges": 26441
+          },
+          "gap_10s_speed_85mps": {
+            "comparable_edges": 163874,
+            "jump_edges": 25440
+          },
+          "gap_30s_speed_45mps": {
+            "comparable_edges": 163880,
+            "jump_edges": 27636
+          },
+          "gap_30s_speed_65mps": {
+            "comparable_edges": 163880,
+            "jump_edges": 26441
+          },
+          "gap_30s_speed_85mps": {
+            "comparable_edges": 163880,
+            "jump_edges": 25440
+          },
+          "gap_5s_speed_45mps": {
+            "comparable_edges": 163868,
+            "jump_edges": 27636
+          },
+          "gap_5s_speed_65mps": {
+            "comparable_edges": 163868,
+            "jump_edges": 26441
+          },
+          "gap_5s_speed_85mps": {
+            "comparable_edges": 163868,
+            "jump_edges": 25440
+          }
+        },
+        "speed_disagreement_edges": 59348,
+        "strict_points": 112127
+      }
+    },
+    "gps_recomputation": "PASS",
+    "speed_separation": "PASS",
+    "tcp": {
+      "coverage": {
+        "1000": 94758,
+        "2000": 95037,
+        "500": 94567
+      },
+      "distinct_primary_tcp_rows": 94587,
+      "groups": 96394,
+      "source_reuse_groups": 171
+    },
+    "tcp_independent_asof": "PASS",
+    "vm_QoS_join": "EXCLUDED",
+    "vm_temporal_recheck": "PASS"
+  },
+  "timestamp_groups": 96394,
+  "warning_counts": {
+    "documented_scientific_limitations": 3,
+    "execution_errors": 0,
+    "execution_warnings": 0,
+    "fully_addressed_mitigations": 2,
+    "historical_closed": 5,
+    "new": 0,
+    "partially_addressed": 3,
+    "previous_active": 10,
+    "remaining_active": 7
+  }
+}

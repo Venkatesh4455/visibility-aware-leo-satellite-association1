@@ -1,0 +1,133 @@
+{
+  "audit_only": [
+    "gps_eligible",
+    "gps_past_only",
+    "gps_strict_retrospective",
+    "gps_source_utc_ms",
+    "heading_prev_utc_ms",
+    "single_label",
+    "source_rows",
+    "observed_primary_member",
+    "observed_visibility_status",
+    "network_available",
+    "target labels",
+    "native handover annotations",
+    "segment endpoints",
+    "raw/observed direction fields",
+    "native coordinate/composite fields",
+    "same-time or future network outcomes",
+    "collection times as features",
+    "strict flags",
+    "local displacement sensitivity",
+    "future measured GPS/TLE updates"
+  ],
+  "candidate_base": [
+    "elevation_deg",
+    "azimuth_deg",
+    "slant_range_km",
+    "tle_age_hours"
+  ],
+  "candidate_derived_geometry": [
+    "elevation_margin25_deg",
+    "elevation_sin",
+    "azimuth_sin",
+    "azimuth_cos",
+    "azimuth_defined",
+    "range_log_km",
+    "relative_elevation_0deg",
+    "relative_range_0deg",
+    "tle_age_fraction_72h",
+    "tle_freshness_margin_hours"
+  ],
+  "candidate_directional_optional": [
+    "relative_azimuth_deg",
+    "heading_alignment_cos",
+    "heading_alignment_sin",
+    "observer_range_rate_proxy_mps"
+  ],
+  "candidate_dwell_decoded": [
+    "dwell0_seconds",
+    "dwell0_censored",
+    "dwell0_missing",
+    "dwell0_initially_ineligible",
+    "dwell25_seconds",
+    "dwell25_censored",
+    "dwell25_missing",
+    "dwell25_initially_ineligible"
+  ],
+  "candidate_rank": [
+    "elevation_rank_0deg",
+    "range_rank_0deg"
+  ],
+  "cell_id": "CELL_032",
+  "group_density_optional": [
+    "visible_el0_age72",
+    "visible_el10_age72",
+    "visible_el20_age72",
+    "visible_el25_age72",
+    "visible_el30_age72",
+    "visible_el40_age72",
+    "angular_density_el0_per_sr",
+    "angular_density_el10_per_sr",
+    "angular_density_el20_per_sr",
+    "angular_density_el25_per_sr",
+    "angular_density_el30_per_sr",
+    "angular_density_el40_per_sr",
+    "visible_fraction_of_primary_0deg",
+    "azimuth_resultant_length",
+    "directional_candidate_count",
+    "forward_sector_candidate_count",
+    "forward_sector_fraction",
+    "mean_heading_alignment_cos",
+    "mean_observer_range_rate_proxy_mps"
+  ],
+  "group_geometry_optional": [
+    "elevation_deg_min",
+    "elevation_deg_max",
+    "elevation_deg_mean",
+    "elevation_deg_std_pop",
+    "slant_range_km_min",
+    "slant_range_km_max",
+    "slant_range_km_mean",
+    "slant_range_km_std_pop",
+    "tle_age_hours_min",
+    "tle_age_hours_max",
+    "tle_age_hours_mean",
+    "tle_age_hours_std_pop",
+    "visible_count_0deg_72h"
+  ],
+  "group_mobility_optional": [
+    "recorded_speed_mps",
+    "causal_speed_mps",
+    "heading_deg",
+    "heading_edge_displacement_m",
+    "heading_edge_duration_s",
+    "past_edge_duration_s",
+    "speed_abs_difference_mps",
+    "heading_available",
+    "motion_proxy",
+    "gps_age_ms"
+  ],
+  "join_keys_only": [
+    "group_id",
+    "orbit_track",
+    "norad_id",
+    "source_row_ordinal",
+    "tle_audit_row",
+    "run_id",
+    "utc_ts",
+    "snapshot_utc"
+  ],
+  "plan_version": "1.0",
+  "rules": [
+    "Use explicit named allowlists, never inferred numeric columns. Candidate NORAD is join/target identity only, not a numeric predictor. No serving-label-conditioned construction.",
+    "Dwell codes 0..900 are seconds; 65533 initially ineligible -> missing duration and separate flag; 65534 censored -> 900 lower bound plus flag; 65535 unavailable -> missing duration plus flag. Do not use raw codes as numeric inputs.",
+    "Rank and normalization computed on full horizon universe; recompute within restricted candidate set if subset-specific ranks are intended. Never compute features using target-filtered candidate rows.",
+    "Missing heading/speed stays missing; optional directional cohort and missingness must be reported. Fit imputation/encoding only on training groups after Cell 42. No retrospective strict flag in model inputs.",
+    "Group-level features are shared by all candidates in a choice set; cannot alone identify a conditional ranking. Recorded and GPS-derived speeds are noninterchangeable, neither ground truth.",
+    "Track-specific results must stay separate; no pooling duplicated observations as independent. Frozen TLE and current GPS forecasts are geometric, not actual operator dwell or measured counterfactual QoS.",
+    "Use full GPS singleton denominator including missing candidate and horizon failures. Do not use observed-member flag or observed hit to select evaluation cases except explicitly conditional analysis.",
+    "No model fit, target protocol, hyperparameter selection or split claimed at this phase. Subsequent training/holdout leakage audits remain required."
+  ],
+  "scope": "Phase 4 feature engineering gate only; model target, split and tuning not yet frozen. Retrospective catalog/TLE availability is unproven; no real-time claim."
+}

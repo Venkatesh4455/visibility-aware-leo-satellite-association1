@@ -1,0 +1,12 @@
+{
+  "01_Configuration/cell_22_handover_policy.json": "56b17ae76463d92f4ce48693152f50ac33149d3c22ea49668c37ce609345ea86",
+  "03_Source_Registry/cell_22_handover_inventory.json": "89bd207aa1e31849c3bea23b5afc1e7bd8eb2f5fb517a6e0a4d33b76d6628f70",
+  "06_Processed_Data/cell_22_association_row_quality.parquet": "ca48c2f8dcd75b701b6d2f6d69d64d1df7a6c4ddf07dbf7b649433003622744c",
+  "06_Processed_Data/cell_22_association_segments.parquet": "357054f4c7450cd04e106209e552cd2e05bde95818eb4ecf576f220a54590ac0",
+  "06_Processed_Data/cell_22_native_handover_events.parquet": "b692fb819ecf84073c4b761c298235ca8ed079692c263f6fada16a5b1f7b8fa7",
+  "06_Processed_Data/cell_22_timestamp_groups.parquet": "39bb16f4f9d56d03bb0d1c431198682099f1713328d11bc8f2cbffd9d0f1ffca",
+  "22_Validation/cell_22_gps_cadence_diagnostics.json": "60befe73985d16c14e37dafc667e34244aa51ff50307db4f8e1adf4bcd42f69f",
+  "22_Validation/cell_22_handover_audit.json": "15158ea9bf8e5cfd7646a72363d21ce6651f55ab74dd9adb197d596f7d13ed18",
+  "22_Validation/cell_22_handover_validation.json": "547c95dac199c9826038dfd47390ea8a0dc24b7ee4c91828d151e81b24df73aa",
+  "22_Validation/cell_22_warning_assessment.json": "4fceb473e41f55193eb840c3da793a6c986c3ff013b476e04b5d36c9f2ccfb85"
+}

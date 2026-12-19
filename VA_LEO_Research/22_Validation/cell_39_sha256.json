@@ -1,0 +1,13 @@
+{
+  "01_Configuration/cell_39_inference_policy.json": "0fb4be83cbef7cbae41ed058234cd6461bce5ce21c41ca000421dd3a87c3815f",
+  "03_Source_Registry/cell_39_inference_inventory.json": "bd16acc46ac60dec6111810b6f21a3eff7bddfbf58ed428143c7668cf0cbc176",
+  "06_Processed_Data/cell_39_choice_run_contrasts.parquet": "52366be83107de1166a77f74103c21b201f826efe0cb19f0f7d168c1edc7bff7",
+  "06_Processed_Data/cell_39_hypothesis_raw_tests.parquet": "265d0e6d4c5d9f41499ba5d2eeba63d30d3f584d7b668c434183044dd67bc8d5",
+  "06_Processed_Data/cell_39_hypothesis_status.parquet": "ffd18367c0075e1413579702e86dd40f2d436678d76c57d69b834bb8bdd8c312",
+  "06_Processed_Data/cell_39_regression_coefficients.parquet": "dd0c64187772d8a8409e22fef8a47cfd52d81e8857d62b5f64db6a6a39f75a2f",
+  "06_Processed_Data/cell_39_regression_covariance.parquet": "062b3ba8a8f125ebba1cedadb9da1846d92392066593b0cc8d08884a231347e1",
+  "06_Processed_Data/cell_39_regression_diagnostics.parquet": "bbfdd341f9c52b551879cd0dbc8f56d0a7c14893798bf4e1533e5edffb43f41b",
+  "22_Validation/cell_39_inference_summary.json": "133fc251dcbc1c39fcb158ca26eaf105a84bc33c2b08193989bc5e5dabe64516",
+  "22_Validation/cell_39_inference_validation.json": "9ef5f64a552830e185c5de9cbcfeaca782fb66a093a9b7482a37ca5ab3ce6d9e",
+  "22_Validation/cell_39_warning_assessment.json": "30c58f8eb11a604f0bdec2f73d9d9397dfcf1484a2b2cada62098eb0c63e7d00"
+}

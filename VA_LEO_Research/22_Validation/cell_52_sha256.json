@@ -1,0 +1,10 @@
+{
+  "01_Configuration/cell_52_ablation_policy.json": "575f9dc95c330dbfcd3b8ada9c60795288ba20e5387c1f267f0c9d411eca615e",
+  "03_Source_Registry/cell_52_ablation_inventory.json": "4d02b58f399bf59ffeba4f6c77586640514594c458871a54415cabd4cb1e0e65",
+  "06_Processed_Data/cell_52_feature_group_ablation_run_metrics.parquet": "87c8cffe5403244fcd1b1c68b2bbb8c2b03c90474a511913a2bf580b792aa5fd",
+  "06_Processed_Data/cell_52_feature_group_ablation_summary.parquet": "d542aded9ba8dd1bc73d5bccd67a3f2e061a7aa9ab7418f61d9e57d7d1810c1f",
+  "06_Processed_Data/cell_52_feature_missingness.parquet": "c7ff69fe65ba1216987f09ab02ead656844c5be672042ed1c9c8edd561d2f8c9",
+  "06_Processed_Data/cell_52_permutation_audit.parquet": "209bab5814087b69d6f6a83be50e1e854f6c6dc277dd3052defbf99abec9c96c",
+  "22_Validation/cell_52_model_validation.json": "7dbfe336deab6f0d74916fda1ebb0a00f8d2858fc343ab50a63e3161dfdc7802",
+  "22_Validation/cell_52_warning_assessment.json": "54aa845dc94c6c51540bd80497c3afac2e461bff3bc3733aa41d841eba9903f7"
+}

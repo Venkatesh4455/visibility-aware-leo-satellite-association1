@@ -1,0 +1,45 @@
+{
+  "artifacts": {
+    "group_strata": {
+      "bytes": 1041549,
+      "path": "06_Processed_Data/cell_34_group_strata.parquet",
+      "readback": "PASS",
+      "rows": 96394,
+      "sha256": "fe126168cc2f589ab8d4ee65a00c98dcd6334e8ff0ad60797b9a632451d7e429"
+    },
+    "run_coverage": {
+      "bytes": 17831,
+      "path": "06_Processed_Data/cell_34_run_coverage.parquet",
+      "readback": "PASS",
+      "rows": 529,
+      "sha256": "5dc3077f95f268933e0c546691fde001626bf2c8c7c136f3ebde8fd5954bb5dd"
+    },
+    "stratified_statistics": {
+      "bytes": 1388795,
+      "path": "06_Processed_Data/cell_34_stratified_statistics.parquet",
+      "readback": "PASS",
+      "rows": 20735,
+      "sha256": "738ff4584b29beeb9a26ccdf97f28c805408369c9760c3c4701ad3dc46cf800d"
+    },
+    "stratum_counts": {
+      "bytes": 31604,
+      "path": "06_Processed_Data/cell_34_stratum_counts.parquet",
+      "readback": "PASS",
+      "rows": 715,
+      "sha256": "0a45ed74d8493f50276affc97c5254a8273935e5626b29a53ea43b4e8b2af701"
+    },
+    "visibility_sensitivity": {
+      "bytes": 156095,
+      "path": "06_Processed_Data/cell_34_visibility_sensitivity.parquet",
+      "readback": "PASS",
+      "rows": 25740,
+      "sha256": "bf39292f6c12ae0254d2775545bfbb5ae41e773f9cde6c11a6fffe1ace03561e"
+    }
+  },
+  "cell_id": "CELL_034",
+  "plan_version": "1.0",
+  "project": "VA-LEO",
+  "scope": "Internal descriptive reporting; group strata audit-only, not predictors",
+  "source_coverage_audit": "06_Processed_Data/cell_32_group_coverage_audit.parquet",
+  "source_descriptive_inventory": "03_Source_Registry/cell_33_descriptive_inventory.json"
+}

@@ -1,0 +1,71 @@
+{
+  "artifacts": {
+    "network_edge_coverage": {
+      "bytes": 6947,
+      "path": "06_Processed_Data/cell_38_network_edge_coverage.parquet",
+      "readback": "PASS",
+      "rows": 3,
+      "sha256": "25960bfd3e75dc6b98a5ef4f16ac8cf86906cfcc1edb1f828b8dc747d940572e"
+    },
+    "network_geometry_coverage": {
+      "bytes": 8061,
+      "path": "06_Processed_Data/cell_38_network_geometry_coverage.parquet",
+      "readback": "PASS",
+      "rows": 4,
+      "sha256": "5985304c963bcc2b9e81d12a5af20df834849bf737793d4d131473dcb4cca1a5"
+    },
+    "network_geometry_statistics": {
+      "bytes": 27587,
+      "path": "06_Processed_Data/cell_38_network_geometry_statistics.parquet",
+      "readback": "PASS",
+      "rows": 186,
+      "sha256": "449176ad9f19eb6353417e597803bae12a5f58ce463a2ccb3ed8b33c47c9fd17"
+    },
+    "network_group_outcomes": {
+      "bytes": 3850051,
+      "path": "06_Processed_Data/cell_38_network_group_outcomes.parquet",
+      "readback": "PASS",
+      "rows": 96394,
+      "sha256": "82a1a6c354546d22bfa5d60464cdd7d1bb503b976cfe9ace71944ef992827ac3"
+    },
+    "network_paired_edges": {
+      "bytes": 6762540,
+      "path": "06_Processed_Data/cell_38_network_paired_edges.parquet",
+      "readback": "PASS",
+      "rows": 93745,
+      "sha256": "84598005518817d44167e9e6442af53a120197be5b7818a1c27b6fef5622a6da"
+    },
+    "network_relationships": {
+      "bytes": 23706,
+      "path": "06_Processed_Data/cell_38_network_relationships.parquet",
+      "readback": "PASS",
+      "rows": 720,
+      "sha256": "5076646e5a4a44f47d30287bda72d801a0d85b49f13f0ca3285d6e3c1fb80ade"
+    },
+    "network_run_summary": {
+      "bytes": 75280,
+      "path": "06_Processed_Data/cell_38_network_run_summary.parquet",
+      "readback": "PASS",
+      "rows": 529,
+      "sha256": "a89e5c1059076e502b53c1519b23f1f8486db56e4ad7138a7b31f34e92056c74"
+    },
+    "network_stratified_statistics": {
+      "bytes": 18195,
+      "path": "06_Processed_Data/cell_38_network_stratified_statistics.parquet",
+      "readback": "PASS",
+      "rows": 78,
+      "sha256": "cda2f882f5afdf2c58a582fcf20c3b5f0ace38165bbf0c8aaa69acea91edb8e3"
+    },
+    "network_transition_changes": {
+      "bytes": 19596,
+      "path": "06_Processed_Data/cell_38_network_transition_changes.parquet",
+      "readback": "PASS",
+      "rows": 88,
+      "sha256": "93680c0408b12f5a5eb2606f477cbe60a1fd4e6bc9b100b2b280621f28543af5"
+    }
+  },
+  "cell_id": "CELL_038",
+  "plan_version": "1.0",
+  "project": "VA-LEO",
+  "scope": "Evaluation only. Measured TCP and gateway values are timestamp-compatible observed-association outcomes; no alternative QoS. Future endpoint data must never enter predictor table."
+}
