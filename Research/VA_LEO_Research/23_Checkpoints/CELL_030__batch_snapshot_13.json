@@ -1,0 +1,80 @@
+{
+  "payload": {
+    "batch_id": "snapshot_13",
+    "cell_id": "CELL_030",
+    "completed_utc": "2026-12-16T10:38:35.286198+00:00",
+    "config_sha256": "51b8380b899a1bc94dd441299946152dc4fc1ad39ffcadb5f4b351930c5afefc",
+    "details": {},
+    "elapsed_seconds": null,
+    "fingerprint": "d1daa0f1d714db993acdc48084ff5a6240f458d0aeeb1dddfbce253fc2547b87",
+    "inputs": {
+      "00_Master_Plan/VA_LEO_Master_Plan_v1.0.json": "54c3cdb1182db8463f1ff77776939704def2d691929d2552c06a29988d45299b",
+      "01_Configuration/cell_05_resource_policy.json": "2a41508059586342efb4c387516fe5e594448a41b333899d1a7d3128b84931cc",
+      "01_Configuration/cell_06_master_configuration.json": "51b8380b899a1bc94dd441299946152dc4fc1ad39ffcadb5f4b351930c5afefc",
+      "02_Environment/cell_03_dependencies.json": "9ff7bba31c6ef07dd438fd5ea9eb2eff7999bad181b63b39d86280f8c024d09f",
+      "02_Environment/cell_03_requirements_verified.txt": "6005cb95cb03cadcb27b9d1f07ca82e63d708a45f7edd7965e7f7ea6a0666b23",
+      "02_Environment/cell_04_environment.json": "453fc2764cdda9e934158e20bfa3c6f35c72395522176ed24a74f8a6f804d92a",
+      "02_Environment/cell_04_installed_distributions.txt": "365d0e71752e122645de18e474d4b7e711f0246ab7d90697d30bb4bcdc108ae9",
+      "02_Environment/cell_04_sha256.json": "d679df6ae047946f94698b31ec672c4ba1cbed15cfdafb653b78a194dddb33d9",
+      "02_Environment/cell_05_resource_validation.json": "f87a1e8049270b4b5dbe5a1d68bfed9143b509c0560928637140ba9337a9e6d0",
+      "02_Environment/cell_05_sha256.json": "4c04dbdb3180dbf427d032db2fe70e39c1efca1c4d3c2001ed80758278f230dd",
+      "06_Processed_Data/cell_24_validated_integration_cohorts.parquet": "22526b94211c2d4b5cf3bda659f074278fd0134cbae7a5e8a9695945d55d8dcf",
+      "06_Processed_Data/cell_27_snapshot_13_candidate_universe.parquet": "98634ce369df34ca488c8941d42b2b39b96ff69706e244ce7555fd348f426737",
+      "06_Processed_Data/cell_28_snapshot_13_group_visibility.parquet": "03ccac5cf02da1d4005a5a3ab073e7841edb1e9d9db1130b372a54b486203baf",
+      "06_Processed_Data/cell_28_snapshot_13_visible_candidates.parquet": "f42c3fbb0e469388c383ad531e137b0a61645948e55902f479b99bf0eb65adda",
+      "06_Processed_Data/cell_29_snapshot_13_candidate_ranks.parquet": "d45d9cbb5c365d6284ed2ded320e675f5d68711faafbb08160dcbf0ce236c16b",
+      "22_Validation/cell_02_directory_validation.json": "267ab807e5019130db4df2aa8ed62fb47c168dce23e5eda496f2e73a14e06309",
+      "22_Validation/cell_06_configuration_validation.json": "728cc98295f562059228a84ca1996f4419ba59538b8fc41b3f2ea2c5e6739122",
+      "22_Validation/cell_06_sha256.json": "84d9fd27f3e74da8bfe742d2ba0e9f94071b8d1f5cbabe24db9d16b09ed5422e",
+      "23_Checkpoints/va_leo_recovery_v1.py": "c78233a718f5ed5adc46044734daa66cdfabf67bfe1a48394f56c37070c5cda8"
+    },
+    "module_sha256": "c78233a718f5ed5adc46044734daa66cdfabf67bfe1a48394f56c37070c5cda8",
+    "outputs": {
+      "06_Processed_Data/cell_30_snapshot_13_candidate_dwell.parquet": "2b750b1da8c8411c1eaaa619082d8ca37b002bb700f142d2b71fa966618d513a",
+      "06_Processed_Data/cell_30_snapshot_13_group_dwell.parquet": "933934cc72345383c8e8062da9816f71ebc2c61ecb8293d4ddf00448255015ef",
+      "22_Validation/cell_30_snapshot_13_audit.json": "bb1f17904d05c172f3744a9796383c9d395b61926cc42bcf0ddc6187c19c4b0a"
+    },
+    "parameters": {
+      "approximation": "Linear interpolation of fixed coordinates between exact SGP4 grid points, first sampled downward threshold crossing interpolated in elevation and rounded to nearest second; may miss short excursions; not exact physical dwell",
+      "compression": "zstd",
+      "encoding": {
+        "0_to_900": "predicted crossing in seconds, rounded",
+        "65533": "initial elevation below threshold (not eligible)",
+        "65534": "no sampled crossing through 900s (right-censored lower bound)",
+        "65535": "invalid propagation or geometry before crossing (missing prediction)"
+      },
+      "ephemeris_grid_s": 15,
+      "forbidden": [
+        "future measured vehicle coordinates",
+        "future measured network performance",
+        "observed label or handover outcomes",
+        "future TLE updates"
+      ],
+      "forecast_step_s": 15,
+      "frame": "SGP4 WGS72, GMST82 with builtin UT1, WGS84 observer, no refraction/obstruction",
+      "group_features": "Counts plus uncensored-only mean; zero counts on no GPS groups are absence of forecast, not no physical visibility; explicit gps flag",
+      "horizon_s": 900,
+      "observer": "Current past-only screened GPS frozen at prediction timestamp, zero ellipsoidal height; no future GPS or realized handovers",
+      "orbital": "Same selected TLE as candidate at prediction origin, no future TLE substitution; 72h freshness evaluated at prediction origin only; future propagation is forecast, not future observation",
+      "purpose": "predicted_remaining_geometric_visibility",
+      "rank_join": "Cell 29 rank sidecars remain unchanged and aligned to same source",
+      "raw_immutable": true,
+      "reference": "Up to 15 deterministic source rows per track per snapshot, independent exact SGP4 at 1s offsets; diagnostics and warning if status mismatch or crossing difference > 15s or initial interpolation delta > 0.1 degree. Reference sample not full exact validation.",
+      "revision": "1.1",
+      "scope": "Every Cell 28 visible candidate row on both tracks, no truncation; no observed-label selection",
+      "sidecar_join": "Explicit zero-based source_row_ordinal, exact source SHA-256; no filtering/reordering before join",
+      "snapshot_utc": "2025-08-09T12:00:00Z",
+      "thresholds_deg": [
+        0,
+        25
+      ],
+      "timestamp_parsing": "Strict scalar timezone-aware ISO timestamps converted to UTC integer nanoseconds; mixed fractional precision supported; missing, malformed and naive timestamps rejected"
+    },
+    "project": "VA-LEO",
+    "required_batch_records": {},
+    "schema_version": "1.0",
+    "status": "PASS",
+    "warnings": []
+  },
+  "payload_sha256": "fce4fc719fef29ea4510106aabc29ee6c6e81552e1a32e9e7523bdbc3457d4ce"
+}

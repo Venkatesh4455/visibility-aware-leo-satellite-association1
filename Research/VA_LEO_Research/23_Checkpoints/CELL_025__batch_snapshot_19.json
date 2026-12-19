@@ -1,0 +1,65 @@
+{
+  "payload": {
+    "batch_id": "snapshot_19",
+    "cell_id": "CELL_025",
+    "completed_utc": "2026-12-16T09:20:31.482575+00:00",
+    "config_sha256": "51b8380b899a1bc94dd441299946152dc4fc1ad39ffcadb5f4b351930c5afefc",
+    "details": {},
+    "elapsed_seconds": null,
+    "fingerprint": "3b34429bc4c51e23c711255a30bfdd8a7b9164ae5b8cc93acde32afe0c91108d",
+    "inputs": {
+      "00_Master_Plan/VA_LEO_Master_Plan_v1.0.json": "54c3cdb1182db8463f1ff77776939704def2d691929d2552c06a29988d45299b",
+      "01_Configuration/cell_05_resource_policy.json": "2a41508059586342efb4c387516fe5e594448a41b333899d1a7d3128b84931cc",
+      "01_Configuration/cell_06_master_configuration.json": "51b8380b899a1bc94dd441299946152dc4fc1ad39ffcadb5f4b351930c5afefc",
+      "02_Environment/cell_03_dependencies.json": "9ff7bba31c6ef07dd438fd5ea9eb2eff7999bad181b63b39d86280f8c024d09f",
+      "02_Environment/cell_03_requirements_verified.txt": "6005cb95cb03cadcb27b9d1f07ca82e63d708a45f7edd7965e7f7ea6a0666b23",
+      "02_Environment/cell_04_environment.json": "453fc2764cdda9e934158e20bfa3c6f35c72395522176ed24a74f8a6f804d92a",
+      "02_Environment/cell_04_installed_distributions.txt": "365d0e71752e122645de18e474d4b7e711f0246ab7d90697d30bb4bcdc108ae9",
+      "02_Environment/cell_04_sha256.json": "d679df6ae047946f94698b31ec672c4ba1cbed15cfdafb653b78a194dddb33d9",
+      "02_Environment/cell_05_resource_validation.json": "f87a1e8049270b4b5dbe5a1d68bfed9143b509c0560928637140ba9337a9e6d0",
+      "02_Environment/cell_05_sha256.json": "4c04dbdb3180dbf427d032db2fe70e39c1efca1c4d3c2001ed80758278f230dd",
+      "03_Source_Registry/cell_15_validated_orbital_manifest.json": "6d4ab5c91e633ef92964df3b7efe1b5982df211bcbe4fe0619232c6629afff49",
+      "06_Processed_Data/cell_15_snapshot_20250811T120000Z_audit.csv.gz": "2292087affaa5f1c3c9de431588bc23562d2b971838c2c4e26c09d27a58d4feb",
+      "06_Processed_Data/cell_24_validated_integration_cohorts.parquet": "22526b94211c2d4b5cf3bda659f074278fd0134cbae7a5e8a9695945d55d8dcf",
+      "22_Validation/cell_02_directory_validation.json": "267ab807e5019130db4df2aa8ed62fb47c168dce23e5eda496f2e73a14e06309",
+      "22_Validation/cell_06_configuration_validation.json": "728cc98295f562059228a84ca1996f4419ba59538b8fc41b3f2ea2c5e6739122",
+      "22_Validation/cell_06_sha256.json": "84d9fd27f3e74da8bfe742d2ba0e9f94071b8d1f5cbabe24db9d16b09ed5422e",
+      "23_Checkpoints/va_leo_recovery_v1.py": "c78233a718f5ed5adc46044734daa66cdfabf67bfe1a48394f56c37070c5cda8"
+    },
+    "module_sha256": "c78233a718f5ed5adc46044734daa66cdfabf67bfe1a48394f56c37070c5cda8",
+    "outputs": {
+      "06_Processed_Data/cell_25_snapshot_19_geometry.parquet": "58ce061513415a2e168ed57e1adf0727d3de876cc6e9c7356425b560e36f9d9f",
+      "22_Validation/cell_25_snapshot_19_audit.json": "782115c4b66907f103e1de06807f7caaf4aab737b81b061f60407dfd62ce2d51"
+    },
+    "parameters": {
+      "batch_size": 16384,
+      "commit": "9a50f2fa7620b27c629b721bdde25924a17b5ba1",
+      "frame": "TEME SGP4 WGS72 default; GMST1982 using Skyfield builtin UT1; pseudo Earth-fixed, no polar motion",
+      "observer": "WGS84 geodetic lat/lon; assumed ellipsoidal height 0 km, sensitivity at 1 km",
+      "packages": {
+        "numpy": "2.4.6",
+        "pandas": "2.2.3",
+        "pyarrow": "23.0.1",
+        "sgp4": "2.27",
+        "skyfield": "1.55"
+      },
+      "purpose": "observed_satellite_sgp4_geometry_and_coordinate_validation",
+      "raw_immutable": true,
+      "reference": "Skyfield EarthSatellite ITRS and unrefracted altaz, deterministic samples",
+      "revision": "1.0",
+      "scope": "observed labels only; no candidate universe, no operational or actual handover claims",
+      "selection": "Cell 15 selected snapshot records, <=snapshot cutoff; age <=72h at measurement; no supplementary records",
+      "snapshot_utc": "2025-08-11T12:00:00Z",
+      "tracks": [
+        "retrospective",
+        "collection_screen"
+      ]
+    },
+    "project": "VA-LEO",
+    "required_batch_records": {},
+    "schema_version": "1.0",
+    "status": "PASS",
+    "warnings": []
+  },
+  "payload_sha256": "35f4e7c3be8e31aaf6e1f02986c0397ccc98026e886c763845ff391f6a853fde"
+}

@@ -1,0 +1,33 @@
+{
+  "payload": {
+    "batch_id": null,
+    "cell_id": "CELL_004",
+    "completed_utc": "2026-12-16T06:15:35.756164+00:00",
+    "config_sha256": "51b8380b899a1bc94dd441299946152dc4fc1ad39ffcadb5f4b351930c5afefc",
+    "details": {
+      "historical_registration": true,
+      "warning_resolution_evidence": "f87a1e8049270b4b5dbe5a1d68bfed9143b509c0560928637140ba9337a9e6d0"
+    },
+    "elapsed_seconds": null,
+    "fingerprint": "4bfefcf95103c66fa52e0bb2d1eb26a8ef133d43bf932d2b4dd8a310bfb9eb0f",
+    "inputs": {},
+    "module_sha256": "c78233a718f5ed5adc46044734daa66cdfabf67bfe1a48394f56c37070c5cda8",
+    "outputs": {
+      "02_Environment/cell_04_environment.json": "453fc2764cdda9e934158e20bfa3c6f35c72395522176ed24a74f8a6f804d92a",
+      "02_Environment/cell_04_installed_distributions.txt": "365d0e71752e122645de18e474d4b7e711f0246ab7d90697d30bb4bcdc108ae9",
+      "02_Environment/cell_04_sha256.json": "d679df6ae047946f94698b31ec672c4ba1cbed15cfdafb653b78a194dddb33d9"
+    },
+    "parameters": {
+      "original_status": "WARNING",
+      "source": "historical saved evidence"
+    },
+    "project": "VA-LEO",
+    "required_batch_records": {},
+    "schema_version": "1.0",
+    "status": "WARNING",
+    "warnings": [
+      "Historical missing Jedi dependency; resolved in Cell 05."
+    ]
+  },
+  "payload_sha256": "bf46e13dfe6f8738c66e9db8c644349de1920d07f567ad10062089f3709ef52a"
+}

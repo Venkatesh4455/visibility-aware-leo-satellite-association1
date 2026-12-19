@@ -1,0 +1,32 @@
+{
+  "payload": {
+    "batch_id": null,
+    "cell_id": "CELL_006",
+    "completed_utc": "2026-12-16T06:15:35.879206+00:00",
+    "config_sha256": "51b8380b899a1bc94dd441299946152dc4fc1ad39ffcadb5f4b351930c5afefc",
+    "details": {
+      "historical_registration": true,
+      "warning_resolution_evidence": null
+    },
+    "elapsed_seconds": null,
+    "fingerprint": "56b44b967cdcced3d513a802a5161b2a1e675ad1c5bcbc0c3aa61f919a3cb1b3",
+    "inputs": {},
+    "module_sha256": "c78233a718f5ed5adc46044734daa66cdfabf67bfe1a48394f56c37070c5cda8",
+    "outputs": {
+      "00_Master_Plan/VA_LEO_Master_Plan_v1.0.json": "54c3cdb1182db8463f1ff77776939704def2d691929d2552c06a29988d45299b",
+      "01_Configuration/cell_06_master_configuration.json": "51b8380b899a1bc94dd441299946152dc4fc1ad39ffcadb5f4b351930c5afefc",
+      "22_Validation/cell_06_configuration_validation.json": "728cc98295f562059228a84ca1996f4419ba59538b8fc41b3f2ea2c5e6739122",
+      "22_Validation/cell_06_sha256.json": "84d9fd27f3e74da8bfe742d2ba0e9f94071b8d1f5cbabe24db9d16b09ed5422e"
+    },
+    "parameters": {
+      "original_status": "PASS",
+      "source": "historical saved evidence"
+    },
+    "project": "VA-LEO",
+    "required_batch_records": {},
+    "schema_version": "1.0",
+    "status": "PASS",
+    "warnings": []
+  },
+  "payload_sha256": "e3e4cceeeeeac37f5df4cb4aab68238a3612cc50671343338479e87acf47c67f"
+}

@@ -1,0 +1,61 @@
+{
+  "payload": {
+    "batch_id": null,
+    "cell_id": "CELL_010",
+    "completed_utc": "2026-12-16T06:27:35.176254+00:00",
+    "config_sha256": "51b8380b899a1bc94dd441299946152dc4fc1ad39ffcadb5f4b351930c5afefc",
+    "details": {},
+    "elapsed_seconds": 8.57,
+    "fingerprint": "d82194d35ebbd6a929dbebbfd23fba2a649cc439c737ec98f8df17c86b95c893",
+    "inputs": {
+      "00_Master_Plan/VA_LEO_Master_Plan_v1.0.json": "54c3cdb1182db8463f1ff77776939704def2d691929d2552c06a29988d45299b",
+      "01_Configuration/cell_05_resource_policy.json": "2a41508059586342efb4c387516fe5e594448a41b333899d1a7d3128b84931cc",
+      "01_Configuration/cell_06_master_configuration.json": "51b8380b899a1bc94dd441299946152dc4fc1ad39ffcadb5f4b351930c5afefc",
+      "02_Environment/cell_03_dependencies.json": "9ff7bba31c6ef07dd438fd5ea9eb2eff7999bad181b63b39d86280f8c024d09f",
+      "02_Environment/cell_03_requirements_verified.txt": "6005cb95cb03cadcb27b9d1f07ca82e63d708a45f7edd7965e7f7ea6a0666b23",
+      "02_Environment/cell_04_environment.json": "453fc2764cdda9e934158e20bfa3c6f35c72395522176ed24a74f8a6f804d92a",
+      "02_Environment/cell_04_installed_distributions.txt": "365d0e71752e122645de18e474d4b7e711f0246ab7d90697d30bb4bcdc108ae9",
+      "02_Environment/cell_04_sha256.json": "d679df6ae047946f94698b31ec672c4ba1cbed15cfdafb653b78a194dddb33d9",
+      "02_Environment/cell_05_resource_validation.json": "f87a1e8049270b4b5dbe5a1d68bfed9143b509c0560928637140ba9337a9e6d0",
+      "02_Environment/cell_05_sha256.json": "4c04dbdb3180dbf427d032db2fe70e39c1efca1c4d3c2001ed80758278f230dd",
+      "03_Source_Registry/cell_09_source_registry.json": "bfaabe49c6d431dcc13313320be4f7da08db7ba380874920159e493f7bf7a32f",
+      "22_Validation/cell_02_directory_validation.json": "267ab807e5019130db4df2aa8ed62fb47c168dce23e5eda496f2e73a14e06309",
+      "22_Validation/cell_06_configuration_validation.json": "728cc98295f562059228a84ca1996f4419ba59538b8fc41b3f2ea2c5e6739122",
+      "22_Validation/cell_06_sha256.json": "84d9fd27f3e74da8bfe742d2ba0e9f94071b8d1f5cbabe24db9d16b09ed5422e",
+      "22_Validation/cell_09_sha256.json": "fd14fa79dc2295b61da9576df5891c163a7aa8f06b9c55692f564bc599d98600",
+      "22_Validation/cell_09_source_validation.json": "0644c011c7f99d37b172e89c640e2e6706409d409cd87737a4a014bf63c41e7a",
+      "22_Validation/phase_01_validation.json": "2d4d0fe91e920f5d660e130ad9fe7fa7c4795b2e2bf808b38de57e7a87b64eef",
+      "23_Checkpoints/CELL_008.json": "031d93a4149251f7d21f517a59007677fcd75cf956596a171cd8740104bda4ff",
+      "23_Checkpoints/CELL_009.json": "3fbd4dca29837d95a377dfe945e7c8057985695f1e8f30de778ea714a2f4da5e",
+      "23_Checkpoints/va_leo_recovery_v1.py": "c78233a718f5ed5adc46044734daa66cdfabf67bfe1a48394f56c37070c5cda8"
+    },
+    "module_sha256": "c78233a718f5ed5adc46044734daa66cdfabf67bfe1a48394f56c37070c5cda8",
+    "outputs": {
+      "03_Source_Registry/cell_10_commit_pin.json": "f4950b43bfcd0caccd6cd1ecbd870efe37df079515ee1b971ec1a65e328547eb",
+      "03_Source_Registry/cell_10_pinned_README.md": "57cfe97f497017683ee4e64c734cb783b6b52f7b9094a3225295e5705907cbd5",
+      "03_Source_Registry/cell_10_pinned_gitattributes.txt": "7b89b28b352ae24e03436e0f6539da8eb7a43ad5ccbd6195b885b5ffa3706e86",
+      "03_Source_Registry/cell_10_repository_manifest.json": "1a2edfc12b387339d01b5a099e4ca0f0bdfa3dc53a405a797a37bfd35888f58e",
+      "22_Validation/cell_10_repository_validation.json": "165459ca490f51748e2a20afd563eb0f23568e73c181febecb8b0153572bf6d4",
+      "22_Validation/cell_10_sha256.json": "9a9fca8cd1f6f02ca23834e344f78a40df0ce954aa2ba715768f3d61b0dcfd43"
+    },
+    "parameters": {
+      "expected_files": [
+        "datasets/cross_us_trip_202508/measurements/starlink_pop_codes.parquet",
+        "datasets/cross_us_trip_202508/measurements/tcp_downlink.parquet",
+        "datasets/cross_us_trip_202508/measurements/icmp_ping_to_sl_gateway.parquet",
+        "datasets/cross_us_trip_202508/measurements/icmp_ping_to_vm.parquet",
+        "datasets/cross_us_trip_202508/measurements/starlink_satellite.parquet",
+        "datasets/cross_us_trip_202508/measurements/satellite_metadata_lookup.parquet",
+        "datasets/lax_mia_trip_202507/measurements/starlink_pop_codes.parquet"
+      ],
+      "manifest_schema": "1.0",
+      "purpose": "commit_pinning_and_pointer_inventory"
+    },
+    "project": "VA-LEO",
+    "required_batch_records": {},
+    "schema_version": "1.0",
+    "status": "PASS",
+    "warnings": []
+  },
+  "payload_sha256": "6cb1292437f1309f1121a972a7bc89ddc0a18059ea2794bbea023fb3712db58f"
+}

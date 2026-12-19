@@ -1,0 +1,92 @@
+{
+  "payload": {
+    "batch_id": "snapshot_18",
+    "cell_id": "CELL_029",
+    "completed_utc": "2026-12-16T10:18:42.042614+00:00",
+    "config_sha256": "51b8380b899a1bc94dd441299946152dc4fc1ad39ffcadb5f4b351930c5afefc",
+    "details": {},
+    "elapsed_seconds": null,
+    "fingerprint": "6ec9aff0709cce4dc82da9645d7240cf3884f070b6f5f3f6d52f975d5df41d71",
+    "inputs": {
+      "00_Master_Plan/VA_LEO_Master_Plan_v1.0.json": "54c3cdb1182db8463f1ff77776939704def2d691929d2552c06a29988d45299b",
+      "01_Configuration/cell_05_resource_policy.json": "2a41508059586342efb4c387516fe5e594448a41b333899d1a7d3128b84931cc",
+      "01_Configuration/cell_06_master_configuration.json": "51b8380b899a1bc94dd441299946152dc4fc1ad39ffcadb5f4b351930c5afefc",
+      "02_Environment/cell_03_dependencies.json": "9ff7bba31c6ef07dd438fd5ea9eb2eff7999bad181b63b39d86280f8c024d09f",
+      "02_Environment/cell_03_requirements_verified.txt": "6005cb95cb03cadcb27b9d1f07ca82e63d708a45f7edd7965e7f7ea6a0666b23",
+      "02_Environment/cell_04_environment.json": "453fc2764cdda9e934158e20bfa3c6f35c72395522176ed24a74f8a6f804d92a",
+      "02_Environment/cell_04_installed_distributions.txt": "365d0e71752e122645de18e474d4b7e711f0246ab7d90697d30bb4bcdc108ae9",
+      "02_Environment/cell_04_sha256.json": "d679df6ae047946f94698b31ec672c4ba1cbed15cfdafb653b78a194dddb33d9",
+      "02_Environment/cell_05_resource_validation.json": "f87a1e8049270b4b5dbe5a1d68bfed9143b509c0560928637140ba9337a9e6d0",
+      "02_Environment/cell_05_sha256.json": "4c04dbdb3180dbf427d032db2fe70e39c1efca1c4d3c2001ed80758278f230dd",
+      "06_Processed_Data/cell_27_snapshot_18_candidate_universe.parquet": "0c1172c95a449b4deee7dcc9160c11a888da0b4d2f6bcfe1c01ec786109a88a1",
+      "06_Processed_Data/cell_28_group_visibility.parquet": "72e164fdc144999fa7235dced2fe6b707cd64e3fc32e3dc8e40d5cafb0ab3052",
+      "06_Processed_Data/cell_28_snapshot_18_group_visibility.parquet": "68893ec394ac5a28dcff148ee6e97a74351d28a15556e81f41a72447d0853faa",
+      "06_Processed_Data/cell_28_snapshot_18_visible_candidates.parquet": "dda91e46eaba711e69fbb768465ab5c94a9a81dc84010fd517c729941e432c98",
+      "22_Validation/cell_02_directory_validation.json": "267ab807e5019130db4df2aa8ed62fb47c168dce23e5eda496f2e73a14e06309",
+      "22_Validation/cell_06_configuration_validation.json": "728cc98295f562059228a84ca1996f4419ba59538b8fc41b3f2ea2c5e6739122",
+      "22_Validation/cell_06_sha256.json": "84d9fd27f3e74da8bfe742d2ba0e9f94071b8d1f5cbabe24db9d16b09ed5422e",
+      "23_Checkpoints/va_leo_recovery_v1.py": "c78233a718f5ed5adc46044734daa66cdfabf67bfe1a48394f56c37070c5cda8"
+    },
+    "module_sha256": "c78233a718f5ed5adc46044734daa66cdfabf67bfe1a48394f56c37070c5cda8",
+    "outputs": {
+      "06_Processed_Data/cell_29_snapshot_18_candidate_ranks.parquet": "cf80ab4c9f3277fc052f53c595f894bfc2f7cc4c49cacc91aed05e588b08b605",
+      "06_Processed_Data/cell_29_snapshot_18_group_features.parquet": "a8769b74ea08d433b550e2508414e1a3078d1cb2039aff9431369f83ae7815b9",
+      "22_Validation/cell_29_snapshot_18_audit.json": "d8021b6aa2d0c11a13d7ebd1d6cd9e107b4b8ac4c9da43ab727e2d8285e8afd7"
+    },
+    "parameters": {
+      "ages": [
+        24,
+        48,
+        72
+      ],
+      "candidate_scope": "All Cell 28 >=0 degree, <=72h valid candidate rows; no subsampling or observed-label filtering",
+      "compression": "zstd",
+      "feature_recipe": {
+        "azimuth_sin_cos": "sin/cos(radians(azimuth_deg)); missing if undefined",
+        "elevation_margin25_deg": "elevation_deg - 25 (diagnostic reference, not a frozen model threshold)",
+        "elevation_sin": "sin(radians(elevation_deg))",
+        "range_log_km": "natural log(slant_range_km)",
+        "relative_elevation_0deg": "(elevation-min)/(max-min), constant -> 0",
+        "relative_range_0deg": "(range-min)/(max-min), constant -> 0",
+        "tle_age_fraction_72h": "tle_age_hours/72",
+        "tle_freshness_margin_hours": "72-tle_age_hours"
+      },
+      "materialization": "Rank arrays persisted; source geometry referenced; group moments persisted; redundant derived floats computed on demand using exact formulas",
+      "normalization": "Within same timestamp and track only; min-max over full horizon/72h candidate set; constant group returns 0; no future or training/test statistics",
+      "prohibited_inputs": [
+        "observed satellite labels",
+        "observed direction residuals",
+        "future vehicle coordinates",
+        "future TLE epochs",
+        "network outcomes",
+        "native unconfirmed fields"
+      ],
+      "purpose": "visibility_aware_geometry_features",
+      "rank": "Within group and track, elevation descending and range ascending; ties broken by ascending NORAD ID. Ranks use full horizon/72h universe; recompute within any restricted alternative set for subset-relative rank.",
+      "raw_immutable": true,
+      "revision": "1.0",
+      "sidecar_join": "Zero-based source Parquet physical row ordinal in the exact hash-verified snapshot candidate artifact; read in stored row order; no sorting or predicate filtering before alignment",
+      "snapshot_utc": "2025-08-11T00:00:00Z",
+      "source_key": [
+        "group_id",
+        "orbit_track",
+        "norad_id"
+      ],
+      "thresholds": [
+        0,
+        10,
+        20,
+        25,
+        30,
+        40
+      ],
+      "track_restriction": "Retrospective records not proof of real-time availability; collection-screened track is separate sensitivity"
+    },
+    "project": "VA-LEO",
+    "required_batch_records": {},
+    "schema_version": "1.0",
+    "status": "PASS",
+    "warnings": []
+  },
+  "payload_sha256": "0abd21f23529f63a0136da4fec08e8b4fd5455dd478780ef3f4507861265870f"
+}

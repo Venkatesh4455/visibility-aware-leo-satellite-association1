@@ -1,0 +1,120 @@
+{
+  "payload": {
+    "batch_id": null,
+    "cell_id": "CELL_046",
+    "completed_utc": "2026-12-17T11:34:21.200055+00:00",
+    "config_sha256": "51b8380b899a1bc94dd441299946152dc4fc1ad39ffcadb5f4b351930c5afefc",
+    "details": {},
+    "elapsed_seconds": 1379.65,
+    "fingerprint": "23b40373866e259cb189092fc4040183c2971243f802fed42f634716e2bc0509",
+    "inputs": {
+      "00_Master_Plan/VA_LEO_Master_Plan_v1.0.json": "54c3cdb1182db8463f1ff77776939704def2d691929d2552c06a29988d45299b",
+      "01_Configuration/cell_05_resource_policy.json": "2a41508059586342efb4c387516fe5e594448a41b333899d1a7d3128b84931cc",
+      "01_Configuration/cell_06_master_configuration.json": "51b8380b899a1bc94dd441299946152dc4fc1ad39ffcadb5f4b351930c5afefc",
+      "01_Configuration/cell_45_model_policy.json": "0849fc2ea9624dd5a95fecc37e54d6b8c1f8e41fad398063f40ba0c22243b061",
+      "02_Environment/cell_03_dependencies.json": "9ff7bba31c6ef07dd438fd5ea9eb2eff7999bad181b63b39d86280f8c024d09f",
+      "02_Environment/cell_03_requirements_verified.txt": "6005cb95cb03cadcb27b9d1f07ca82e63d708a45f7edd7965e7f7ea6a0666b23",
+      "02_Environment/cell_04_environment.json": "453fc2764cdda9e934158e20bfa3c6f35c72395522176ed24a74f8a6f804d92a",
+      "02_Environment/cell_04_installed_distributions.txt": "365d0e71752e122645de18e474d4b7e711f0246ab7d90697d30bb4bcdc108ae9",
+      "02_Environment/cell_04_sha256.json": "d679df6ae047946f94698b31ec672c4ba1cbed15cfdafb653b78a194dddb33d9",
+      "02_Environment/cell_05_resource_validation.json": "f87a1e8049270b4b5dbe5a1d68bfed9143b509c0560928637140ba9337a9e6d0",
+      "02_Environment/cell_05_sha256.json": "4c04dbdb3180dbf427d032db2fe70e39c1efca1c4d3c2001ed80758278f230dd",
+      "03_Source_Registry/cell_45_model_inventory.json": "fb9088e950bcbd09280e73e462c8b4c39452c6ca70d0e589ce2e969c54516d4a",
+      "06_Processed_Data/cell_45_conditional_logit_coefficients.parquet": "10801466e6b263dac5e03371c71dce3d10e8943b037efca753a6300d1b24d215",
+      "06_Processed_Data/cell_45_conditional_logit_model.json": "ac43102eaf6e1ab6c2d99fc5ececa776fbceb793d441308c588659f2b6785d16",
+      "06_Processed_Data/cell_45_logistic_ranker_coefficients.parquet": "9b6bcca0cd97fc433cd16f4186b7bc5085f87fffa43e4b46b73e537baa8cb810",
+      "06_Processed_Data/cell_45_logistic_ranker_model.json": "47487fc9733725c8384547fe09bf66d12ac561b7e74b52bbe29863cd63579be7",
+      "06_Processed_Data/cell_45_preprocessing.json": "a7b48d172a9fafc4008b8907818056ef003f909aece5c3e61d1f01610220d6dd",
+      "06_Processed_Data/cell_45_training_choice_set_audit.parquet": "b4c3c9ffa0c59be8eb4d414d4767fc2c20f7f43cdf1c5c43189cd1346a92bd75",
+      "22_Validation/cell_02_directory_validation.json": "267ab807e5019130db4df2aa8ed62fb47c168dce23e5eda496f2e73a14e06309",
+      "22_Validation/cell_06_configuration_validation.json": "728cc98295f562059228a84ca1996f4419ba59538b8fc41b3f2ea2c5e6739122",
+      "22_Validation/cell_06_sha256.json": "84d9fd27f3e74da8bfe742d2ba0e9f94071b8d1f5cbabe24db9d16b09ed5422e",
+      "22_Validation/cell_45_model_validation.json": "bb48cb7c1b14f24533abef194c17ac06abec4f9f0385ce2fa8e85112b65f2fc0",
+      "22_Validation/cell_45_sha256.json": "e5ea0150ed027e34d5042cc1b4dfc80921860df1f4267b80a5ef35dd41d9ee27",
+      "22_Validation/cell_45_warning_assessment.json": "3f6a4cff729018b5b94665a657fc0483d27914e687fb17b43bbaf18f9cf9e3f7",
+      "23_Checkpoints/CELL_045.json": "021695527dfc3045660232e4829484f4079fbee6ad1aa60613a4b663e7af569f"
+    },
+    "module_sha256": "c78233a718f5ed5adc46044734daa66cdfabf67bfe1a48394f56c37070c5cda8",
+    "outputs": {
+      "01_Configuration/cell_46_model_policy.json": "6edcc88227d10c6f4f51a0b1158a4e09b144f0c6e5c33e9de2cda5468329d591",
+      "03_Source_Registry/cell_46_model_inventory.json": "c3afbf80819488f414fa09e21d0001001f44b1a897e8cc734112300b8b922707",
+      "06_Processed_Data/cell_46_models/random_forest.joblib": "3a5fbc703f284c24bbb5de3d20e80a9890ea71bb971d76434aa2be264ee52fd9",
+      "06_Processed_Data/cell_46_models/xgboost_gradient_boosted.json": "610416fa8e39d8bc6cd75e1fce9086aad7906ad839d2d8c70903f57b05e9703f",
+      "06_Processed_Data/cell_46_preprocessing.json": "28251129be2f47f58c2424ac713c84b7ddcf1d5b868434a5f3648781991cd1bf",
+      "06_Processed_Data/cell_46_random_forest_model.json": "541094e1a3ebed5cfaf6400c0505f457b84427d7e755ee37ca29b54dc16e70f2",
+      "06_Processed_Data/cell_46_training_sample_audit.parquet": "d693f52c64a0a81c854f9f7cc3285709c67c24e1d22290c8f156a0bc1051ab7b",
+      "06_Processed_Data/cell_46_tree_feature_importance.parquet": "2646ddd4313b125d4063b61d2b3ecd5d12c652ee895df66bbebea06955ca285b",
+      "06_Processed_Data/cell_46_xgboost_model.json": "b12d7e3097dc21bee806025733a74615415db0d79ab5ba90a330b0e96106f927",
+      "22_Validation/cell_46_model_validation.json": "fe09c5eae1d75c3108befa7a57ca5450ae458557bbcff89a50788ebae2de2652",
+      "22_Validation/cell_46_sha256.json": "09f96dcfe2d88ddbbb7c1d3cf4a885033b2941d14771218f28acae44ee4eb98a",
+      "22_Validation/cell_46_warning_assessment.json": "f226403a1919d8ca4b8f29cd71fc646d04e94889bac9a678cf7987224135ed4e"
+    },
+    "parameters": {
+      "cell_id": "CELL_046",
+      "configuration": {
+        "group_weighting": "per choice set: total 1.0; positive 0.5; sampled negatives collectively 0.5",
+        "include_history": false,
+        "max_negative_candidates_per_choice_set": 48,
+        "max_tle_age_hours": 72,
+        "negative_sampling_seed": 2026,
+        "orbit_track": "retrospective",
+        "protocol": "primary_chronological",
+        "split": "TRAIN",
+        "threshold_deg": 0,
+        "tree_models": {
+          "random_forest": {
+            "bootstrap": true,
+            "max_depth": 16,
+            "max_features": "sqrt",
+            "max_samples": 0.8,
+            "min_samples_leaf": 20,
+            "n_estimators": 120
+          },
+          "xgboost_gradient_boosted": {
+            "colsample_bytree": 0.9,
+            "learning_rate": 0.06,
+            "max_bin": 256,
+            "max_depth": 6,
+            "min_child_weight": 20,
+            "n_estimators": 140,
+            "reg_alpha": 0.05,
+            "reg_lambda": 2.0,
+            "subsample": 0.8,
+            "tree_method": "hist"
+          }
+        }
+      },
+      "feature_contract_sha256": "a7b48d172a9fafc4008b8907818056ef003f909aece5c3e61d1f01610220d6dd",
+      "feature_contract_source": "06_Processed_Data/cell_45_preprocessing.json",
+      "plan_version": "1.0",
+      "restrictions": [
+        "Only primary_chronological TRAIN group IDs were fitted.",
+        "All covered choice sets and all positive candidates were retained.",
+        "At most 48 negatives per group were sampled deterministically without replacement.",
+        "Negative sampling is used only to make tree-model training tractable; Cells 49–50 must evaluate complete candidate sets.",
+        "Per-group sample weights sum to one with positive and sampled-negative mass each equal to 0.5.",
+        "Cell 45 TRAIN-only imputation medians were reused; no VALIDATION/TEST preprocessing occurred.",
+        "No scaling was fitted; tree models use native feature units.",
+        "No Cell 44 heuristic scores/ranks, teacher-forced history, future measurements or outcome variables were used.",
+        "Recorded/causal speed features remain excluded under W20; strict-subset mobility robustness remains pending Cell 55.",
+        "Tree feature importances are exploratory only; formal explainability is reserved for Cell 57.",
+        "Candidate scores are not calibrated operator-selection probabilities and do not establish causal effects.",
+        "Models remain provisional until training-only optimization and freeze in Cell 48."
+      ],
+      "split_manifest_sha256": "123783774f059af2c3eac412ae1e1ee003d6f5b227c6877cc905545a448819a3",
+      "split_manifest_source": "06_Processed_Data/cell_42_group_split_manifest.parquet",
+      "virtual_reader_sha256": "878e0dc2ed248cfafbc6ce76a94d6ae87631ce35fce939dce88ccace452233df",
+      "virtual_reader_source": "06_Processed_Data/cell_41_virtual_dataset.py"
+    },
+    "project": "VA-LEO",
+    "required_batch_records": {},
+    "schema_version": "1.0",
+    "status": "WARNING",
+    "warnings": [
+      "W16-LICENSE: OPEN",
+      "W20-TRAJECTORY: OPEN",
+      "W46-NEGATIVE-SAMPLING: FULL_CANDIDATE_EVALUATION_REQUIRED"
+    ]
+  },
+  "payload_sha256": "07e784c9637f0c231fc0b4d94a2e670ccbf34a1638574575fdbf69d34124ce3e"
+}

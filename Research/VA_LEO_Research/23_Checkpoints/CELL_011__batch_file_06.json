@@ -1,0 +1,61 @@
+{
+  "payload": {
+    "batch_id": "file_06",
+    "cell_id": "CELL_011",
+    "completed_utc": "2026-12-16T06:30:56.635101+00:00",
+    "config_sha256": "51b8380b899a1bc94dd441299946152dc4fc1ad39ffcadb5f4b351930c5afefc",
+    "details": {
+      "bytes": 91735,
+      "source_verification": "LFS SHA-256"
+    },
+    "elapsed_seconds": null,
+    "fingerprint": "684f885e7be2d1b8fb7de8a2e595ea3dbad4688d52fb088938e3aa98850db641",
+    "inputs": {
+      "00_Master_Plan/VA_LEO_Master_Plan_v1.0.json": "54c3cdb1182db8463f1ff77776939704def2d691929d2552c06a29988d45299b",
+      "01_Configuration/cell_05_resource_policy.json": "2a41508059586342efb4c387516fe5e594448a41b333899d1a7d3128b84931cc",
+      "01_Configuration/cell_06_master_configuration.json": "51b8380b899a1bc94dd441299946152dc4fc1ad39ffcadb5f4b351930c5afefc",
+      "02_Environment/cell_03_dependencies.json": "9ff7bba31c6ef07dd438fd5ea9eb2eff7999bad181b63b39d86280f8c024d09f",
+      "02_Environment/cell_03_requirements_verified.txt": "6005cb95cb03cadcb27b9d1f07ca82e63d708a45f7edd7965e7f7ea6a0666b23",
+      "02_Environment/cell_04_environment.json": "453fc2764cdda9e934158e20bfa3c6f35c72395522176ed24a74f8a6f804d92a",
+      "02_Environment/cell_04_installed_distributions.txt": "365d0e71752e122645de18e474d4b7e711f0246ab7d90697d30bb4bcdc108ae9",
+      "02_Environment/cell_04_sha256.json": "d679df6ae047946f94698b31ec672c4ba1cbed15cfdafb653b78a194dddb33d9",
+      "02_Environment/cell_05_resource_validation.json": "f87a1e8049270b4b5dbe5a1d68bfed9143b509c0560928637140ba9337a9e6d0",
+      "02_Environment/cell_05_sha256.json": "4c04dbdb3180dbf427d032db2fe70e39c1efca1c4d3c2001ed80758278f230dd",
+      "03_Source_Registry/cell_09_source_registry.json": "bfaabe49c6d431dcc13313320be4f7da08db7ba380874920159e493f7bf7a32f",
+      "03_Source_Registry/cell_10_commit_pin.json": "f4950b43bfcd0caccd6cd1ecbd870efe37df079515ee1b971ec1a65e328547eb",
+      "03_Source_Registry/cell_10_pinned_README.md": "57cfe97f497017683ee4e64c734cb783b6b52f7b9094a3225295e5705907cbd5",
+      "03_Source_Registry/cell_10_repository_manifest.json": "1a2edfc12b387339d01b5a099e4ca0f0bdfa3dc53a405a797a37bfd35888f58e",
+      "22_Validation/cell_02_directory_validation.json": "267ab807e5019130db4df2aa8ed62fb47c168dce23e5eda496f2e73a14e06309",
+      "22_Validation/cell_06_configuration_validation.json": "728cc98295f562059228a84ca1996f4419ba59538b8fc41b3f2ea2c5e6739122",
+      "22_Validation/cell_06_sha256.json": "84d9fd27f3e74da8bfe742d2ba0e9f94071b8d1f5cbabe24db9d16b09ed5422e",
+      "22_Validation/cell_10_repository_validation.json": "165459ca490f51748e2a20afd563eb0f23568e73c181febecb8b0153572bf6d4",
+      "22_Validation/cell_10_sha256.json": "9a9fca8cd1f6f02ca23834e344f78a40df0ce954aa2ba715768f3d61b0dcfd43",
+      "22_Validation/phase_01_validation.json": "2d4d0fe91e920f5d660e130ad9fe7fa7c4795b2e2bf808b38de57e7a87b64eef",
+      "23_Checkpoints/CELL_010.json": "15c87805dfc4b8ba57ca4e5abf765cf0f4d7cc7374b72b32d72754ebb43da8f3",
+      "23_Checkpoints/va_leo_recovery_v1.py": "c78233a718f5ed5adc46044734daa66cdfabf67bfe1a48394f56c37070c5cda8"
+    },
+    "module_sha256": "c78233a718f5ed5adc46044734daa66cdfabf67bfe1a48394f56c37070c5cda8",
+    "outputs": {
+      "04_Raw_Primary_Data/datasets/cross_us_trip_202508/measurements/satellite_metadata_lookup.parquet": "fe2c2bf1eb9860f6bf8cf64ff2126d5492842a607add303596b7e5eadd35f722"
+    },
+    "parameters": {
+      "commit": "9a50f2fa7620b27c629b721bdde25924a17b5ba1",
+      "destination": "04_Raw_Primary_Data/datasets/cross_us_trip_202508/measurements/satellite_metadata_lookup.parquet",
+      "entry": {
+        "git_blob_bytes": 130,
+        "git_blob_oid": "c099ff7b56da7c06c0d74fd240cb2d5520b222b5",
+        "is_lfs": true,
+        "lfs_sha256": "fe2c2bf1eb9860f6bf8cf64ff2126d5492842a607add303596b7e5eadd35f722",
+        "mode": "100644",
+        "path": "datasets/cross_us_trip_202508/measurements/satellite_metadata_lookup.parquet",
+        "payload_bytes": 91735
+      }
+    },
+    "project": "VA-LEO",
+    "required_batch_records": {},
+    "schema_version": "1.0",
+    "status": "PASS",
+    "warnings": []
+  },
+  "payload_sha256": "e83e9d3a76aca2508e41598ed6a1708853dd7ee89440b0d4f4cd0c737c13ddc5"
+}

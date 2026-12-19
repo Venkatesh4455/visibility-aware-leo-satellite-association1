@@ -1,0 +1,38 @@
+{
+  "cell_001": {
+    "persistent_original_evidence": false,
+    "status": "USER_REPORTED_PASS"
+  },
+  "cell_id": "CELL_007",
+  "config_sha256": "51b8380b899a1bc94dd441299946152dc4fc1ad39ffcadb5f4b351930c5afefc",
+  "historical_checkpoints": {
+    "23_Checkpoints/CELL_002.json": "a7c5c13581f727af7fb41931e880f7c27124589d8a5bc1de0e5652f6152903a9",
+    "23_Checkpoints/CELL_003.json": "18136e331bc21e416e67373cdc55590da28603f46b34b8c5a054ac1a37bdbb76",
+    "23_Checkpoints/CELL_004.json": "d169dca2a369878dd4c23c52e3d481567dbcf7bbd28901827eaa69800013be3c",
+    "23_Checkpoints/CELL_005.json": "18c3bdb1ace998c76c18fa6f1685a385cd531457088dd6766477e1015f4b3a20",
+    "23_Checkpoints/CELL_006.json": "39c31290fcb67971124fd48ab7368daff9a35c84588fd32bba44fe1ba7acc8a5"
+  },
+  "module": "23_Checkpoints/va_leo_recovery_v1.py",
+  "module_sha256": "c78233a718f5ed5adc46044734daa66cdfabf67bfe1a48394f56c37070c5cda8",
+  "plan_version": "1.0",
+  "project": "VA-LEO",
+  "recovery_contract": {
+    "bulk_writes_require_live_quota": true,
+    "cell_and_batch_records": true,
+    "full_restoration_test_performed": false,
+    "input_parameter_output_verification": true,
+    "mount_account_identity_independently_verified": false,
+    "partial_artifacts_not_committed": true,
+    "remote_atomicity_not_guaranteed": true,
+    "runtime_resume_requires_remount_and_environment_restore": true,
+    "single_writer": true
+  },
+  "warning_resolution": {
+    "cells": [
+      3,
+      4
+    ],
+    "evidence_sha256": "f87a1e8049270b4b5dbe5a1d68bfed9143b509c0560928637140ba9337a9e6d0",
+    "resolved_in": 5
+  }
+}
